@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>知识图谱 · 力导向视图</title>
+<style>
+:root{
+  --ink:#16202f; --ink-2:#39485c; --muted:#6b7a90; --faint:#93a1b5;
+  --line:#e2e8f0; --line-2:#cfd9e6; --bg:#f4f6f9; --card:#fff;
+  --navy:#17395c; --blue:#2f5d93; --blue-2:#4a7bb5;
+  --green:#3f8f6b; --rel:#8b97a8; --hit:#d98324;
+  --shadow:0 1px 2px rgba(16,32,56,.04), 0 8px 24px rgba(16,32,56,.06);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font:14px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  display:flex;flex-direction:column;overflow:hidden;-webkit-font-smoothing:antialiased;
+}
+header{padding:18px 28px 10px;display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex:0 0 auto}
+.eyebrow{font-size:11.5px;letter-spacing:.14em;color:var(--faint);text-transform:uppercase;margin-bottom:5px}
+h1{margin:0;font-size:24px;line-height:1.2;letter-spacing:-.01em;font-weight:650;color:var(--navy)}
+h1 .sep{color:#b9c6d8;font-weight:400;margin:0 6px}
+.stats{margin-top:8px;font-size:12.5px;color:var(--muted);display:flex;flex-wrap:wrap}
+.stats b{color:var(--ink-2);font-weight:600}
+.stats .dot{margin:0 8px;color:#c9d4e2}
+.tag{font-size:11.5px;color:#2f6b52;background:#e8f4ee;border:1px solid #cbe6da;border-radius:999px;padding:4px 11px;white-space:nowrap}
+
+.toolbar{flex:0 0 auto;display:flex;align-items:center;gap:13px;flex-wrap:wrap;padding:0 28px 11px}
+.search{position:relative;flex:0 0 286px}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);opacity:.45}
+.search input{width:100%;height:34px;border:1px solid var(--line-2);background:#fff;border-radius:8px;padding:0 12px 0 33px;font-size:13px;color:var(--ink);outline:none;transition:border-color .15s,box-shadow .15s}
+.search input:focus{border-color:var(--blue-2);box-shadow:0 0 0 3px rgba(74,123,181,.12)}
+.search input::placeholder{color:#9aa8bb}
+.chk{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--ink-2);cursor:pointer;user-select:none;white-space:nowrap}
+.chk input{appearance:none;width:14px;height:14px;border:1.5px solid #b9c6d6;border-radius:4px;margin:0;position:relative;cursor:pointer;background:#fff;transition:.15s}
+.chk input:checked{background:var(--blue);border-color:var(--blue)}
+.chk input:checked::after{content:"";position:absolute;left:4px;top:1px;width:4px;height:8px;border:solid #fff;border-width:0 1.8px 1.8px 0;transform:rotate(42deg)}
+.btn{height:32px;padding:0 12px;border:1px solid var(--line-2);background:#fff;border-radius:7px;font-size:12.5px;color:var(--ink-2);cursor:pointer;transition:.15s;white-space:nowrap}
+.btn:hover{border-color:var(--blue-2);color:var(--blue)}
+.btn.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:7px;overflow:hidden;background:#fff}
+.seg .btn{border:0;border-right:1px solid var(--line-2);border-radius:0;height:32px}
+.seg .btn:last-child{border-right:0}
+.spacer{flex:1 1 auto}
+.legend{display:flex;align-items:center;gap:15px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
+.lg{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.lg i{display:inline-block;width:24px;height:0;border-top:1.6px solid var(--rel);position:relative}
+.lg i.arrow::after{content:"";position:absolute;right:-1px;top:-3.5px;border:3.5px solid transparent;border-left-color:var(--rel);border-right:0}
+.lg i.green{border-top-color:var(--green)}
+.lg i.green::after{border-left-color:var(--green)}
+.lg i.dash{border-top-style:dashed;border-top-color:var(--green)}
+.lg i.dash::after{border-left-color:var(--green)}
+
+main{flex:1 1 auto;display:grid;grid-template-columns:minmax(0,1fr) 390px;min-height:0;border-top:1px solid var(--line)}
+.stage{position:relative;min-width:0;overflow:hidden;cursor:grab;
+  background:radial-gradient(circle at 1px 1px,#d9e1ec 1px,transparent 0) 0 0/22px 22px,linear-gradient(180deg,#fbfcfe 0%,#f6f8fb 100%)}
+.stage.grabbing{cursor:grabbing}
+svg{display:block;width:100%;height:100%}
+.hint{position:absolute;left:16px;bottom:104px;font-size:11px;color:#93a1b5;background:rgba(255,255,255,.85);padding:4px 9px;border-radius:6px;pointer-events:none}
+.zoomctl{position:absolute;right:16px;bottom:108px;display:flex;flex-direction:column;gap:1px;background:#fff;border:1px solid var(--line-2);border-radius:8px;overflow:hidden;box-shadow:var(--shadow);z-index:3}
+.zoomctl button{width:30px;height:27px;border:0;background:#fff;color:var(--ink-2);font-size:15px;cursor:pointer;line-height:1}
+.zoomctl button:hover{background:#eef3fa;color:var(--blue)}
+
+.unmounted{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(255,255,255,.72),#fff 38%);border-top:1px solid #e6ecf4;padding:9px 18px 10px;z-index:2}
+.um-h{font-size:11px;color:var(--muted);display:flex;align-items:baseline;gap:7px;margin-bottom:7px}
+.um-h b{font-size:12px;color:var(--ink-2);font-weight:600}
+.um-h span{color:#a3aec0}
+.um-list{display:flex;flex-wrap:wrap;gap:5px;max-height:52px;overflow:hidden}
+.um-chip{font-size:11px;color:#8493a8;background:#f6f8fb;border:1px solid #e6ecf4;border-radius:5px;padding:2px 7px;white-space:nowrap}
+.um-chip i{display:inline-block;width:5px;height:5px;border-radius:50%;margin-right:4px;vertical-align:1px}
+
+aside{background:#fff;border-left:1px solid var(--line);overflow-y:auto;padding:20px 22px 40px}
+aside::-webkit-scrollbar{width:9px}
+aside::-webkit-scrollbar-thumb{background:#d7dfea;border-radius:9px;border:2px solid #fff}
+.p-empty h2{margin:0 0 4px;font-size:16.5px;color:var(--navy);font-weight:640}
+.p-empty p{margin:9px 0 0;font-size:12.5px;color:var(--muted);line-height:1.7}
+.p-empty .rule{height:1px;background:var(--line);margin:16px 0}
+.sum{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:14px}
+.sum div{background:#f7f9fc;border:1px solid #e8eef6;border-radius:8px;padding:9px 11px}
+.sum b{display:block;font-size:18px;color:var(--navy);font-weight:650;line-height:1.2}
+.sum span{font-size:11px;color:var(--muted)}
+.dimlist{margin-top:12px;display:flex;flex-direction:column;gap:2px}
+.dimlist button{display:flex;align-items:center;gap:9px;width:100%;text-align:left;background:none;border:0;border-radius:6px;padding:7px 8px;cursor:pointer;font-size:12.5px;color:var(--ink-2)}
+.dimlist button:hover{background:#f2f6fc;color:var(--blue)}
+.dimlist .c{font-size:10.5px;color:#fff;background:var(--blue);border-radius:4px;padding:1px 5px;font-weight:600}
+.dimlist .n{margin-left:auto;color:var(--faint);font-size:11px}
+
+.p-head{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:9px}
+.badge{font-size:10.5px;padding:2px 7px;border-radius:4px;background:#eef2f8;color:#4a5d78;border:1px solid #e0e7f1}
+.badge.type{background:#f3f0fb;color:#63509b;border-color:#e4dcf5}
+.badge.ok{background:#eaf5ef;color:#2f6b52;border-color:#cfe8db}
+h2.p-title{margin:0 0 4px;font-size:19px;line-height:1.32;color:var(--navy);font-weight:650}
+.p-sub{font-size:11.5px;color:var(--faint);margin-bottom:12px;font-style:italic}
+.crumb{display:flex;flex-wrap:wrap;align-items:center;gap:4px;font-size:11.5px;margin:10px 0 2px}
+.crumb a{color:var(--blue-2);cursor:pointer;text-decoration:none;border-bottom:1px dotted #b9cde6}
+.crumb a:hover{color:var(--blue);border-bottom-color:var(--blue)}
+.crumb .s{color:#c2cddc}
+h3.sec{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin:19px 0 7px;font-weight:600}
+.p-body{font-size:13px;line-height:1.75;color:var(--ink-2);margin:0}
+.kv{display:grid;grid-template-columns:88px 1fr;gap:6px 10px;font-size:12.5px;line-height:1.6}
+.kv dt{color:var(--faint);font-size:11.5px;padding-top:1px}
+.kv dd{margin:0;color:var(--ink-2)}
+.kv dd.miss{color:#a8b3c3}
+.rellist{display:flex;flex-direction:column;gap:0}
+.rel{display:block;width:100%;text-align:left;background:none;border:0;border-left:2px solid #e6edf6;padding:7px 0 7px 10px;cursor:pointer;font-size:12.5px;color:var(--ink-2);line-height:1.5}
+.rel:hover{border-left-color:var(--blue-2);background:#f8fafd}
+.rel .p{color:var(--green);font-size:11px;background:#edf7f2;border-radius:3px;padding:1px 5px;margin-right:5px;white-space:nowrap}
+.rel .dir{color:#b0bccd;font-size:10.5px;margin-left:4px}
+.rel .note{display:block;color:var(--faint);font-size:11px;margin-top:2px}
+.members{display:flex;flex-direction:column;gap:1px}
+.members button{display:flex;align-items:center;gap:8px;background:none;border:0;text-align:left;padding:5px 6px;border-radius:5px;cursor:pointer;font-size:12.5px;color:var(--ink-2)}
+.members button:hover{background:#f2f6fc;color:var(--blue)}
+.members .d{width:6px;height:6px;border-radius:50%;flex:0 0 6px}
+.members .r{margin-left:auto;font-size:10px;color:#a9b5c6}
+.src{font-size:11.5px;color:var(--muted);line-height:1.6;padding-left:10px;border-left:2px solid #eef2f8}
+.limits{margin-top:8px;font-size:11.5px;color:#8a6a3a;background:#fdf8ef;border:1px solid #f3e6cd;border-radius:6px;padding:8px 10px;line-height:1.6}
+.cta{margin-top:14px;display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--blue);cursor:pointer;border:1px solid #d8e4f2;background:#f7fafd;border-radius:6px;padding:6px 10px}
+.cta:hover{background:#eef5fc}
+footer{flex:0 0 auto;font-size:11px;color:#93a1b5;padding:6px 28px;border-top:1px solid var(--line);background:#fff;display:flex;gap:12px;align-items:center}
+footer b{color:var(--ink-2);font-weight:600}
+
+.node{cursor:pointer}
+.node circle.core{stroke:#fff;stroke-width:1.4;transition:stroke .12s,stroke-width .12s}
+.node:hover circle.core{stroke:#17395c;stroke-width:2}
+.node circle.halo{fill:none;stroke:#d98324;stroke-width:0;opacity:0}
+.node.hit circle.halo{stroke-width:2.2;opacity:1}
+.node.sel circle.halo{stroke:#2f5d93;stroke-width:2.4;opacity:1}
+.node.pinned circle.core{stroke-dasharray:2 2}
+.node text{pointer-events:none;user-select:none;font-size:10.5px;fill:#4a5d78;paint-order:stroke;stroke:#f7f9fc;stroke-width:3px;stroke-linejoin:round}
+.node.level-0 text,.node.level-1 text{font-size:12px;font-weight:600;fill:#17395c}
+.node.level-2 text{font-size:11px;font-weight:600;fill:#2f5d93}
+.node.level-3 text{font-size:10.5px;fill:#3f5d80}
+.label-ku{display:none}
+.show-ku-label .label-ku,.node.hit .label-ku,.node.sel .label-ku{display:block}
+.node.faded{opacity:.14}
+.edge{fill:none;stroke-linecap:round;pointer-events:none}
+.edge.hier{stroke:#d3dfec;stroke-width:1.2}
+.edge.pri{stroke:#4f9d7a;stroke-width:1.4}
+.edge.aux{stroke:#4f9d7a;stroke-width:1.3;stroke-dasharray:5 4}
+.edge.rel{stroke:#8b97a8;stroke-width:1.2;opacity:.72}
+.edge.faded{opacity:.07}
+.rel-label{font-size:9.5px;fill:#7c8899;paint-order:stroke;stroke:#f7f9fc;stroke-width:3px;stroke-linejoin:round;pointer-events:none;display:none}
+@media (max-width:1180px){main{grid-template-columns:1fr 328px}}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="eyebrow">设计史 · 知识蒸馏 · 力导向</div>
+    <h1>知识图谱<span class="sep">·</span>设计史知识结构</h1>
+    <div class="stats" id="stats"></div>
+  </div>
+  <div class="tag">全部 source_backed</div>
+</header>
+
+<div class="toolbar">
+  <div class="search">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.3-4.3"/></svg>
+    <input id="q" type="search" placeholder="搜索知识元、主题、话题或类型" autocomplete="off">
+  </div>
+  <label class="chk"><input type="checkbox" id="cb-rel" checked><span>正式关系</span></label>
+  <label class="chk"><input type="checkbox" id="cb-pri" checked><span>主归属</span></label>
+  <label class="chk"><input type="checkbox" id="cb-aux" checked><span>辅助归属</span></label>
+  <label class="chk"><input type="checkbox" id="cb-hier" checked><span>层级连接</span></label>
+  <div class="seg">
+    <button class="btn on" data-scope="all">全部</button>
+    <button class="btn" data-scope="skeleton">骨架</button>
+    <button class="btn" data-scope="core">核心</button>
+  </div>
+  <button class="btn" id="shuffle">重新排布</button>
+  <button class="btn" id="fit">适应窗口</button>
+  <div class="spacer"></div>
+  <div class="legend">
+    <span class="lg"><i class="arrow"></i>正式关系</span>
+    <span class="lg"><i class="green arrow"></i>主归属</span>
+    <span class="lg"><i class="dash"></i>辅助归属</span>
+    <span class="lg"><i></i>层级</span>
+  </div>
+</div>
+
+<main>
+  <section class="stage" id="stage">
+    <svg id="svg"></svg>
+    <div class="hint">拖节点可固定 · 双击节点解除固定 · 滚轮缩放 · 拖空白平移</div>
+    <div class="zoomctl"><button id="zin" title="放大">+</button><button id="zout" title="缩小">−</button><button id="zfit" title="适应窗口">⤢</button></div>
+    <div class="unmounted">
+      <div class="um-h"><b>未准入图谱的知识元</b><span>model_draft · 非来源核实，不计入统计与关系</span></div>
+      <div class="um-list" id="umlist"></div>
+    </div>
+  </section>
+  <aside id="panel"></aside>
+</main>
+
+<footer id="foot"></footer>
+
+<script>
+const DATA = {"generated":"2026-12-03","root":{"label":"设计史","sub":"Domain → Dimension → Theme → Topic → Knowledge Unit"},"stats":{"ku":71,"dim":4,"theme":7,"topic":13,"rel":33,"primary":71,"aux":4,"draft":12},"dims":[{"id":"dim:visual-information-symbols","code":"D1","label":"视觉信息与符号系统","name_en":"Visual Information & Symbolic Systems","problem":"早期人类如何用视觉符号承载意义与价值？","axis":"信息与符号的视觉设计——文字系统如何把意义转化为视觉符号，印章与货币如何用视觉符号标记所有权与价值。这是图形/信息设计谱系的史前与早期文明源头。","status":"proposed","ku_count":19,"themes":["theme:writing-and-lettering","theme:symbols-of-authority"],"topic_count":3},{"id":"dim:materials-craft-manufacture","code":"D2","label":"材料、工艺与制造技术","name_en":"Materials, Craft & Manufacturing","problem":"如何把原材料（石、黏土、金属）加工成有用器物？","axis":"制造工艺——从石器打制、制陶到金属铸造，材料与操作方法的演进，以及工艺知识如何与器物结合。这是「物的制造」轴。","status":"proposed","ku_count":26,"themes":["theme:stone-and-clay","theme:casting-and-craftsmen"],"topic_count":4},{"id":"dim:objects-systems-design","code":"D3","label":"器物、功能与复杂系统","name_en":"Objects, Function & Complex Systems","problem":"设计物与船只、城市等复杂系统的形式、功能如何组织？","axis":"器物与系统设计——从单件器物（家具、弓）到多部件协调的复杂系统（船只、城市），以及「设计师 vs 工匠」分化出现的设计挑战。","status":"proposed","ku_count":18,"themes":["theme:artefact-form","theme:engineering-systems"],"topic_count":4},{"id":"dim:design-knowledge-concepts","code":"D4","label":"设计概念与知识制度","name_en":"Design Concepts & Knowledge Institutions","problem":"如何界定「设计」，并分类、记录、传承设计知识？","axis":"设计的认识论与知识制度——「设计」「史前」「文明」等概念的界定，以及分类体系（三时代）、工艺手册（考工记）、学者（托姆森/威尔逊/利基）如何系统化设计知识。","status":"proposed","ku_count":8,"themes":["theme:defining-design"],"topic_count":2}],"themes":[{"id":"theme:writing-and-lettering","code":"T1","label":"文字系统的发明与书写技术","name_en":"The Invention of Writing Systems and Lettering","dim":"dim:visual-information-symbols","topics":["writing-systems","signs-and-lettering"],"problem":"人们如何把口语与意义转成可保存的视觉符号，又如何在具体媒材（泥板、甲骨、青铜、纸草、石碑）上把它写出来、刻出来、贴出去？","status":"proposed"},{"id":"theme:symbols-of-authority","code":"T2","label":"所有权、权威与价值的符号化","name_en":"Symbolising Ownership, Authority and Value","dim":"dim:visual-information-symbols","topics":["symbols-authority-value","writing-systems"],"problem":"一件东西凭什么能被认作「我的」「王的」「值这个价」？早期文明用印章、货币与铭文来回答，这三者都不是装饰，而是凭证。","status":"proposed"},{"id":"theme:stone-and-clay","code":"T3","label":"石器与陶器：材料成型的最早技术","name_en":"Stone and Clay — The Earliest Shaping Techniques","dim":"dim:materials-craft-manufacture","topics":["stone-tool-making","pottery-and-wheel"],"problem":"在金属出现之前，人如何用打、磨、捏、盘、轮这些动作把石与黏土变成有确定形状的器物？技术积累靠什么载体传下去？","status":"proposed"},{"id":"theme:casting-and-craftsmen","code":"T4","label":"铸造、匠人与发明","name_en":"Casting, Craftsmen and Invention","dim":"dim:materials-craft-manufacture","topics":["bronze-casting","greek-craft-and-invention"],"problem":"把金属从矿石变成器型需要一套复杂工序；掌握这套工序的人在社會上是什么位置，他们的知识又如何从手上转到纸上？","status":"proposed"},{"id":"theme:artefact-form","code":"T5","label":"器物形制与日用设计","name_en":"Artefact Form and Everyday Design","dim":"dim:objects-systems-design","topics":["furniture-and-objects","iron-age-and-byzantium"],"problem":"一件要被人手拿着、坐着、背着、盛东西的器物，形状是被什么定下来的——使用姿势、材料限制，还是身份的展示？","status":"proposed"},{"id":"theme:engineering-systems","code":"T6","label":"工程系统与营造","name_en":"Engineering Systems and Construction","dim":"dim:objects-systems-design","topics":["ships-and-cities","roman-engineering-and-craft"],"problem":"当对象大到一个人做不出来、也搬不动时，设计问题就变成「如何组织人力、材料与标准」——船、城、路、渠、水磨都是这一类。","status":"proposed"},{"id":"theme:defining-design","code":"T7","label":"设计概念的界定与知识系统化","name_en":"Defining Design and Systematising Design Knowledge","dim":"dim:design-knowledge-concepts","topics":["concept-of-design","systematization-of-design-knowledge"],"problem":"什么算「设计」？这门知识如何被分类、记录、编成书，从而能教给别人？","status":"proposed"}],"topics":[{"id":"topic:symbols-authority-value","label":"所有权与价值的视觉符号","name_en":"Visual Symbols of Ownership and Value","dim":"dim:visual-information-symbols","question":"早期文明如何用印章与货币等视觉符号标记所有权、价值与权威？","status":"proposed","themes":[{"id":"theme:symbols-of-authority","code":"T2","primary":true}],"primaryTheme":"theme:symbols-of-authority"},{"id":"topic:writing-systems","label":"文字系统的设计","name_en":"Design of Writing Systems","dim":"dim:visual-information-symbols","question":"早期文明如何把口语/意义转化为视觉符号系统，并选择合适的书写材料？","status":"proposed","themes":[{"id":"theme:writing-and-lettering","code":"T1","primary":true},{"id":"theme:symbols-of-authority","code":"T2","primary":false}],"primaryTheme":"theme:writing-and-lettering"},{"id":"topic:signs-and-lettering","label":"标识、海报与字体","name_en":"Signs, Posters & Lettering","dim":"dim:visual-information-symbols","question":"罗马如何在城市空间里用图形、文字与张贴物建立公共传播——从店铺标识、竞选公告到碑文大写字母，各自解决什么问题？","status":"proposed","themes":[{"id":"theme:writing-and-lettering","code":"T1","primary":true}],"primaryTheme":"theme:writing-and-lettering"},{"id":"topic:pottery-and-wheel","label":"制陶与陶轮","name_en":"Pottery and the Potter's Wheel","dim":"dim:materials-craft-manufacture","question":"陶器如何成型，从手工盘筑发展到旋转陶轮（第一个机械装置）？","status":"proposed","themes":[{"id":"theme:stone-and-clay","code":"T3","primary":true}],"primaryTheme":"theme:stone-and-clay"},{"id":"topic:greek-craft-and-invention","label":"希腊手工艺与发明","name_en":"Greek Craft & Invention","dim":"dim:materials-craft-manufacture","question":"古典时期的希腊如何界定匠人身份，陶器与家具如何体现「结构—装饰」的关系，理论型发明家又如何把「制造」变成可书写、可传授的知识？","status":"proposed","themes":[{"id":"theme:casting-and-craftsmen","code":"T4","primary":true}],"primaryTheme":"theme:casting-and-craftsmen"},{"id":"topic:stone-tool-making","label":"石器工具的制造","name_en":"Manufacture of Stone Tools","dim":"dim:materials-craft-manufacture","question":"史前石器工具如何从简单打制发展到系统化技术？","status":"proposed","themes":[{"id":"theme:stone-and-clay","code":"T3","primary":true}],"primaryTheme":"theme:stone-and-clay"},{"id":"topic:bronze-casting","label":"青铜铸造与礼器","name_en":"Bronze Casting and Ritual Vessels","dim":"dim:materials-craft-manufacture","question":"中国青铜器如何通过范铸法实现浇铸与标准化生产？","status":"proposed","themes":[{"id":"theme:casting-and-craftsmen","code":"T4","primary":true}],"primaryTheme":"theme:casting-and-craftsmen"},{"id":"topic:furniture-and-objects","label":"家具与日用器物的设计","name_en":"Design of Furniture and Everyday Objects","dim":"dim:objects-systems-design","question":"早期器物如何体现功能、便携性与形式创新？","status":"proposed","themes":[{"id":"theme:artefact-form","code":"T5","primary":true}],"primaryTheme":"theme:artefact-form"},{"id":"topic:roman-engineering-and-craft","label":"罗马工程与手工艺","name_en":"Roman Engineering & Craft","dim":"dim:objects-systems-design","question":"罗马以工程见长，这种取向如何改变了器物本身与生产组织——水力、军工、玻璃与家具分别留下了什么证据？","status":"proposed","themes":[{"id":"theme:engineering-systems","code":"T6","primary":true}],"primaryTheme":"theme:engineering-systems"},{"id":"topic:ships-and-cities","label":"船只与城市的系统设计","name_en":"Systems Design of Ships and Cities","dim":"dim:objects-systems-design","question":"船只、城市等复杂系统的设计如何协调多部件与多角色？","status":"proposed","themes":[{"id":"theme:engineering-systems","code":"T6","primary":true}],"primaryTheme":"theme:engineering-systems"},{"id":"topic:iron-age-and-byzantium","label":"铁器时代与拜占庭","name_en":"Iron Age & Byzantium","dim":"dim:objects-systems-design","question":"罗马之外的欧洲在铁器时代形成了怎样的器物风格，拜占庭又如何作为帝国延续把城市、市徽与工程传统接下去？","status":"proposed","themes":[{"id":"theme:artefact-form","code":"T5","primary":true}],"primaryTheme":"theme:artefact-form"},{"id":"topic:concept-of-design","label":"设计概念的界定","name_en":"Defining the Concept of Design","dim":"dim:design-knowledge-concepts","question":"如何界定「设计」，及其与「史前」「文明」的关系？","status":"proposed","themes":[{"id":"theme:defining-design","code":"T7","primary":true}],"primaryTheme":"theme:defining-design"},{"id":"topic:systematization-of-design-knowledge","label":"设计知识的系统化","name_en":"Systematization of Design Knowledge","dim":"dim:design-knowledge-concepts","question":"人类如何分类、记录、传承设计与工艺知识？","status":"proposed","themes":[{"id":"theme:defining-design","code":"T7","primary":true}],"primaryTheme":"theme:defining-design"}],"kus":[{"id":"ku:persons/archimedes","path":"04-knowledge/units/persons/archimedes.md","type":"person","typeLabel":"人物","label":"阿基米德","title":"阿基米德（Archimedes）","name_en":"Archimedes","sub_type":"other","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"以数学家知名，提出机械原理并据此造出杠杆秤、滑轮组与蜗杆等模型。","fields":[["name_original","Archimedes"],["name_zh","阿基米德"],["birth_death","公元前 287—公元前 212 年"],["occupation","数学家、发明家"],["nationality","未载"],["contribution_scope","提出机械原理；造杠杆秤、滑轮组、可使齿轮经螺纹与轮齿作用移动的蜗杆等模型"]],"limits":"出生地原文未载；「最初作为数学家被人熟知」为原文表述。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"key_person","primary":true,"label":"希腊手工艺与发明"}],"dir":"persons"},{"id":"ku:persons/byzas","path":"04-knowledge/units/persons/byzas.md","type":"person","typeLabel":"人物","label":"拜占斯","title":"拜占斯（Byzas）","name_en":"Byzas","sub_type":"other","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"传说中率希腊殖民者建立拜占庭城的国王，城名即由其名而来。","fields":[["name_original","Byzas"],["name_zh","拜占斯"],["birth_death","未载"],["occupation","国王（原文称「希腊国王」）"],["nationality","希腊"],["contribution_scope","公元前 667 年希腊殖民者建立的城市以其名命名，该城后为拜占庭；原文仅此一处提及，未述其他事迹"]],"limits":"全文仅一句得名记载，无生卒、无事迹；原文冠以「据史料记载」，未辨其历史性。建卡是为承载 `named_after` 端点，不得据本卡作人物史陈述。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「拜占庭」一节"]],"topics":[{"id":"topic:iron-age-and-byzantium","role":"key_person","primary":true,"label":"铁器时代与拜占庭"}],"dir":"persons"},{"id":"ku:persons/christian-jurgensen-thomsen","path":"04-knowledge/units/persons/christian-jurgensen-thomsen.md","type":"person","typeLabel":"人物","label":"克里斯蒂安斯泰恩森·托姆森","title":"克里斯蒂安斯泰恩森·托姆森（Jurgensen Thomsen）","name_en":"Jurgensen Thomsen","sub_type":"other","dim":"dim:design-knowledge-concepts","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"丹麦考古学家，19 世纪初系统总结以石头、青铜、铁划分的三时代体系。","fields":[["name_original","文本英文名作 Jurgensen Thomsen（完整规范名待核）"],["name_zh","克里斯蒂安斯泰恩森·托姆森（原文用名，逐字照录）。建卡初期曾误作「克里斯蒂安·于尔根森·汤姆森」——把英文 Jurgensen 回译成「于尔根森」补成中间名，又把「托姆森」改成「汤姆森」，两处原文都没有；2026-12-03 按原文更正"],["birth_death","1788–1865"],["occupation","考古学家"],["nationality","丹麦"],["contribution_scope","三时代体系（石器/青铜/铁器）的系统总结者；目的是为不同地区、不同时代的史前古器物分类"]],"limits":"原文把 Christian Jurgensen 连写译为「克里斯蒂安斯泰恩森」，与括号内英文「Jurgensen Thomsen」不能逐段对应（通行英文名作 Christian Jürgensen Thomsen）；照录原文，不代为补字或拆名，待外部来源核实。文件标识 `christian-jurgensen-thomsen` 沿用建卡初期 slug，不代表原文用名。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:systematization-of-design-knowledge","role":"key_person","primary":true,"label":"设计知识的系统化"}],"dir":"persons"},{"id":"ku:persons/constantine","path":"04-knowledge/units/persons/constantine.md","type":"person","typeLabel":"人物","label":"康斯坦丁","title":"康斯坦丁（Constantine）","name_en":"Constantine","sub_type":"other","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"2","summary":"罗马皇帝，330 年在拜占庭重建皇宫；他去世后该城更名为君士坦丁堡。","fields":[["name_original","Constantine"],["name_zh","康斯坦丁（通行译「君士坦丁」，本库从原文）"],["birth_death","272 年 2 月 27 日—337 年 5 月 22 日"],["occupation","罗马皇帝"],["nationality","罗马"],["contribution_scope","330 年在拜占庭重建皇宫，使该城成为帝国都城；337 年去世后，该城更名为君士坦丁堡"]],"limits":"原文只记与拜占庭相关的两事，未及其它营建活动。译名按原文作「康斯坦丁」，通行「君士坦丁」；slug 用 constantine，不随译名改（与 thomsen 卡同例）。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「拜占庭」一节"]],"topics":[{"id":"topic:iron-age-and-byzantium","role":"key_person","primary":true,"label":"铁器时代与拜占庭"}],"dir":"persons"},{"id":"ku:persons/ctesibius","path":"04-knowledge/units/persons/ctesibius.md","type":"person","typeLabel":"人物","label":"特西比乌斯","title":"特西比乌斯（Ctesibius）","name_en":"Ctesibius","sub_type":"other","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"亚历山大的发明家，撰写第一本关于压缩空气的论著，制造第一台气泵。","fields":[["name_original","Ctesibius"],["name_zh","特西比乌斯"],["birth_death","公元前 285—公元前 222 年"],["occupation","发明家"],["nationality","亚历山大（埃及）"],["contribution_scope","第一本压缩空气论著；第一台气泵"]],"limits":"论著名、气泵结构原文未载；仅一句。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"key_person","primary":true,"label":"希腊手工艺与发明"}],"dir":"persons"},{"id":"ku:persons/daniel-wilson","path":"04-knowledge/units/persons/daniel-wilson.md","type":"person","typeLabel":"人物","label":"丹尼尔·威尔逊","title":"丹尼尔·威尔逊（Daniel Wilson）","name_en":"Daniel Wilson","sub_type":"other","dim":"dim:design-knowledge-concepts","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"苏格兰考古学家，1851 年发表专著，向以英语为母语的大众介绍「史前」一词。","fields":[["name_original","Daniel Wilson"],["name_zh","丹尼尔·威尔逊"],["birth_death","1816–1892"],["occupation","考古学家"],["nationality","苏格兰"],["contribution_scope","以三时代系统为依据，在丹麦国家博物馆模仿托姆森的古器排列方式；1851 年发表专著，向英语读者介绍「史前」一词"]],"limits":"1851 年专著的具体题名待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:systematization-of-design-knowledge","role":"key_person","primary":true,"label":"设计知识的系统化"}],"dir":"persons"},{"id":"ku:persons/exekias","path":"04-knowledge/units/persons/exekias.md","type":"person","typeLabel":"人物","label":"埃克塞基亚斯","title":"埃克塞基亚斯（Exekias）","name_en":"Exekias","sub_type":"craftsman","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"2","summary":"希腊陶艺家兼画家，是「陶艺家与画家同为一人」的实例，作品在容器上署名。","fields":[["name_original","Exekias"],["name_zh","埃克塞基亚斯"],["birth_death","未载"],["period_active","约公元前 550—前 530 年（一说前 545 起）"],["occupation","陶艺家兼画家"],["contribution_scope","在陶器上署名；与仅作画的欧弗洛尼奥斯（Euphronios）、以首字母 A.D. 署名的画家相对"]],"limits":"生卒、年代、作品清单原文未载；署名制度仅一句带过。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"],["雅昌艺术网《古希腊文化与美术年表》","公元前 6 世纪条目"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"key_person","primary":true,"label":"希腊手工艺与发明"}],"dir":"persons"},{"id":"ku:persons/hero","path":"04-knowledge/units/persons/hero.md","type":"person","typeLabel":"人物","label":"希罗","title":"希罗（Hero of Alexandria）","name_en":"Hero","sub_type":"other","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"亚历山大的理论家与多产实验者，著《气体力学》《折光仪》《弹弩》《力学》，设计汽转球。","fields":[["name_original","Hero"],["name_zh","希罗"],["birth_death","约 10—70 年"],["occupation","理论家、实验者"],["nationality","亚历山大（埃及）"],["contribution_scope","四部论著；《力学》述螺旋压榨机；设想风轮与汽转球"],["著作","《气体力学》（Pneumatics）、《折光仪》（Dioptra）、《弹弩》（Belopoica）、《力学》（Mechanics）"]],"limits":"著作均未入库；生卒为原文约数。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"key_person","primary":true,"label":"希腊手工艺与发明"}],"dir":"persons"},{"id":"ku:persons/louis-leakey","path":"04-knowledge/units/persons/louis-leakey.md","type":"person","typeLabel":"人物","label":"路易斯·利基","title":"路易斯·利基（Louis Leakey）","name_en":"Louis Leakey","sub_type":"other","dim":"dim:design-knowledge-concepts","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"考古学家，20 世纪 30 年代在坦桑尼亚奥杜韦峡谷发现第一批奥杜韦文化工具。","fields":[["name_original","Louis Leakey"],["name_zh","路易斯·利基"],["occupation","考古学家"],["contribution_scope","20 世纪 30 年代在[奥杜韦峡谷](../places/olduvai-gorge.md)发现第一批[奥杜韦文化](../terms/oldowan.md)工具"]],"limits":"生卒年、完整头衔未载；发现年份的具体性待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:systematization-of-design-knowledge","role":"key_person","primary":true,"label":"设计知识的系统化"}],"dir":"persons"},{"id":"ku:persons/philon","path":"04-knowledge/units/persons/philon.md","type":"person","typeLabel":"人物","label":"菲隆","title":"菲隆（Philon of Byzantium）","name_en":"Philon","sub_type":"other","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"拜占庭的希腊工程师，著《力学纲要》《气体力学》，被视为最早一批机械装置理论家。","fields":[["name_original","Philon"],["name_zh","菲隆"],["birth_death","约公元前 280—公元前 220 年"],["occupation","工程师"],["nationality","拜占庭（希腊人）"],["contribution_scope","编撰《力学纲要》，把力学一般原理用于军事与民用工程（港口、大炮、堡垒、机械玩具）；《气体力学》记水磨、弩上链式续箭装置、自动倾倒酒壶的装置"],["著作","《力学纲要》（Mechanike Syntaxis）、《气体力学》（Pneumatics）"]],"limits":"两部著作均未入库，内容仅据本章转述；生卒为原文所给约数。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「拜占庭」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"key_person","primary":true,"label":"希腊手工艺与发明"}],"dir":"persons"},{"id":"ku:persons/polykleitos","path":"04-knowledge/units/persons/polykleitos.md","type":"person","typeLabel":"人物","label":"波留克列特斯","title":"波留克列特斯（Polykleitos）","name_en":"Polykleitos","sub_type":"craftsman","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"2","summary":"希腊雕塑家，比例匀称的《执矛人》的设计者；普鲁塔克以其为例说明艺术家不受尊重。","fields":[["name_original","Polykleitos"],["name_zh","波留克列特斯"],["birth_death","未载"],["period_active","约公元前 450—前 420 年"],["occupation","雕塑家"],["nationality","希腊（原文一处作「奥林匹亚的波留克列特斯」）"],["contribution_scope","设计比例匀称的执矛人（Spear Bearer）；普鲁塔克称有天赋的年轻人看过菲狄亚斯或奥林匹亚的波留克列特斯之后，不会渴望成为伟大艺术家"]],"limits":"生卒、作品年代原文未载；《执矛人》无独立卡（仅此一处提及）。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「简介」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"key_person","primary":true,"label":"希腊手工艺与发明"}],"dir":"persons"},{"id":"ku:places/byzantium","path":"04-knowledge/units/places/byzantium.md","type":"place","typeLabel":"地点","label":"拜占庭","title":"拜占庭（Byzantium）","name_en":"Byzantium","sub_type":"city","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"3","summary":"公元前 667 年希腊殖民者建立的城市，以国王拜占斯命名；330 年康斯坦丁重建皇宫，337 年改名君士坦丁堡。","fields":[["modern_name","伊斯坦布尔（İstanbul）"],["place_type","希腊殖民城市，后为帝国都城"],["period_active","公元前 667 年建立；330 年重建皇宫；337 年更名"],["coordinates","41°00′45″N 28°58′48″E（41.01250, 28.98000，历史城区）"],["得名","以希腊国王拜占斯（Byzas）之名命名"],["design_analysis","占据欧洲与亚洲之间的有利地理位置，起初为贸易城市；市徽为星星与新月，该符号可追溯至苏美尔时期，此前已见于波斯萨珊王朝硬币"]],"limits":"原文未给今名与坐标；「帝国首都」为叙述定位，非当时正式称号。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「拜占庭」一节"]],"topics":[{"id":"topic:iron-age-and-byzantium","role":"geographical_context","primary":true,"label":"铁器时代与拜占庭"}],"dir":"places"},{"id":"ku:places/constantinople","path":"04-knowledge/units/places/constantinople.md","type":"place","typeLabel":"地点","label":"君士坦丁堡","title":"君士坦丁堡（Constantinople）","name_en":"Constantinople","sub_type":"city","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"3","summary":"拜占庭于 337 年康斯坦丁大帝去世后改名的城市，延续千年，1453 年被奥斯曼土耳其攻陷。","fields":[["modern_name","伊斯坦布尔（İstanbul）"],["place_type","帝国都城"],["period_active","330 年康斯坦丁重建皇宫；337 年更名；1453 年陷落"],["coordinates","41°00′45″N 28°58′48″E（41.01250, 28.98000，历史城区）"],["得名","康斯坦丁大帝去世后由拜占庭更名"],["design_analysis","原文在此处跨页缺失（「在它矗……」），后续文句未转写到"]],"limits":"原文在「在它矗……」处跨页缺失，城市沿革的后半段（延续千年间的建设）未见于本转写；今名、坐标原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「拜占庭」一节"]],"topics":[{"id":"topic:iron-age-and-byzantium","role":"geographical_context","primary":true,"label":"铁器时代与拜占庭"}],"dir":"places"},{"id":"ku:places/mohenjo-daro","path":"04-knowledge/units/places/mohenjo-daro.md","type":"place","typeLabel":"地点","label":"摩亨佐达罗","title":"摩亨佐达罗（Mohenjo-Daro）","name_en":"Mohenjo-Daro","sub_type":"city","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"印度河流域文明的城市，布局基于街道路网，因先进工程设计与城市规划，其巅峰时期成为南亚最发达的城市。","fields":[["modern_name","摩亨佐达罗（Mohenjo-Daro）"],["place_type","城市"],["spatial_scope","印度河流域（今巴基斯坦东部/印度东北部地区）"],["period_active","印度河流域文明繁荣期约公元前 2700–1500 年"],["design_analysis","本章述：布局基于街道路网，确定大量公共建筑、设施、住宅建筑及大型市场的位置；因先进工程设计与城市规划，巅峰期成为南亚最发达城市"]],"limits":"「南亚最发达城市」为本章评价口径；城市规划细节待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「印度河流域文明」一节"]],"topics":[{"id":"topic:ships-and-cities","role":"geographical_context","primary":true,"label":"船只与城市的系统设计"}],"dir":"places"},{"id":"ku:places/olduvai-gorge","path":"04-knowledge/units/places/olduvai-gorge.md","type":"place","typeLabel":"地点","label":"奥杜韦峡谷","title":"奥杜韦峡谷（Olduvai Gorge）","name_en":"Olduvai Gorge","sub_type":"region","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"4","summary":"坦桑尼亚的峡谷，奥杜韦文化（Oldowan）得名于此，路易斯·利基 20 世纪 30 年代在此发现第一批奥杜韦工具。","fields":[["modern_name","奥杜韦峡谷（Olduvai Gorge）"],["historical_names","Oldupai（马赛语，意为「野生剑麻之地」）"],["place_type","峡谷（区域）"],["coordinates","2°59′37″S 35°21′04″E（−2.9936, 35.3512）"],["spatial_scope","坦桑尼亚（文本仅给「坦桑尼亚」）"],["administrative_context","未载"],["period_active","约 190 万年前已有能人活动；遗址最晚近至约 1.7 万年前"],["related_events","路易斯·利基 20 世纪 30 年代在此发现第一批奥杜韦工具"]],"limits":"仅记录「奥杜韦文化得名于此」与「利基在此发现首批工具」；峡谷的地理细节待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:stone-tool-making","role":"geographical_context","primary":true,"label":"石器工具的制造"}],"dir":"places"},{"id":"ku:places/pompeii","path":"04-knowledge/units/places/pompeii.md","type":"place","typeLabel":"地点","label":"庞贝","title":"庞贝（Pompeii）","name_en":"Pompeii","sub_type":"city","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"2","summary":"罗马城市，公元 79 年维苏威火山爆发后被掩埋；废墟中出土标识与公告，是罗马视觉传播的主要证据地。","fields":[["modern_name","Pompei（意大利）"],["place_type","罗马城市"],["period_active","公元 79 年维苏威火山爆发前"],["coordinates","40°45′0″N 14°29′10″E（40.75000, 14.48611）"],["得名","未载"],["design_analysis","出土标识（部分涂色，部分为石或赤陶浮雕）与公告（浴室开业、选举、商品广告、斗剑表演）；简写大写字体亦见于墙上告示"]],"limits":"现代地名、坐标由建卡补注（原文只作「庞贝」）；标识数量、具体出处原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马标识、海报及字体」一节"]],"topics":[{"id":"topic:signs-and-lettering","role":"geographical_context","primary":true,"label":"标识、海报与字体"}],"dir":"places"},{"id":"ku:places/saint-acheul","path":"04-knowledge/units/places/saint-acheul.md","type":"place","typeLabel":"地点","label":"圣阿舍利","title":"圣阿舍利（Saint-Acheul）","name_en":"Saint-Acheul","sub_type":"district","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"2","summary":"法国亚眠的郊区，阿舍利工具（Acheulean）得名于此，19 世纪在此发现阿舍利工具样品。","fields":[["modern_name","圣阿舍利（Saint-Acheul）"],["historical_names","St. Acheul（英文缩写形式）；阿舍利文化（Acheulean）即由此地名派生"],["place_type","郊区（亚眠）"],["coordinates","49.8787°N, 2.3288°E（亚眠市圣阿舍利区考古花园；注意与索姆省同名市镇 Saint-Acheul（50.1914°N, 2.1644°E）不是同一地）"],["spatial_scope","法国亚眠（文本仅给「法国亚眠一个叫圣阿舍利的郊区」）"],["administrative_context","未载"],["period_active","未载"],["related_events","19 世纪在此发现阿舍利工具样品"]],"limits":"仅记录「阿舍利得名于此」与「19 世纪发现样品」。同名陷阱：法国有两个 Saint-Acheul——亚眠市内的圣阿舍利区（阿舍利文化命名地，本卡所指）与索姆省同名市镇（位于亚眠以北约 37 公里），二者坐标不同，引用时须分清。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"],["Wikidata Q17630743（Archeological Garden of Saint-Acheul）","Coordinates"]],"topics":[{"id":"topic:stone-tool-making","role":"geographical_context","primary":true,"label":"石器工具的制造"}],"dir":"places"},{"id":"ku:places/uruk","path":"04-knowledge/units/places/uruk.md","type":"place","typeLabel":"地点","label":"乌鲁克","title":"乌鲁克（Uruk）","name_en":"Uruk","sub_type":"city","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"美索不达米亚南部的城市，与「乌鲁克文化」（约公元前 4000–3100 年）相关，其发展确立了苏美尔的城市和政治模式。","fields":[["modern_name","乌鲁克（Uruk）"],["place_type","城市"],["spatial_scope","美索不达米亚南部"],["period_active","约公元前 4000–3100 年（乌鲁克文化时期）"],["related_events/objects","乌鲁克文化（与早期苏美尔文明重叠）；大量社会阶层分明的城市在此期出现"]],"limits":"「乌鲁克文化」与「乌鲁克城」的区分：本章主要谈「乌鲁克文化」时期；城市本身的地理细节待外部核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「美索不达米亚」一节"]],"topics":[{"id":"topic:ships-and-cities","role":"geographical_context","primary":true,"label":"船只与城市的系统设计"}],"dir":"places"},{"id":"ku:procedures/glassblowing","path":"04-knowledge/units/procedures/glassblowing.md","type":"procedure","typeLabel":"工艺","label":"玻璃吹制","title":"玻璃吹制（Glassblowing）","name_en":"Glassblowing","sub_type":"manufacturing_process","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"公元前 1 世纪发明的玻璃成型工艺：由内而外吹胀成型，可入模定型，另可切削表层做浮雕。","fields":[["action_name","玻璃吹制"],["period_developed","公元前 1 世纪"],["developed_by","未载"],["inputs","融化的玻璃"],["process_steps","由内而外吹胀成型；有时将容器置于模具中塑成特殊形状；另以切削在表层做浮雕"],["outputs","容器及其他玻璃物品"],["operating_mechanism","吹胀 + 模具定型 + 表层切削"],["意义","「彻底改变了」玻璃制品生产，使玻璃器再次兴起"]],"limits":"发明者、具体工坊原文未载；「彻底改变」为原文评价。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马工艺品及工程建造」一节"]],"topics":[{"id":"topic:roman-engineering-and-craft","role":"procedure","primary":true,"label":"罗马工程与手工艺"}],"dir":"procedures"},{"id":"ku:procedures/iron-casting","path":"04-knowledge/units/procedures/iron-casting.md","type":"procedure","typeLabel":"工艺","label":"铁器铸造","title":"铁器铸造（Iron casting）","name_en":"Iron casting","sub_type":"manufacturing_process","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"中国自西周晚期开始冶铁，并「径直向铁器铸造发展」；铸造方式与青铜相同——倒入陶范中塑形。","fields":[["action_name","铁器铸造"],["period_developed","西周晚期开始冶铁（原文未给具体年份）"],["developed_by","未载"],["inputs","铁、陶范"],["materials_used","铁、陶范（黏土）"],["process_steps","冶铁 → 倒入陶范中塑形（与青铜铸造同一路线；原文未分述冶炼与浇铸之间还有哪些步骤）"],["outputs","铁制农具（如「马拉的焊铁犁」）、铁制武器"],["operating_mechanism","陶范成型 + 浇铸"],["constraints","未载"],["替代关系","周朝「用铁制农具代替了石制农具」，并「开始制造铁制武器以代替那些先前青铜技术制造的武器」"],["意义","「中国出现铁器的时间大约比欧洲早2,000年」；铁「比青铜硬得多」，「令其使用者获得绝对优势」"]],"limits":"原文作「马拉的焊铁犁」，「焊」疑为「铧」之误，卡内照录不改；原文把「冶铁」与「铸造」连写，未区分冶炼、退火、锻造等环节，不得据通行冶铁史补步骤。「比欧洲早 2,000 年」为原文口径，未给比较依据。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国」一节"]],"topics":[{"id":"topic:bronze-casting","role":"procedure","primary":true,"label":"青铜铸造与礼器"}],"dir":"procedures"},{"id":"ku:procedures/levallois-technique","path":"04-knowledge/units/procedures/levallois-technique.md","type":"procedure","typeLabel":"工艺","label":"勒瓦卢瓦技术","title":"勒瓦卢瓦技术（Levallois technique）","name_en":"Levallois technique","sub_type":"manufacturing_process","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"莫斯特（Mode 3）类型使用的系统打制方法，将鳞片石石芯像龟甲一样通体磨光。","fields":[["action_name","打制鳞片石石芯，像龟甲一样通体磨光"],["period_developed","未载（与莫斯特／Mode 3 类型相关，具体年代文本未给）"],["developed_by","未载"],["inputs","鳞片石石芯（stone core）"],["materials_used","石（具体石材文本未给）"],["process_steps","文本仅述「将鳞片石石芯像龟甲一样通体磨光」（精确步骤未载）"],["outputs","莫斯特（Mode 3）工具"],["operating_mechanism","未载"],["constraints","未载"],["roles","未载"],["example_works","未载"],["predecessor_procedures","由[阿舍利](../terms/acheulean.md)石器演变而来"],["successor_procedures","未载"],["significance","是 Mode 3（莫斯特类型）的复杂工序"]],"limits":"文本仅一句描述该技术，操作细节与年代均未载；精确工艺步骤待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:stone-tool-making","role":"procedure","primary":true,"label":"石器工具的制造"}],"dir":"procedures"},{"id":"ku:procedures/piece-mold-casting","path":"04-knowledge/units/procedures/piece-mold-casting.md","type":"procedure","typeLabel":"工艺","label":"范铸法","title":"范铸法（Piece-mold casting）","name_en":"Piece-mold casting","sub_type":"manufacturing_process","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"商朝最先应用、二里头文化用于现场浇铸青铜器的铸造方法；始于制模，经陶范成型后浇入熔化青铜。","fields":[["action_name","范铸法（青铜铸造）"],["period_developed","极有可能由商朝最先应用（文本推测）；二里头文化约公元前 2000–1500 年已有青铜工坊"],["developed_by","未载（商朝最先应用）"],["inputs","母模（陶/黏土）、软黏土、熔化青铜、预先浇铸的部件"],["materials_used","黏土、青铜"],["process_steps","制模 → 母模阴干 → 软黏土按压成陶范 → 剥离中心陶范表皮 → 熔化青铜倒入范腔 → 预先浇铸部件（如手柄）安插进范腔 → 冷却后与主体结合"],["outputs","青铜器（礼器、武器等）"],["operating_mechanism","陶范铸腔 + 预先浇铸部件在冷却中与主体结合"],["constraints","未载"],["roles","工匠（青铜工坊，位于城墙之外）"],["example_works","[青铜鼎](../works/bronze-ding.md)（商朝礼器）"]],"limits":"工序细节为本章口径；「商朝最先应用」是文本推测（「极有可能」），待外部核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国」一节"]],"topics":[{"id":"topic:bronze-casting","role":"procedure","primary":true,"label":"青铜铸造与礼器"}],"dir":"procedures"},{"id":"ku:procedures/potters-wheel","path":"04-knowledge/units/procedures/potters-wheel.md","type":"procedure","typeLabel":"工艺","label":"陶轮/制陶快轮","title":"陶轮/制陶快轮（Potter's wheel）","name_en":"Potter's wheel","sub_type":"manufacturing_process","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"制陶中旋转陶坯的装置；奥贝德人可能是最早使用者，乌鲁克文化引入应用变速轮原理的制陶快轮，被学者视为第一个机械装置。","fields":[["action_name","旋转陶坯制陶（陶轮/快轮）"],["period_developed","奥贝德时期（约公元前 5300–4000 年）慢轮；乌鲁克文化（约公元前 4000–3100 年）引入变速轮原理快轮"],["developed_by","未载（奥贝德人可能最早使用；中国与欧洲东南部也被认为可能是起源地）"],["inputs","陶泥"],["materials_used","黏土；圆形装置（上紧发条储存旋转动能）"],["process_steps","泥条盘筑制壶时手/脚慢转陶轮；快轮则在圆形装置上紧发条储存动能、由陶工释放"],["outputs","陶器（产量更高；乌鲁克陶瓷装饰因此不如之前）"],["operating_mechanism","「从机械过程中产生能量的方法为机器的发展贡献良多，这也是它和工具之间的主要区别」（文本原话）"],["significance","被学者看作第一个机械装置；使产量与高效机器之间建立早期认识"]],"limits":"「最早使用者」「第一个机械装置」均为本章口径/学者说法，待外部核实；慢轮与快轮的区分细节文本未详。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「美索不达米亚」一节"]],"topics":[{"id":"topic:pottery-and-wheel","role":"procedure","primary":true,"label":"制陶与陶轮"}],"dir":"procedures"},{"id":"ku:procedures/screw-press","path":"04-knowledge/units/procedures/screw-press.md","type":"procedure","typeLabel":"工艺","label":"螺旋压榨机","title":"螺旋压榨机（Screw Press）","name_en":"Screw press","sub_type":"manufacturing_process","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"希罗《力学》所记述的压榨设备，用于从橄榄榨油、从葡萄萃取红酒。","fields":[["action_name","螺旋压榨机"],["period_developed","未载（希罗《力学》为 1 世纪著作）"],["developed_by","希罗（记述）"],["inputs","橄榄、葡萄"],["outputs","橄榄油、红酒"],["process_steps","未载（原文只述用途，未述结构与步骤）"],["operating_mechanism","螺旋加压（原文未详述结构）"],["意义","说明希腊理论著作已把生产设备写入力学文本"]],"limits":"仅有用途记载；结构、效率、使用范围原文未载，「螺旋」为名称所暗示而非原文描述。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"procedure","primary":true,"label":"希腊手工艺与发明"}],"dir":"procedures"},{"id":"ku:publications/kao-gong-ji","path":"04-knowledge/units/publications/kao-gong-ji.md","type":"publication","typeLabel":"文献","label":"《考工记》","title":"《考工记》（Kao Gong Ji）","name_en":"Kao Gong Ji","sub_type":"monograph","dim":"dim:design-knowledge-concepts","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"周代的《考工记》（工匠检测记录），是中国手工业史上最早的书籍，是检验与评估工匠的指南。","fields":[["title_original","《考工记》（Kao Gong Ji，工匠检测记录）"],["author","未载"],["publication_year","周代（公元前 1046–256 年；具体成书年代未载）"],["publisher","未载（地方政权提供原材料与工坊空间、统一调度）"],["language","中文"],["core_arguments","检验与评估工匠的指南；描述 6 大类 30 种工作，含木匠、金属工、皮革工、瓷器工、画师、雕刻师"],["methodology","未载"],["impact","中国手工业史上最早的书籍；体现手工艺作为社会劳动分工的一种（与官员、文人、农民、商人并列）"]],"limits":"「中国手工业史上最早的书籍」为本章口径；成书年代、作者待外部核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国」一节"]],"topics":[{"id":"topic:systematization-of-design-knowledge","role":"source_publication","primary":true,"label":"设计知识的系统化"}],"dir":"publications"},{"id":"ku:publications/mechanics","path":"04-knowledge/units/publications/mechanics.md","type":"publication","typeLabel":"文献","label":"《力学》","title":"《力学》（Mechanics，希罗）","name_en":"Mechanics (Hero)","sub_type":"monograph","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"2","summary":"亚历山大的希罗所著力学著作，其中描述了螺旋压榨机。","fields":[["title_original","《力学》（Mechanics）"],["author","希罗（Hero，亚历山大）"],["publication_year","未载（希罗约 10—70 年）"],["publisher","未载"],["language","古希腊语（今仅存阿拉伯译本）"],["core_arguments","描述螺旋压榨机如何把橄榄油从橄榄中压榨出来，以及从葡萄中萃取红酒"],["impact","与《气体力学》《折光仪》《弹弩》并列，为原文所列希罗四种论著之一"]],"limits":"原书未入库，内容仅据本章一句。**勿与菲隆《力学纲要》（Mechanike Syntaxis）混同**——后者是另一人另一书，见 `persons/philon.md`；两书均属力学传统，但记载对象不同。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"source_publication","primary":true,"label":"希腊手工艺与发明"}],"dir":"publications"},{"id":"ku:publications/pneumatics","path":"04-knowledge/units/publications/pneumatics.md","type":"publication","typeLabel":"文献","label":"《气体力学》","title":"《气体力学》（Pneumatics，菲隆）","name_en":"Pneumatics (Philon)","sub_type":"monograph","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"2","summary":"拜占庭的菲隆所著力学著作，本章据以指出水磨「首次出现」于其中。","fields":[["title_original","《气体力学》（Pneumatics）"],["author","菲隆（Philon，拜占庭）"],["publication_year","未载"],["publisher","未载"],["language","古希腊语（气动部分今仅存阿拉伯—拉丁转译本）"],["core_arguments","记水磨（原文称水磨「首次出现」于该书）；同段另记弩上链式续箭装置、盥洗盆自动出水装置、自动倾倒酒壶装置，原文未逐项标明是否均出自本书"],["impact","本章据以说明菲隆把力学一般原理用于民用器械"]],"limits":"原书未入库，内容仅据本章一句转述；「首次出现」为原文判断，本库未独立核实其是否确为最早记载。**同名书两见**：L0047 列希罗论著亦含《气体力学》（Pneumatics），L0135 的「他所著的《气体力学》」指菲隆。本卡只收菲隆本，希罗本未建卡（本章未述其内容）。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「拜占庭」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"source_publication","primary":true,"label":"希腊手工艺与发明"}],"dir":"publications"},{"id":"ku:publications/republic","path":"04-knowledge/units/publications/republic.md","type":"publication","typeLabel":"文献","label":"《理想国》","title":"《理想国》（Republic）","name_en":"Republic","sub_type":"monograph","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"2","summary":"柏拉图的哲学论著；本章引用其中对体力劳动者的评述，说明希腊人对工匠的轻视。","fields":[["title_original","《理想国》（Republic）"],["author","柏拉图（Plato）"],["publication_year","未载"],["publisher","未载"],["language","古希腊语"],["core_arguments","体力劳动者因手工劳作压垮身体、呆板生活摧毁思想，故难以从事哲学思考、社交或公民义务"],["impact","本章据以说明希腊社会对手艺人的轻视"]],"limits":"仅有转述，未引原文；成书年代、版本原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「简介」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"source_publication","primary":true,"label":"希腊手工艺与发明"}],"dir":"publications"},{"id":"ku:terms/acheulean","path":"04-knowledge/units/terms/acheulean.md","type":"term","typeLabel":"术语","label":"阿舍利","title":"阿舍利（Acheulean）","name_en":"Acheulean","sub_type":"classification","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"奥杜韦文化之后的手斧类石器工具文化，得名于法国亚眠圣阿舍利，别称 Mode 2，以心形/锥形/卵形手斧与对称处理（两面器）为特征。","fields":[["term_original","Acheulean（阿舍利）"],["term_zh","阿舍利"],["definition","以心形/锥形/卵形手斧为特征、经两端对称处理（两面器）的石器工具文化"],["sub_type","classification"],["得名","[圣阿舍利](../places/saint-acheul.md)（法国亚眠郊区，19 世纪发现样品）"],["别称","Mode 2"],["时期","约 170 万年前起（奥杜韦衰落时期），传播至非洲、亚洲、欧洲大部分"],["制作者","智人之前的原始人"],["材料","鹅卵石/圆石，或火石/石英等天然岩石；也用骨头、鹿角、木材制斧"],["种类","手斧（心形/锥形/卵形）、切肉刀、刮刀、再加工鳞片刀"],["用途","推测多种用途（伐木、切肉、刮兽皮）；科恩与米森提出手斧可能具象征目的（此说待核）"]],"limits":"年代、形态、用途推测均为本章口径；「手斧象征目的」是科恩与米森的推测，非定论。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:stone-tool-making","role":"term_anchor","primary":true,"label":"石器工具的制造"}],"dir":"terms"},{"id":"ku:terms/aurignacian","path":"04-knowledge/units/terms/aurignacian.md","type":"term","typeLabel":"术语","label":"奥瑞纳","title":"奥瑞纳（Aurignacian）","name_en":"Aurignacian","sub_type":"classification","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"与 47,000 到 41,000 年前欧洲和西南亚的奥瑞纳文化有关的 Mode 4 石器类型，代表器物是用精制岩心（而非粗糙鳞片石）打造的长火石刀，以及用处理过的骨头或鹿角制成的工具。","fields":[["term_original","Aurignacian（奥瑞纳）"],["term_zh","奥瑞纳"],["definition","Mode 4 工具类型；特征是精制岩心打制的长火石刀与骨/鹿角工具"],["sub_type","classification"],["别称","Mode 4"],["时期","47,000 到 41,000 年前（正文 L0053）；**图注 L0049 作「公元前 37,000 至公元前 28,000 年」——同一章的正文与图注不一致，两说并列，未统一**"],["命名","源于法国南部村庄奥瑞纳克（Aurignac）。名称来源地在本库尚无卡片，已登记待补"],["制作者","迁徙到欧洲的智人"],["伴随物","项链、手镯、象牙珠；原文称装饰物的创造「为工具制造引入了新的元素——身体装饰」"],["原文评价","「奥瑞纳时期工具所表现的自我意识水平暗示了智人和早期物种及亚种群的不同之处」——这是作者的论断，不是可测量结论"]],"limits":"正文年代（47,000–41,000 年前）与图注年代（公元前 37,000–28,000 年）不一致，属来源内部矛盾，卡内并列照录；「自我意识水平」为作者评价口径，未给判据。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:stone-tool-making","role":"term_anchor","primary":true,"label":"石器工具的制造"}],"dir":"terms"},{"id":"ku:terms/banausoi","path":"04-knowledge/units/terms/banausoi.md","type":"term","typeLabel":"术语","label":"banausoi","title":"banausoi（希腊手工匠人）","name_en":"banausoi","sub_type":"concept","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"希腊人对以一项技能为生的体力劳动者（手工匠人）的统称；建筑师、雕刻家、工程师、陶艺画家、修鞋匠皆在其中。","fields":[["term_original","banausoi"],["term_zh","手工匠人"],["definition","以一项技能为生的体力劳动者的统称"],["sub_type","concept"],["scope_note","青铜器铸造者、石雕艺术家与编织／制陶匠人在希腊被视作同一阶层；与苏美尔、埃及不同，希腊的各类手艺人共享「器物制造者」（makers of things）这一社会身份"],["社会评价","希腊人与罗马人均不重视手艺人，因其从事体力而非脑力工作；柏拉图《理想国》称手工劳作压垮身体、呆板生活摧毁思想"]],"limits":"「banausoi」为原文转写的希腊语词，未给希腊文原拼；社会评价部分属作者转述柏拉图，非本章立场。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「简介」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"term_anchor","primary":true,"label":"希腊手工艺与发明"}],"dir":"terms"},{"id":"ku:terms/bireme","path":"04-knowledge/units/terms/bireme.md","type":"term","typeLabel":"术语","label":"双排桨快艇","title":"双排桨快艇（Bireme）","name_en":"Bireme","sub_type":"classification","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"腓尼基人的第一种战船类型——无甲板长艇，每边设 15 到 25 名桨手，船首配锋利金属尖钉；希腊人称这种船为「双排桨快艇」。","fields":[["term_original","biremes（双排桨快艇，原文为复数形式）"],["term_zh","双排桨快艇"],["definition","无甲板长艇，每边 15–25 桨手，船首有金属尖钉"],["sub_type","classification（船型/类别，非具名个体）"],["命名","原文称「希腊人称这种船为双排桨快艇（biremes）」——是希腊人的称法，不是腓尼基人自称"],["前身","单排桨船只（原文「这种双排桨船只取代了原先的单排桨船只」）"],["后继","[三排桨座战船](../terms/trireme.md)（公元前 6 世纪结束前取代之）"],["设计要点","「能在有限的空间内把划船桨手数量增加为原先的二倍，从而大大增加了船只的航行速度」"],["推进","配桅杆与船帆，「船长主要依靠它们来航行，无风的情况下再命桨手划船」——帆桨并用，非单靠划桨"],["武器","船首锋利金属尖钉，「能够对敌船造成严重损伤」"]],"limits":"原文未给双排桨快艇的尺寸、载员总数、年代区间（只说「第一艘战船」）；「希腊人称」意味着名称可能非腓尼基原语，卡内未推定原语。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「腓尼基」一节"]],"topics":[{"id":"topic:ships-and-cities","role":"term_anchor","primary":true,"label":"船只与城市的系统设计"}],"dir":"terms"},{"id":"ku:terms/bronze-inscriptions","path":"04-knowledge/units/terms/bronze-inscriptions.md","type":"term","typeLabel":"术语","label":"金文","title":"金文（Bronze inscriptions）","name_en":"Bronze inscriptions","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"后来雕镌在鼎等青铜器上的文字，用以与甲骨文相区分；还出现在钱币和印章上。","fields":[["term_original","金文（青铜器上的文字）"],["term_zh","金文"],["definition","后来雕镌在鼎等青铜器上的文字"],["sub_type","classification"],["载体","青铜器（鼎等）、钱币、印章"],["与甲骨文的关系","原文用「用以区分」——金文是甲骨文之后、以载体区分的另一类文字"],["时期","「后来」，即商朝之后的周朝（原文未给具体起始年）"],["书写方式","原文用「雕镌」；未说是铸铭还是刻铭"]],"limits":"「雕镌」是原文用词；通行说法中商周青铜器铭文多为铸造，本章未涉及，卡内不补。原文未给金文字数与年代区间。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/capitalis","path":"04-knowledge/units/terms/capitalis.md","type":"term","typeLabel":"术语","label":"罗马大写字体","title":"罗马大写字体（Capitalis）","name_en":"Capitalis","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"罗马人发明的两种简略大写字体：方形大写（capitalis quadrata）与简写大写（capitalis rustica），用于非正式交流。","fields":[["term_original","capitalis quadrata / capitalis rustica"],["term_zh","方形大写字体／简写大写字体"],["definition","罗马人发明的两种简略大写字体"],["sub_type","classification"],["用途","非正式交流；见于庞贝与赫库兰尼姆墙上张贴的告示"],["特征","简写大写字体见维吉尔梵蒂冈抄本（约 400 年，图 3.07）"]],"limits":"两种字体的具体字形差异原文未描述；图 3.06 为石刻铭文、3.07 为抄本，均未随文入库。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马标识、海报及字体」一节"]],"topics":[{"id":"topic:signs-and-lettering","role":"term_anchor","primary":true,"label":"标识、海报与字体"}],"dir":"terms"},{"id":"ku:terms/chinese-script","path":"04-knowledge/units/terms/chinese-script.md","type":"term","typeLabel":"术语","label":"汉字","title":"汉字（Chinese script）","name_en":"Chinese script","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"中文作为语标文字系统发展而来，每个文字代表一个物体或一个语法要素。","fields":[["term_original","Chinese script（汉字）"],["term_zh","汉字"],["definition","语标文字系统，每个文字代表一个物体或语法要素"],["scope_note","到公元前 1400 年约 2,500–3,000 字；各地字体不同，公元前 2 世纪秦始皇统一文字为「小篆」，最后阶段「真书/楷书」用了近 2,000 年；用毛笔书写，通过笔画变化创造书法"],["sub_type","classification"],["proposed_period","约公元前 1400 年已有 2,500–3,000 字"]],"limits":"各字体演变年代为本章口径，待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国汉字」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/civilization","path":"04-knowledge/units/terms/civilization.md","type":"term","typeLabel":"术语","label":"文明","title":"文明（Civilization）","name_en":"Civilization","sub_type":"concept","dim":"dim:design-knowledge-concepts","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"大体上指有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工；不同于之前的小型定居社会与早期游牧部落。","fields":[["term_original","civilization（文明）"],["term_zh","文明"],["definition","有高度内部组织结构的城市社会，包含社会阶级、法律、贸易和劳动分工"],["scope_note","本章用「文明」界定首个出现正式社会分工的社会形态；但「文明」一词可能有歧义（参见第一章芒福德对文明/文化的区分）"],["sub_type","concept"],["examples","美索不达米亚（苏美尔）、埃及、印度河流域、中国、腓尼基、爱琴海等"],["distinctions","文明（城市社会）≠ 小型定居社会、早期游牧部落"]],"limits":"「文明」定义是本章口径；具体文明实体（苏美尔、埃及等）是 Topic/Theme 层，不是单一 KU。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「美索不达米亚」一节"]],"topics":[{"id":"topic:concept-of-design","role":"term_anchor","primary":true,"label":"设计概念的界定"}],"dir":"terms"},{"id":"ku:terms/cuneiform","path":"04-knowledge/units/terms/cuneiform.md","type":"term","typeLabel":"术语","label":"楔形文字","title":"楔形文字（Cuneiform）","name_en":"Cuneiform","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"苏美尔人发明的、被认为是最早有记载的文字，可追溯到公元前 3000 年前；源于拉丁语「楔形的」，发源于象形文字系统。","fields":[["term_original","cuneiform（楔形文字）"],["term_zh","楔形文字"],["definition","苏美尔人发明的最早有记载的文字，可追溯到公元前 3000 年前"],["scope_note","发源于象形文字系统（每字形似实物），随时间抽象化、数量缩减近 2/3，并愈发音韵化；用于商业/行政，后用于皇家私人刻印、书信、宗教宣讲"],["sub_type","classification"],["材料/书写","用芦苇笔在湿黏土上刻写，晒干或窑烤"],["proposed_by","苏美尔人（具体发明者未载）"],["proposed_period","约公元前 3000 年前"]],"limits":"「最早有记载的文字」为本章口径；具体年代待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「美索不达米亚」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/design","path":"04-knowledge/units/terms/design.md","type":"term","typeLabel":"术语","label":"设计","title":"设计（Design）","name_en":"Design","sub_type":"concept","dim":"dim:design-knowledge-concepts","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"本章把「制造人类生存必需的工具、设备、仪器和图像」的活动，与后来（尤其工业革命期间）的批量生产设计，都视为「设计」的载体形式，理由是两者有相似的目的性（满足生存与生活需求）；并将工具制造认定为设计的发端。","fields":[["term_original","design（设计）"],["term_zh","设计"],["definition","制造生存必需工具/设备/仪器/图像，与后来引发工业革命的批量生产设计，共同构成「设计」的载体形式（本章立场）"],["scope_note","本章把「设计」回溯到人类起源前的工具制造；同时指出早期工具制造与 16 世纪起、尤其工业革命后的「设计」有很大不同——到 18 世纪，生存被赋予不同意义，且开始为大众制造物品"],["sub_type","concept"],["proposed_by","无（本章作者的论证）"],["examples","工具制造（奥杜韦、阿舍利等石器工具）"],["distinctions","早期工具制造 ≠ 工业革命后的设计（目的性相似，但生存含义与「为大众制造」不同）"]],"limits":"仅记录本章作者对「设计」的界定；该定义是否为通行定义，待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「简介」一节"]],"topics":[{"id":"topic:concept-of-design","role":"term_anchor","primary":true,"label":"设计概念的界定"}],"dir":"terms"},{"id":"ku:terms/greek-alphabet","path":"04-knowledge/units/terms/greek-alphabet.md","type":"term","typeLabel":"术语","label":"希腊字母","title":"希腊字母（Greek alphabet）","name_en":"Greek alphabet","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"low","source_count":"2","summary":"腓尼基字母「直接促进」形成的字母系统之一（与罗马字母并列）。","fields":[["term_original","Greek alphabet（希腊字母）"],["term_zh","希腊字母"],["definition","由腓尼基字母直接促进形成的字母系统"],["sub_type","classification"],["来源","[腓尼基字母](./phoenician-alphabet.md)（L0067）"],["年代","约公元前 1000 年采用腓尼基字母并传播至周围城邦；公元前 400 年左右编制字母表，成为希腊通用标准"],["形制","把部分腓尼基语辅音变为元音；石刻家开发结构对称的字母，以区别于腓尼基人的粗糙记号；书写方向起初从右到左，后调换"]],"limits":"**全章只有一句提到希腊字母**（L0067），confidence 记为 low。元音增补、字母增删、「希腊字母→罗马字母」等通行说法原文均未出现，不得据常识补写；原文只把希腊与罗马字母并列为腓尼基字母的两个下游。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「腓尼基」一节"],["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊文字」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/hallstatt-culture","path":"04-knowledge/units/terms/hallstatt-culture.md","type":"term","typeLabel":"术语","label":"哈尔斯塔特文化","title":"哈尔斯塔特文化（Hallstatt）","name_en":"Hallstatt culture","sub_type":"classification","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"欧洲铁器时代前罗马时期文化，以奥地利上奥地利州哈尔斯塔特遗址为代表；铁剑与匕首作陪葬品。","fields":[["term_original","Hallstatt"],["term_zh","哈尔斯塔特文化"],["definition","欧洲铁器时代前罗马时期的文化"],["sub_type","classification"],["分布","奥地利上奥地利州哈尔斯塔特遗址"],["特征","铁剑与匕首为死者陪葬品；青铜、铁及金制品以青铜容器、头盔、盾牌、马饰为特点；制品内部刻复杂曲线图案，部分表现动物或植物形象"]],"limits":"年代上限原文未给；「文化」为考古学分类，非原文自述。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「欧洲铁器时代及大迁徙时期」一节"]],"topics":[{"id":"topic:iron-age-and-byzantium","role":"term_anchor","primary":true,"label":"铁器时代与拜占庭"}],"dir":"terms"},{"id":"ku:terms/hieroglyphs","path":"04-knowledge/units/terms/hieroglyphs.md","type":"term","typeLabel":"术语","label":"埃及象形文字","title":"埃及象形文字（Egyptian hieroglyphs）","name_en":"Egyptian hieroglyphs","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"埃及人设计的象形文字系统；希腊人称「hieroglyphs」，源于「hieros」（神圣的）与「glyphein」（雕刻）。","fields":[["term_original","hieroglyphs（埃及象形文字）"],["term_zh","埃及象形文字"],["definition","埃及人设计的象形文字系统，未采用楔形文字的音标符号路线"],["scope_note","最早追溯至公元前 3100 年第一王朝早期，最晚雕刻于公元前 394 年；用于记录、通信、铭刻、文学表达，而非发展为与口语对应的书写文字"],["sub_type","classification"],["proposed_period","约公元前 3100 年（第一王朝早期）"]],"limits":"起止年代为本章口径，待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「埃及」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/kylix","path":"04-knowledge/units/terms/kylix.md","type":"term","typeLabel":"术语","label":"基里克斯杯","title":"基里克斯杯（Kylix）","name_en":"Kylix","sub_type":"classification","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"希腊陶器中的一种颈短面宽的水杯；图 3.01 所列为约公元前 540 年雅典赤陶杯，画家阿玛西斯。","fields":[["term_original","kylix"],["term_zh","基里克斯杯"],["definition","颈短面宽的水杯"],["sub_type","classification"],["形制","颈短面宽；图 3.01 为雅典赤陶杯，杯面绘马厩场景（四匹马、两名骑手），约公元前 540 年，作者为画家阿玛西斯（Amasis）"]],"limits":"仅一句形制描述；用途、容量、制作工艺原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"term_anchor","primary":true,"label":"希腊手工艺与发明"}],"dir":"terms"},{"id":"ku:terms/la-tene-culture","path":"04-knowledge/units/terms/la-tene-culture.md","type":"term","typeLabel":"术语","label":"拉坦诺文化","title":"拉坦诺文化（La Tène）","name_en":"La Tène culture","sub_type":"classification","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"凯尔特铁器文化，公元前 450 年至公元 1 世纪蓬勃发展，后被罗马帝国征服；器物出口地中海。","fields":[["term_original","La Tène"],["term_zh","拉坦诺文化"],["definition","公元前 450 年至公元 1 世纪间蓬勃发展的铁器文化"],["sub_type","classification"],["分布","爱尔兰部分地区、英国、法国、西班牙、奥地利部分地区"],["族群","凯尔特人（Celts）、高卢人（Gauls）"],["特征","手工器物出口至地中海区域；后期金属制品以古讷斯楚普大锅为代表"]],"limits":"「凯尔特」「铁器文化」为考古学归类；起源地原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「欧洲铁器时代及大迁徙时期」一节"]],"topics":[{"id":"topic:iron-age-and-byzantium","role":"term_anchor","primary":true,"label":"铁器时代与拜占庭"}],"dir":"terms"},{"id":"ku:terms/large-seal-script","path":"04-knowledge/units/terms/large-seal-script.md","type":"term","typeLabel":"术语","label":"大篆","title":"大篆（Large seal script）","name_en":"Large seal script","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"周代主要的书写文字，也叫篆文、大印章体文字；由曲线和直线组成，后来成为多种书法字体的基础。","fields":[["term_original","大篆（篆文／大印章体文字）"],["term_zh","大篆"],["definition","周代主要的书写文字"],["sub_type","classification"],["别称","篆文、大印章体文字（原文三称并列）"],["形态","「由曲线和直线组成」"],["命运","「之后作为书写文字被遗弃，但它仍在相当长的时期内被用于中文印章的印刻文字」"],["影响","「后来成为多种书法字体的基础」"],["前序文字","与甲骨文相关的古文（古代图形文字），见于商朝晚期与周朝早期铭文"],["年代","未载（原文只归到「周代」）"]],"limits":"「之后作为书写文字被遗弃」指退出日常书写，但继续用于印章——不是消失，卡内保留这层区分。原文未给大篆的年代区间、字数与字形举例。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/libelli","path":"04-knowledge/units/terms/libelli.md","type":"term","typeLabel":"术语","label":"libelli","title":"libelli（罗马海报）","name_en":"libelli","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"罗马用于公示信息与宣传售卖商品的早期海报，写在便笺上、张贴于柱子。","fields":[["term_original","libelli"],["term_zh","罗马海报"],["definition","用于公示信息及宣传贩售商品的早期海报"],["sub_type","classification"],["用途","宣传在售地产、公布潜逃债务人、招领失物"],["形制","由专业文字书写员写在便笺上，张贴于柱子"],["局限","写在便笺上，传播效果因此受到限制"]],"limits":"尺寸、材质细节、存世数量原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马标识、海报及字体」一节"]],"topics":[{"id":"topic:signs-and-lettering","role":"term_anchor","primary":true,"label":"标识、海报与字体"}],"dir":"terms"},{"id":"ku:terms/mousterian","path":"04-knowledge/units/terms/mousterian.md","type":"term","typeLabel":"术语","label":"莫斯特","title":"莫斯特（Mousterian）","name_en":"Mousterian","sub_type":"classification","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"阿舍利之后、以勒瓦卢瓦技术制作的石器类型，别称 Mode 3；原文称「由阿舍利石器演变而来」，并把它与穴居人联系在一起。","fields":[["term_original","Mousterian（莫斯特）"],["term_zh","莫斯特"],["definition","用勒瓦卢瓦这种「复杂工序」制作的石器类型，Mode 3"],["sub_type","classification"],["别称","Mode 3"],["前身","[阿舍利](../terms/acheulean.md)（L0051「由阿舍利石器演变而来」）"],["制作工艺","[勒瓦卢瓦技术](../procedures/levallois-technique.md)——「一种系统的方法，它能将鳞片石石芯像龟甲一样通体磨光」"],["相关人群","穴居人（原文定义为「现代人或智人的一个亚种群」，最初出现于 600,000 到 350,000 年前，「但考古学家认为他们在之后的 220,000 年才完全形成」）"],["共存与消失","穴居人与智人共存「100,000 多年」，直到约 30,000 年前穴居人消失"],["绝对年代","**未载**。原文只给 Mode 编号、工艺与人群归属，没有给莫斯特本身的年代区间"]],"limits":"本章只给 Mode 编号、工艺与人群归属，**无绝对年代**，不得据「Mode 3」自行补年代。「最初出现于 600,000 到 350,000 年前」与「之后的 220,000 年才完全形成」是原文并置的两个时间尺度，原文未说明如何衔接，卡内照录不调和。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:stone-tool-making","role":"term_anchor","primary":true,"label":"石器工具的制造"}],"dir":"terms"},{"id":"ku:terms/oldowan","path":"04-knowledge/units/terms/oldowan.md","type":"term","typeLabel":"术语","label":"奥杜韦文化","title":"奥杜韦文化（Oldowan）","name_en":"Oldowan","sub_type":"classification","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"与「能人」及东非直立人等相关的石器工具制造文化，得名于坦桑尼亚奥杜韦峡谷，别称 Mode 1。","fields":[["term_original","Oldowan（奥杜韦文化）"],["term_zh","奥杜韦文化"],["definition","与「能人」及东非直立人等相关的石器工具制造文化"],["scope_note","考古学家认为奥杜韦文化前很可能已有工具，但奥杜韦样品是现存最早可辨识的工具"],["sub_type","classification"],["得名","[奥杜韦峡谷](../places/olduvai-gorge.md)（坦桑尼亚）"],["发现","[路易斯·利基](../persons/louis-leakey.md)于 20 世纪 30 年代发现第一批"],["别称","Mode 1"],["传播","东非繁盛后传播至南非；南亚、西南亚、欧洲多地亦有发现"],["材料与工艺","原材料多为溪流/河流中光滑岩心（鹅卵石/圆石）；用球面石锤击打岩心去除鳞片石；鳞片石锋利边缘用于切割，岩心用于砍"],["时期","旧石器时代早期（关联能人 260 万–170 万年前）"]],"limits":"得名、发现者、传播范围均为本章口径；与考古学通行表述的一致性待外部核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:stone-tool-making","role":"term_anchor","primary":true,"label":"石器工具的制造"}],"dir":"terms"},{"id":"ku:terms/oracle-bone-script","path":"04-knowledge/units/terms/oracle-bone-script.md","type":"term","typeLabel":"术语","label":"甲骨文","title":"甲骨文（Oracle bone script）","name_en":"Oracle bone script","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"中国首个文字记载，商朝刻在兽骨和龟甲上用于占卜的文辞，起源于约公元前 1200 年。","fields":[["term_original","oracle bone script（甲骨文，骨头和龟甲上的文字）"],["term_zh","甲骨文"],["definition","中国首个文字记载，刻于兽骨和龟甲上的占卜文辞"],["scope_note","将甲骨灸热至出现裂纹，祭司据裂纹用青铜针刻卜辞；用以区分「金文」（青铜器上的文字）"],["sub_type","classification"],["proposed_period","约公元前 1200 年（商朝）"]],"limits":"「中国首个文字记载」为本章口径，待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/ordinator","path":"04-knowledge/units/terms/ordinator.md","type":"term","typeLabel":"术语","label":"造字师","title":"造字师（Ordinator）","name_en":"Ordinator","sub_type":"concept","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"罗马负责碑文文字排布的人员：先用画笔在石上画字母形状，再由石匠雕刻。","fields":[["term_original","ordinator"],["term_zh","造字师"],["definition","负责碑文文字排布的人员"],["sub_type","concept"],["工序","先用画笔把字母形状画在石头上，之后由石匠接手雕刻成型"]],"limits":"出现年代、行会归属原文未载；仅一句。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马标识、海报及字体」一节"]],"topics":[{"id":"topic:signs-and-lettering","role":"term_anchor","primary":true,"label":"标识、海报与字体"}],"dir":"terms"},{"id":"ku:terms/papyrus","path":"04-knowledge/units/terms/papyrus.md","type":"term","typeLabel":"术语","label":"纸莎草纸","title":"纸莎草纸（Papyrus）","name_en":"Papyrus","sub_type":"material","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"埃及人用纸莎草植物编制的柔韧书写材料，得名于同名植物，发展出保存信息的新事物——书。","fields":[["term_original","papyrus（纸莎草纸）"],["term_zh","纸莎草纸"],["definition","将纸莎草植物编成薄条带、浸湿晒干、借植物汁液黏合而成的柔韧书写材料"],["scope_note","代替苏美尔人笨重的泥板；其过渡形式是埃及卷轴（用「祭祀体」hieratic 流线型象形文字记录）；「Demotic（世俗体）」源于希腊语「demos」（平民）"],["sub_type","material"],["proposed_by","埃及人（具体未载）"],["examples","《死亡之书》卷轴"]],"limits":"材料制作工艺细节为本章口径，待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「埃及」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/phoenician-alphabet","path":"04-knowledge/units/terms/phoenician-alphabet.md","type":"term","typeLabel":"术语","label":"腓尼基字母","title":"腓尼基字母（Phoenician alphabet）","name_en":"Phoenician alphabet","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"腓尼基人在叙利亚北闪米特字母基础上发明的、被认为首个字母文字系统的音标字母系统。","fields":[["term_original","Phoenician alphabet（腓尼基字母）"],["term_zh","腓尼基字母"],["definition","被认为首个字母文字系统的音标字母系统"],["scope_note","现存最早刻于比布鲁斯国王阿希雷姆石棺，追溯至公元前 11 世纪；经腓尼基商人传播至地中海，成为该时期应用最广泛的文字系统"],["sub_type","classification"],["proposed_by","腓尼基人（基于北闪米特字母）"],["proposed_period","约公元前 11 世纪（现存最早）"],["influences/related","直接促进希腊、罗马字母形成，变化后形成阿拉伯、希伯来及可能的印度婆罗米字母"]],"limits":"「首个字母文字系统」为本章口径；婆罗米字母关系「存在相当大的争议」（文本原话）。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「腓尼基」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/prehistory","path":"04-knowledge/units/terms/prehistory.md","type":"term","typeLabel":"术语","label":"史前","title":"史前（Prehistory）","name_en":"Prehistory","sub_type":"concept","dim":"dim:design-knowledge-concepts","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"文字记录出现之前的人类历史。本章以石器、青铜、铁三时代划分史前史，并将石器时代再分为旧石器、中石器、新石器时代。","fields":[["term_original","prehistoric / prehistory（史前／史前史）"],["term_zh","史前／史前史"],["definition","人类留下有迹可循的语言痕迹之前的历史阶段（本章作者立场：从新石器时代定居生活起展开史前史叙述）"],["scope_note","本章给出的分期——石器时代再分旧石器（200万年前–公元前10000年）/中石器（公元前10000–7000）/新石器（公元前7000–2300）；并注明各地脱离石器时代的时间不一，分期持续数千年"],["sub_type","concept"],["proposed_by","无（作者采用；「史前」一词由丹尼尔·威尔逊 1851 年向英语读者介绍，见其卡）"],["related_terms","[三时代体系](../terms/three-age-system.md)"]],"limits":"分期年代为本章作者口径；各期起止年限待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「简介」一节"]],"topics":[{"id":"topic:concept-of-design","role":"term_anchor","primary":true,"label":"设计概念的界定"}],"dir":"terms"},{"id":"ku:terms/regular-script","path":"04-knowledge/units/terms/regular-script.md","type":"term","typeLabel":"术语","label":"楷书","title":"楷书（Regular script）","name_en":"Regular script","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"汉字书体的最后一个阶段，又称「真书」，原文释为「规范」体；使用了近 2,000 年。","fields":[["term_original","楷书（真书）"],["term_zh","楷书"],["definition","最后一阶段字体，「即翻译为『规范』体」"],["sub_type","classification"],["别称","真书"],["使用时长","「这种字体使用了近 2,000 年」"],["特征","「比先前的字体更流畅一些，并在限定范围内赋予书法家更大的灵活性来发展个人风格」"],["书写工具","毛笔——原文把中国书法家与苏美尔尖笔、埃及羽毛笔并列对照"]],"limits":"「近 2,000 年」是原文的约数，未给起止年；原文未提具体书家（钟繇、王羲之等通行叙述均未出现），卡内不补。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国汉字」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/roman-alphabet","path":"04-knowledge/units/terms/roman-alphabet.md","type":"term","typeLabel":"术语","label":"罗马字母","title":"罗马字母（Roman alphabet）","name_en":"Roman alphabet","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"low","source_count":"2","summary":"腓尼基字母「直接促进」形成的字母系统之一（与希腊字母并列），原文用名为「罗马字母」。","fields":[["term_original","Roman alphabet（罗马字母）"],["term_zh","罗马字母"],["definition","由腓尼基字母直接促进形成的字母系统"],["sub_type","classification"],["来源","[腓尼基字母](./phoenician-alphabet.md)（L0067）"],["年代/形制","曾称库迈字母（Cumaean），从希腊文字系统发展而来；早期罗马统治者伊楚利亚人（Etruscans）采用并发展了这一系统，古罗马人再用来书写拉丁语"],["字母数","罗马人将字母数由 24 个缩减至 23 个；中世纪又添加 3 个，成为现今的 26 个字母"]],"limits":"与希腊字母卡同样只有 L0067 一句支撑，confidence 记为 low；「罗马字母承自希腊字母」是通行说法，原文未写，卡内不建这条边。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「腓尼基」一节"],["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马标识、海报及字体」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/small-seal-script","path":"04-knowledge/units/terms/small-seal-script.md","type":"term","typeLabel":"术语","label":"小篆","title":"小篆（Small seal script）","name_en":"Small seal script","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"公元前 2 世纪秦始皇统一文字后的字体阶段，比之前的字体更为抽象。","fields":[["term_original","小篆"],["term_zh","小篆"],["definition","秦始皇统一文字后的字体阶段，比先前字体更抽象"],["sub_type","classification"],["年代","原文作「公元前 2 世纪」（L0163）。通行说法为公元前 221 年（秦统一），**原文与通行纪年不一致，卡内照录原文**，不改写"],["性质","统一文字的结果；原文用「统一」而非「创制」，未说是谁设计"],["前身","大篆等「之前的字体」"]],"limits":"年代照录原文「公元前 2 世纪」，与通行纪年（前 221 年）有出入，已登记待外部核实。原文未给小篆的字形特征、字数与推行范围。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国汉字」一节"]],"topics":[{"id":"topic:writing-systems","role":"term_anchor","primary":true,"label":"文字系统的设计"}],"dir":"terms"},{"id":"ku:terms/three-age-system","path":"04-knowledge/units/terms/three-age-system.md","type":"term","typeLabel":"术语","label":"三时代体系","title":"三时代体系（Three-age system）","name_en":"Three-age system","sub_type":"classification","dim":"dim:design-knowledge-concepts","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"以石头、青铜、铁三种原材料的使用划分史前史（及史前古器物）的分类体系。","fields":[["term_original","Three-age system（三时代体系）"],["term_zh","三时代体系"],["definition","以石器、青铜、铁三种原材料的使用划分史前史与古器物的分类体系"],["scope_note","目的为「为不同地区、不同时代制造的史前古器物进行分类」；基于外观、材料等因素关联相似古器物，并按年代顺序排列"],["sub_type","classification"],["proposed_by","[克里斯蒂安斯泰恩森·托姆森](../persons/christian-jurgensen-thomsen.md)"],["proposed_period","19 世纪初"],["related_terms","[史前](../terms/prehistory.md)；石器时代、青铜时代、铁器时代（三时代的具体阶段）"]],"limits":"托姆森英文名与三时代体系的通行表述待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:systematization-of-design-knowledge","role":"term_anchor","primary":true,"label":"设计知识的系统化"}],"dir":"terms"},{"id":"ku:terms/trireme","path":"04-knowledge/units/terms/trireme.md","type":"term","typeLabel":"术语","label":"三排桨座战船","title":"三排桨座战船（Trireme）","name_en":"Trireme","sub_type":"classification","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"有三层桨手位的腓尼基战船船型，取代了双排桨快艇；本章视腓尼基船舶为「那个时代最复杂的设计之一」。","fields":[["term_original","trireme（三排桨座战船）"],["term_zh","三排桨座战船"],["definition","有三层桨手位的战船船型，单层甲板采用错层设计以承载最大数量桨手"],["scope_note","是腓尼基船舶中「最高效的」，结合船帆与桨手两种推进方式作整体系统构思；传统腓尼基三排桨座战船轻、易操纵，但补给空间小，多用于岛屿/海岬间短途航行"],["sub_type","classification（船型/类别，非具名个体）"],["predecessor","双排桨快艇（bireme）"],["successor","四排桨、五排桨座帆船（迦太基、雅典）"],["design_analysis","本章述：船舶设计与建造的理念「比工艺品更接近建筑物」；船舶设计师身份「介于工匠和建筑师之间」；需协调零件生产、船体外壳（船甲胄）建造与最终拼装"]],"limits":"船型为类别（term），非具名个体；「最复杂设计」为本章评价口径。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「腓尼基」一节"]],"topics":[{"id":"topic:ships-and-cities","role":"term_anchor","primary":true,"label":"船只与城市的系统设计"}],"dir":"terms"},{"id":"ku:terms/uncials","path":"04-knowledge/units/terms/uncials.md","type":"term","typeLabel":"术语","label":"安色尔字体","title":"安色尔字体（Uncials）","name_en":"Uncials","sub_type":"classification","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"公元 2 世纪希腊抄写员创造的圆形文字，写在莎草纸手稿上，成为记录希腊思想的主要方式。","fields":[["term_original","uncials"],["term_zh","安色尔字体"],["definition","圆形文字"],["sub_type","classification"],["时期","公元 2 世纪"],["载体","莎草纸手稿；亦见于木板、蜡板或泥板"],["意义","成为记录希腊思想的一种主要方式"]],"limits":"字形细节、使用范围原文未载；「圆形」为原文描述。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊文字」一节"]],"topics":[{"id":"topic:signs-and-lettering","role":"term_anchor","primary":true,"label":"标识、海报与字体"}],"dir":"terms"},{"id":"ku:works/aeolipile","path":"04-knowledge/units/works/aeolipile.md","type":"work","typeLabel":"作品","label":"汽转球","title":"汽转球（Aeolipile）","name_en":"Aeolipile","sub_type":"product","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"希罗设计的蒸汽反冲装置，又称希罗引擎；许多学者视其为早期蒸汽机。","fields":[["title_original","aeolipile（汽转球，又称希罗引擎）"],["designer","希罗（亚历山大）"],["year","1 世纪（图 3.03 图注）"],["medium","未载"],["function","演示装置：蒸汽反冲使球体转动"],["operating_mechanism","底部热源加热蓄水池，热水沿直管流入两喷嘴旋转球，蒸汽从喷嘴喷出产生助推力，使球体滚动"],["design_analysis","许多学者认为它就是早期蒸汽机；属「理论—装置」分离后的产物"]],"limits":"尺寸、材质、是否实际运转原文未载；「早期蒸汽机」是学者判断，非原文事实。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"representative_work","primary":true,"label":"希腊手工艺与发明"}],"dir":"works"},{"id":"ku:works/bronze-ding","path":"04-knowledge/units/works/bronze-ding.md","type":"work","typeLabel":"作品","label":"青铜鼎","title":"青铜鼎（Bronze ding）","name_en":"Bronze ding","sub_type":"bronze_vessel","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"商朝流行的青铜礼器器型，有立鼎（圆腹三足）与方鼎（方腹四足、鼎口两耳）等变体，表面精心装饰。","fields":[["title_original","ding（鼎）"],["designer","未载"],["manufacturer","商朝青铜工坊（用[范铸法](../procedures/piece-mold-casting.md)现场浇铸）"],["year","商朝（图 2.10 样本为公元前 16 世纪）"],["medium","青铜"],["function","礼器（本章述极可能具备礼器功能）"],["production_nature","未载"],["version_or_model","立鼎（圆腹三足，三足三角分布）；方鼎（方腹四足，鼎口两耳）"],["design_analysis","表面精心装饰，含人物肖像、抽象纹饰、兽面；「饕餮」一词可能描述商朝兽面形象，但也可能较晚才被设计出来"]],"limits":"器型、装饰、礼器功能为本章口径；「饕餮」词源存疑（文本原话「可能」）。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「中国」一节"]],"topics":[{"id":"topic:bronze-casting","role":"representative_work","primary":true,"label":"青铜铸造与礼器"},{"id":"topic:furniture-and-objects","role":"representative_work","primary":false,"label":"家具与日用器物的设计"}],"dir":"works"},{"id":"ku:works/crosby-garrett-helmet","path":"04-knowledge/units/works/crosby-garrett-helmet.md","type":"work","typeLabel":"作品","label":"克罗斯比·加勒特头盔","title":"克罗斯比·加勒特头盔（Crosby Garret Helmet）","name_en":"Crosby Garret Helmet","sub_type":"product","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"罗马青铜阅兵头盔，带自然主义面具，最早可追溯至 1 或 2 世纪。","fields":[["title_original","Crosby Garret Helmet（原文拼作 Garret，通行作 Garrett）"],["designer","未载"],["year","最早可追溯至 1 世纪或 2 世纪"],["medium","青铜"],["function","阅兵头盔"],["design_analysis","面甲形似年轻男性面庞；头盔类似原文所称「弗吉尼亚无边便帽」（Phrygian cap），象征从专制中获得自由"]],"limits":"原文把 Phrygian cap 译作「弗吉尼亚无边便帽」，通行译名为弗里吉亚帽；卡内照录原文并注明。出土地、藏地原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马工艺品及工程建造」一节"]],"topics":[{"id":"topic:roman-engineering-and-craft","role":"representative_work","primary":true,"label":"罗马工程与手工艺"}],"dir":"works"},{"id":"ku:works/cylinder-seal","path":"04-knowledge/units/works/cylinder-seal.md","type":"work","typeLabel":"作品","label":"苏美尔圆柱印章","title":"苏美尔圆柱印章（Sumerian cylinder seal）","name_en":"Sumerian cylinder seal","sub_type":"product","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"约公元前 3400 年神庙档案管理者用硬岩制成的圆柱形印模，刻有人与动物斗争场景，在黏土版上模印产生浮雕，用于证明财产归属。","fields":[["title_original","cylinder seal（苏美尔圆柱印章）"],["designer","未载（神庙档案管理者重新设计为圆柱体）"],["manufacturer","未载"],["year","约公元前 3400 年（图 2.03 样本为公元前 2350–2150 年及现代印记）"],["medium","硬岩（图 2.03 版权大都会博物馆）"],["function","证明文件真实性、确立财产所有权；压印在广口瓶盖或房门上证明财产归属"],["production_nature","未载"],["design_analysis","本章述：印章通过全体平民可辨识的图案证明物件官方性、确保社会接纳度；是「特定图像具备公众权威性的早期例子」，其功能由后世徽章、旗帜、品牌标识继承"]],"limits":"年代与功能解读为本章口径；「图像具备公众权威性」是本章的分析论断。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「美索不达米亚」一节"]],"topics":[{"id":"topic:symbols-authority-value","role":"representative_work","primary":true,"label":"所有权与价值的视觉符号"}],"dir":"works"},{"id":"ku:works/egyptian-folding-chair","path":"04-knowledge/units/works/egyptian-folding-chair.md","type":"work","typeLabel":"作品","label":"埃及折叠椅","title":"埃及折叠椅（Egyptian folding chair）","name_en":"Egyptian folding chair","sub_type":"furniture","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"中王朝时期（公元前 2040–1674 年间的某个时间）出现的木质折椅，由两个交叉相扣、带弧形支撑面的木质框架组成，是首个可折叠、便于携带的家具。","fields":[["title_original","Egyptian folding chair（埃及折叠椅）"],["designer","未载（皇室家具之外设计者不明；本章述具体设计者尚不明确）"],["manufacturer","未载（家具制造需木工、雕刻工、镀金工、画师等参与）"],["year","中王朝时期，公元前 2040–1674 年间的某个时间"],["medium","木（框架；折椅常以布/皮包覆支架）"],["function","座椅（折凳，最可能用作军官便椅）"],["production_nature","未载"],["design_analysis","本章述其设计重要性两点：① 首个可折叠、便于携带的家具；② 图坦卡蒙墓中的折叠床「很可能首次将利用零散空间作为设计的一部分」（框架上弧形支座间的空间）"]],"limits":"年代为「公元前 2040–1674 年间的某个时间」，具体未定；「首个可折叠家具」为本章口径。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「埃及」一节"]],"topics":[{"id":"topic:furniture-and-objects","role":"representative_work","primary":true,"label":"家具与日用器物的设计"}],"dir":"works"},{"id":"ku:works/gundestrup-cauldron","path":"04-knowledge/units/works/gundestrup-cauldron.md","type":"work","typeLabel":"作品","label":"古讷斯楚普大锅","title":"古讷斯楚普大锅（Gundestrip Cauldron）","name_en":"Gundestrip Cauldron","sub_type":"product","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"拉坦诺文化后期银制大锅，出土于丹麦希默兰半岛；面板浮雕希腊神灵头像与动物形象，发源地仍有争议。","fields":[["title_original","Gundestrip Cauldron（原文拼写；通行作 Gundestrup）"],["designer","未载"],["year","公元前 1 世纪"],["medium","银"],["function","器皿（原文未言用途）"],["出土地","丹麦希默兰半岛（Himmerland）"],["形制","一系列带浮雕图形的面板，每张面板有希腊神灵头像，并有野猪、狗、飞马等动物形象"],["争议","发源地仍极具争议"]],"limits":"原文拼作 Gundestrip，通行拼作 Gundestrup；用途、尺寸、藏地原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「欧洲铁器时代及大迁徙时期」一节"]],"topics":[{"id":"topic:iron-age-and-byzantium","role":"representative_work","primary":true,"label":"铁器时代与拜占庭"}],"dir":"works"},{"id":"ku:works/holmgaard-bow","path":"04-knowledge/units/works/holmgaard-bow.md","type":"work","typeLabel":"作品","label":"候姆皋弓","title":"候姆皋弓（Holmgaard bow）","name_en":"Holmgaard bow","sub_type":"product","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"3","summary":"现存最古老完好的弓，来自丹麦，可追溯至约公元前 9000 年。","fields":[["title_original","Holmgaard bow（候姆皋弓）"],["designer","未载（无署名，史前物品）"],["manufacturer","未载"],["year","约公元前 9000 年"],["medium","木（木条由大木块削制、塑形）"],["function","弓（狩猎／抛射武器）"],["production_nature","未载（单件实物；是否量产文本未言）"],["version_or_model","未载"],["dimensions","长约 152 厘米（另一来源作 64 英寸≈163 厘米）；最大宽约 4.4 厘米，厚约 1.8—1.9 厘米"],["format","弓（配弦）"],["collection","丹麦国家博物馆（哥本哈根）"],["design_analysis","文本述：木条须由大木块削制并塑形以赋拉伸强度；木材须有弹性以便拉弓弯曲，故制作者需熟悉射箭各部分如何结合；是「比削切或雕刻石器更复杂」的物品，「今天人们仍遵循这种设计制造弓箭」"]],"limits":"年代为「约公元前 9000 年」，出土地点细节与现藏待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:furniture-and-objects","role":"representative_work","primary":true,"label":"家具与日用器物的设计"}],"dir":"works"},{"id":"ku:works/jomon-pottery","path":"04-knowledge/units/works/jomon-pottery.md","type":"work","typeLabel":"作品","label":"绳文陶罐","title":"绳文陶罐（Jomon pottery）","name_en":"Jomon pottery","sub_type":"ceramic","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"日本绳文时代的陶器，被普遍认为是世界上最古老的陶器之一；本章视之为早期工艺而非工具制造的例证。","fields":[["title_original","Jomon pottery（绳文陶罐）"],["designer","未载（无署名，史前物品）"],["manufacturer","未载"],["year","绳文时代约公元前 12000–公元前 300 年；图 1.05 样本为早期绳文文化时期，约公元前 5000 年"],["medium","陶（黏土）"],["function","做饭与贮存（装盛器皿）"],["production_nature","未载"],["version_or_model","未载"],["format","直立罐形（基本形式保持直立，呈现不同表现形式）"],["collection","图 1.05 版权为大英博物馆（The Trustees of the British Museum）"],["design_analysis","文本述：陶罐非人类行动的延伸，而是装盛器皿，用途在找到泥土制造技术前已构想好；基本功能自发明以来几个世纪未变；常以绳子按压形成图案装饰，重复几何图形可能仅有装饰功能；文本称「绳文陶罐代表早期工艺而不是工具制造，因为该器皿设计生成了一种物的恒定形态」"]],"limits":"绳文时代起止、图 1.05 具体年代与「最古老陶器之一」的说法，待外部来源核实。","sources":[["设计史教材（书名、作者待补），第 1 章「史前时代」","「最早的工具」一节"]],"topics":[{"id":"topic:pottery-and-wheel","role":"representative_work","primary":true,"label":"制陶与陶轮"},{"id":"topic:furniture-and-objects","role":"representative_work","primary":false,"label":"家具与日用器物的设计"}],"dir":"works"},{"id":"ku:works/kismos-chair","path":"04-knowledge/units/works/kismos-chair.md","type":"work","typeLabel":"作品","label":"克里斯莫斯椅","title":"克里斯莫斯椅（Kismos）","name_en":"Kismos","sub_type":"furniture","dim":"dim:materials-craft-manufacture","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"希腊新式座椅，与女性相关，为居家舒适与美观而设计；公元前 5 世纪实现规格统一。","fields":[["title_original","kismos（克里斯莫斯椅）"],["designer","未载"],["year","公元前 5 世纪实现规格统一（此前经大量形制实验）"],["medium","未载（形制见赫格索石碑浮雕，图 3.02，约公元前 420 年）"],["function","居家座椅（非仪式用）"],["production_nature","未载"],["design_analysis","从弧形椅背到曲形椅腿比例精巧，反映对结构元素间平衡美的关注；美的观念已同叙事功能分离；装饰性元素依附于结构性设计，形态倾向流线型"]],"limits":"制作者、材质、尺寸原文未载；图 3.02 为石碑浮雕，非实物。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「希腊手工艺品及发明」一节"]],"topics":[{"id":"topic:greek-craft-and-invention","role":"representative_work","primary":true,"label":"希腊手工艺与发明"},{"id":"topic:furniture-and-objects","role":"representative_work","primary":false,"label":"家具与日用器物的设计"}],"dir":"works"},{"id":"ku:works/lydian-coin","path":"04-knowledge/units/works/lydian-coin.md","type":"work","typeLabel":"作品","label":"吕底亚硬币","title":"吕底亚硬币（Lydian coin）","name_en":"Lydian coin","sub_type":"product","dim":"dim:visual-information-symbols","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"吕底亚人于公元前 7 世纪制造的标准重量硬币，是最早的硬币之一；本章视其为经济价值的符号系统，秉承苏美尔印章的外形。","fields":[["title_original","Lydian coin（吕底亚硬币）"],["designer","未载"],["manufacturer","吕底亚人"],["year","公元前 7 世纪；最早硬币之一铸于克利萨斯王（Croesus）统治时期（公元前 560–546 年）"],["medium","未载（金属；图 2.04 版权大都会博物馆）"],["function","价值象征，用于交换货物和服务"],["production_nature","mass_produced（标准重量，待核）"],["design_analysis","本章述：货币是经济价值的符号系统，将财富与实际货物分离，使积累财富成为可能；最早的硬币描绘牛与狮子面对面（狮子可能代表克利萨斯王）；波斯大流士一世起硬币刻国王肖像，表明经济在国王控制下"]],"limits":"年代、图案含义为本章口径；「狮子代表克利萨斯王」是推测（「可能」）。","sources":[["设计史教材（书名、作者待补），第 2 章「早期文明」","「美索不达米亚」一节"]],"topics":[{"id":"topic:symbols-authority-value","role":"representative_work","primary":true,"label":"所有权与价值的视觉符号"}],"dir":"works"},{"id":"ku:works/portland-vase","path":"04-knowledge/units/works/portland-vase.md","type":"work","typeLabel":"作品","label":"波特兰花瓶","title":"波特兰花瓶（Portland Vase）","name_en":"Portland Vase","sub_type":"product","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"罗马玻璃浮雕瓶：紫罗兰色双耳瓶外覆白色玻璃，雕刻人物画面；正文作公元前 1 世纪，图注作 5—25 年。","fields":[["title_original","Portland Vase（波特兰花瓶）"],["designer","未载"],["year","正文作「公元前 1 世纪」；图 3.05 注作「5-25 年」——两说不一致，卡内并列"],["medium","玻璃（紫罗兰色瓶体，外覆坚硬白色玻璃）"],["function","容器／陈设（原文未明言用途）"],["technique","玻璃切削：将玻璃表层制成浮雕图形"],["design_analysis","画面带神话色彩但人物不具特定性，不像希腊陶器表现特定神话故事；倾向以令人愉悦的图案替代叙事"]],"limits":"正文与图注年代不一致（公元前 1 世纪 vs 5—25 年），未做统一；尺寸、藏地原文未载。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马工艺品及工程建造」一节"]],"topics":[{"id":"topic:roman-engineering-and-craft","role":"representative_work","primary":true,"label":"罗马工程与手工艺"}],"dir":"works"},{"id":"ku:works/sella-curulis","path":"04-knowledge/units/works/sella-curulis.md","type":"work","typeLabel":"作品","label":"克尔利斯椅","title":"克尔利斯椅（Sella Curulis）","name_en":"Sella curulis","sub_type":"furniture","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"罗马地方法官使用的 X 型折叠椅，形制类似埃及人与希腊人此前的设计。","fields":[["title_original","sella curulis（克尔利斯椅）"],["designer","未载"],["year","未载"],["medium","未载"],["function","地方法官公务座椅"],["production_nature","未载"],["design_analysis","X 型折叠椅，类似埃及人和希腊人此前的设计；属罗马少数公务家具"]],"limits":"材质、尺寸、年代原文未载；「公务家具」为原文归类。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马工艺品及工程建造」一节"]],"topics":[{"id":"topic:roman-engineering-and-craft","role":"representative_work","primary":true,"label":"罗马工程与手工艺"},{"id":"topic:furniture-and-objects","role":"representative_work","primary":false,"label":"家具与日用器物的设计"}],"dir":"works"},{"id":"ku:works/water-mill","path":"04-knowledge/units/works/water-mill.md","type":"work","typeLabel":"作品","label":"直轮水磨","title":"直轮水磨（Water Mill）","name_en":"Water mill","sub_type":"product","dim":"dim:objects-systems-design","evidence":"source_backed","consensus":"tentative","confidence":"medium","source_count":"1","summary":"罗马帝国 2 世纪前半叶广泛应用的直轮水磨，用于锯木、切割大理石与锻造制铁。","fields":[["title_original","直轮水磨（water mill）"],["designer","未载"],["year","2 世纪前半叶开始广泛应用"],["medium","未载"],["function","水力驱动：锯木厂锯木、切割大理石、锻造厂制铁"],["design_analysis","罗马人比希腊人更有意识地开发利用水力（据亚当·卢卡斯）；菲隆《气体力学》已记水磨"]],"limits":"结构、效率、具体地点原文未载；「直轮」为原文用词。","sources":[["设计史教材（书名、作者待补），第 3 章「古典时期和早期拜占庭」","「罗马工艺品及工程建造」一节"]],"topics":[{"id":"topic:roman-engineering-and-craft","role":"representative_work","primary":true,"label":"罗马工程与手工艺"}],"dir":"works"}],"rels":[{"s":"ku:persons/daniel-wilson","t":"ku:persons/christian-jurgensen-thomsen","p":"influenced_by","label":"影响","note":"威尔逊以三时代系统为依据，在丹麦国家博物馆「模仿了托姆森的古器排列方式」；原文为模仿排列方式，未称师承或受业。","role":"受其分类方式影响","time":""},{"s":"ku:persons/hero","t":"ku:works/aeolipile","p":"designer_of","label":"设计了","note":"图 3.03 图注明确「最初由希罗（亚历山大）设计」；正文只说他「设想」了这一装置。","role":"设计者","time":""},{"s":"ku:places/byzantium","t":"ku:persons/byzas","p":"named_after","label":"得名于","note":"原文直书「以希腊国王拜占斯之名为其命名」，place → person 正是 `named_after` 的标准 domain/range。拜占斯的卡只因该句而建，不据此反推任何建城细节。","role":"得名","time":""},{"s":"ku:places/constantinople","t":"ku:persons/constantine","p":"named_after","label":"得名于","note":"原文只记「337 年康斯坦丁大帝去世后，这座城市更名为君士坦丁堡」，未写「以其名命名」。得名由城名本身推得，故记 inferred 而非 explicit；若后续章节出现「以他命名」的原句，应升为 explicit。","role":"得名","time":""},{"s":"ku:works/bronze-ding","t":"ku:procedures/piece-mold-casting","p":"produced_via","label":"采用工艺","note":"原文把范铸法系于青铜器整体（二里头工坊现场浇铸→二里岗→商），未单独点明鼎；鼎为其中礼器器型，工艺同一。","role":"铸造工艺","time":""},{"s":"ku:works/gundestrup-cauldron","t":"ku:terms/la-tene-culture","p":"part_of","label":"属于","note":"原文称其为「拉坦诺文化后期的金属制品」，器物归属该考古文化器群。按 v1.3 放宽后的 `part_of`，work → term 只许记这一类归属，note 点明体系为拉坦诺文化。","role":"文化归属","time":""},{"s":"ku:works/lydian-coin","t":"ku:works/cylinder-seal","p":"derived_from","label":"承袭自","note":"硬币「秉承于苏美尔印章的外形」；原文只说外形承袭，功能已由证信转为计价，不得据此推断制度承袭。","role":"形制来源","time":""},{"s":"ku:works/portland-vase","t":"ku:procedures/glassblowing","p":"produced_via","label":"采用工艺","note":"花瓶为玻璃切削浮雕的实例，原文把它列为玻璃工艺复兴的例子；吹制成型与切削浮雕是两道工序，此处只记「玻璃工艺」这一层，未断言瓶体为吹制。","role":"成型工艺","time":""},{"s":"ku:works/water-mill","t":"ku:publications/pneumatics","p":"documented_in","label":"见于","note":"原文「首次出现在他所著的《气体力学》一书中的水磨」。指菲隆本《气体力学》，非希罗同名书；本边只记「见于该文献」，不记作者（作者关系另属 `authored_by`，未建）。","role":"文献记载","time":""},{"s":"ku:terms/acheulean","t":"ku:places/saint-acheul","p":"named_after","label":"得名于","note":"阿舍利工具发展于非洲，名称却来自法国亚眠的圣阿舍利郊区（19世纪在此发现样品）；名称地与起源地分离，不得据名称推断起源。","role":"名称来源","time":""},{"s":"ku:terms/acheulean","t":"ku:terms/mousterian","p":"succeeded_by","label":"后继","note":"原文用「演变而来」：Mode 3 即莫斯特类型，由阿舍利石器演变而来。演变不等于替代，阿舍利在部分区域与莫斯特并存时间未载。","role":"序列后继（Mode 2 → Mode 3）","time":""},{"s":"ku:terms/bireme","t":"ku:terms/trireme","p":"succeeded_by","label":"后继","note":"三排桨座战船取代双排桨快艇；原文同时说取代后四排桨、五排桨座帆船由迦太基人和雅典人发明，故三排桨不是终点。","role":"序列后继","time":""},{"s":"ku:terms/bronze-inscriptions","t":"ku:terms/chinese-script","p":"part_of","label":"属于","note":"体系：「中国汉字」一节所述汉字书体序列（甲骨文—金文—大篆—小篆—楷书）。原文只说「用以区分金文（青铜器上的文字）」，**未直述「金文是汉字的一种」**，此处由同节语境推断。","role":"书体序列成员","time":""},{"s":"ku:terms/bronze-inscriptions","t":"ku:terms/large-seal-script","p":"succeeded_by","label":"后继","note":"原文未用「取代」。依据是「周代主要的书写文字被称作大篆」＋金文属周代青铜器文字，两者可能同期并存，故记推断。","role":"序列后继","time":""},{"s":"ku:terms/capitalis","t":"ku:terms/roman-alphabet","p":"part_of","label":"属于","note":"罗马大写字体是罗马字母的书写体之一（方形大写、简写大写），原文以「除了古罗马方块大写字母」引出，属同一书写体系内的层级包含。","role":"书体类别","time":""},{"s":"ku:terms/greek-alphabet","t":"ku:terms/phoenician-alphabet","p":"derived_from","label":"承袭自","note":"原文「它直接促进了希腊和罗马字母的形成」，「它」指腓尼基字母。希腊字母与罗马字母是同一句里的并列对象，原文**未**断言希腊字母影响罗马字母。","role":"来源","time":""},{"s":"ku:terms/large-seal-script","t":"ku:terms/chinese-script","p":"part_of","label":"属于","note":"体系：「中国汉字」一节所述汉字书体序列。原文称大篆为「周代主要的书写文字」，属该序列无异议；但未直述「大篆是汉字的一种」。","role":"书体序列成员","time":""},{"s":"ku:terms/large-seal-script","t":"ku:terms/small-seal-script","p":"succeeded_by","label":"后继","note":"依据「直到公元前2世纪秦始皇统一文字。这一阶段的文字叫作\"小篆\"，比之前的字体更为抽象」——「统一文字」暗示以小篆替代表音各体，但原文未点名说取代大篆。","role":"序列后继","time":""},{"s":"ku:terms/mousterian","t":"ku:terms/aurignacian","p":"succeeded_by","label":"后继","note":"原文把 Mode 3/4/5 称作石器时代「另外三种工具制造的技术」，序列由 Mode 编号给出；但**未用「取代」或「之后」**，L0053 只说 Mode 4 与奥瑞纳文化有关，故记推断。两期在欧洲可能有重叠。","role":"序列后继（Mode 3 → Mode 4）","time":""},{"s":"ku:terms/oldowan","t":"ku:places/olduvai-gorge","p":"named_after","label":"得名于","note":"奥杜韦文化因坦桑尼亚奥杜韦峡谷得名，首批此类工具即在该峡谷发现（利基，20世纪30年代）。","role":"名称来源","time":""},{"s":"ku:terms/oldowan","t":"ku:terms/acheulean","p":"succeeded_by","label":"后继","note":"奥杜韦之后为阿舍利；原文称阿舍利在「奥杜韦工具制造逐渐衰落的时期」开始传播，不是替代式断裂。","role":"序列后继","time":""},{"s":"ku:terms/oracle-bone-script","t":"ku:terms/chinese-script","p":"part_of","label":"属于","note":"「中国汉字」一节把甲骨文→金文→大篆→小篆→楷书叙述为同一语标系统的书体序列（公元前1400年该系统已有2500—3000字）；「属于」由该节结构推出，原句未用「属于」。","role":"书体（最早阶段）","time":""},{"s":"ku:terms/oracle-bone-script","t":"ku:terms/bronze-inscriptions","p":"succeeded_by","label":"后继","note":"原文「金文是指后来雕镌在鼎等青铜器上的文字」——「后来」给时间先后，但未用「取代」；两者是并行的载体区分（兽骨/龟甲 vs 青铜器），可共时。","role":"载体区分的后继书体","time":""},{"s":"ku:terms/prehistory","t":"ku:persons/daniel-wilson","p":"proposed_by","label":"提出","note":"原文只说威尔逊在1851年专著中「向以母语为英语的大众介绍了『史前』一词」，未说该词由他首创；故按 proposed_by 记录但降为 needs_evidence，待查首创者后改判 introduced_by 或保留。","role":"英语世界引入者（非首创）","time":""},{"s":"ku:terms/regular-script","t":"ku:terms/chinese-script","p":"part_of","label":"属于","note":"体系：「中国汉字」一节所述汉字书体序列的末段。原文称「最后一阶段字体」，属该序列明确；未直述「楷书是汉字的一种」。别名「真书」原文同句给出。","role":"书体序列成员","time":""},{"s":"ku:terms/roman-alphabet","t":"ku:terms/phoenician-alphabet","p":"derived_from","label":"承袭自","note":"原文「它直接促进了希腊和罗马字母的形成」，与希腊字母并列。**未**断言希腊字母是罗马字母的直接前身；两条边同源、不成链。","role":"来源","time":""},{"s":"ku:terms/roman-alphabet","t":"ku:terms/greek-alphabet","p":"derived_from","label":"承袭自","note":"第 3 章称罗马字母曾叫库迈字母，从希腊文字系统发展而来，早期罗马统治者伊楚利亚人采用并发展。注意：第 2 章只说腓尼基字母「直接促进了希腊和罗马字母的形成」，未说希腊→罗马；本章补上了承袭语句，两章合看才成立。","role":"形制承袭","time":""},{"s":"ku:terms/small-seal-script","t":"ku:terms/chinese-script","p":"part_of","label":"属于","note":"体系：「中国汉字」一节所述汉字书体序列。原文「这一阶段的文字」直接接在「中文作为一种语标文字系统」之后，归属明确；但仍未用「汉字的一种」这种说法。","role":"书体序列成员","time":""},{"s":"ku:terms/small-seal-script","t":"ku:terms/regular-script","p":"succeeded_by","label":"后继","note":"依据「最后一阶段字体被称为\"真书\"或\"楷书\"」；「最后一阶段」是序列表述，未点名说取代小篆。","role":"序列后继","time":""},{"s":"ku:terms/three-age-system","t":"ku:persons/christian-jurgensen-thomsen","p":"proposed_by","label":"提出","note":"托姆森于19世纪初把石器、青铜、铁器三个时代「系统总结」为分类体系；原文用「系统总结」，未称其首创。","role":"提出者","time":""},{"s":"ku:terms/uncials","t":"ku:terms/greek-alphabet","p":"derived_from","label":"承袭自","note":"安色尔字体由希腊抄写员在希腊字母基础上创造（圆形化），原文只说「创造了……圆形文字」，未用「演变」一词。","role":"书体承袭","time":""},{"s":"ku:procedures/iron-casting","t":"ku:procedures/piece-mold-casting","p":"derived_from","label":"承袭自","note":"铁铸「铸造方式和青铜一样，是倒入陶范中塑形的」——沿用的是范铸法的陶范浇铸路线，不是另创一套。原文未说铁铸在范铸法之外还有别的环节。","role":"工艺承袭","time":""},{"s":"ku:procedures/screw-press","t":"ku:publications/mechanics","p":"documented_in","label":"见于","note":"原文「在《力学》一书中，希罗描述了螺旋压榨机……」。此书为希罗《力学》，勿与菲隆《力学纲要》混同；本边不记作者。","role":"文献记载","time":""}],"drafts":[{"id":"ku:events/bauhaus-founding-1919","label":"包豪斯创立","title":"包豪斯创立（1919）","type":"event","typeLabel":"事件"},{"id":"ku:events/great-exhibition-1851","label":"万国工业博览会","title":"万国工业博览会（1851）","type":"event","typeLabel":"事件"},{"id":"ku:institutions/bauhaus","label":"包豪斯","title":"包豪斯（Bauhaus）","type":"institution","typeLabel":"机构"},{"id":"ku:institutions/deutscher-werkbund","label":"德意志制造联盟","title":"德意志制造联盟（Deutscher Werkbund）","type":"institution","typeLabel":"机构"},{"id":"ku:persons/walter-gropius","label":"沃尔特·格罗皮乌斯","title":"沃尔特·格罗皮乌斯（Walter Gropius）","type":"person","typeLabel":"人物"},{"id":"ku:persons/william-morris","label":"威廉·莫里斯","title":"威廉·莫里斯（William Morris）","type":"person","typeLabel":"人物"},{"id":"ku:places/weimar","label":"魏玛","title":"魏玛（Weimar）","type":"place","typeLabel":"地点"},{"id":"ku:procedures/bentwood-forming","label":"曲木成型","title":"曲木成型（Bentwood Forming）","type":"procedure","typeLabel":"工艺"},{"id":"ku:publications/bauhaus-manifesto","label":"《包豪斯宣言》","title":"《包豪斯宣言》（Bauhaus Manifesto）","type":"publication","typeLabel":"文献"},{"id":"ku:terms/functionalism","label":"功能主义 /「形式服从功能」","title":"功能主义 /「形式服从功能」（Functionalism / Form Follows Function）","type":"term","typeLabel":"术语"},{"id":"ku:works/barcelona-chair-1929","label":"巴塞罗那椅","title":"巴塞罗那椅（Barcelona Chair）","type":"work","typeLabel":"作品"},{"id":"ku:works/wassily-chair-b3-1925","label":"瓦西里椅 B3 型","title":"瓦西里椅 B3 型（Wassily Chair, Model B3）","type":"work","typeLabel":"作品"}],"predicates":{"designer_of":"设计了","created_by":"创作者","manufactured_by":"制造","produced_via":"采用工艺","designed_for":"为…设计","founder_of":"创办","member_of":"成员","taught_at":"任教于","directed_by":"执掌","trained_by":"师承","studied_at":"就读于","influenced_by":"影响","authored_by":"作者","published_by":"出版","proposed_by":"提出","exemplified_by":"体现于","part_of_movement":"属于运动","predecessor_of":"前身","located_at":"位于","exhibited_at":"展出","participated_in":"参与","organized_by":"组织","named_after":"得名于","derived_from":"承袭自","succeeded_by":"后继","part_of":"属于","documented_in":"见于"}};
+const NS = 'http://www.w3.org/2000/svg';
+const $ = s => document.querySelector(s);
+const svg = $('#svg'), stage = $('#stage'), panel = $('#panel');
+
+const TYPE_COLOR = {term:'#7b68c9',work:'#c08a3e',person:'#3f7fbf',place:'#3f9d7a',procedure:'#b3655c',publication:'#7d8794',event:'#b07a2a',institution:'#6a7fb5',family:'#8b7bb8',archive:'#718096'};
+const LEVEL_COLOR = {0:'#17395c',1:'#2f5d93',2:'#7fa8d4',3:'#b6cbe3'};
+const esc = s => String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const el = tag => document.createElementNS(NS, tag);
+
+/* ---------- 固定种子，保证每次打开位置一致 ---------- */
+let seed = 20261203;
+function rnd(){ seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; }
+
+/* ---------- 建节点 ---------- */
+const nodes = [], links = [], byId = {}, parentOf = {};
+function addNode(o){
+  const n = Object.assign({vx:0, vy:0, fixed:false, x:0, y:0}, o);
+  nodes.push(n); byId[n.id] = n; return n;
+}
+function addLink(s, t, kind, extra){
+  if(!byId[s] || !byId[t]) return;
+  const l = Object.assign({s, t, kind}, extra||{});
+  links.push(l); return l;
+}
+
+const centers = {};
+DATA.dims.forEach((d,i)=>{
+  const a = -Math.PI/2 + i*2*Math.PI/DATA.dims.length;
+  centers[d.id] = {x:Math.cos(a)*285, y:Math.sin(a)*235};
+});
+DATA.themes.forEach((t,i)=>{
+  const base = centers[t.dim] || {x:0,y:0};
+  const peers = DATA.themes.filter(x=>x.dim===t.dim);
+  const j = peers.findIndex(x=>x.id===t.id);
+  const a = -Math.PI/2 + j*2*Math.PI/Math.max(1,peers.length);
+  centers[t.id] = {x:base.x + Math.cos(a)*88, y:base.y + Math.sin(a)*70};
+});
+DATA.topics.forEach((t,i)=>{
+  const base = centers[t.primaryTheme] || centers[t.dim] || {x:0,y:0};
+  centers[t.id] = {x:base.x + ((i%3)-1)*30, y:base.y + ((i%4)-1.5)*24};
+});
+DATA.kus.forEach((k,i)=>{
+  const m = k.topics.find(x=>x.primary) || k.topics[0];
+  const base = centers[m ? m.id : ('dim:'+String(k.dim).replace(/^dim:/,''))] || {x:0,y:0};
+  centers[k.id] = {x:base.x + (rnd()-.5)*96, y:base.y + (rnd()-.5)*78};
+});
+
+addNode({id:'root', type:'domain', level:0, label:DATA.root.label, r:25, color:LEVEL_COLOR[0], cluster:null, anchor:{x:0,y:0}});
+DATA.dims.forEach(d=>{
+  const c = centers[d.id];
+  addNode({id:d.id, type:'dim', level:1, label:d.label, code:d.code, problem:d.problem, axis:d.axis, status:d.status, ku_count:d.ku_count, theme_count:d.themes.length, r:19, color:LEVEL_COLOR[1], cluster:d.id, anchor:c});
+  parentOf[d.id] = 'root';
+  addLink('root', d.id, 'hier');
+});
+DATA.themes.forEach(t=>{
+  const c = centers[t.id];
+  addNode({id:t.id, type:'theme', level:2, label:t.label, code:t.code, name_en:t.name_en, problem:t.problem, status:t.status, r:15, color:LEVEL_COLOR[2], cluster:t.dim, anchor:c});
+  parentOf[t.id] = t.dim;
+  addLink(t.dim, t.id, 'hier');
+});
+DATA.topics.forEach(t=>{
+  const c = centers[t.id], th = byId[t.primaryTheme];
+  addNode({id:t.id, type:'topic', level:3, label:t.label, name_en:t.name_en, question:t.question, status:t.status, themes:t.themes, primaryTheme:t.primaryTheme, r:11, color:LEVEL_COLOR[3], cluster:th?th.cluster:t.dim, anchor:c});
+  parentOf[t.id] = th ? th.id : t.dim;
+  if(th) addLink(th.id, t.id, 'hier');
+});
+DATA.kus.forEach(k=>{
+  const c = centers[k.id], m = k.topics.find(x=>x.primary) || k.topics[0];
+  const tp = m ? byId[m.id] : null;
+  const n = addNode({
+    id:k.id, type:'ku', level:4, label:k.label, title:k.title, name_en:k.name_en,
+    kuType:k.type, kuLabel:k.typeLabel, sub_type:k.sub_type, evidence:k.evidence,
+    summary:k.summary, fields:k.fields, limits:k.limits, sources:k.sources, topics:k.topics,
+    r:7.5, color:TYPE_COLOR[k.type] || '#94a3b8', cluster:tp?tp.cluster:k.dim, anchor:c
+  });
+  parentOf[n.id] = tp ? tp.id : null;
+});
+
+DATA.kus.forEach(k=>{
+  k.topics.forEach(m=>{
+    if(!byId[m.id]) return;
+    addLink(m.id, k.id, m.primary ? 'pri' : 'aux', {role:m.role});
+  });
+});
+DATA.topics.forEach(t=>{
+  (t.themes||[]).filter(m=>!m.primary).forEach(m=>{ if(byId[m.id]) addLink(m.id, t.id, 'aux'); });
+});
+DATA.rels.forEach(r=>{
+  addLink(r.s, r.t, 'rel', {label:r.label, predicate:r.p, note:r.note, role:r.role});
+});
+nodes.forEach(n=>{
+  n.x = n.anchor.x + (rnd()-.5)*24;
+  n.y = n.anchor.y + (rnd()-.5)*24;
+});
+
+/* ---------- 状态与过滤 ---------- */
+const st = {scope:'all', rel:true, pri:true, aux:true, hier:true, k:1, x:0, y:0, sel:null, q:'', alpha:1};
+let activeNodes = [], activeLinks = [], drag = null;
+
+function nodeVisible(n){
+  if(st.scope === 'core') return n.level <= 2;
+  if(st.scope === 'skeleton') return n.level <= 3;
+  return true;
+}
+function linkVisible(l){
+  const a = byId[l.s], b = byId[l.t];
+  if(!a || !b || !nodeVisible(a) || !nodeVisible(b)) return false;
+  if(l.kind === 'hier') return st.hier;
+  if(l.kind === 'pri') return st.pri;
+  if(l.kind === 'aux') return st.aux;
+  if(l.kind === 'rel') return st.rel;
+  return true;
+}
+function refreshActive(){
+  activeNodes = nodes.filter(nodeVisible);
+  activeLinks = links.filter(linkVisible);
+}
+function reheat(v){ st.alpha = Math.max(st.alpha, v || .75); }
+
+/* ---------- SVG 元素 ---------- */
+const gView = el('g'), gLink = el('g'), gLabel = el('g'), gNode = el('g');
+gView.append(gLink, gLabel, gNode); svg.append(gView);
+const defs = el('defs');
+defs.innerHTML =
+  '<marker id="ar-pri" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3f8f6b"/></marker>'+
+  '<marker id="ar-rel" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b97a8"/></marker>';
+svg.insertBefore(defs, gView);
+
+nodes.forEach(n=>{
+  const g = el('g');
+  g.setAttribute('class', 'node level-' + n.level);
+  g.dataset.id = n.id;
+  const halo = el('circle'); halo.setAttribute('class','halo'); halo.setAttribute('r', n.r + 4);
+  const c = el('circle'); c.setAttribute('class','core'); c.setAttribute('r', n.r); c.setAttribute('fill', n.color);
+  const t = el('text');
+  t.setAttribute('text-anchor','middle');
+  t.setAttribute('y', n.r + (n.level===0?18:14));
+  t.textContent = n.label;
+  if(n.level === 4) t.setAttribute('class','label-ku');
+  const tip = el('title');
+  tip.textContent = n.level===4 ? (n.title + '｜' + n.kuLabel) : (n.label + (n.code ? '（'+n.code+'）' : ''));
+  g.append(halo, c, t, tip);
+  g.addEventListener('click', e=>{ e.stopPropagation(); if(!drag || !drag.moved) select(n.id); });
+  g.addEventListener('dblclick', e=>{ e.stopPropagation(); n.fixed = false; g.classList.remove('pinned'); reheat(); });
+  gNode.appendChild(g);
+  n.el = g; n.circle = c; n.text = t;
+});
+
+links.forEach(l=>{
+  const p = el('path');
+  p.setAttribute('class','edge ' + l.kind);
+  if(l.kind === 'rel') p.setAttribute('marker-end','url(#ar-rel)');
+  else if(l.kind === 'pri' || l.kind === 'aux') p.setAttribute('marker-end','url(#ar-pri)');
+  const tip = el('title');
+  tip.textContent = l.kind === 'rel'
+    ? (byId[l.s].label + ' ' + l.label + ' ' + byId[l.t].label + (l.note ? '｜'+l.note : ''))
+    : (l.kind === 'pri' ? '主归属' : l.kind === 'aux' ? '辅助归属' : '层级连接');
+  p.appendChild(tip);
+  gLink.appendChild(p);
+  l.el = p;
+  if(l.kind === 'rel'){
+    const lb = el('text'); lb.setAttribute('class','rel-label'); lb.textContent = l.label;
+    gLabel.appendChild(lb); l.labelEl = lb;
+  }
+});
+
+/* ---------- 力学模拟 ---------- */
+function step(){
+  const a = st.alpha;
+  if(a <= 0.008) return;
+  const vis = activeNodes;
+  for(let i=0;i<vis.length;i++){
+    const A = vis[i];
+    for(let j=i+1;j<vis.length;j++){
+      const B = vis[j];
+      let dx = B.x - A.x, dy = B.y - A.y;
+      let d2 = dx*dx + dy*dy;
+      if(d2 < 0.01){ dx = (rnd()-.5)*2; dy = (rnd()-.5)*2; d2 = dx*dx + dy*dy + .01; }
+      const d = Math.sqrt(d2), ux = dx/d, uy = dy/d;
+      const min = A.r + B.r + 9;
+      const f = (1500/(d2+90) + (d < min ? (min-d)*.055 : 0)) * a;
+      A.vx -= ux*f; A.vy -= uy*f; B.vx += ux*f; B.vy += uy*f;
+    }
+  }
+  activeLinks.forEach(l=>{
+    const A = byId[l.s], B = byId[l.t];
+    let len = 90, k = .018;
+    if(l.kind === 'hier'){ len = A.level===0 ? 150 : 105; k = .022; }
+    else if(l.kind === 'pri'){ len = 58; k = .028; }
+    else if(l.kind === 'aux'){ len = 88; k = .014; }
+    else if(l.kind === 'rel'){ len = 76; k = .016; }
+    const dx = B.x-A.x, dy = B.y-A.y, d = Math.hypot(dx,dy) || 1;
+    const f = (d - len) * k * a, ux = dx/d, uy = dy/d;
+    A.vx += ux*f; A.vy += uy*f; B.vx -= ux*f; B.vy -= uy*f;
+  });
+  vis.forEach(n=>{
+    if(n.fixed){ n.vx = n.vy = 0; return; }
+    if(n.anchor && n.level > 0){
+      n.vx += (n.anchor.x - n.x) * .0028 * a;
+      n.vy += (n.anchor.y - n.y) * .0028 * a;
+    }
+    n.vx -= n.x * .0011 * a;
+    n.vy -= n.y * .0011 * a;
+    n.vx *= .84; n.vy *= .84;
+    const sp = Math.hypot(n.vx, n.vy);
+    if(sp > 16){ n.vx = n.vx/sp*16; n.vy = n.vy/sp*16; }
+    n.x += n.vx; n.y += n.vy;
+  });
+  st.alpha *= .986;
+}
+
+function endpoints(l){
+  const A = byId[l.s], B = byId[l.t];
+  let dx = B.x-A.x, dy = B.y-A.y, d = Math.hypot(dx,dy) || 1;
+  const ux = dx/d, uy = dy/d;
+  return {x1:A.x+ux*A.r, y1:A.y+uy*A.r, x2:B.x-ux*B.r, y2:B.y-uy*B.r, ux, uy, d};
+}
+function edgePath(l){
+  const e = endpoints(l);
+  if(l.kind !== 'rel') return `M${e.x1},${e.y1} L${e.x2},${e.y2}`;
+  const mx = (e.x1+e.x2)/2 - e.uy*14, my = (e.y1+e.y2)/2 + e.ux*14;
+  l.mx = mx; l.my = my;
+  return `M${e.x1},${e.y1} Q${mx},${my} ${e.x2},${e.y2}`;
+}
+function render(){
+  activeLinks.forEach(l=>{ l.el.setAttribute('d', edgePath(l)); });
+  activeNodes.forEach(n=>{ n.el.setAttribute('transform', `translate(${n.x},${n.y})`); });
+  links.forEach(l=>{
+    if(!l.labelEl) return;
+    l.labelEl.setAttribute('x', l.mx || (byId[l.s].x+byId[l.t].x)/2);
+    l.labelEl.setAttribute('y', (l.my || (byId[l.s].y+byId[l.t].y)/2) - 3);
+  });
+}
+function loop(){ step(); render(); requestAnimationFrame(loop); }
+
+/* ---------- 变换 ---------- */
+function apply(){
+  gView.setAttribute('transform', `translate(${st.x},${st.y}) scale(${st.k})`);
+  svg.classList.toggle('show-ku-label', st.k > 1.05);
+}
+function fit(){
+  if(!activeNodes.length) return;
+  let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  activeNodes.forEach(n=>{ x0=Math.min(x0,n.x-n.r-30); x1=Math.max(x1,n.x+n.r+30); y0=Math.min(y0,n.y-n.r-30); y1=Math.max(y1,n.y+n.r+30); });
+  const W = stage.clientWidth, H = stage.clientHeight - 96, pad = 36;
+  const k = Math.min((W-pad*2)/(x1-x0), (H-pad*2)/(y1-y0), 1.15);
+  st.k = Math.max(.16, k);
+  st.x = (W - (x1-x0)*st.k)/2 - x0*st.k;
+  st.y = (H - (y1-y0)*st.k)/2 - y0*st.k;
+  apply();
+}
+function zoomAt(f, cx, cy){
+  const k2 = Math.max(.12, Math.min(2.8, st.k*f)), r = k2/st.k;
+  st.x = cx - (cx-st.x)*r; st.y = cy - (cy-st.y)*r; st.k = k2; apply();
+}
+function focusNode(id, k){
+  const n = byId[id]; if(!n) return;
+  const W = stage.clientWidth, H = stage.clientHeight - 96;
+  st.k = k || Math.max(st.k, .85);
+  st.x = W/2 - n.x*st.k; st.y = H/2 - n.y*st.k; apply();
+}
+svg.addEventListener('wheel', e=>{
+  e.preventDefault();
+  const r = svg.getBoundingClientRect();
+  zoomAt(e.deltaY < 0 ? 1.12 : 1/1.12, e.clientX-r.left, e.clientY-r.top);
+}, {passive:false});
+
+/* ---------- 交互 ---------- */
+stage.addEventListener('pointerdown', e=>{
+  if(e.target.closest('.node')) return;
+  stage.classList.add('grabbing');
+  drag = {mode:'pan', sx:e.clientX, sy:e.clientY, ox:st.x, oy:st.y, moved:false};
+  try{ stage.setPointerCapture(e.pointerId); }catch(_){}
+});
+svg.addEventListener('pointerdown', e=>{
+  const g = e.target.closest('.node'); if(!g) return;
+  const n = byId[g.dataset.id];
+  const r = svg.getBoundingClientRect();
+  drag = {mode:'node', n, sx:e.clientX, sy:e.clientY, gx:(e.clientX-r.left-st.x)/st.k, gy:(e.clientY-r.top-st.y)/st.k, ox:n.x, oy:n.y, moved:false};
+  e.stopPropagation();
+});
+window.addEventListener('pointermove', e=>{
+  if(!drag) return;
+  if(Math.abs(e.clientX-drag.sx)+Math.abs(e.clientY-drag.sy) > 3) drag.moved = true;
+  if(drag.mode === 'pan'){
+    st.x = drag.ox + (e.clientX-drag.sx); st.y = drag.oy + (e.clientY-drag.sy); apply();
+  } else {
+    const r = svg.getBoundingClientRect();
+    drag.n.x = (e.clientX-r.left-st.x)/st.k;
+    drag.n.y = (e.clientY-r.top-st.y)/st.k;
+    drag.n.fixed = true; drag.n.vx = drag.n.vy = 0;
+    drag.n.el.classList.add('pinned');
+    reheat(.55);
+  }
+});
+window.addEventListener('pointerup', ()=>{ drag = null; stage.classList.remove('grabbing'); });
+
+function applyFilters(){
+  refreshActive();
+  nodes.forEach(n=>{ n.el.style.display = nodeVisible(n) ? '' : 'none'; });
+  links.forEach(l=>{ l.el.style.display = linkVisible(l) ? '' : 'none'; });
+  document.querySelectorAll('.node').forEach(g=>g.classList.remove('hit','faded'));
+  refreshSelection();
+  reheat(.6);
+}
+$('#cb-rel').onchange = e=>{ st.rel = e.target.checked; applyFilters(); };
+$('#cb-pri').onchange = e=>{ st.pri = e.target.checked; applyFilters(); };
+$('#cb-aux').onchange = e=>{ st.aux = e.target.checked; applyFilters(); };
+$('#cb-hier').onchange = e=>{ st.hier = e.target.checked; applyFilters(); };
+document.querySelectorAll('[data-scope]').forEach(b=>{
+  b.onclick = ()=>{
+    document.querySelectorAll('[data-scope]').forEach(x=>x.classList.remove('on'));
+    b.classList.add('on'); st.scope = b.dataset.scope;
+    if(st.sel && !nodeVisible(byId[st.sel])) st.sel = null;
+    applyFilters(); fit();
+    if(st.sel) renderPanel(); else renderEmpty();
+  };
+});
+$('#shuffle').onclick = ()=>{
+  nodes.forEach(n=>{
+    if(n.fixed) return;
+    n.x = n.anchor.x + (rnd()-.5)*180;
+    n.y = n.anchor.y + (rnd()-.5)*150;
+    n.vx = n.vy = 0;
+  });
+  reheat(1);
+};
+$('#fit').onclick = fit;
+$('#zfit').onclick = fit;
+$('#zin').onclick = ()=> zoomAt(1.2, stage.clientWidth/2, (stage.clientHeight-96)/2);
+$('#zout').onclick = ()=> zoomAt(1/1.2, stage.clientWidth/2, (stage.clientHeight-96)/2);
+
+function matches(n, q){
+  const hay = [n.label, n.title, n.name_en, n.kuLabel, n.type, n.sub_type, n.summary, n.code, n.question, n.problem].filter(Boolean).join(' ').toLowerCase();
+  return hay.includes(q);
+}
+$('#q').addEventListener('input', e=>{
+  const q = e.target.value.trim().toLowerCase();
+  st.q = q;
+  document.querySelectorAll('.node').forEach(g=>g.classList.remove('hit','faded'));
+  if(!q){ applyFilters(); return; }
+  if(st.scope !== 'all'){ st.scope = 'all'; document.querySelectorAll('[data-scope]').forEach(x=>x.classList.toggle('on', x.dataset.scope==='all')); applyFilters(); }
+  const hits = activeNodes.filter(n=>matches(n,q));
+  const ids = new Set(hits.map(n=>n.id));
+  activeNodes.forEach(n=>{ n.el.classList.toggle('hit', ids.has(n.id)); n.el.classList.toggle('faded', !ids.has(n.id)); });
+  if(hits.length === 1) focusNode(hits[0].id, Math.max(st.k, .9)); else fit();
+});
+
+/* ---------- 右栏 ---------- */
+function pathOf(n){
+  if(n.type === 'ku'){
+    const m = n.topics.find(x=>x.primary) || n.topics[0];
+    const tp = m ? byId[m.id] : null;
+    const th = tp ? byId[tp.primaryTheme] : null;
+    const dm = n.cluster ? byId[n.cluster] : null;
+    return {dm, th, tp};
+  }
+  if(n.type === 'topic'){
+    const th = byId[n.primaryTheme];
+    return {dm: th ? byId[th.cluster] : null, th, tp:n};
+  }
+  if(n.type === 'theme') return {dm: byId[n.cluster], th:n, tp:null};
+  if(n.type === 'dim') return {dm:n, th:null, tp:null};
+  return {dm:null, th:null, tp:null};
+}
+function crumb(p){
+  const bits = [];
+  if(p.dm) bits.push(`<a data-go="${p.dm.id}">${esc(p.dm.code)} ${esc(p.dm.label)}</a>`);
+  if(p.th) bits.push(`<a data-go="${p.th.id}">${esc(p.th.code)} ${esc(p.th.label)}</a>`);
+  if(p.tp && p.tp.type === 'topic') bits.push(`<a data-go="${p.tp.id}">${esc(p.tp.label)}</a>`);
+  return bits.join('<span class="s">›</span>');
+}
+function relBlock(n){
+  const out = DATA.rels.filter(r=>r.s===n.id || r.t===n.id);
+  if(!out.length) return '<p class="p-body" style="color:#9aa8bb;font-size:12px">暂无正式关系。孤立不等于无意义——关系须有原文语句支持，未达门槛不建边。</p>';
+  return '<div class="rellist">' + out.map(r=>{
+    const other = r.s===n.id ? byId[r.t] : byId[r.s];
+    const dir = r.s===n.id ? '→ 出' : '← 入';
+    const label = DATA.predicates[r.p] || r.label;
+    return `<button class="rel" data-go="${other.id}"><span class="p">${esc(label)}</span>${esc(other.label)}<span class="dir">${dir}</span>${r.note?`<span class="note">${esc(r.note)}</span>`:''}</button>`;
+  }).join('') + '</div>';
+}
+function focusCta(id){ return `<div class="cta" data-focus="${id}">在图中聚焦</div>`; }
+function renderEmpty(){
+  const s = DATA.stats;
+  panel.innerHTML = `
+    <div class="p-empty">
+      <h2>选择一个节点</h2>
+      <p>这是同一套设计史知识库的<b>力导向视图</b>。节点按维度聚类，连线代表层级、归属和原文支持的正式关系；位置不承载结论，只帮助看清疏密。</p>
+      <div class="sum">
+        <div><b>${s.ku}</b><span>知识元</span></div>
+        <div><b>${s.rel}</b><span>正式关系</span></div>
+        <div><b>${s.theme}</b><span>主题 / ${s.topic} 话题</span></div>
+        <div><b>${s.primary}<span style="font-size:12px">+${s.aux}</span></b><span>主归属 / 辅助归属</span></div>
+      </div>
+      <div class="rule"></div>
+      <p style="margin-top:0"><b>怎么读这张图</b><br>
+      深蓝大点是维度，浅蓝点是主题与话题，彩色小点是知识元（颜色按类型）。绿实线是主归属，绿虚线是辅助归属，灰线是层级或正式关系。放大后显示知识元标签，点任意节点看详情。</p>
+      <div class="rule"></div>
+      <h3 class="sec" style="margin-top:0">四个维度</h3>
+      <div class="dimlist">
+        ${DATA.dims.map(d=>`<button data-go="${d.id}"><span class="c">${esc(d.code)}</span>${esc(d.label)}<span class="n">${d.themes.length} 主题 · ${d.ku_count} 卡</span></button>`).join('')}
+      </div>
+    </div>`;
+}
+function renderKU(n){
+  const p = pathOf(n), fields = (n.fields||[]).filter(f=>f[0] && f[1]).slice(0, 9);
+  panel.innerHTML = `
+    <div class="p-head">
+      <span class="badge type">${esc(n.kuLabel)}</span>
+      ${n.sub_type?`<span class="badge">${esc(n.sub_type)}</span>`:''}
+      <span class="badge ok">${esc(n.evidence||'source_backed')}</span>
+    </div>
+    <h2 class="p-title">${esc(n.title)}</h2>
+    ${n.name_en?`<div class="p-sub">${esc(n.name_en)}</div>`:''}
+    <div class="crumb">${crumb(p)}</div>
+    ${n.summary?`<h3 class="sec">定义</h3><p class="p-body">${esc(n.summary)}</p>`:''}
+    ${fields.length?`<h3 class="sec">核心字段</h3><dl class="kv">${fields.map(f=>`<dt>${esc(f[0])}</dt><dd class="${/^未载/.test(f[1])?'miss':''}">${esc(f[1])}</dd>`).join('')}</dl>`:''}
+    <h3 class="sec">关系</h3>${relBlock(n)}
+    ${n.sources&&n.sources.length?`<h3 class="sec">来源</h3><div class="src">${n.sources.map(s=>`${esc(s[0])}<br><span style="color:#9aa8bb">${esc(s[1])}</span>`).join('<hr style="border:0;border-top:1px dashed #e8eef6;margin:8px 0">')}</div>`:''}
+    ${n.limits?`<div class="limits"><b>边界</b>：${esc(n.limits)}</div>`:''}
+    <h3 class="sec">所属话题</h3>
+    <div class="members">${n.topics.map(m=>{
+      const t = byId[m.id]; if(!t) return '';
+      return `<button data-go="${t.id}"><span class="d" style="background:${m.primary?'#3f8f6b':'#b9c6d6'}"></span>${esc(t.label)}<span class="r">${m.primary?'主归属':'辅助'}</span></button>`;
+    }).join('')}</div>
+    ${focusCta(n.id)}`;
+}
+function renderTopic(n){
+  const p = pathOf(n), kids = n.children || DATA.kus.filter(k=>(k.topics.find(x=>x.primary)||k.topics[0]||{}).id===n.id);
+  panel.innerHTML = `
+    <div class="p-head"><span class="badge type">话题</span><span class="badge">${esc(n.status||'proposed')}</span></div>
+    <h2 class="p-title">${esc(n.label)}</h2>
+    ${n.name_en?`<div class="p-sub">${esc(n.name_en)}</div>`:''}
+    <div class="crumb">${crumb(p)}</div>
+    ${n.question?`<h3 class="sec">研究问题</h3><p class="p-body">${esc(n.question)}</p>`:''}
+    <h3 class="sec">成员知识元（${kids.length}）</h3>
+    <div class="members">${kids.map(k=>`<button data-go="${k.id}"><span class="d" style="background:${TYPE_COLOR[k.kuType]||'#94a3b8'}"></span>${esc(k.label)}<span class="r">${esc(k.kuLabel)}</span></button>`).join('')}</div>
+    ${(n.themes||[]).length>1?`<h3 class="sec">主题归属</h3><p class="p-body" style="font-size:12px">该话题同时挂在 ${n.themes.map(m=>esc(byId[m.id]?byId[m.id].code+' '+byId[m.id].label:m.id)).join('、')} 下；主归属为 ${esc(byId[n.primaryTheme]?.code||'')}，其余画作辅助虚线。</p>`:''}
+    ${focusCta(n.id)}`;
+}
+function renderTheme(n){
+  const kids = DATA.topics.filter(t=>t.primaryTheme===n.id);
+  panel.innerHTML = `
+    <div class="p-head"><span class="badge type">主题</span><span class="badge">${esc(n.code||'')}</span><span class="badge">${esc(n.status||'proposed')}</span></div>
+    <h2 class="p-title">${esc(n.label)}</h2>
+    ${n.name_en?`<div class="p-sub">${esc(n.name_en)}</div>`:''}
+    <div class="crumb">${crumb(pathOf(n))}</div>
+    ${n.problem?`<h3 class="sec">问题群</h3><p class="p-body">${esc(n.problem)}</p>`:''}
+    <h3 class="sec">成员话题（${kids.length}）</h3>
+    <div class="members">${kids.map(k=>`<button data-go="${k.id}"><span class="d" style="background:#2f5d93"></span>${esc(k.label)}<span class="r">${DATA.kus.filter(u=>(u.topics.find(x=>x.primary)||u.topics[0]||{}).id===k.id).length} 卡</span></button>`).join('')}</div>
+    ${focusCta(n.id)}`;
+}
+function renderDim(n){
+  const kids = DATA.themes.filter(t=>t.dim===n.id);
+  panel.innerHTML = `
+    <div class="p-head"><span class="badge type">维度</span><span class="badge">${esc(n.code||'')}</span><span class="badge">${esc(n.status||'proposed')}</span></div>
+    <h2 class="p-title">${esc(n.label)}</h2>
+    ${n.name_en?`<div class="p-sub">${esc(n.name_en)}</div>`:''}
+    ${n.problem?`<h3 class="sec">核心问题</h3><p class="p-body">${esc(n.problem)}</p>`:''}
+    ${n.axis?`<h3 class="sec">分析轴</h3><p class="p-body">${esc(n.axis)}</p>`:''}
+    <h3 class="sec">主题与话题</h3>
+    <div class="members">${kids.map(t=>`<button data-go="${t.id}"><span class="d" style="background:#2f5d93"></span>${esc(t.code)} ${esc(t.label)}<span class="r">${DATA.topics.filter(x=>x.primaryTheme===t.id).length} 话题</span></button>`).join('')}</div>
+    <p class="p-body" style="font-size:12px;color:#6b7a90;margin-top:14px">本维度合计 ${n.ku_count} 张知识元卡、${kids.length} 个主题、${n.topic_count} 个话题。</p>
+    ${focusCta(n.id)}`;
+}
+function renderRoot(){
+  panel.innerHTML = `
+    <div class="p-head"><span class="badge type">领域</span></div>
+    <h2 class="p-title">${esc(DATA.root.label)}</h2>
+    <div class="p-sub">${esc(DATA.root.sub)}</div>
+    <p class="p-body">力导向布局里，根节点居中，四个维度向外拉开；同类知识元因共同归属聚在一起，但空间距离只表示关系密度，不表示学术远近。</p>
+    ${focusCta('root')}`;
+}
+function renderPanel(){
+  const n = byId[st.sel]; if(!n) return renderEmpty();
+  if(n.type === 'ku') renderKU(n);
+  else if(n.type === 'topic') renderTopic(n);
+  else if(n.type === 'theme') renderTheme(n);
+  else if(n.type === 'dim') renderDim(n);
+  else renderRoot();
+}
+function refreshSelection(){
+  nodes.forEach(n=>n.el.classList.remove('sel'));
+  links.forEach(l=>{ if(l.labelEl) l.labelEl.style.display = 'none'; });
+  if(st.sel && byId[st.sel]){
+    byId[st.sel].el.classList.add('sel');
+    links.forEach(l=>{
+      if(l.labelEl && linkVisible(l) && (l.s===st.sel || l.t===st.sel)) l.labelEl.style.display = '';
+    });
+  }
+}
+function select(id){
+  if(!byId[id]) return;
+  st.sel = id; renderPanel(); refreshSelection(); panel.scrollTop = 0;
+}
+panel.addEventListener('click', e=>{
+  const f = e.target.closest('[data-focus]');
+  if(f){ focusNode(f.dataset.focus, Math.max(st.k, .9)); return; }
+  const a = e.target.closest('[data-go]');
+  if(a){
+    const n = byId[a.dataset.go]; if(!n) return;
+    if(!nodeVisible(n)){ st.scope = 'all'; document.querySelectorAll('[data-scope]').forEach(x=>x.classList.toggle('on', x.dataset.scope==='all')); applyFilters(); }
+    focusNode(n.id, Math.max(st.k, .9)); select(n.id);
+  }
+});
+window.addEventListener('keydown', e=>{
+  if(e.key === 'Escape'){
+    st.sel = null; st.q = ''; $('#q').value = '';
+    document.querySelectorAll('.node').forEach(g=>g.classList.remove('hit','faded'));
+    applyFilters(); renderEmpty();
+  }
+});
+
+/* ---------- 启动 ---------- */
+const s = DATA.stats;
+$('#stats').innerHTML =
+  `<b>${s.ku}</b> 个知识元<span class="dot">·</span><b>${s.dim}</b> 个维度<span class="dot">·</span><b>${s.theme}</b> 个主题<span class="dot">·</span><b>${s.topic}</b> 个话题<span class="dot">·</span><b>${s.rel}</b> 条正式关系<span class="dot">·</span><b>${s.primary}</b> 主归属<span class="dot">·</span><b>${s.aux}</b> 辅助归属`;
+$('#foot').innerHTML =
+  `<span>数据生成 <b>${DATA.generated}</b></span><span>|</span><span>全部 ${s.ku} 张卡 <b>source_backed</b></span><span>|</span><span>另有 <b>${s.draft}</b> 张 model_draft 草稿卡未准入，不计入统计与关系</span><span style="margin-left:auto">力导向 · 04-knowledge/relations.json</span>`;
+document.querySelector('.um-h b').textContent = `未准入图谱的知识元（${DATA.drafts.length}）`;
+$('#umlist').innerHTML = DATA.drafts.map(d=>`<span class="um-chip"><i style="background:${TYPE_COLOR[d.type]||'#94a3b8'}"></i>${esc(d.label)}</span>`).join('');
+
+refreshActive();
+renderEmpty();
+for(let i=0;i<90;i++) step();
+fit();
+loop();
+window.addEventListener('resize', fit);
+</script>
+<script>
+setTimeout(()=>{
+  const bad = nodes.filter(n=>!isFinite(n.x)||!isFinite(n.y)||!isFinite(n.vx)||!isFinite(n.vy)).map(n=>n.id);
+  document.title = 'F ok=' + (bad.length===0) + ' nodes=' + nodes.length + ' vis=' + activeNodes.length + ' links=' + links.length + ' vlinks=' + activeLinks.length + ' domNodes=' + document.querySelectorAll('.node').length + ' domEdges=' + document.querySelectorAll('.edge').length + ' chips=' + document.querySelectorAll('.um-chip').length + ' alpha=' + st.alpha.toFixed(3) + ' bad=' + bad.slice(0,2).join(',');
+},900);
+</script></body>
+</html>

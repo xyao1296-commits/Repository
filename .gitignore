@@ -1,0 +1,13 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 浏览器自动化生成的临时配置与缓存（含网络凭据缓存，不入库）
+05-outputs/_prof/
+
+# WorkBuddy 本地会话数据
+.workbuddy/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db

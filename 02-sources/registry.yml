@@ -1,0 +1,74 @@
+# 来源登记表（只追加，不改写、不删除）
+# 第三步设计史章节到位后，按下方结构逐条登记。
+# kind: text = 本地有全文，证据引文须逐字核对于本地文件；
+# kind: web  = 外部来源，本地无全文，按需摘引，须带 accessed 与 independence_group。
+
+sources:
+  design-history-textbook:
+    kind: text
+    path: 02-sources/design-history-textbook/
+    chapters:
+      - ch01-prehistoric.md
+      - ch02-early-civilizations.md
+      - ch03-classical-byzantine.md
+      - ch04-medieval-islamic.md
+      - ch05-asia-africa-americas.md
+    work_id: design-history-textbook
+    independence_group: book_design-history-textbook
+    status: registered
+    note: "设计史教材，书名与作者待补。已摄入第 1 章「史前时代」、第 2 章「早期文明」、第 3 章「古典时期和早期拜占庭」、第 4 章「中世纪欧洲和伊斯兰世界」、第 5 章「亚洲、非洲和美洲」。定位单位为小节名；第 3 章转写件起带行号（L0001 形式）。"
+
+  wikipedia-en:
+    kind: web
+    url: https://en.wikipedia.org/
+    independence_group: wikimedia
+    accessed: 2026-12-03
+    status: registered
+    note: "仅用于补足与外部核实（坐标、生卒、成书语言等）。引文按需摘引，不冒充原书来源；不因外部可查就晋级 evidence_status。"
+
+  worldarchery:
+    kind: web
+    url: https://worldarchery.sport/news/166330/how-old-bow-and-arrow
+    independence_group: independent_web
+    accessed: 2026-12-03
+    status: registered
+    note: "候姆皋弓收藏地与通长；与 Sachers 报告的长度数字不一致，已记 conflicts。"
+
+  sachers-mesolithic-bows:
+    kind: web
+    url: https://www.histofakt.de/downloads/Sachers_Presentation_WTAF2009.pdf
+    independence_group: scholarly_independent
+    accessed: 2026-12-03
+    status: registered
+    note: "J. Sachers, Mesolithic Bows from Denmark and Northern Europe（WTAF 2009 报告），给出候姆皋弓 152 cm 与断面尺寸。"
+
+  encyclopedia-com-hero:
+    kind: web
+    url: https://mathshistory.st-andrews.ac.uk/DSB/Heron.pdf
+    independence_group: scholarly_independent
+    accessed: 2026-12-03
+    status: registered
+    note: "Dictionary of Scientific Biography「Hero of Alexandria」条目，述其著作以希腊语写成、《力学》仅存阿拉伯译本。"
+
+  encyclopedia-com-polykleitos:
+    kind: web
+    url: https://www.encyclopedia.com/people/literature-and-arts/european-art-1599-biographies/polykleitos
+    independence_group: scholarly_independent
+    accessed: 2026-12-03
+    status: registered
+    note: "波留克列特斯活跃期（约前 450—前 420）。生卒年不详，故 birth_death 保持未载。"
+
+  artron-timeline:
+    kind: web
+    url: https://news.artron.net/show_news.php?newid=32708
+    independence_group: independent_web
+    accessed: 2026-12-03
+    status: registered
+    note: "雅昌艺术网《古希腊文化与美术年表》，埃克塞基亚斯活动期（约前 545—前 530）；与百科条目「前 550—前 530」略有出入，两说并记。"
+  wikidata:
+    kind: web
+    url: https://www.wikidata.org/
+    independence_group: wikimedia
+    accessed: 2026-12-03
+    status: registered
+    note: "仅取条目声明值（坐标、异名）。与 Wikipedia 同属 wikimedia，不构成第二独立来源。"

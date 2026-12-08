@@ -1,0 +1,2364 @@
+{
+  "generated": "2026-12-08",
+  "relations": [
+    {
+      "subject": "04-knowledge/units/persons/aladar-korosfoi-kriesch.md",
+      "predicate": "influenced_by",
+      "object": "../persons/william-morris-source.md",
+      "role": "key_person",
+      "note": "原文直书其为追随者，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/alexei-gan.md",
+      "predicate": "member_of",
+      "object": "../institutions/constructivist-first-group.md",
+      "role": "最初成员",
+      "note": "person→institution，原文列举。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/alfred-h-andrews.md",
+      "predicate": "founder_of",
+      "object": "../institutions/a-h-andrews-company.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/alphonse-mucha.md",
+      "predicate": "influenced_by",
+      "object": "../persons/hector-guimard.md",
+      "role": "key_person",
+      "note": "原文用「或许」表推测，按 person→person 记影响，保留不确定。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ann-lee.md",
+      "predicate": "founder_of",
+      "object": "../institutions/shakers.md",
+      "role": "key_institution",
+      "note": "原文直书其创建，按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/anson-mckim.md",
+      "predicate": "founder_of",
+      "object": "../institutions/a-mckim-and-company.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/antony-fokker.md",
+      "predicate": "founder_of",
+      "object": "../institutions/fokker-factory.md",
+      "role": "创办人",
+      "note": "person→institution，原文「成立了」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/arthur-liberty.md",
+      "predicate": "founder_of",
+      "object": "../institutions/liberty-and-co.md",
+      "role": "key_institution",
+      "note": "原文直书利伯提开店，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/arthur-mackmurdo.md",
+      "predicate": "influenced_by",
+      "object": "../persons/john-ruskin.md",
+      "role": "key_person",
+      "note": "原文直书影响关系，按 person→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/banu-musa-brothers.md",
+      "predicate": "influenced_by",
+      "object": "../persons/philon.md",
+      "role": "楷模",
+      "note": "原文「视作楷模」为主观评价，非师承；只记影响方向，不记传授关系。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/banu-musa-brothers.md",
+      "predicate": "influenced_by",
+      "object": "../persons/hero.md",
+      "role": "楷模",
+      "note": "原文「视作楷模」为主观评价，非师承；只记影响方向，不记传授关系。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/beaverbrook.md",
+      "predicate": "member_of",
+      "object": "../institutions/information-ministry.md",
+      "role": "负责人",
+      "note": "person→institution，原文「负责」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/bhai-ram-singh.md",
+      "predicate": "trained_by",
+      "object": "../persons/john-lockwood-kipling.md",
+      "role": "师承",
+      "note": "原文「较为杰出的学生之一」，按 person→person 师承记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/blamire-young.md",
+      "predicate": "founder_of",
+      "object": "../institutions/young-poster-studio.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/booker-t-washington.md",
+      "predicate": "founder_of",
+      "object": "../institutions/tuskegee-institute.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/candace-wheeler.md",
+      "predicate": "founder_of",
+      "object": "../institutions/associated-artists.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/cecil-rhodes.md",
+      "predicate": "founder_of",
+      "object": "../institutions/de-beers.md",
+      "role": "联合创始人",
+      "note": "person→institution，按 founder_of 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-ashbee.md",
+      "predicate": "founder_of",
+      "object": "../institutions/guild-and-school-of-handicraft.md",
+      "role": "key_institution",
+      "note": "原文直书阿什比创办，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-dana-gibson.md",
+      "predicate": "member_of",
+      "object": "../institutions/pictorial-publicity-division.md",
+      "role": "领导",
+      "note": "person→institution，原文「领导」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-dana-gibson.md",
+      "predicate": "member_of",
+      "object": "../institutions/society-of-illustrators.md",
+      "role": "主席",
+      "note": "person→institution，原文「担任…主席」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-masterman.md",
+      "predicate": "founder_of",
+      "object": "../institutions/wartime-publicity-department.md",
+      "role": "指导建立",
+      "note": "person→institution，原文「在…指导下建立」，按指导建立记，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-rennie-mackintosh.md",
+      "predicate": "influenced_by",
+      "object": "../persons/jan-toorop.md",
+      "role": "key_person",
+      "note": "原文直书托岁普对其影响，按 person→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-troedel.md",
+      "predicate": "founder_of",
+      "object": "../institutions/troedel-and-co.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/cyrus-mccormick.md",
+      "predicate": "founder_of",
+      "object": "../institutions/international-harvester.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记参与创办，端点卡另建。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/daniel-wilson.md",
+      "predicate": "influenced_by",
+      "object": "./christian-jurgensen-thomsen.md",
+      "role": "受其分类方式影响",
+      "note": "威尔逊以三时代系统为依据，在丹麦国家博物馆「模仿了托姆森的古器排列方式」；原文为模仿排列方式，未称师承或受业。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/edison.md",
+      "predicate": "founder_of",
+      "object": "../institutions/edison-general-electric.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办，端点为通用电气前身。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/edward-johnston.md",
+      "predicate": "trained_by",
+      "object": "../persons/william-lethaby.md",
+      "role": "key_person",
+      "note": "原文直书师承，按 person→person 记师承。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/el-lissitzky.md",
+      "predicate": "member_of",
+      "object": "../institutions/vitebsk-art-school.md",
+      "role": "活跃者",
+      "note": "person→institution，原文列其在该院。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/el-lissitzky.md",
+      "predicate": "member_of",
+      "object": "../institutions/champions-of-new-art.md",
+      "role": "成员",
+      "note": "person→institution，原文「利西茨基加入」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/emery-walker.md",
+      "predicate": "founder_of",
+      "object": "../institutions/kelmscott-press.md",
+      "role": "key_institution",
+      "note": "原文称沃克讲座促成创办，按 person→institution 记促成者，confidence 标 medium。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/eugene-grasset.md",
+      "predicate": "influenced_by",
+      "object": "../persons/william-morris-source.md",
+      "role": "key_person",
+      "note": "原文比较其书与莫里斯设计，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/eugene-schneider.md",
+      "predicate": "founder_of",
+      "object": "../institutions/schneider-et-cie.md",
+      "role": "key_institution",
+      "note": "原文列兄弟二人创办，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/francis-jourdain.md",
+      "predicate": "founder_of",
+      "object": "../institutions/ateliers-modernes.md",
+      "role": "创办人",
+      "note": "person→institution；「自己的」承接上句弗朗西斯，按创办人记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/frederick-brigden-ch14.md",
+      "predicate": "trained_by",
+      "object": "../persons/john-ruskin.md",
+      "role": "key_person",
+      "note": "原文记向拉斯金学习素描，按 person→person 记师承。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/friedrich-naumann.md",
+      "predicate": "member_of",
+      "object": "../institutions/deutscher-werkbund-ch17.md",
+      "role": "成员",
+      "note": "person→institution，原文「成为……一员」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/geoffrey-de-havilland.md",
+      "predicate": "designer_of",
+      "object": "../works/be2.md",
+      "role": "设计者",
+      "note": "person→work，原文「他设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/geoffrey-de-havilland.md",
+      "predicate": "designer_of",
+      "object": "../works/dh4.md",
+      "role": "设计者",
+      "note": "person→work，原文「他设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/george-creel.md",
+      "predicate": "member_of",
+      "object": "../institutions/committee-on-public-information.md",
+      "role": "率领者",
+      "note": "person→institution，原文「率领」，按任职记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/george-eastman.md",
+      "predicate": "founder_of",
+      "object": "../institutions/eastman-kodak.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办（伊士曼柯达），端点卡另建。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/george-pullman.md",
+      "predicate": "founder_of",
+      "object": "../institutions/pullman-company.md",
+      "role": "key_institution",
+      "note": "原文以「铂尔曼公司」称之，按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/george-westinghouse.md",
+      "predicate": "founder_of",
+      "object": "../institutions/westinghouse-company.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/georges-auriol.md",
+      "predicate": "influenced_by",
+      "object": "../persons/eugene-grasset.md",
+      "role": "key_person",
+      "note": "原文直书引导关系，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gustav-stickley.md",
+      "predicate": "founder_of",
+      "object": "../institutions/craftsman-workshops.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/guyon-purchas.md",
+      "predicate": "taught_at",
+      "object": "../institutions/national-art-school-melbourne.md",
+      "role": "key_institution",
+      "note": "原文记在国家美术馆下属学校授课，按 person→institution 记任教。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/harry-peach.md",
+      "predicate": "founder_of",
+      "object": "../institutions/dryad-handicrafts.md",
+      "role": "创办人",
+      "note": "person→institution，原文「皮奇成立了」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/hector-guimard.md",
+      "predicate": "influenced_by",
+      "object": "../persons/victor-horta.md",
+      "role": "key_person",
+      "note": "原文记相识并对鞭条线运用有重要意义，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/hennings.md",
+      "predicate": "founder_of",
+      "object": "../institutions/cabaret-voltaire.md",
+      "role": "创办人",
+      "note": "person→institution，原文「亨宁……创立」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/henry-van-de-velde.md",
+      "predicate": "influenced_by",
+      "object": "../persons/william-morris-source.md",
+      "role": "key_person",
+      "note": "原文直书受莫里斯影响，按 person→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/hermann-muthesius-ch17.md",
+      "predicate": "member_of",
+      "object": "../institutions/deutscher-werkbund-ch17.md",
+      "role": "成立中的领导者",
+      "note": "person→institution，按成立期的领导角色记，不写成创办人。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/hermann-muthesius.md",
+      "predicate": "member_of",
+      "object": "../institutions/deutscher-werkbund.md",
+      "role": "key_institution",
+      "note": "原文句末断落，仅留成员/参与线索，confidence 标 low；草稿卡 may be unverified。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/hero.md",
+      "predicate": "designer_of",
+      "object": "../works/aeolipile.md",
+      "role": "设计者",
+      "note": "图 3.03 图注明确「最初由希罗（亚历山大）设计」；正文只说他「设想」了这一装置。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/hugo-junkers.md",
+      "predicate": "founder_of",
+      "object": "../institutions/junkers-factory.md",
+      "role": "创办人",
+      "note": "person→institution，原文「创立了自己的飞机制造厂」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/james-w-r-linton.md",
+      "predicate": "founder_of",
+      "object": "../institutions/linton-art-school.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jan-kotera.md",
+      "predicate": "trained_by",
+      "object": "../persons/otto-wagner.md",
+      "role": "key_person",
+      "note": "原文直书师承，按 person→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/janak.md",
+      "predicate": "founder_of",
+      "object": "../institutions/prague-artistic-workshops.md",
+      "role": "创办人",
+      "note": "person→institution，原文「建立了」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/john-ruskin.md",
+      "predicate": "influenced_by",
+      "object": "../persons/thomas-carlyle.md",
+      "role": "key_person",
+      "note": "原文直书卡莱尔批评影响拉斯金，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jose-guadalupe-posada.md",
+      "predicate": "trained_by",
+      "object": "../persons/manuel-manilla.md",
+      "role": "师承（刻工）",
+      "note": "person→person 师承，原文「学到了」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/josef-lobmeyr.md",
+      "predicate": "founder_of",
+      "object": "../institutions/lobmeyr.md",
+      "role": "key_institution",
+      "note": "原文直书其成立公司，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/joseph-hofmann.md",
+      "predicate": "influenced_by",
+      "object": "../persons/charles-rennie-mackintosh.md",
+      "role": "key_person",
+      "note": "原文直书受麦金托什影响，按 person→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/joseph-maria-olbrich.md",
+      "predicate": "trained_by",
+      "object": "../persons/otto-wagner.md",
+      "role": "key_person",
+      "note": "原文直书师承，按 person→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/josiah-wedgwood.md",
+      "predicate": "founder_of",
+      "object": "../institutions/etruria-factory.md",
+      "role": "key_institution",
+      "note": "原文直书威治伍德建立伊特鲁里亚工厂，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/kandinsky.md",
+      "predicate": "member_of",
+      "object": "../institutions/blue-rider.md",
+      "role": "核心人物",
+      "note": "person→institution，按核心人物记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/karoly-zipernowsky.md",
+      "predicate": "member_of",
+      "object": "../institutions/ganz-and-company.md",
+      "role": "key_institution",
+      "note": "原文直书其加入公司，按 person→institution 记任职。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/kirchner.md",
+      "predicate": "member_of",
+      "object": "../institutions/brucke-group.md",
+      "role": "成员",
+      "note": "person→institution，原文列为小组成员。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/lenin.md",
+      "predicate": "founder_of",
+      "object": "../institutions/vkhutemas.md",
+      "role": "法令建立",
+      "note": "person→institution，原文为签署法令允许建立，非直接创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/leonard-peskett.md",
+      "predicate": "member_of",
+      "object": "../institutions/cunard-line.md",
+      "role": "高级海军建筑师",
+      "note": "person→institution，原文「丘纳德公司的高级海军建筑师」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/liubov-popova.md",
+      "predicate": "founder_of",
+      "object": "../institutions/textile-design-workshop.md",
+      "role": "创建者",
+      "note": "person→institution，原文「成立」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/lord-northcliffe.md",
+      "predicate": "member_of",
+      "object": "../institutions/information-ministry.md",
+      "role": "领导",
+      "note": "person→institution，原文「一个领导」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/louis-breguet.md",
+      "predicate": "designer_of",
+      "object": "../works/breguet-14.md",
+      "role": "设计者",
+      "note": "person→work，原文「他设计和制造」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/louis-prang.md",
+      "predicate": "founder_of",
+      "object": "../institutions/l-prang-and-company.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/louis-raemakers.md",
+      "predicate": "member_of",
+      "object": "../institutions/wartime-publicity-department.md",
+      "role": "供稿漫画家",
+      "note": "person→institution，原文为小册子展示其插图，非明确成员，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/lucian-bernhard-ch19.md",
+      "predicate": "member_of",
+      "object": "../institutions/friends-of-the-poster-association.md",
+      "role": "受托设计师",
+      "note": "person→institution，原文「这些人…由协会委托」，按受托关联记，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/lucien-henry-ch14.md",
+      "predicate": "taught_at",
+      "object": "../institutions/sydney-technical-college.md",
+      "role": "key_institution",
+      "note": "原文记其在学院任教师，按 person→institution 记任教。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/malevich-ch20.md",
+      "predicate": "member_of",
+      "object": "../institutions/vitebsk-art-school.md",
+      "role": "主要人物",
+      "note": "person→institution，原文「主要人物」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/malevich-ch20.md",
+      "predicate": "founder_of",
+      "object": "../institutions/champions-of-new-art.md",
+      "role": "组建者",
+      "note": "person→institution，原文「马列维奇组建」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/mayakovsky-ch20.md",
+      "predicate": "founder_of",
+      "object": "../institutions/advertising-agency-1923.md",
+      "role": "创办者",
+      "note": "person→institution，原文「创办」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/michael-thonet.md",
+      "predicate": "founder_of",
+      "object": "../institutions/gebruder-thonet.md",
+      "role": "key_institution",
+      "note": "原文直书其创建公司，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/nathaniel-currier.md",
+      "predicate": "founder_of",
+      "object": "../institutions/currier-and-ives.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/nedezda-lamanova.md",
+      "predicate": "founder_of",
+      "object": "../institutions/lamanova-workshop.md",
+      "role": "成立者",
+      "note": "person→institution，「她」承接拉玛诺娃。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/nikolai-sudin.md",
+      "predicate": "member_of",
+      "object": "../institutions/lomonosov-factory.md",
+      "role": "首席艺术家",
+      "note": "person→institution，「他」承接苏丁。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/oscar-wilde.md",
+      "predicate": "influenced_by",
+      "object": "../persons/john-ruskin.md",
+      "role": "key_person",
+      "note": "原文直书师承，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/paul-poiret.md",
+      "predicate": "founder_of",
+      "object": "../institutions/maison-martine.md",
+      "role": "开设者",
+      "note": "person→institution，原文「波烈……又开了一家名为马丁之家的商店」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/paul-poiret.md",
+      "predicate": "founder_of",
+      "object": "../institutions/atelier-martine.md",
+      "role": "创办人",
+      "note": "person→institution；「他」承接上文波烈，按创办人记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/peter-behrens-ch17.md",
+      "predicate": "member_of",
+      "object": "../institutions/aeg.md",
+      "role": "艺术总监（1907年起）",
+      "note": "person→institution，原文「在1907年雇用贝伦斯」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/richard-riemerschmid.md",
+      "predicate": "member_of",
+      "object": "../institutions/werkstattenbund.md",
+      "role": "key_institution",
+      "note": "原文列其为创立成员（引文取成员句尾），按 person→institution 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/rodchenko-ch20.md",
+      "predicate": "member_of",
+      "object": "../institutions/constructivist-first-group.md",
+      "role": "最初成员",
+      "note": "person→institution，原文列举。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/rodchenko-ch20.md",
+      "predicate": "member_of",
+      "object": "../institutions/art-department.md",
+      "role": "协助者",
+      "note": "person→institution，按协助艺术部工作记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/rodchenko-ch20.md",
+      "predicate": "taught_at",
+      "object": "../institutions/vkhutemas.md",
+      "role": "金工系主管/基础课",
+      "note": "person→institution，原文主管金工系。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/rodchenko-ch20.md",
+      "predicate": "founder_of",
+      "object": "../institutions/advertising-agency-1923.md",
+      "role": "创办者",
+      "note": "person→institution，原文「创办」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/roger-fry.md",
+      "predicate": "founder_of",
+      "object": "../institutions/omega-workshops.md",
+      "role": "创办人",
+      "note": "person→institution，原文「由……罗杰·弗莱……成立的欧米茄工坊」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/sergei-chekhonin.md",
+      "predicate": "member_of",
+      "object": "../institutions/lomonosov-factory.md",
+      "role": "艺术部门领导",
+      "note": "person→institution，原文「领导…艺术部门」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/siegfried-bing.md",
+      "predicate": "founder_of",
+      "object": "../institutions/lart-nouveau.md",
+      "role": "key_institution",
+      "note": "原文直书宾1895年开设该店铺，按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/toulouse-lautrec.md",
+      "predicate": "influenced_by",
+      "object": "../persons/jules-cheret.md",
+      "role": "key_person",
+      "note": "原文直书技术效果来自谢雷特探索，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/varvara-stepanova.md",
+      "predicate": "member_of",
+      "object": "../institutions/constructivist-first-group.md",
+      "role": "最初成员",
+      "note": "person→institution，原文列举。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/varvara-stepanova.md",
+      "predicate": "founder_of",
+      "object": "../institutions/textile-design-workshop.md",
+      "role": "创建者",
+      "note": "person→institution，原文「成立」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/werner-siemens.md",
+      "predicate": "founder_of",
+      "object": "../institutions/siemens-halske.md",
+      "role": "key_institution",
+      "note": "原文称「创办人之一」，按 person→institution 记创办关系。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/william-berke.md",
+      "predicate": "founder_of",
+      "object": "../institutions/phoenix-manufacturing-company.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/william-cornelius-van-horne.md",
+      "predicate": "member_of",
+      "object": "../institutions/canadian-pacific-railway.md",
+      "role": "key_institution",
+      "note": "按 person→institution 记任职。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/william-lethaby.md",
+      "predicate": "member_of",
+      "object": "../institutions/central-school-of-arts-and-crafts.md",
+      "role": "key_institution",
+      "note": "主语是 person，按 person→institution 记任职（联合校长）。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/william-morris-source.md",
+      "predicate": "influenced_by",
+      "object": "../persons/john-ruskin.md",
+      "role": "key_person",
+      "note": "原文直书拉斯金为莫里斯榜样，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/william-shipley.md",
+      "predicate": "founder_of",
+      "object": "../institutions/society-of-arts.md",
+      "role": "key_institution",
+      "note": "原文直书希普利组织成立艺术协会，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/austrian-museum-art-industry.md",
+      "predicate": "directed_by",
+      "object": "../persons/rudolf-eitelberger.md",
+      "role": "key_person",
+      "note": "原文指埃特尔伯格为博物馆首任负责人，按 institution→person 记执掌。"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/glasgow-school-of-art.md",
+      "predicate": "directed_by",
+      "object": "../persons/francis-newbery.md",
+      "role": "key_person",
+      "note": "原文直书其任校长，按 institution→person 记执掌。"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/royal-college-of-art.md",
+      "predicate": "directed_by",
+      "object": "../persons/william-lethaby.md",
+      "role": "key_person",
+      "note": "原文直书教授任命，按 institution→person 记主管者。"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/wiener-werkstatte.md",
+      "predicate": "directed_by",
+      "object": "../persons/joseph-hofmann.md",
+      "role": "key_person",
+      "note": "原文直书其为艺术指导，按 institution→person 记执掌。"
+    },
+    {
+      "subject": "04-knowledge/units/places/byzantium.md",
+      "predicate": "named_after",
+      "object": "../persons/byzas.md",
+      "role": "得名",
+      "note": "原文直书「以希腊国王拜占斯之名为其命名」，place → person 正是 `named_after` 的标准 domain/range。拜占斯的卡只因该句而建，不据此反推任何建城细节。"
+    },
+    {
+      "subject": "04-knowledge/units/places/constantinople.md",
+      "predicate": "named_after",
+      "object": "../persons/constantine.md",
+      "role": "得名",
+      "note": "原文只记「337 年康斯坦丁大帝去世后，这座城市更名为君士坦丁堡」，未写「以其名命名」。得名由城名本身推得，故记 inferred 而非 explicit；若后续章节出现「以他命名」的原句，应升为 explicit。"
+    },
+    {
+      "subject": "04-knowledge/units/works/about-two-squares.md",
+      "predicate": "created_by",
+      "object": "../persons/el-lissitzky.md",
+      "role": "设计者",
+      "note": "work→person，原文「设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/aeg-turbine-factory.md",
+      "predicate": "created_by",
+      "object": "../persons/peter-behrens-ch17.md",
+      "role": "设计者",
+      "note": "work→person，原文「其在1909年所设计的涡轮机工厂」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/ant-1.md",
+      "predicate": "created_by",
+      "object": "../persons/andrei-tupolev.md",
+      "role": "设计制造者",
+      "note": "work→person，原文「图波列夫团队设计制造」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/ant-2.md",
+      "predicate": "created_by",
+      "object": "../persons/andrei-tupolev.md",
+      "role": "设计制造者",
+      "note": "work→person，原文「图波列夫团队设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/auriol-type.md",
+      "predicate": "created_by",
+      "object": "../persons/georges-auriol.md",
+      "role": "key_person",
+      "note": "原文直书其设计铸造，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/be2.md",
+      "predicate": "created_by",
+      "object": "../persons/geoffrey-de-havilland.md",
+      "role": "设计者",
+      "note": "work→person，原文「他设计」，他承接德·哈维兰。"
+    },
+    {
+      "subject": "04-knowledge/units/works/behrens-schrift.md",
+      "predicate": "created_by",
+      "object": "../persons/peter-behrens.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/benz-patent-motorwagen.md",
+      "predicate": "created_by",
+      "object": "../persons/karl-benz.md",
+      "role": "设计制作者",
+      "note": "work→person，原文「本茨设计制作了」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/big-bertha.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/krupp-ch19.md",
+      "role": "生产方",
+      "note": "work→institution，「该公司」承接克虏伯。"
+    },
+    {
+      "subject": "04-knowledge/units/works/birth-of-shakuntala.md",
+      "predicate": "created_by",
+      "object": "../persons/ravi-varma.md",
+      "role": "创作者",
+      "note": "work→person，按 created_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/bloemenwerf.md",
+      "predicate": "created_by",
+      "object": "../persons/henry-van-de-velde.md",
+      "role": "key_person",
+      "note": "原文直书其独自设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/bocklin-type.md",
+      "predicate": "created_by",
+      "object": "../persons/otto-weisert.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/boulle-marquetry.md",
+      "predicate": "produced_via",
+      "object": "../procedures/marquetry-inlay.md",
+      "role": "制作工艺",
+      "note": "原文直书布勒风格使用黄铜与玳瑁镶嵌；work → procedure 按 produced_via 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/breguet-14.md",
+      "predicate": "created_by",
+      "object": "../persons/louis-breguet.md",
+      "role": "设计制造者",
+      "note": "work→person，原文「他设计和制造」，他承接布雷盖。"
+    },
+    {
+      "subject": "04-knowledge/units/works/bronze-ding.md",
+      "predicate": "produced_via",
+      "object": "../procedures/piece-mold-casting.md",
+      "role": "铸造工艺",
+      "note": "原文把范铸法系于青铜器整体（二里头工坊现场浇铸→二里岗→商），未单独点明鼎；鼎为其中礼器器型，工艺同一。"
+    },
+    {
+      "subject": "04-knowledge/units/works/cash-register-vending-machine.md",
+      "predicate": "created_by",
+      "object": "../persons/charles-kettering.md",
+      "role": "设计者",
+      "note": "work→person，原文「由查尔斯·凯特灵设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/castel-beranger.md",
+      "predicate": "created_by",
+      "object": "../persons/hector-guimard.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/centaur-type.md",
+      "predicate": "created_by",
+      "object": "../persons/bruce-rogers.md",
+      "role": "key_person",
+      "note": "按 work→person 记设计者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/chair-caning.md",
+      "predicate": "created_by",
+      "object": "../persons/picasso.md",
+      "role": "作者",
+      "note": "work→person，原文记毕加索作该作品。"
+    },
+    {
+      "subject": "04-knowledge/units/works/char-schneider.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/schneider-company.md",
+      "role": "生产方",
+      "note": "work→institution，原文「施耐德公司…生产了」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/christie-girl.md",
+      "predicate": "created_by",
+      "object": "../persons/howard-chandler-christie.md",
+      "role": "描绘者",
+      "note": "work→person，原文「克里斯蒂…描述了」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/circular-saw.md",
+      "predicate": "created_by",
+      "object": "../persons/tabitha-babbitt.md",
+      "role": "key_person",
+      "note": "按 work→person 记发明者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/cole-tea-service.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/minton.md",
+      "role": "key_institution",
+      "note": "原文直书明顿以科尔为名生产，按 work→institution 记制造商；年代为1846年。"
+    },
+    {
+      "subject": "04-knowledge/units/works/corliss-steam-engine.md",
+      "predicate": "created_by",
+      "object": "../persons/george-corliss.md",
+      "role": "key_person",
+      "note": "按 work→person 记设计者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/crystal-palace.md",
+      "predicate": "exhibited_at",
+      "object": "../events/great-exhibition-1851-source.md",
+      "role": "key_event",
+      "note": "原文直书水晶宫为展会指定举办场所，按 work→event 记其在博览会出现。"
+    },
+    {
+      "subject": "04-knowledge/units/works/daddy-what-did-you-do.md",
+      "predicate": "created_by",
+      "object": "../persons/savile-lumley.md",
+      "role": "插画者",
+      "note": "work→person，原文「插画师…最知名的海报」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/death-of-tarelkin-stage.md",
+      "predicate": "created_by",
+      "object": "../persons/varvara-stepanova.md",
+      "role": "舞台设计者",
+      "note": "work→person，原文「做了一套类似的舞台设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/delftsche-slaolie-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/jan-toorop.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/delmonico-dining-car.md",
+      "predicate": "created_by",
+      "object": "../persons/george-pullman.md",
+      "role": "key_person",
+      "note": "按 work→person 记设计者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/destroy-this-mad-brute.md",
+      "predicate": "created_by",
+      "object": "../persons/h-r-hopps.md",
+      "role": "绘制者",
+      "note": "work→person，原文「绘制的」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/dh4.md",
+      "predicate": "created_by",
+      "object": "../persons/geoffrey-de-havilland.md",
+      "role": "设计者",
+      "note": "work→person，原文「他设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/dlia-golosa.md",
+      "predicate": "created_by",
+      "object": "../persons/el-lissitzky.md",
+      "role": "设计者",
+      "note": "work→person，「他」承接利西茨基。"
+    },
+    {
+      "subject": "04-knowledge/units/works/dresser-nickel-silver-tea-service.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/james-dixon-and-sons.md",
+      "role": "key_institution",
+      "note": "原文直书1880年「他们生产出一套电镀茶具」，按 work→institution 记制造商；年代1880年。"
+    },
+    {
+      "subject": "04-knowledge/units/works/eckmann-type.md",
+      "predicate": "created_by",
+      "object": "../persons/otto-eckmann.md",
+      "role": "key_person",
+      "note": "原文直书其字母被铸为字体，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/edison-tower-of-light.md",
+      "predicate": "created_by",
+      "object": "../persons/edison.md",
+      "role": "key_person",
+      "note": "爱迪生光之塔以爱迪生命名并展示其发明，此边为弱归属，按 medium 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/eiffel-tower.md",
+      "predicate": "created_by",
+      "object": "../persons/gustave-eiffel.md",
+      "role": "key_person",
+      "note": "原文直书由其构想，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/english-storage-chest.md",
+      "predicate": "derived_from",
+      "object": "./cassone-chest.md",
+      "role": "形制承袭",
+      "note": "原文直书「模仿自意大利原型」；work → work 按 derived_from 记，不推定具体箱件。"
+    },
+    {
+      "subject": "04-knowledge/units/works/ericsson-telephone.md",
+      "predicate": "created_by",
+      "object": "../persons/lars-magnus-ericsson.md",
+      "role": "key_person",
+      "note": "原文直书其改进并产出样机，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/flaxman-reliefs.md",
+      "predicate": "created_by",
+      "object": "../persons/john-flaxman.md",
+      "role": "key_person",
+      "note": "原文直书浮雕品基于弗拉克斯曼的临摹创作，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/fokker-e1.md",
+      "predicate": "created_by",
+      "object": "../persons/antony-fokker.md",
+      "role": "设计制造关联",
+      "note": "work→person，原文记福克公司工程团队设计系统并装于E1，非直接设计E1，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/works/franklin-gothic.md",
+      "predicate": "created_by",
+      "object": "../persons/morris-fuller-benton.md",
+      "role": "字体设计者",
+      "note": "work→person，原文「在本顿设计的字体中」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/franklin-join-or-die.md",
+      "predicate": "documented_in",
+      "object": "../publications/pennsylvania-gazette.md",
+      "role": "source_publication",
+      "note": "原文直书刊载于该报；work → publication 按 documented_in 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/frederick-walker-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/frederick-walker.md",
+      "role": "key_person",
+      "note": "原文直书沃克绘制宣传画，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/fruit-dish-glass.md",
+      "predicate": "created_by",
+      "object": "../persons/braque.md",
+      "role": "作者",
+      "note": "work→person，原文记布拉克创作并命名该作品。"
+    },
+    {
+      "subject": "04-knowledge/units/works/gatling-gun.md",
+      "predicate": "created_by",
+      "object": "../persons/richard-gatling.md",
+      "role": "发明者",
+      "note": "work→person 发明，按 created_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/godwin-sideboard-1867.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/william-watt.md",
+      "role": "key_institution",
+      "note": "原文直书瓦特批量生产，按 work→institution 记制造商；目标卡本章新建。"
+    },
+    {
+      "subject": "04-knowledge/units/works/great-western-steamship.md",
+      "predicate": "created_by",
+      "object": "../persons/brunel.md",
+      "role": "key_person",
+      "note": "原文直书「布鲁内尔设计建成的大西方号」，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/greek-pavilion-1851.md",
+      "predicate": "exhibited_at",
+      "object": "../events/great-exhibition-1851-source.md",
+      "role": "key_event",
+      "note": "原文直书希腊馆为水晶宫展览而设，按 work→event 记展出。"
+    },
+    {
+      "subject": "04-knowledge/units/works/gundestrup-cauldron.md",
+      "predicate": "part_of",
+      "object": "../terms/la-tene-culture.md",
+      "role": "文化归属",
+      "note": "原文称其为「拉坦诺文化后期的金属制品」，器物归属该考古文化器群。按 v1.3 放宽后的 `part_of`，work → term 只许记这一类归属，note 点明体系为拉坦诺文化。"
+    },
+    {
+      "subject": "04-knowledge/units/works/gunpowder-weapons.md",
+      "predicate": "documented_in",
+      "object": "../publications/wujing-zongyao.md",
+      "role": "记载于",
+      "note": "原文直书火药配方最早记录于该书；work → publication 合法，documented_in 第 5 例。"
+    },
+    {
+      "subject": "04-knowledge/units/works/han-lacquerware.md",
+      "predicate": "part_of",
+      "object": "../terms/modular-production-chinese.md",
+      "role": "生产制度归属",
+      "note": "原文直书秦代工厂式制度在汉代漆器生产中发挥显著作用；work → term 按 part_of 记制度归属，不记器物形制承袭。"
+    },
+    {
+      "subject": "04-knowledge/units/works/have-you-enrolled-as-a-volunteer.md",
+      "predicate": "created_by",
+      "object": "../persons/dmitry-moor.md",
+      "role": "设计者",
+      "note": "work→person，「他」承接莫尔。"
+    },
+    {
+      "subject": "04-knowledge/units/works/hill-house.md",
+      "predicate": "created_by",
+      "object": "../persons/charles-rennie-mackintosh.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/hms-warrior.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/thames-ironworks.md",
+      "role": "key_institution",
+      "note": "原文直书海军部向造船厂下达任务，按 work→institution 记制造商；年代1860年。"
+    },
+    {
+      "subject": "04-knowledge/units/works/hotel-tassel.md",
+      "predicate": "created_by",
+      "object": "../persons/victor-horta.md",
+      "role": "key_person",
+      "note": "原文直书霍塔设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/houses-of-parliament.md",
+      "predicate": "created_by",
+      "object": "../persons/augustus-pugin.md",
+      "role": "key_person",
+      "note": "原文直书普金合作设计，按 work→person 记创作者；巴里为共同设计者，未单列卡。"
+    },
+    {
+      "subject": "04-knowledge/units/works/hun-or-home.md",
+      "predicate": "created_by",
+      "object": "../persons/henry-raleigh.md",
+      "role": "绘制者",
+      "note": "work→person，原文「绘制的」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/i-need-you-us-army.md",
+      "predicate": "created_by",
+      "object": "../persons/james-montgomery-flagg.md",
+      "role": "设计者",
+      "note": "work→person，原文「弗拉格的海报」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/i-need-you-us-army.md",
+      "predicate": "derived_from",
+      "object": "../works/your-country-needs-you.md",
+      "role": "概念来源",
+      "note": "work→work，原文「概念来自于…早期的英国海报」，英国海报即利特点指海报。"
+    },
+    {
+      "subject": "04-knowledge/units/works/junkers-j1.md",
+      "predicate": "created_by",
+      "object": "../persons/hugo-junkers.md",
+      "role": "设计制造关联",
+      "note": "work→person，原文承接容克斯厂创新，未直书「容克斯设计J1」，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/works/kaiser-wilhelm-der-grosse.md",
+      "predicate": "created_by",
+      "object": "../persons/johann-poppe.md",
+      "role": "key_person",
+      "note": "原文仅明确室内设计归属，按 work→person 记创作者，note 限定范围。"
+    },
+    {
+      "subject": "04-knowledge/units/works/keep-these-off-the-usa.md",
+      "predicate": "created_by",
+      "object": "../persons/john-warren-norton.md",
+      "role": "设计者",
+      "note": "work→person，原文「设计的海报」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/kino-fot-cover.md",
+      "predicate": "created_by",
+      "object": "../persons/rodchenko-ch20.md",
+      "role": "设计者",
+      "note": "work→person，「他」承接罗德琴科。"
+    },
+    {
+      "subject": "04-knowledge/units/works/kino-glaz-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/rodchenko-ch20.md",
+      "role": "设计者",
+      "note": "work→person，原文「设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/kino-pravda.md",
+      "predicate": "created_by",
+      "object": "../persons/dziga-vertov.md",
+      "role": "制作",
+      "note": "work→person，原文「制作了…《电影真理》」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/klimt-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/gustav-klimt.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/kodak-brownie.md",
+      "predicate": "created_by",
+      "object": "../persons/george-eastman.md",
+      "role": "key_person",
+      "note": "按 work→person 记创造者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/lef-cover.md",
+      "predicate": "created_by",
+      "object": "../persons/rodchenko-ch20.md",
+      "role": "封面设计者",
+      "note": "work→person，原文「罗德琴科用…封面图案」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/little-boy-from-manly.md",
+      "predicate": "created_by",
+      "object": "../persons/hop-hopkins.md",
+      "role": "key_person",
+      "note": "按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/long-max.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/krupp-ch19.md",
+      "role": "生产方",
+      "note": "work→institution，原文「克虏伯还生产了」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/luddendorf-fund-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/ludwig-hohlwein-ch19.md",
+      "role": "绘制者",
+      "note": "work→person，原文「霍尔维恩描绘了」承接基金海报。"
+    },
+    {
+      "subject": "04-knowledge/units/works/lydian-coin.md",
+      "predicate": "derived_from",
+      "object": "./cylinder-seal.md",
+      "role": "形制来源",
+      "note": "硬币「秉承于苏美尔印章的外形」；原文只说外形承袭，功能已由证信转为计价，不得据此推断制度承袭。"
+    },
+    {
+      "subject": "04-knowledge/units/works/magnanimous-cuckold-stage.md",
+      "predicate": "created_by",
+      "object": "../persons/liubov-popova.md",
+      "role": "场景设计者",
+      "note": "work→person，原文「波波娃…设计了场景道具」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/mark-i-tank.md",
+      "predicate": "derived_from",
+      "object": "../works/little-willie.md",
+      "role": "后继版本",
+      "note": "work→work，原文「第一个…随后第二个版本」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/maschinengewehr-08.md",
+      "predicate": "derived_from",
+      "object": "../works/maxim-gun-ch19.md",
+      "role": "复制自",
+      "note": "work→work，原文「几乎是对之前武器的直接复制」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/materialized-abstractions.md",
+      "predicate": "created_by",
+      "object": "../persons/maria-montessori.md",
+      "role": "创造者",
+      "note": "work→person，原文「蒙台梭利创造了一套精心设计的体系」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/mauretania-interiors.md",
+      "predicate": "designed_for",
+      "object": "../institutions/cunard-line.md",
+      "role": "委托方",
+      "note": "work→institution，原文「丘纳德公司雇用了不同的设计师」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/maxim-gun-ch19.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/vickers-sons.md",
+      "role": "收购方关联生产",
+      "note": "work→institution，原文为「收购了一家公司，该公司生产」，维克斯本体未直接生产，按收购方关联记，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/works/maxim-gun.md",
+      "predicate": "created_by",
+      "object": "../persons/hiram-maxim.md",
+      "role": "发明者",
+      "note": "work→person 发明，按 created_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/mechanical-eagle.md",
+      "predicate": "documented_in",
+      "object": "../publications/villard-sketchbook.md",
+      "role": "记载于",
+      "note": "原文在维拉尔绘画集的素描内容中列出该装置；只记「见于该绘画集」，不据此断言实际制成。"
+    },
+    {
+      "subject": "04-knowledge/units/works/medieval-water-mill.md",
+      "predicate": "derived_from",
+      "object": "./water-mill.md",
+      "role": "技术承袭",
+      "note": "原文直书中世纪工程师开发罗马水磨的潜力并加入凸轮、曲柄与杵锤；同质承袭（work → work），只记技术承袭，不记同一器物。"
+    },
+    {
+      "subject": "04-knowledge/units/works/ming-blue-white-porcelain.md",
+      "predicate": "produced_via",
+      "object": "../procedures/jingdezhen-modular-production.md",
+      "role": "procedure",
+      "note": "原文明记瓷器受益于模块化生产工艺；work → procedure 按 produced_via 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/montessori-classroom-redesign.md",
+      "predicate": "created_by",
+      "object": "../persons/maria-montessori.md",
+      "role": "设计者",
+      "note": "work→person，原文「蒙台梭利还设计了」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/morris-wallpapers.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/jeffrey-and-co.md",
+      "role": "key_institution",
+      "note": "原文直书外包印制，按 work→institution 记制作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/mosselprom-trademark.md",
+      "predicate": "created_by",
+      "object": "../persons/rodchenko-ch20.md",
+      "role": "设计者",
+      "note": "work→person，原文「罗德琴科设计的商标」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/moulin-rouge-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/toulouse-lautrec.md",
+      "role": "key_person",
+      "note": "原文直书其为海报作者，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/parc-guell.md",
+      "predicate": "created_by",
+      "object": "../persons/antoni-gaudi.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/paris-metro-entrances.md",
+      "predicate": "created_by",
+      "object": "../persons/hector-guimard.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/playfair-bar-chart.md",
+      "predicate": "documented_in",
+      "object": "../publications/commercial-political-atlas.md",
+      "role": "source_publication",
+      "note": "原文记柱形统计图应用于其所著《商业与政治图解》，按 work→publication 记载关系。"
+    },
+    {
+      "subject": "04-knowledge/units/works/portland-vase.md",
+      "predicate": "produced_via",
+      "object": "../procedures/glassblowing.md",
+      "role": "成型工艺",
+      "note": "花瓶为玻璃切削浮雕的实例，原文把它列为玻璃工艺复兴的例子；吹制成型与切削浮雕是两道工序，此处只记「玻璃工艺」这一层，未断言瓶体为吹制。"
+    },
+    {
+      "subject": "04-knowledge/units/works/pro-eto-cover.md",
+      "predicate": "created_by",
+      "object": "../persons/rodchenko-ch20.md",
+      "role": "封面设计者",
+      "note": "work→person，原文「设计封面」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/purkersdorf-sanatorium.md",
+      "predicate": "created_by",
+      "object": "../persons/joseph-hofmann.md",
+      "role": "key_person",
+      "note": "原文记霍夫曼建筑设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/quipu.md",
+      "predicate": "documented_in",
+      "object": "../publications/guaman-poma-new-chronicle.md",
+      "role": "source_publication",
+      "note": "图注明记 Quipu 摘自《新历史与好政府》；work → publication 按 documented_in 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/r80-airship.md",
+      "predicate": "created_by",
+      "object": "../persons/barnes-wallis.md",
+      "role": "设计者",
+      "note": "work→person，原文「沃利斯和普拉特…设计出」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/r80-airship.md",
+      "predicate": "created_by",
+      "object": "../persons/h-b-pratt.md",
+      "role": "设计者",
+      "note": "work→person，原文「沃利斯和普拉特…设计出」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/red-house.md",
+      "predicate": "created_by",
+      "object": "../persons/philip-webb.md",
+      "role": "key_person",
+      "note": "主语是 work，按 work→person 记创作者；designer_of 的正向由韦伯卡承载。"
+    },
+    {
+      "subject": "04-knowledge/units/works/red-wedge-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/el-lissitzky.md",
+      "role": "作者",
+      "note": "work→person，据图注。"
+    },
+    {
+      "subject": "04-knowledge/units/works/secession-building.md",
+      "predicate": "created_by",
+      "object": "../persons/joseph-maria-olbrich.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/skrivekugle.md",
+      "predicate": "created_by",
+      "object": "../persons/malling-hansen.md",
+      "role": "key_person",
+      "note": "原文直书其开发该产品，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/snail-room.md",
+      "predicate": "created_by",
+      "object": "../persons/carlo-bugatti.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/stoclet-palace.md",
+      "predicate": "created_by",
+      "object": "../persons/joseph-hofmann.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/tenora.md",
+      "predicate": "created_by",
+      "object": "../persons/braque.md",
+      "role": "作者",
+      "note": "work→person；「他」承接上句布拉克。"
+    },
+    {
+      "subject": "04-knowledge/units/works/third-international-monument.md",
+      "predicate": "created_by",
+      "object": "../persons/vladimir-tatlin.md",
+      "role": "作者",
+      "note": "work→person，原文「塔特林创作的」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/vickers-machine-gun.md",
+      "predicate": "derived_from",
+      "object": "../works/maxim-gun-ch19.md",
+      "role": "改良自",
+      "note": "work→work，原文「改良后」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/wang-zhen-type-case.md",
+      "predicate": "produced_via",
+      "object": "../procedures/movable-type.md",
+      "role": "所用工艺",
+      "note": "原文直书「替代毕昇使用胶泥制字的方法」；work → procedure 记其沿用活字法并改以木字，不记形制承袭。"
+    },
+    {
+      "subject": "04-knowledge/units/works/water-mill.md",
+      "predicate": "documented_in",
+      "object": "../publications/pneumatics.md",
+      "role": "文献记载",
+      "note": "原文「首次出现在他所著的《气体力学》一书中的水磨」。指菲隆本《气体力学》，非希罗同名书；本边只记「见于该文献」，不记作者（作者关系另属 `authored_by`，未建）。"
+    },
+    {
+      "subject": "04-knowledge/units/works/willow-tea-rooms.md",
+      "predicate": "created_by",
+      "object": "../persons/charles-rennie-mackintosh.md",
+      "role": "key_person",
+      "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/workers-club-model.md",
+      "predicate": "created_by",
+      "object": "../persons/rodchenko-ch20.md",
+      "role": "设计者",
+      "note": "work→person，原文「罗德琴科…设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/your-country-needs-you.md",
+      "predicate": "created_by",
+      "object": "../persons/alfred-leete.md",
+      "role": "设计者",
+      "note": "work→person，原文「艾尔弗雷德·利特…的海报」。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/291.md",
+      "predicate": "authored_by",
+      "object": "../persons/stieglitz.md",
+      "role": "出版人",
+      "note": "publication→person，原文记斯蒂格利茨出版该刊。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/391.md",
+      "predicate": "authored_by",
+      "object": "../persons/picabia.md",
+      "role": "创办人",
+      "note": "publication→person，原文记皮比亚创办。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/a-propos-du-mobilier.md",
+      "predicate": "authored_by",
+      "object": "../persons/eugene-gaillard-ch17.md",
+      "role": "作者",
+      "note": "publication→person，原文记盖拉德出版该书。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/agitation-advertising-manifesto.md",
+      "predicate": "authored_by",
+      "object": "../persons/mayakovsky-ch20.md",
+      "role": "作者",
+      "note": "publication→person，「他」承接马雅科夫斯基。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/album-mexicano.md",
+      "predicate": "authored_by",
+      "object": "../persons/ignacio-cumplido.md",
+      "role": "编辑与出版者",
+      "note": "publication→person，原文「编辑出版」。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/all-quiet-on-the-western-front.md",
+      "predicate": "authored_by",
+      "object": "../persons/erich-maria-remarque.md",
+      "role": "作者",
+      "note": "publication→person，原文记雷马克在小说中回忆。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/american-womans-home.md",
+      "predicate": "authored_by",
+      "object": "../persons/catharine-beecher.md",
+      "role": "key_person",
+      "note": "按 publication→person 记合著者之一。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/art-and-handicraft-in-womens-building.md",
+      "predicate": "authored_by",
+      "object": "../persons/maud-howe-elliott.md",
+      "role": "key_person",
+      "note": "按 publication→person 记编辑，端点卡另建。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/book-of-ingenious-devices.md",
+      "predicate": "authored_by",
+      "object": "../persons/banu-musa-brothers.md",
+      "role": "作者",
+      "note": "原文直书哈里发委任三兄弟编著该书；person 卡为三人合并卡。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/book-of-mechanical-devices.md",
+      "predicate": "authored_by",
+      "object": "../persons/al-jazari.md",
+      "role": "作者",
+      "note": "原文直书作者为艾尔·加扎利；书名与年份同句给出。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/commercial-political-atlas.md",
+      "predicate": "authored_by",
+      "object": "../persons/william-playfair.md",
+      "role": "key_person",
+      "note": "原文以「他出版的作品」记普莱费尔著书，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/constructivism-manifesto.md",
+      "predicate": "authored_by",
+      "object": "../persons/alexei-gan.md",
+      "role": "作者",
+      "note": "publication→person，原文「阿列克谢·甘的宣言」。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/contrasts-pugin.md",
+      "predicate": "authored_by",
+      "object": "../persons/augustus-pugin.md",
+      "role": "key_person",
+      "note": "原文直书普金出版，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/cree-syllabic-hymn-book.md",
+      "predicate": "authored_by",
+      "object": "../persons/james-evans.md",
+      "role": "key_person",
+      "note": "原文记其印刷出版，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/cubist-painters.md",
+      "predicate": "authored_by",
+      "object": "../persons/apollinaire.md",
+      "role": "作者",
+      "note": "publication→person，原文记阿波利奈尔出版该论文集。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/dada-journal.md",
+      "predicate": "authored_by",
+      "object": "../persons/tzara.md",
+      "role": "编辑",
+      "note": "publication→person，按编辑角色记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/das-englische-haus.md",
+      "predicate": "authored_by",
+      "object": "../persons/hermann-muthesius-ch17.md",
+      "role": "作者",
+      "note": "publication→person，原文记穆特修斯出版该书。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/das-plakat-journal.md",
+      "predicate": "authored_by",
+      "object": "../persons/hans-sachs.md",
+      "role": "创刊人",
+      "note": "publication→person，按创刊人记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/dekorative-kunst.md",
+      "predicate": "authored_by",
+      "object": "../persons/julius-meier-graefe.md",
+      "role": "key_person",
+      "note": "原文直书其开办，按 publication→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/deutsche-gewerbekunst.md",
+      "predicate": "authored_by",
+      "object": "../persons/friedrich-naumann.md",
+      "role": "宣传手册制作者",
+      "note": "publication→person；「他」承接上句瑙曼，按制作者记，不写成正式作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/dice-poem.md",
+      "predicate": "authored_by",
+      "object": "../persons/mallarme.md",
+      "role": "作者",
+      "note": "publication→person，原文以马拉美为该诗作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/doulat-elliyeh-iran.md",
+      "predicate": "authored_by",
+      "object": "../persons/sani-al-molk.md",
+      "role": "出版人",
+      "note": "publication→person，原文「他出版了一种周报」。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/essai-nouvelle-typographie.md",
+      "predicate": "authored_by",
+      "object": "../persons/luce-poetic-types.md",
+      "role": "key_person",
+      "note": "原文以「他记录成册」记吕斯著书，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/form-and-function.md",
+      "predicate": "authored_by",
+      "object": "../persons/horatio-greenough.md",
+      "role": "key_person",
+      "note": "原文记格里诺在该文集表达观点，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/frank-leslies-illustrated-newspaper.md",
+      "predicate": "authored_by",
+      "object": "../persons/henry-carter.md",
+      "role": "key_person",
+      "note": "publication→person 记创办者，端点卡另建。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/futurist-manifesto-1909.md",
+      "predicate": "authored_by",
+      "object": "../persons/marinetti.md",
+      "role": "作者",
+      "note": "publication→person，原文记马里内蒂发表宣言。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/grammar-of-ornament-book.md",
+      "predicate": "authored_by",
+      "object": "../persons/owen-jones.md",
+      "role": "key_person",
+      "note": "原文直书琼斯在书中论述，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/grammar-of-the-bengali-language.md",
+      "predicate": "authored_by",
+      "object": "../persons/nathaniel-halhed.md",
+      "role": "作者",
+      "note": "publication→person，按 authored_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/grammar-of-the-sanskrit-language.md",
+      "predicate": "authored_by",
+      "object": "../persons/charles-wilkins.md",
+      "role": "作者",
+      "note": "publication→person，原文「他完成了」，按 authored_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/grammar-of-the-thai.md",
+      "predicate": "authored_by",
+      "object": "../persons/james-low.md",
+      "role": "发行者",
+      "note": "publication→person，按 authored_by 记发行者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/guaman-poma-new-chronicle.md",
+      "predicate": "authored_by",
+      "object": "../persons/guaman-poma.md",
+      "role": "key_person",
+      "note": "原文直书「他的著作」，publication → person 按 authored_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/hardings-new-zealand-almanac.md",
+      "predicate": "authored_by",
+      "object": "../persons/robert-coupland-harding.md",
+      "role": "key_person",
+      "note": "原文记哈丁开始出版该年鉴，按 publication→person 记作者/出版者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/hints-on-household-taste.md",
+      "predicate": "authored_by",
+      "object": "../persons/charles-eastlake.md",
+      "role": "key_person",
+      "note": "原文直书作者，按 publication→person 记作者；目标卡本章新建。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/history-british-birds.md",
+      "predicate": "authored_by",
+      "object": "../persons/thomas-bewick.md",
+      "role": "key_person",
+      "note": "原文以「他出版发行」记比威克著书，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/household-taste.md",
+      "predicate": "authored_by",
+      "object": "../persons/charles-eastlake-ch13.md",
+      "role": "key_person",
+      "note": "按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/industrial-art-nineteenth-century.md",
+      "predicate": "authored_by",
+      "object": "../persons/matthew-digby-wyatt.md",
+      "role": "key_person",
+      "note": "原文直书为怀亚特的作品集，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/industrial-arts-of-india.md",
+      "predicate": "authored_by",
+      "object": "../persons/george-birdwood.md",
+      "role": "作者",
+      "note": "publication→person，按 authored_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/journal-of-design-and-manufactures.md",
+      "predicate": "authored_by",
+      "object": "../persons/henry-cole.md",
+      "role": "key_person",
+      "note": "原文直书科尔创办该刊，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/journal-of-indian-art-and-industry.md",
+      "predicate": "authored_by",
+      "object": "../persons/john-lockwood-kipling.md",
+      "role": "创刊人与编辑",
+      "note": "publication→person 创刊/编辑，按 authored_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/jugend.md",
+      "predicate": "authored_by",
+      "object": "../persons/george-hirth.md",
+      "role": "key_person",
+      "note": "原文直书其创办并任编辑，按 publication→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/lacerba.md",
+      "predicate": "authored_by",
+      "object": "../persons/sofici.md",
+      "role": "创刊人",
+      "note": "publication→person，按创刊人记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/le-japon-artistique.md",
+      "predicate": "authored_by",
+      "object": "../persons/siegfried-bing.md",
+      "role": "key_person",
+      "note": "原文记宾发行该刊，按 publication→person 记归属。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/les-affiches-illustrees.md",
+      "predicate": "authored_by",
+      "object": "../persons/ernest-maindron.md",
+      "role": "key_person",
+      "note": "原文「他」承前指马德隆，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/lillustrazione-italiana.md",
+      "predicate": "authored_by",
+      "object": "../persons/emilio-treves.md",
+      "role": "key_person",
+      "note": "原文记其创办并任首席编辑，按 publication→person 记来源归属。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/mir-iskusstva.md",
+      "predicate": "published_by",
+      "object": "../institutions/mir-iskusstva-group.md",
+      "role": "key_institution",
+      "note": "原文记同名团体发行，按 publication→institution 记出版机构。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/modern-ornamentation.md",
+      "predicate": "authored_by",
+      "object": "../persons/christopher-dresser.md",
+      "role": "key_person",
+      "note": "原文直书德雷瑟写于该书，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/noa-noa.md",
+      "predicate": "authored_by",
+      "object": "../persons/gauguin-symbolism.md",
+      "role": "插图作者",
+      "note": "publication→person，原文记高更刻插画。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/old-fashioned-love.md",
+      "predicate": "authored_by",
+      "object": "../persons/kruchenykh.md",
+      "role": "合著者",
+      "note": "publication→person，按合著者记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/popular-industrial-art-education.md",
+      "predicate": "authored_by",
+      "object": "../persons/walter-smith.md",
+      "role": "key_person",
+      "note": "原文记其教学方法载于该出版物，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/present-day-dress.md",
+      "predicate": "authored_by",
+      "object": "../persons/varvara-stepanova.md",
+      "role": "作者",
+      "note": "publication→person，原文记斯捷潘诺娃发表该文。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/printing-types.md",
+      "predicate": "authored_by",
+      "object": "../persons/daniel-berkeley-updike.md",
+      "role": "key_person",
+      "note": "按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/riley-report-1898.md",
+      "predicate": "authored_by",
+      "object": "../persons/arthur-dewhurst-riley.md",
+      "role": "key_person",
+      "note": "原文作「筹划」，按 publication→person 记作者/筹划者，保留措辞。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/seiyojijo-seiyoshokuju.md",
+      "predicate": "authored_by",
+      "object": "../persons/fukuzawa-yukichi.md",
+      "role": "作者",
+      "note": "publication→person，原文「福泽的第一本书」。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/tango-with-cows.md",
+      "predicate": "authored_by",
+      "object": "../persons/kamensky.md",
+      "role": "作者",
+      "note": "publication→person，原文「卡门斯基的签名书」。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/the-craftsman.md",
+      "predicate": "authored_by",
+      "object": "../persons/gustav-stickley.md",
+      "role": "key_person",
+      "note": "按 publication→person 记创办/作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/true-principles-pointed-architecture.md",
+      "predicate": "authored_by",
+      "object": "../persons/augustus-pugin.md",
+      "role": "key_person",
+      "note": "原文直书普金出版，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/union-arts-industry.md",
+      "predicate": "authored_by",
+      "object": "../persons/leon-de-laborde.md",
+      "role": "key_person",
+      "note": "原文将著作系于拉贝德，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/universal-war.md",
+      "predicate": "authored_by",
+      "object": "../persons/kruchenykh.md",
+      "role": "合著者",
+      "note": "publication→person，按合著者记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/unto-this-last.md",
+      "predicate": "authored_by",
+      "object": "../persons/john-ruskin.md",
+      "role": "key_person",
+      "note": "原文直书拉斯金出版该书，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/villard-sketchbook.md",
+      "predicate": "authored_by",
+      "object": "../persons/villard-de-honnecourt.md",
+      "role": "作者",
+      "note": "原文直书「13世纪艺术家维拉尔·德·奥内库尔的绘画集」，作者即维拉尔。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/way-marks.md",
+      "predicate": "authored_by",
+      "object": "../persons/joseph-meacham.md",
+      "role": "key_person",
+      "note": "原文记其著作，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/wealth-of-nations.md",
+      "predicate": "authored_by",
+      "object": "../persons/adam-smith.md",
+      "role": "key_person",
+      "note": "原文直书「亚当·斯密在其……著作《国富论》中」，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/worldbackwards.md",
+      "predicate": "authored_by",
+      "object": "../persons/khlebnikov.md",
+      "role": "合著者",
+      "note": "publication→person，按合著者记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/zang-tumb-tumb.md",
+      "predicate": "authored_by",
+      "object": "../persons/marinetti.md",
+      "role": "作者",
+      "note": "publication→person，原文记马里内蒂著作。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/acheulean.md",
+      "predicate": "named_after",
+      "object": "../places/saint-acheul.md",
+      "role": "名称来源",
+      "note": "阿舍利工具发展于非洲，名称却来自法国亚眠的圣阿舍利郊区（19世纪在此发现样品）；名称地与起源地分离，不得据名称推断起源。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/acheulean.md",
+      "predicate": "succeeded_by",
+      "object": "./mousterian.md",
+      "role": "序列后继（Mode 2 → Mode 3）",
+      "note": "原文用「演变而来」：Mode 3 即莫斯特类型，由阿舍利石器演变而来。演变不等于替代，阿舍利在部分区域与莫斯特并存时间未载。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/arabic-calligraphy.md",
+      "predicate": "derived_from",
+      "object": "../terms/aramaic-alphabet.md",
+      "role": "书写来源",
+      "note": "原文直书「阿拉伯语的书写源自阿拉姆语字母表」；同质承袭，只记书写体系来源，不记宗教或语言承袭。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/bireme.md",
+      "predicate": "succeeded_by",
+      "object": "./trireme.md",
+      "role": "序列后继",
+      "note": "三排桨座战船取代双排桨快艇；原文同时说取代后四排桨、五排桨座帆船由迦太基人和雅典人发明，故三排桨不是终点。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/brahmi-script.md",
+      "predicate": "derived_from",
+      "object": "../terms/aramaic-alphabet.md",
+      "role": "书写来源",
+      "note": "原文直书婆罗米文由阿拉姆语派生；与第 4 章阿拉伯书法源自阿拉姆语字母表构成同源分流的两个分支。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/bronze-inscriptions.md",
+      "predicate": "part_of",
+      "object": "./chinese-script.md",
+      "role": "书体序列成员",
+      "note": "体系：「中国汉字」一节所述汉字书体序列（甲骨文—金文—大篆—小篆—楷书）。原文只说「用以区分金文（青铜器上的文字）」，**未直述「金文是汉字的一种」**，此处由同节语境推断。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/bronze-inscriptions.md",
+      "predicate": "succeeded_by",
+      "object": "./large-seal-script.md",
+      "role": "序列后继",
+      "note": "原文未用「取代」。依据是「周代主要的书写文字被称作大篆」＋金文属周代青铜器文字，两者可能同期并存，故记推断。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/calligramme.md",
+      "predicate": "proposed_by",
+      "object": "../persons/apollinaire.md",
+      "role": "提出者",
+      "note": "term→person，原文「阿波利奈尔构思」。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/capitalis.md",
+      "predicate": "part_of",
+      "object": "./roman-alphabet.md",
+      "role": "书体类别",
+      "note": "罗马大写字体是罗马字母的书写体之一（方形大写、简写大写），原文以「除了古罗马方块大写字母」引出，属同一书写体系内的层级包含。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/ferroconcrete-poems.md",
+      "predicate": "proposed_by",
+      "object": "../persons/kamensky.md",
+      "role": "提出者",
+      "note": "term→person，原文「他称之为」。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/greek-alphabet.md",
+      "predicate": "derived_from",
+      "object": "./phoenician-alphabet.md",
+      "role": "来源",
+      "note": "原文「它直接促进了希腊和罗马字母的形成」，「它」指腓尼基字母。希腊字母与罗马字母是同一句里的并列对象，原文**未**断言希腊字母影响罗马字母。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/griffo-italic.md",
+      "predicate": "derived_from",
+      "object": "./chancery-cursive.md",
+      "role": "字形承袭",
+      "note": "原文直书「发展而来」；term → term 同质承袭，不写成 person → work。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/interrupter-gear.md",
+      "predicate": "proposed_by",
+      "object": "../persons/antony-fokker.md",
+      "role": "团队设计关联",
+      "note": "term→person，原文为「福克公司的工程团队」，以负责人福克为端点，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/kana-syllabaries.md",
+      "predicate": "derived_from",
+      "object": "../terms/chinese-script.md",
+      "role": "字形来源",
+      "note": "原文直书「在简化汉字的基础上」创建假名；term → term 记字形承袭。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/kufic.md",
+      "predicate": "part_of",
+      "object": "../terms/arabic-calligraphy.md",
+      "role": "字体归属",
+      "note": "原文称库法体是「最初的字体」并用于《古兰经》书稿；按字体 ∈ 阿拉伯书法体系记 part_of，体系为阿拉伯书法。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/large-seal-script.md",
+      "predicate": "part_of",
+      "object": "./chinese-script.md",
+      "role": "书体序列成员",
+      "note": "体系：「中国汉字」一节所述汉字书体序列。原文称大篆为「周代主要的书写文字」，属该序列无异议；但未直述「大篆是汉字的一种」。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/large-seal-script.md",
+      "predicate": "succeeded_by",
+      "object": "./small-seal-script.md",
+      "role": "序列后继",
+      "note": "依据「直到公元前2世纪秦始皇统一文字。这一阶段的文字叫作\"小篆\"，比之前的字体更为抽象」——「统一文字」暗示以小篆替代表音各体，但原文未点名说取代大篆。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/luchizm.md",
+      "predicate": "proposed_by",
+      "object": "../persons/goncharova.md",
+      "role": "发起者",
+      "note": "term→person，原文「发起」。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/mechanical-age.md",
+      "predicate": "proposed_by",
+      "object": "../persons/thomas-carlyle.md",
+      "role": "key_person",
+      "note": "原文直书卡莱尔命名该词，按 term→person 记提出者。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/modular-production-chinese.md",
+      "predicate": "exemplified_by",
+      "object": "../works/terracotta-army.md",
+      "role": "实例",
+      "note": "原文以兵马俑的模块使用与团队组织为这一生产思想的标志；term → work 只记实例。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/mousterian.md",
+      "predicate": "succeeded_by",
+      "object": "./aurignacian.md",
+      "role": "序列后继（Mode 3 → Mode 4）",
+      "note": "原文把 Mode 3/4/5 称作石器时代「另外三种工具制造的技术」，序列由 Mode 编号给出；但**未用「取代」或「之后」**，L0053 只说 Mode 4 与奥瑞纳文化有关，故记推断。两期在欧洲可能有重叠。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/oldowan.md",
+      "predicate": "named_after",
+      "object": "../places/olduvai-gorge.md",
+      "role": "名称来源",
+      "note": "奥杜韦文化因坦桑尼亚奥杜韦峡谷得名，首批此类工具即在该峡谷发现（利基，20世纪30年代）。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/oldowan.md",
+      "predicate": "succeeded_by",
+      "object": "./acheulean.md",
+      "role": "序列后继",
+      "note": "奥杜韦之后为阿舍利；原文称阿舍利在「奥杜韦工具制造逐渐衰落的时期」开始传播，不是替代式断裂。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/oracle-bone-script.md",
+      "predicate": "part_of",
+      "object": "./chinese-script.md",
+      "role": "书体（最早阶段）",
+      "note": "「中国汉字」一节把甲骨文→金文→大篆→小篆→楷书叙述为同一语标系统的书体序列（公元前1400年该系统已有2500—3000字）；「属于」由该节结构推出，原句未用「属于」。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/oracle-bone-script.md",
+      "predicate": "succeeded_by",
+      "object": "./bronze-inscriptions.md",
+      "role": "载体区分的后继书体",
+      "note": "原文「金文是指后来雕镌在鼎等青铜器上的文字」——「后来」给时间先后，但未用「取代」；两者是并行的载体区分（兽骨/龟甲 vs 青铜器），可共时。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/orphism.md",
+      "predicate": "proposed_by",
+      "object": "../persons/apollinaire.md",
+      "role": "命名者",
+      "note": "term→person，原文「他称之为」承接阿波利奈尔。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/parole-in-liberta.md",
+      "predicate": "proposed_by",
+      "object": "../persons/marinetti.md",
+      "role": "提出者",
+      "note": "term→person，原文「他介绍」承接马里内蒂。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/prehistory.md",
+      "predicate": "proposed_by",
+      "object": "../persons/daniel-wilson.md",
+      "role": "英语世界引入者（非首创）",
+      "note": "原文只说威尔逊在1851年专著中「向以母语为英语的大众介绍了『史前』一词」，未说该词由他首创；故按 proposed_by 记录但降为 needs_evidence，待查首创者后改判 introduced_by 或保留。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/regular-script.md",
+      "predicate": "part_of",
+      "object": "./chinese-script.md",
+      "role": "书体序列成员",
+      "note": "体系：「中国汉字」一节所述汉字书体序列的末段。原文称「最后一阶段字体」，属该序列明确；未直述「楷书是汉字的一种」。别名「真书」原文同句给出。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/roman-alphabet.md",
+      "predicate": "derived_from",
+      "object": "./phoenician-alphabet.md",
+      "role": "来源",
+      "note": "原文「它直接促进了希腊和罗马字母的形成」，与希腊字母并列。**未**断言希腊字母是罗马字母的直接前身；两条边同源、不成链。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/roman-alphabet.md",
+      "predicate": "derived_from",
+      "object": "./greek-alphabet.md",
+      "role": "形制承袭",
+      "note": "第 3 章称罗马字母曾叫库迈字母，从希腊文字系统发展而来，早期罗马统治者伊楚利亚人采用并发展。注意：第 2 章只说腓尼基字母「直接促进了希腊和罗马字母的形成」，未说希腊→罗马；本章补上了承袭语句，两章合看才成立。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/rosta-windows.md",
+      "predicate": "proposed_by",
+      "object": "../persons/mikhail-cheremnykh.md",
+      "role": "创意者",
+      "note": "term→person，原文「创意出自」。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/sachplakat-fact-poster.md",
+      "predicate": "proposed_by",
+      "object": "../persons/lucian-bernhard.md",
+      "role": "提出者",
+      "note": "term→person，原文「提出了平面海报这一想法」。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/saz-style.md",
+      "predicate": "exemplified_by",
+      "object": "../works/iznik-tiles.md",
+      "role": "风格实例",
+      "note": "原文直书 saz 风格出现在伊兹尼克瓷砖上；term → work 按 exemplified_by 记。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/science-industries.md",
+      "predicate": "proposed_by",
+      "object": "../persons/pramathanath-bose.md",
+      "role": "提出者",
+      "note": "term→person，按 proposed_by 记归属。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/small-seal-script.md",
+      "predicate": "part_of",
+      "object": "./chinese-script.md",
+      "role": "书体序列成员",
+      "note": "体系：「中国汉字」一节所述汉字书体序列。原文「这一阶段的文字」直接接在「中文作为一种语标文字系统」之后，归属明确；但仍未用「汉字的一种」这种说法。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/small-seal-script.md",
+      "predicate": "succeeded_by",
+      "object": "./regular-script.md",
+      "role": "序列后继",
+      "note": "依据「最后一阶段字体被称为\"真书\"或\"楷书\"」；「最后一阶段」是序列表述，未点名说取代小篆。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/suprematism.md",
+      "predicate": "proposed_by",
+      "object": "../persons/malevich-ch20.md",
+      "role": "发起者",
+      "note": "term→person，「他」承接马列维奇。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/swadeshi.md",
+      "predicate": "proposed_by",
+      "object": "../persons/mahadev-ranade.md",
+      "role": "提出者",
+      "note": "term→person，按 proposed_by 记归属。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/three-age-system.md",
+      "predicate": "proposed_by",
+      "object": "../persons/christian-jurgensen-thomsen.md",
+      "role": "提出者",
+      "note": "托姆森于19世纪初把石器、青铜、铁器三个时代「系统总结」为分类体系；原文用「系统总结」，未称其首创。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/uncials.md",
+      "predicate": "derived_from",
+      "object": "./greek-alphabet.md",
+      "role": "书体承袭",
+      "note": "安色尔字体由希腊抄写员在希腊字母基础上创造（圆形化），原文只说「创造了……圆形文字」，未用「演变」一词。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/vorticism.md",
+      "predicate": "proposed_by",
+      "object": "../persons/pound.md",
+      "role": "命名者",
+      "note": "term→person，原文「庞德将其命名」。"
+    },
+    {
+      "subject": "04-knowledge/units/terms/zaum.md",
+      "predicate": "proposed_by",
+      "object": "../persons/kruchenykh.md",
+      "role": "发明者",
+      "note": "term→person，原文「发明」承接赫列勃尼科夫与克鲁乔内赫。"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/iron-casting.md",
+      "predicate": "derived_from",
+      "object": "./piece-mold-casting.md",
+      "role": "工艺承袭",
+      "note": "铁铸「铸造方式和青铜一样，是倒入陶范中塑形的」——沿用的是范铸法的陶范浇铸路线，不是另创一套。原文未说铁铸在范铸法之外还有别的环节。"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/korean-type-japan.md",
+      "predicate": "predecessor_of",
+      "object": "../procedures/korean-metal-movable-type.md",
+      "role": "procedure",
+      "note": "原文记朝鲜印刷设备与活字术被带回日本；procedure → procedure 按 predecessor_of 记来源工艺。"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/movable-type.md",
+      "predicate": "documented_in",
+      "object": "../publications/dream-pool-notes.md",
+      "role": "记载于",
+      "note": "原文直书沈括《梦溪笔谈》记载该术；procedure → publication 合法，documented_in 第 4 例。"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/movable-type.md",
+      "predicate": "derived_from",
+      "object": "./woodblock-printing.md",
+      "role": "前身工艺",
+      "note": "原文以毕昇由雕版工身份与雕版一次性局限发明活字，记 procedure → procedure 技术承袭。"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/screw-press.md",
+      "predicate": "documented_in",
+      "object": "../publications/mechanics.md",
+      "role": "文献记载",
+      "note": "原文「在《力学》一书中，希罗描述了螺旋压榨机……」。此书为希罗《力学》，勿与菲隆《力学纲要》混同；本边不记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/woodblock-printing-renaissance.md",
+      "predicate": "predecessor_of",
+      "object": "./gutenberg-system.md",
+      "role": "工艺前身",
+      "note": "原文以中国情形类比并直书古腾堡受欧洲雕版印刷影响；procedure → procedure 按 predecessor_of 记。"
+    },
+    {
+      "subject": "04-knowledge/units/events/all-union-polygraphic-exhibition.md",
+      "predicate": "organized_by",
+      "object": "../persons/solomon-telingater.md",
+      "role": "组建委员会",
+      "note": "event→person，「他」承接特林格特。"
+    },
+    {
+      "subject": "04-knowledge/units/events/congo-exhibition-1897.md",
+      "predicate": "organized_by",
+      "object": "../persons/henry-van-de-velde.md",
+      "role": "key_person",
+      "note": "原文记二人设计建造展厅，按 event→person 记组织参与者。"
+    },
+    {
+      "subject": "04-knowledge/units/events/diaghilev-ballet.md",
+      "predicate": "organized_by",
+      "object": "../persons/sergei-diaghilev.md",
+      "role": "key_person",
+      "note": "原文直书其推出，按 event→person 记组织者。"
+    },
+    {
+      "subject": "04-knowledge/units/events/german-art-industry-exhibition-1876.md",
+      "predicate": "organized_by",
+      "object": "../institutions/bavarian-applied-arts-association.md",
+      "role": "key_institution",
+      "note": "原文直书协会组织博览会。"
+    },
+    {
+      "subject": "04-knowledge/units/events/great-exhibition-1851-source.md",
+      "predicate": "organized_by",
+      "object": "../persons/henry-cole.md",
+      "role": "key_person",
+      "note": "原文直书科尔与阿尔伯特亲王领头策划世博会，按 event→person 记组织者。"
+    },
+    {
+      "subject": "04-knowledge/units/events/loeuvre-artistique.md",
+      "predicate": "organized_by",
+      "object": "../persons/gustave-serrurier-bovy.md",
+      "role": "key_person",
+      "note": "原文直书其为组织者，按 event→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/events/paris-1855-expo.md",
+      "predicate": "organized_by",
+      "object": "../persons/napoleon-iii.md",
+      "role": "key_person",
+      "note": "原文直书拿破仑三世指导举办，按 event→person 记组织者。"
+    },
+    {
+      "subject": "04-knowledge/units/events/vienna-secession.md",
+      "predicate": "organized_by",
+      "object": "../persons/gustav-klimt.md",
+      "role": "key_person",
+      "note": "原文直书其领导，按 event→person 记组织者。"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+# sub_type 枚举注册表 — 设计史 v1.0
+#
+# 作用：`sub_type` 此前是自由字符串，任何拼写都能通过校验，导致青铜鼎被写成
+# `work / ceramic`（材质错成陶器）而 `validate.py` 与 `check_pipeline.py` 都报 0 错。
+# 本文件把每个 type 下允许的 sub_type 列成闭集，由 check_pipeline 强制校验。
+#
+# 收录原则（三条，缺一不可）：
+#   1. 只在语料里**实际出现过**的值才进 allowed —— 不预建未来可能用到的值。
+#   2. 每个值都能指出至少一张卡；只有 1 张卡支撑的值不视同已验证——这类值由
+#      check_pipeline 每次跑时按实际卡数算出并打印（不写死在文件里，避免与卡脱节）。
+#   3. 值必须能由卡内文句支撑（material 来自 medium，classification 来自「被称为/类型」），
+#      不是给卡片分类时临时想的类目名。
+#
+# 新增值的程序：先改本文件 → 再改卡 → 跑 check_pipeline。反过来（先写卡再补枚举）
+# 等于让枚举追着错误跑，这层校验就失效了。
+
+version: 2
+updated: 2026-12-08
+
+types:
+  person:
+    allowed: [other, architect, craftsman, graphic_designer, furniture_designer, entrepreneur, patron, design_theorist, educator, design_critic]
+    note: >-
+      语料里 3 位考古学家（托姆森、威尔逊、利基）都用 other 兜底，理由是 person 的子类表
+      全是设计师工种，考古学家不属其中（见 03-processing/reports/ch01-type-boundary-review.md）。
+      architect / craftsman 目前只出现在草稿卡（现代设计章节），随该章核实时再确认。
+
+  place:
+    allowed: [city, region, district]
+    note: >-
+      city=有城市实体的遗址（乌鲁克、摩亨佐达罗）；district=具体地段（圣阿舍利，原文作「法国亚眠
+      一个叫圣阿舍利的郊区」）；region=泛指地理区域。**已知可疑**：奥杜韦峡谷现记 region，
+      但原文说的是「峡谷（gorge）」，不是地区——这是本枚举暴出的第 2 个类目错配，因只有 1 例且
+      不影响任何关系（它的角色是 geographical_context），暂按现值保留，待第 3 个同类样本出现时
+      一并裁决：是新增 site（单个遗址/地貌），还是把峡谷也归 region。
+
+  work:
+    allowed: [product, furniture, ceramic, bronze_vessel, interior, typography, poster]
+    note: >-
+      product=一般器物（候姆皋弓、圆柱印章、吕底亚硬币）；furniture=家具（埃及折叠椅）；
+      ceramic=陶器（绳文陶罐，medium 为「陶（黏土）」）；bronze_vessel=青铜容器/礼器
+      （青铜鼎，medium 为「青铜」，范铸法浇铸）。ceramic 与 bronze_vessel 都按**材质**分，
+      不按用途分——所以鼎不能记 ceramic，它一件陶土都没有。
+
+  term:
+    allowed: [classification, concept, material, design_principle, design_movement]
+    note: >-
+      classification=类型/文化/工艺分类名（奥杜韦、阿舍利、莫斯特、奥瑞纳、三排桨、汉字书体等
+      18 例，本语料最多）；concept=抽象概念（设计、史前、文明、走出非洲）；material=材料名
+      （绿岩，由 guard-material 收下）；design_principle=设计原则（仅草稿卡）。
+
+  procedure:
+    allowed: [manufacturing_process]
+    note: >-
+      本语料只有制造工艺一类（勒瓦卢瓦技术、范铸法、铁器铸造、陶轮）。若后续章节出现
+      绘图法、排版法、建模流程等非制造类 procedure，再加 drawing_technique 之类的值。
+
+  publication:
+    allowed: [monograph, manifesto, periodical]
+    note: >-
+      monograph=专著（《考工记》按原文作「已知最早的官营手工业文献」）；manifesto 仅草稿卡。
+
+  institution:
+    allowed: [design_school, professional_association, studio, gallery, company, art_school]
+    note: 两个值当前都只有草稿卡（现代设计章节），随该章核实时再确认；本章无 institution 真实卡。
+
+  event:
+    allowed: [founding, fair, exhibition, movement_milestone]
+    note: 两个值当前都只有草稿卡；本章无 event 真实卡。

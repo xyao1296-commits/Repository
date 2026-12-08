@@ -1,0 +1,1160 @@
+{
+  "generated": "2026-12-08",
+  "dimension_count": 4,
+  "theme_count": 7,
+  "topic_count": 27,
+  "dimensions": [
+    {
+      "path": "04-knowledge/structure/dimensions/design-knowledge-concepts.md",
+      "code": "D4",
+      "title": "设计概念与知识制度",
+      "name_en": "Design Concepts & Knowledge Institutions",
+      "status": "proposed"
+    },
+    {
+      "path": "04-knowledge/structure/dimensions/materials-craft-manufacture.md",
+      "code": "D2",
+      "title": "材料、工艺与制造技术",
+      "name_en": "Materials, Craft & Manufacturing",
+      "status": "proposed"
+    },
+    {
+      "path": "04-knowledge/structure/dimensions/objects-systems-design.md",
+      "code": "D3",
+      "title": "器物、功能与复杂系统",
+      "name_en": "Objects, Function & Complex Systems",
+      "status": "proposed"
+    },
+    {
+      "path": "04-knowledge/structure/dimensions/visual-information-symbols.md",
+      "code": "D1",
+      "title": "视觉信息与符号系统",
+      "name_en": "Visual Information & Symbolic Systems",
+      "status": "proposed"
+    }
+  ],
+  "themes": [
+    {
+      "path": "04-knowledge/structure/themes/artefact-form.md",
+      "code": "T5",
+      "title": "器物形制与日用设计",
+      "name_en": "Artefact Form and Everyday Design",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "topic_count": 3,
+      "topics": [
+        "04-knowledge/structure/topics/arctic-survival-technology.md",
+        "04-knowledge/structure/topics/furniture-and-objects.md",
+        "04-knowledge/structure/topics/iron-age-and-byzantium.md"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/themes/casting-and-craftsmen.md",
+      "code": "T4",
+      "title": "铸造、匠人与发明",
+      "name_en": "Casting, Craftsmen and Invention",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "topic_count": 5,
+      "topics": [
+        "04-knowledge/structure/topics/indian-craft-and-scripts.md",
+        "04-knowledge/structure/topics/chinese-modular-production.md",
+        "04-knowledge/structure/topics/medieval-craft-and-guilds.md",
+        "04-knowledge/structure/topics/bronze-casting.md",
+        "04-knowledge/structure/topics/greek-craft-and-invention.md"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/themes/defining-design.md",
+      "code": "T7",
+      "title": "设计概念的界定与知识系统化",
+      "name_en": "Defining Design and Systematising Design Knowledge",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "topic_count": 2,
+      "topics": [
+        "04-knowledge/structure/topics/concept-of-design.md",
+        "04-knowledge/structure/topics/systematization-of-design-knowledge.md"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/themes/engineering-systems.md",
+      "code": "T6",
+      "title": "工程系统与营造",
+      "name_en": "Engineering Systems and Construction",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "topic_count": 6,
+      "topics": [
+        "04-knowledge/structure/topics/chinese-song-innovation.md",
+        "04-knowledge/structure/topics/islamic-craft-and-engineering.md",
+        "04-knowledge/structure/topics/medieval-machines-and-instruments.md",
+        "04-knowledge/structure/topics/gothic-cathedral-and-drawing.md",
+        "04-knowledge/structure/topics/ships-and-cities.md",
+        "04-knowledge/structure/topics/roman-engineering-and-craft.md"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/themes/stone-and-clay.md",
+      "code": "T3",
+      "title": "石器与陶器：材料成型的最早技术",
+      "name_en": "Stone and Clay — The Earliest Shaping Techniques",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "topic_count": 4,
+      "topics": [
+        "04-knowledge/structure/topics/mesoamerican-ceramics-and-writing.md",
+        "04-knowledge/structure/topics/african-metalwork-and-scripts.md",
+        "04-knowledge/structure/topics/stone-tool-making.md",
+        "04-knowledge/structure/topics/pottery-and-wheel.md"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/themes/symbols-of-authority.md",
+      "code": "T2",
+      "title": "所有权、权威与价值的符号化",
+      "name_en": "Symbolising Ownership, Authority and Value",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "topic_count": 2,
+      "topics": [
+        "04-knowledge/structure/topics/symbols-authority-value.md",
+        "04-knowledge/structure/topics/writing-systems.md"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/themes/writing-and-lettering.md",
+      "code": "T1",
+      "title": "文字系统的发明与书写技术",
+      "name_en": "The Invention of Writing Systems and Lettering",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "topic_count": 6,
+      "topics": [
+        "04-knowledge/structure/topics/japanese-craft-and-writing.md",
+        "04-knowledge/structure/topics/chinese-printing-and-calligraphy.md",
+        "04-knowledge/structure/topics/islamic-calligraphy.md",
+        "04-knowledge/structure/topics/manuscripts-and-emblem.md",
+        "04-knowledge/structure/topics/writing-systems.md",
+        "04-knowledge/structure/topics/signs-and-lettering.md"
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "path": "04-knowledge/structure/topics/african-metalwork-and-scripts.md",
+      "title": "非洲冶金与文字",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/stone-and-clay.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/igbo-ukwu-bronzes.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/nok-culture.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/tifinagh.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/arctic-survival-technology.md",
+      "title": "北极生存技术",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/igloo.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/seal-oil-lamp.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/thule-harpoon.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/bronze-casting.md",
+      "title": "青铜铸造与礼器",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/bronze-ding.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/iron-casting.md",
+          "role": "procedure",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/piece-mold-casting.md",
+          "role": "procedure",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chinese-modular-production.md",
+      "title": "中国模块化生产与批量制造",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/han-lacquerware.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/junk-ship.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/terracotta-army.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/modular-production-chinese.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chinese-printing-and-calligraphy.md",
+      "title": "中国印刷与书法",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 7,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/bi-sheng.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/wang-zhen-type-case.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/diamond-sutra.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/dream-pool-notes.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/movable-type.md",
+          "role": "procedure",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/paper-making-han.md",
+          "role": "procedure",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/woodblock-printing.md",
+          "role": "procedure",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chinese-song-innovation.md",
+      "title": "宋代技术创新",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/gunpowder-weapons.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/paddle-wheel-warship.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/song-paper-money.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/wujing-zongyao.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/concept-of-design.md",
+      "title": "设计概念的界定",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/civilization.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/design.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/prehistory.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/furniture-and-objects.md",
+      "title": "家具与日用器物的设计",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 6,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/bronze-ding.md",
+          "role": "representative_work",
+          "primary": false
+        },
+        {
+          "card": "04-knowledge/units/works/egyptian-folding-chair.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/holmgaard-bow.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/jomon-pottery.md",
+          "role": "representative_work",
+          "primary": false
+        },
+        {
+          "card": "04-knowledge/units/works/kismos-chair.md",
+          "role": "representative_work",
+          "primary": false
+        },
+        {
+          "card": "04-knowledge/units/works/sella-curulis.md",
+          "role": "representative_work",
+          "primary": false
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/gothic-cathedral-and-drawing.md",
+      "title": "哥特教堂与绘图",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/villard-de-honnecourt.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/mechanical-eagle.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/villard-sketchbook.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/gothic-cathedral.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/greek-craft-and-invention.md",
+      "title": "希腊手工艺与发明",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 14,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/archimedes.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/ctesibius.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/exekias.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/hero.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/philon.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/polykleitos.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/aeolipile.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/kismos-chair.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/mechanics.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/pneumatics.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/republic.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/banausoi.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/kylix.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/screw-press.md",
+          "role": "procedure",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/indian-craft-and-scripts.md",
+      "title": "印度工艺与文字",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 5,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/spinning-wheel-india.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/brahmi-script.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/damascus-steel.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/kharosthi.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/vishwakarma.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/iron-age-and-byzantium.md",
+      "title": "铁器时代与拜占庭",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 7,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/byzas.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/constantine.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/places/byzantium.md",
+          "role": "geographical_context",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/places/constantinople.md",
+          "role": "geographical_context",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/gundestrup-cauldron.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/hallstatt-culture.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/la-tene-culture.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/islamic-calligraphy.md",
+      "title": "伊斯兰书法",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/ibn-muqlah.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/arabic-calligraphy.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/aramaic-alphabet.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/kufic.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/islamic-craft-and-engineering.md",
+      "title": "伊斯兰工艺与工程",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 7,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/al-jazari.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/banu-musa-brothers.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/albarello.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/metal-inkstand.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/book-of-ingenious-devices.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/book-of-mechanical-devices.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/paper-making.md",
+          "role": "procedure",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/japanese-craft-and-writing.md",
+      "title": "日本工艺与书写",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/japanese-sword.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/tale-of-genji.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/kana-syllabaries.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/manuscripts-and-emblem.md",
+      "title": "泥金手抄本与公共标志",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 6,
+      "members": [
+        {
+          "card": "04-knowledge/units/publications/book-of-hours.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/book-of-kells.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/carolingian-minuscule.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/heraldry.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/illuminated-manuscript.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/scriptoria.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/medieval-craft-and-guilds.md",
+      "title": "中世纪手工艺与行会",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/heavy-wheel-plough.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/horse-collar.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/chain-mail.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/medieval-guild.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/medieval-machines-and-instruments.md",
+      "title": "中世纪机械与仪器",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/medieval-water-mill.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/spectacles.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/trebuchet.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mesoamerican-ceramics-and-writing.md",
+      "title": "中美洲陶瓷与文字",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/stone-and-clay.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/moche-vessel.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/teotihuacan-molds.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/zapotec-urn.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/maya-writing.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/pottery-and-wheel.md",
+      "title": "制陶与陶轮",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/stone-and-clay.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/jomon-pottery.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/potters-wheel.md",
+          "role": "procedure",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/roman-engineering-and-craft.md",
+      "title": "罗马工程与手工艺",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 5,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/crosby-garrett-helmet.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/portland-vase.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/sella-curulis.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/water-mill.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/glassblowing.md",
+          "role": "procedure",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/ships-and-cities.md",
+      "title": "船只与城市的系统设计",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 5,
+      "members": [
+        {
+          "card": "04-knowledge/units/places/mohenjo-daro.md",
+          "role": "geographical_context",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/places/uruk.md",
+          "role": "geographical_context",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/viking-longship.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/bireme.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/trireme.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/signs-and-lettering.md",
+      "title": "标识、海报与字体",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 5,
+      "members": [
+        {
+          "card": "04-knowledge/units/places/pompeii.md",
+          "role": "geographical_context",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/capitalis.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/libelli.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/ordinator.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/uncials.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/stone-tool-making.md",
+      "title": "石器工具的制造",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/stone-and-clay.md"
+      ],
+      "member_count": 7,
+      "members": [
+        {
+          "card": "04-knowledge/units/places/olduvai-gorge.md",
+          "role": "geographical_context",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/places/saint-acheul.md",
+          "role": "geographical_context",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/acheulean.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/aurignacian.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/mousterian.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/oldowan.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/levallois-technique.md",
+          "role": "procedure",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/symbols-authority-value.md",
+      "title": "所有权与价值的视觉符号",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/symbols-of-authority.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/cylinder-seal.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/lydian-coin.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/systematization-of-design-knowledge.md",
+      "title": "设计知识的系统化",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 6,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/christian-jurgensen-thomsen.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/daniel-wilson.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/louis-leakey.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/kao-gong-ji.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/cathedral-design-team.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/three-age-system.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/writing-systems.md",
+      "title": "文字系统的设计",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/symbols-of-authority.md",
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 12,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/bronze-inscriptions.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/chinese-script.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/cuneiform.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/greek-alphabet.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/hieroglyphs.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/large-seal-script.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/oracle-bone-script.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/papyrus.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/phoenician-alphabet.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/regular-script.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/roman-alphabet.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/small-seal-script.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    }
+  ]
+}
