@@ -6,6 +6,16 @@ code: T6
 dimension: objects-systems-design
 status: proposed
 topics:
+  - ../topics/argentina-colectivo-urban-transit.md
+  - ../topics/argentina-import-substitution-industry.md
+  - ../topics/chile-us-corporations-local-assembly.md
+  - ../topics/chile-private-enterprise-industrial-association.md
+  - ../topics/chile-corporfo-state-capitalism.md
+  - ../topics/brazil-industrial-products-transport.md
+  - ../topics/mexico-tnca-aircraft-industry.md
+  - ../topics/mexico-agricultural-equipment-automobiles.md
+  - ../topics/cuba-us-consumer-market.md
+  - ../topics/latam-us-products-marketing-types.md
   - ../topics/us-aircraft-design.md
   - ../topics/us-streamlined-trains.md
   - ../topics/us-automobile-design.md
@@ -181,3 +191,7 @@ topics:
 **第 27 章增补**：接入 [italy-consumer-products](../topics/italy-consumer-products.md)、[italy-olivetti-design](../topics/italy-olivetti-design.md)、[italy-transport-automotive](../topics/italy-transport-automotive.md)、[germany-autobahn-vehicles](../topics/germany-autobahn-vehicles.md)、[ussr-consumer-heavy-transport](../topics/ussr-consumer-heavy-transport.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 28 章增补**：接入 [us-mass-produced-modern-furniture](../topics/us-mass-produced-modern-furniture.md)、[us-bel-geddes](../topics/us-bel-geddes.md)、[us-dreyfuss](../topics/us-dreyfuss.md)、[us-loewy](../topics/us-loewy.md)、[us-teague](../topics/us-teague.md)、[us-fuller](../topics/us-fuller.md)、[us-automobile-design](../topics/us-automobile-design.md)、[us-streamlined-trains](../topics/us-streamlined-trains.md)、[us-aircraft-design](../topics/us-aircraft-design.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 29 章增补**：接入 [latam-us-products-marketing-types](../topics/latam-us-products-marketing-types.md)、[cuba-us-consumer-market](../topics/cuba-us-consumer-market.md)、[mexico-agricultural-equipment-automobiles](../topics/mexico-agricultural-equipment-automobiles.md)、[mexico-tnca-aircraft-industry](../topics/mexico-tnca-aircraft-industry.md)、[brazil-industrial-products-transport](../topics/brazil-industrial-products-transport.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 30 章增补**：接入 [chile-corporfo-state-capitalism](../topics/chile-corporfo-state-capitalism.md)、[chile-private-enterprise-industrial-association](../topics/chile-private-enterprise-industrial-association.md)、[chile-us-corporations-local-assembly](../topics/chile-us-corporations-local-assembly.md)、[argentina-import-substitution-industry](../topics/argentina-import-substitution-industry.md)、[argentina-colectivo-urban-transit](../topics/argentina-colectivo-urban-transit.md)；新话题按来源分卡，不合并既有章节内容。

@@ -43240,3 +43240,3479 @@ units/works/rea-rural-posters:
     claim: 政府也利用了“图形统计”这项技术表达社会数据，这种方式由奥托·纽拉特在维也纳发明出来（见第25章）
     outcome: supported
     reason: 原文逐字支持
+units/terms/latam-export-crops-minerals:
+  claim-latamexportcropsminerals-001:
+    claim: 在巴西，庄园主出口咖啡，这也成为了哥伦比亚和中美洲所依赖的重点
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamexportcropsminerals-002:
+    claim: 在阿根廷，主要的出口农产品是牛肉和谷类作物，而在古巴则是糖，玻利维亚是锡矿，智利是铜矿，秘鲁是银矿
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamexportcropsminerals-003:
+    claim: 在20世纪20年代末，墨西哥和委内瑞拉石油储存的发现为之提供了大量可观的来自国外的收入
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamexportcropsminerals-004:
+    claim: 在所有这些事业中，当地农民充当了无需特殊技能的重劳力
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/latam-elite-authoritarianism:
+  claim-latameliteauthoritarianism-005:
+    claim: 1902年，古巴脱离西班牙，成为了拉美最后一个获得独立的国家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latameliteauthoritarianism-006:
+    claim: 政治的独立并没有导致该地区转化成民主治理，大部分拉美地区在二战之前依然由富裕的精英阶层或独裁者统治
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-latameliteauthoritarianism-007:
+    claim: 意大利、德国、西班牙、葡萄牙的法西斯主义，以及苏联成为了部分拉美国家独裁者和专制领袖兴起的有力范例
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-latameliteauthoritarianism-008:
+    claim: 巴西的热图利奥·瓦加斯（Getúlio Vargas）、墨西哥的拉扎罗·卡德纳斯（Lázaro Cárdenas）、阿根廷的阿古斯丁·佩德罗·胡斯托将军（General
+      Agustín Pedro Justo）均属于此列
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/latam-import-substitution:
+  claim-latamimportsubstitution-009:
+    claim: 战争切断了拉美与其欧洲供应商之间的联系，与此同时又加速了进口替代品的过程，或用本地产的商品替代进口产品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamimportsubstitution-010:
+    claim: 到了20世纪20年代，阿根廷、巴西、智利、墨西哥以及乌拉圭等国家开始逐渐发展出活跃的工业部门
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamimportsubstitution-011:
+    claim: 在拉美，工业化的进程以一种更为零散的方式发生
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamimportsubstitution-012:
+    claim: 一些企业如大型的啤酒厂、面粉厂以及香烟厂进口先进的机器设备，但许多产品如食品、皮具、金属器皿、家具以及服装依然大量地由作坊中数量有限的工人生产
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/colin-lewis-workshops:
+  claim-colinlewisworkshops-013:
+    claim: 正如经济史学家科林·刘易斯（Colin Lewis）所指出的那样，小作坊一直与更为先进的工厂同步发展，这也使整个社会的工业化变得不太可能
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colinlewisworkshops-014:
+    claim: 由于不容易进口机器设备，大量的修理店由此而建立起来，以维修外国进口的机器，甚至包括铁路机车
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colinlewisworkshops-015:
+    claim: 这使这些商店能够制造自己机器，随后也能在国内市场上售卖
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/brazil-arms-aircraft-industry:
+  claim-brazilarmsaircraftindustry-016:
+    claim: 在上述有限的地方制造业里，武器制造是个例外，它们通常是由国家军械库制造的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilarmsaircraftindustry-017:
+    claim: 在20世纪30年代末的瓦加斯独裁时期，巴西的武器制造得以扩张
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilarmsaircraftindustry-018:
+    claim: 甚至发展出了当时拉丁美洲唯一的本土飞机工业
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/pan-american-union:
+  claim-panamericanunion-019:
+    claim: 1889年，在华盛顿特区举行的第一届美洲国家国际会议上，旨在促进美国与拉丁美洲双边贸易的议案首次启动
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-panamericanunion-020:
+    claim: 在随后定期举行的各次会议上，通过各类美洲组织和委员会的努力，这一议案得以深化
+    outcome: supported
+    reason: 原文逐字支持
+  claim-panamericanunion-021:
+    claim: 促成了总部设立在美国华盛顿的泛美联盟（Pan American Union）的成立
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/good-neighbor-policy:
+  claim-goodneighborpolicy-022:
+    claim: 1933年，富兰克林·罗斯福当选总统，不久后，他发起了所谓的“睦邻政策”（Good Neighbor Policy）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-goodneighborpolicy-023:
+    claim: 期待通过该政策，基于相互合作和互信，发展美国与拉丁美洲国家之间的关系
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-goodneighborpolicy-024:
+    claim: 此政策的出发点部分是为了保护和加强美国在拉丁美洲的经济利益
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/us-six-marketing-types:
+  claim-ussixmarketingtypes-025:
+    claim: 1936年，商业历史学家达德利·费尔普斯（Dudley Phelps）曾提及美国公司在拉丁美洲所运用的美国产品制造和营销的六种类型
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ussixmarketingtypes-026:
+    claim: 涉及从本土工厂的全部生产流程到为进口产品所进行的包装设计等各个方面
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ussixmarketingtypes-027:
+    claim: 费尔普斯把本土组装，但零件依据美国标准设计的产品也算作一类
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/otis-elevator-latam:
+  claim-otiselevatorlatam-028:
+    claim: 他引用了奥的斯（Otis）电梯的例子，它主要在阿根廷制造和组装
+    outcome: supported
+    reason: 原文逐字支持
+  claim-otiselevatorlatam-029:
+    claim: 但核心设备是进口的，只有其他零部件在本地制造
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/us-firms-latam-marketing:
+  claim-usfirmslatammarketing-030:
+    claim: 20世纪20年代中期，当福特和通用汽车在开始在拉丁美洲销售汽车时，它们设立的装配厂只需要少量本地生产的零件
+    outcome: supported
+    reason: 原文逐字支持
+  claim-usfirmslatammarketing-031:
+    claim: 诸如国家收银机（National Cash Register）、胜家缝纫机（Singer Sewing Machines）、国际收割机（International
+      Harvester）和联合鞋业制造公司（United Shoe Manufacturing Corporation）这样的企业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-usfirmslatammarketing-032:
+    claim: 尽管也涉及一些装配工作，但雇员的主要目的还是营销活动
+    outcome: supported
+    reason: 原文逐字支持
+  claim-usfirmslatammarketing-033:
+    claim: 由于分销渠道和广告网络覆盖面广，制造方式先进，美国公司遍布拉美，本地企业也难与之抗衡
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/latam-art-deco-product-dominance:
+  claim-latamartdecoproductdominance-034:
+    claim: 即便有些产品是本地组装的，拉美也很难有机会发展出堪比欧洲或美国的工业设计职业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamartdecoproductdominance-035:
+    claim: 在第二次世界大战之前，拉丁美洲的产品设计主要还是装饰艺术，集中在单件或系列生产的家具领域
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamartdecoproductdominance-036:
+    claim: 还包括一些其他家居用品，如灯具、玻璃器皿、陶瓷和铁制品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamartdecoproductdominance-037:
+    claim: 当一些工厂制造本土设计的炉子、冰箱，甚至是诸如卡车或巴士等交通工具时，小作坊里的手工艺人们依旧在制作日常使用的物品
+    outcome: supported
+    reason: 原文逐字支持
+units/events/moma-1940-latin-american-competition:
+  claim-moma1940latinamericancompetition-038:
+    claim: 1940年，为了配合同期进行的“家居装饰中的有机设计”（Organic Design in Home Furnishings）展览，纽约现代艺术博物馆（MOMA）举办了一次拉丁美洲工业设计竞赛
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-moma1940latinamericancompetition-039:
+    claim: 大赛收到来自17个国家的参赛作品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moma1940latinamericancompetition-040:
+    claim: 不少获奖的作品是由移民到拉丁美洲的欧洲建筑师或设计师设计的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moma1940latinamericancompetition-041:
+    claim: 巴西的伯纳德·鲁道夫斯基（Bernard Rudofsky, 1905—1988）和墨西哥的两位前包豪斯学生迈克尔·凡·博伊伦（Michael
+      van Beuren, 1911—2004）和克劳斯·格拉贝（Klaus Grabe, 生卒不详）
+    outcome: supported
+    reason: 原文逐字支持
+units/works/clara-porset-guerrero-award-furniture:
+  claim-claraporsetguerreroawardfurniture-042:
+    claim: 同样来自墨西哥的古巴流亡设计师克拉拉·波塞特（Clara Porset, 1932—1981）和她的丈夫泽维尔·格雷罗（Xavier Guerrero,
+      1896—1974）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-claraporsetguerreroawardfurniture-043:
+    claim: 提交了一套非常出色的获奖家具
+    outcome: supported
+    reason: 原文逐字支持
+  claim-claraporsetguerreroawardfurniture-044:
+    claim: 这是为农村使用而设计的特色橱柜、桌子，以及用一种名为龙舌兰纤维（ixtle）的传统织带材料制作的一张轻便床和椅子
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/latam-commercial-artists:
+  claim-latamcommercialartists-045:
+    claim: 相比于工业设计师的几近完全缺席，在整个拉丁美洲商业艺术家却都十分活跃
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamcommercialartists-046:
+    claim: 他们的主要任务是为报纸和杂志绘制插图广告
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamcommercialartists-047:
+    claim: 在阿根廷、墨西哥、巴西和古巴等新兴国内电影工业、出口电影工业，以及产品促销中都有不少设计业务需求
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamcommercialartists-048:
+    claim: 在偶尔为国内外公司进行的标志设计以及包装和标签设计中，商业艺术家们也获得了优渥的报酬
+    outcome: supported
+    reason: 原文逐字支持
+units/events/latam-publishing-boom:
+  claim-latampublishingboom-049:
+    claim: 1900 年至 1939 年间，各拉丁美洲国家里的中产阶级均迅速增长
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latampublishingboom-050:
+    claim: 虽然部分是由移民带来的，但公共和高等教育的扩大，工业和公共部门的就业数量的增加也功不可没
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-latampublishingboom-051:
+    claim: 识字率的提高，促进了报纸、期刊、书籍的繁荣
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latampublishingboom-052:
+    claim: 出版商雇用了大量 的艺术家、艺术总监和漫画家绘制插图并进行版面设计，这也成为了各国政治和文化的公共话语的基础
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latampublishingboom-053:
+    claim: 阿根廷的中产阶级规模最大，因此成为整个拉丁美洲的图书出版中心
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/latam-film-hollywood-influence:
+  claim-latamfilmhollywoodinfluence-054:
+    claim: 拉丁美洲艺术家和作家充分了解各类欧洲先锋的艺术运动——表现主义、立体主义、未来主义和达达艺术——这些运动对他们产生了相当大的影响
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamfilmhollywoodinfluence-055:
+    claim: 因而，拉丁美洲也有自己的先锋艺术，如现代绘画、雕塑、小说和诗歌
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamfilmhollywoodinfluence-056:
+    claim: 好莱坞对拉丁美洲电影影响最大，并使拉美电影发展成了一种服务于大众而非精英的艺术形式
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-latamfilmhollywoodinfluence-057:
+    claim: 拉丁美洲的电影工业有自己的导演、演员和技术人员，却面对着来自美国电影公司的激烈竞争
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/latam-national-identity-appropriation:
+  claim-latamnationalidentityappropriation-058:
+    claim: 拉丁美洲艺术家和知识分子却依然深切关注着文化独立和民族认同等问题
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamnationalidentityappropriation-059:
+    claim: 他们不断寻求海外的最新发展动态，并将之改造为适应本土环境和关注点的艺术作品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamnationalidentityappropriation-060:
+    claim: 许多颇具艺术造诣的移民也推动了大多数拉美国家的装饰和商业艺术的发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamnationalidentityappropriation-061:
+    claim: 柯布西耶对几个拉丁美洲国家的访问，却让一些建筑师开始追随柯氏版本的现代设计运动，尤其在阿根廷、巴西和墨西哥等国家扎下了根
+    outcome: supported
+    reason: 原文逐字支持
+  claim-latamnationalidentityappropriation-062:
+    claim: 除墨西哥外，包豪斯对拉丁美洲的设计或设计教育影响不大
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/platt-amendment:
+  claim-plattamendment-063:
+    claim: 西班牙和美国于1898年12月签署的《巴黎条约》（The Treaty of Paris），承认了古巴的自主地位
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-plattamendment-064:
+    claim: 但随后古巴被美国占领，直到1902年，古巴人同意将普拉特修正案（The Platt Amendment）附加到其宪法，美国才离开
+    outcome: supported
+    reason: 原文逐字支持
+  claim-plattamendment-065:
+    claim: 1934年之前，该修正案一直享有法律效应
+    outcome: supported
+    reason: 原文逐字支持
+  claim-plattamendment-066:
+    claim: 只要觉得美国公民的财产和权利受到了威胁，该修正案便允许美国随时军事干预古巴
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/gerardo-machado:
+  claim-gerardomachado-067:
+    claim: 1925年，格拉多·马查多（Gerardo Machado）当选总统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-gerardomachado-068:
+    claim: 第一任期结束后，他拒绝下台，并非法继续第二任期
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-gerardomachado-069:
+    claim: 反对马查多的众多力量之一是“少数民族集团”（Grupo Minorista），这是一个由作家和艺术家组成的松散组织
+    outcome: supported
+    reason: 原文逐字支持
+  claim-gerardomachado-070:
+    claim: 马查多一直大权在握，直到1933年军队逼宫为止
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/fulgencio-batista:
+  claim-fulgenciobatista-071:
+    claim: 随后，一位军队中士，富尔亨西奥·巴蒂斯塔(Fulgencio Batista)接掌政权
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fulgenciobatista-072:
+    claim: 在美国的支持下，作为操控着历任傀儡总统的非选举出身的幕后政治强人，巴蒂斯塔实际控制了古巴直到1944年
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fulgenciobatista-073:
+    claim: 1952年赢得选举后，巴蒂斯塔重掌政府，直到1959年被菲德尔·卡斯特罗（Fidel Castro）领导的军队赶下台
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fulgenciobatista-074:
+    claim: 巴蒂斯塔与美国黑帮头子梅耶·兰斯基（Meyer Lansky）的交情人尽皆知
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/el-encanto-havana:
+  claim-elencantohavana-075:
+    claim: 美国产品也在古巴百货的行业老大，由两位古巴合伙人于1888年成立的埃尔恩坎托（El Encanto）公司销售
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elencantohavana-076:
+    claim: 住在古巴的人们能买到最新样式的美国家具、家用电器和新型机械设备
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elencantohavana-077:
+    claim: 在哈瓦那，其竞争对手包括芙罗格拉（Floglar）、艺术总监是恩里克·加西亚·卡布雷拉（Enrique Garcia Cabrera, 1893—1949）的“世界末日”（Fin
+      de Siglo）公司和沃尔沃斯（Woolworths）公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elencantohavana-078:
+    claim: 因为它拥有特许市场，并在这些地方成立了子公司
+    outcome: supported
+    reason: 原文逐字支持
+units/works/cuba-fotingo-ford:
+  claim-cubafotingoford-079:
+    claim: 早在 1900 年左右，美国汽车在古巴就很受欢迎了，一些早期汽车制造商在古巴也拥有经销商
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubafotingoford-080:
+    claim: 在古巴被称为“老爷车”（el fotingo）的福特车，由于价格低廉，许多古巴人也有机会拥有汽车
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubafotingoford-081:
+    claim: 到了 20 世纪 30 年代末，福特经销商已然遍布全岛
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/cuba-tourism-paradise-image:
+  claim-cubatourismparadiseimage-082:
+    claim: 旅游业1915年左右起步时还较慢，但到了20世纪20年代中期，它开始取代糖和烟草成为古巴国民收入的主要来源
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubatourismparadiseimage-083:
+    claim: 赌博和色情业是主要卖点，旅游经营者则竭尽全力塑造一个热带天堂的古巴形象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubatourismparadiseimage-084:
+    claim: 古巴也被许多人称为“加勒比地区的巴黎”
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubatourismparadiseimage-085:
+    claim: 旅游体验是根据北美人的品味量身打造的，而旅行社则主打放松和娱乐来促销
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubatourismparadiseimage-086:
+    claim: 并成为了一系列轻音乐电影如《哈瓦那周末》（Weekend in Havana）及二战后类似电影的基调
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/cuba-tourism-visual-culture:
+  claim-cubatourismvisualculture-087:
+    claim: 这些材料必须用英文印制
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubatourismvisualculture-088:
+    claim: 其中一类插图中画着一对对温文尔雅的旅行夫妻，他们坐在夜总会里或在某个酒店的露台用餐，同时本地表演者为他们服务
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubatourismvisualculture-089:
+    claim: 在此类宣传物中，几乎所有的古巴人都是白人或至少肤色较浅
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-cubatourismvisualculture-090:
+    claim: 古巴旅游平面设计中这类潜规则，与当时正在探索古巴黑人体验的古巴现代画家和商业艺术家作品中所展示的黑人和黑白混血儿的形象形成了鲜明的对比
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/fernando-aguado-trade-school:
+  claim-fernandoaguadotradeschool-091:
+    claim: 1882年，费尔南多·阿瓜多（Fernando Aguado y Rico, 1859—1941）成立了艺术及贸易预科学校（Escuela Preparatoria
+      de Artes y Oficios）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fernandoaguadotradeschool-092:
+    claim: 其目的是为年轻人提供木工、机械工作、工业化学方面的培训
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fernandoaguadotradeschool-093:
+    claim: 在他的设想中，该校应当是一所机械培训学校，而非应用艺术学校
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-fernandoaguadotradeschool-094:
+    claim: 该校是古巴第一家面向不同行业培养学生的学校，也是拉丁美洲第一所职业学校
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-fernandoaguadotradeschool-095:
+    claim: 几年后，它更名为哈瓦那高等艺术和贸易学校（Escuela Superior de Artes y Oficios de La Habana）
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/enrique-garcia-cabrera:
+  claim-enriquegarciacabrera-096:
+    claim: 到1921年，商业和装饰艺术家恩里克·加西亚·卡布雷拉被聘为装饰画方向的教授
+    outcome: supported
+    reason: 原文逐字支持
+  claim-enriquegarciacabrera-097:
+    claim: 恩里克·加西亚·卡布雷拉则以他擅长的镍银及其他金属制作的具象形态面板图案设计而闻名
+    outcome: supported
+    reason: 原文逐字支持
+  claim-enriquegarciacabrera-098:
+    claim: 他为洛佩兹塞拉诺大厦门厅设计的金属装饰板便是受装饰艺术风格启发创作的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-enriquegarciacabrera-099:
+    claim: 其上绘制了 一个运动中的裸体人物，作为外框的几何线性元素中还包括着三架飞机的装饰图案
+    outcome: supported
+    reason: 原文逐字支持
+units/works/bacardi-building:
+  claim-bacardibuilding-100:
+    claim: 20世纪30年代，古巴建筑师以艺术装饰风格设计了许多重要公共建筑和私人住宅
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bacardibuilding-101:
+    claim: 其中最出色的是由百加得（Bacardi）朗姆酒厂出资建造的企业办公大楼百加得大厦（Edificio Bacardi）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bacardibuilding-102:
+    claim: 以及容纳了大量豪华公寓的洛佩兹塞拉诺大厦（Edificio López Serrano）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bacardibuilding-103:
+    claim: 两座建筑均集各类装饰性部件于一身，如装饰石雕、铁艺、门廊雕刻、瓷砖地板和具象形式的金属板
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/la-insular-foundry:
+  claim-lainsularfoundry-104:
+    claim: 木工、石膏工和铁工要么在合作车间里独立工作，要么成为了大公司的雇员
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lainsularfoundry-105:
+    claim: 以及岛屿公司（La Insular），这是一家专门从事青铜和铸铁灯具制造的国立工厂
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lainsularfoundry-106:
+    claim: 巴索拉艺术金属制品（Cerrajería Artística Basora）公司专门制造以现代风格设计的铸铁围栏
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lainsularfoundry-107:
+    claim: 比较重要的公司包括从事木艺的皮和布里奥索公司（Piy Brioso S.A.）；从事石膏生意的杜克公司（Duque y Compañía）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/cuban-furniture-climate-adaptation:
+  claim-cubanfurnitureclimateadaptation-108:
+    claim: 各种历史和现代风格的家具主要是通过定制，或者在小型作坊里小批量地进行生产
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanfurnitureclimateadaptation-109:
+    claim: 虽然对于当地家具来说，适应炎热的气候十分重要，但设计通常还是借鉴自现有作品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanfurnitureclimateadaptation-110:
+    claim: 在所有的现代风格中，法式“装饰艺术”的现代风格是最受推崇的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanfurnitureclimateadaptation-111:
+    claim: 而人们对索耐特（Thonet）和其他几家公司销售的欧洲功能主义家具却兴趣寥寥
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanfurnitureclimateadaptation-112:
+    claim: 人们普遍认为，金属家具才是最适合办公室或医院的类型
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/clara-porset:
+  claim-claraporset-113:
+    claim: 作为一名古巴女性，她的教育经历是非典型的。波塞特曾在一所纽约的私立中学里学习，随后进入哥伦比亚大学深造
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-claraporset-114:
+    claim: 在那里与家具设计师和装饰家亨利·拉宾（Henri Rapin, 1873—1939）合作了不少项目
+    outcome: supported
+    reason: 原文逐字支持
+  claim-claraporset-115:
+    claim: 用“室内设计”（interior design）这一术语替换了当时被广泛使用的“室内装饰”（interior decoration）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-claraporset-116:
+    claim: 1931年，她在哈瓦那发表了一次颇具开创意义的演讲，主题是关于当代室内设计及其在古巴的发展情况
+    outcome: supported
+    reason: 原文逐字支持
+  claim-claraporset-117:
+    claim: 并于1933年，前往美国追随约瑟夫·阿尔伯斯（Joseph Albers），一位流亡到北卡罗来纳州黑山学院（Black Mountain College）的前包豪斯教师学习
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-claraporset-118:
+    claim: 1936年，在纽约短暂停留后，她移民墨西哥
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/us-ad-agencies-cuba:
+  claim-usadagenciescuba-119:
+    claim: 早在19世纪末，来自美国的广告代理公司就在古巴展开了经营
+    outcome: supported
+    reason: 原文逐字支持
+  claim-usadagenciescuba-120:
+    claim: 美国广告公司如潮涌入，在哈瓦那开摊设点，其中就有艾耶尔（N. W. Ayer）、麦卡恩-埃里克森（McCann-Erikson）以及沃特·汤普森（J.
+      Walter Thompson）等大牌公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-usadagenciescuba-121:
+    claim: 如西印度群岛广告公司（West Indies Advertising Company）、哈瓦那广告公司以及专门从事广告牌广告业务的艾略特公司（W.
+      B. Elliott Company）公司
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/cuban-magazines-bohemia-social-carteles:
+  claim-cubanmagazinesbohemiasocialcarteles-122:
+    claim: 该视觉文化的核心是三本由古巴人创办的杂志：《波希米亚》（Bohemia）、《社交》（Social）和《海报》（Carteles）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanmagazinesbohemiasocialcarteles-123:
+    claim: 1908年，米格尔·安赫尔·克韦多·佩雷斯（Miguel Angel Quevedo Pérez，生卒不详）出版了第一期周刊插画杂志《波西米亚》
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-cubanmagazinesbohemiasocialcarteles-124:
+    claim: 在整个拉丁美洲具有很高传阅度的《波希米亚》杂志，则成为了表达反对富尔亨西奥·巴蒂斯塔政权声音的主要平台
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanmagazinesbohemiasocialcarteles-125:
+    claim: 马萨格尔还与其兄弟一起合办了《海报》，于1919年创刊
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/conrado-massaguer:
+  claim-conradomassaguer-126:
+    claim: 《社交》杂志由康纳德·马萨格尔（Conrado Massaguer, 1889—1965）创刊，他是一名才华横溢的多面手
+    outcome: supported
+    reason: 原文逐字支持
+  claim-conradomassaguer-127:
+    claim: 1910年，他与劳雷亚诺·罗德里格斯·卡斯特（Laureano Rodríguez Castells，生卒不详）合伙成立了一家名为墨丘利奥（Mercurio）的广告公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-conradomassaguer-128:
+    claim: 1913年，他与自己的兄弟奥斯卡（Oscar）一起，创办了自己的第一本杂志，《图像》（Gráfico）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-conradomassaguer-129:
+    claim: 其中，他塑造的马萨女孩（Massa-Girl）颇具特色，这是一个充满活力的年轻女性形象，也是马萨格尔版本的美国贝蒂女孩（American Petty
+      girl）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-conradomassaguer-130:
+    claim: 同年马萨格尔又创办了一个儿童杂志——《大拇指汤姆》（Pulgarcito）
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/social-magazine-design:
+  claim-socialmagazinedesign-131:
+    claim: 1916年，马萨格尔出版了第一期《社交》杂志，这是一本持续发行至1938年的月刊
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-socialmagazinedesign-132:
+    claim: 它的目标受众是中产和上层阶级富裕的古巴人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-socialmagazinedesign-133:
+    claim: 它 印刷精美，其内容涵盖从艺术与建筑，到运动、卫生、时尚以及政治（图29.01）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-socialmagazinedesign-134:
+    claim: 除了亲自绘制绝大多数封面，马萨格尔还创作了商标，以及部分版块的标题、插图和讽刺漫画
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/jaime-valls:
+  claim-jaimevalls-135:
+    claim: 瓦尔斯出生于西班牙的加泰罗尼亚地区，1901年他18岁时来到哈瓦那
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jaimevalls-136:
+    claim: 他曾在巴塞罗那学习雕塑，在那里他汲取了现代主义和西班牙新艺术风格的文化
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jaimevalls-137:
+    claim: 在哈瓦那，瓦尔斯很快成长为一名成功的漫画家、插画家和海报设计师，并迅速发展成古巴最为杰出的广告艺术家
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-jaimevalls-138:
+    claim: 他把自己的广告称为“图形宣传”（graphic propaganda），并受美国模式的影响，成立了自己的“宣传局”（publicity bureau）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jaimevalls-139:
+    claim: 不像马萨格尔速写形式的绘画那样能迅速完成，瓦尔斯的广告画往往极其细致
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/afro-cuban-magazine-covers:
+  claim-afrocubanmagazinecovers-140:
+    claim: 20 世纪 30 年代中期，一些古巴的现代艺术家接受了古巴黑人（Afro-Cuban）的主题，譬如对黑皮肤舞者和乡村生活场景的描绘
+    outcome: supported
+    reason: 原文逐字支持
+  claim-afrocubanmagazinecovers-141:
+    claim: 安德烈斯和其他商业艺术家也不失时机地将这个意象运用到杂志封面上
+    outcome: supported
+    reason: 原文逐字支持
+  claim-afrocubanmagazinecovers-142:
+    claim: 从而与之前封面上那些身着惹眼的美国或欧洲最新时装的都市女性形象形成了鲜明的对比
+    outcome: supported
+    reason: 原文逐字支持
+units/procedures/cuban-film-poster-silkscreen:
+  claim-cubanfilmpostersilkscreen-143:
+    claim: 20世纪40年代初，在电影海报设计方面有了突破性的进展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanfilmpostersilkscreen-144:
+    claim: 曾在国立美术学院学习绘画、素描和雕塑的埃拉迪奥·里瓦达拉（Eladio Rivadulla）开始用低成本的丝网印刷技术来设计和印刷海报
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanfilmpostersilkscreen-145:
+    claim: 里瓦达拉获得了来自电影分销商的设计委托，并和他们一起协商创意理念、预算和其他事项
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cubanfilmpostersilkscreen-146:
+    claim: 第二次世界大战后，里瓦达拉继续制作电影海报，而其开创性的丝网印刷技术成为古巴海报艺术家的一个重要先例
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/rivadulla-tarzan-poster:
+  claim-rivadullatarzanposter-147:
+    claim: 里瓦达拉为美国和墨西哥电影设计了自己的第一张海报
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-rivadullatarzanposter-148:
+    claim: 1942年他为《人猿泰山与神秘宝藏》（Tarzan y el Tesoro Oculto）设计的海报让观众兴奋不已
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rivadullatarzanposter-149:
+    claim: 用大胆的颜色，海报以漫画风格绘制，刻画了一位肌肉健硕、在丛林中蹿上跃下的泰山
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rivadullatarzanposter-150:
+    claim: 海报中还结合了跳跃的老虎和一群横冲直撞的大象的形象
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/porfirio-diaz:
+  claim-porfiriodiaz-151:
+    claim: 曾任将军的波费里奥·迪亚斯（Porfirio Díaz），1876年推翻了对手施巴斯坦·莱尔多（Sebastian Lerdo）的统治成为了墨西哥的总统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-porfiriodiaz-152:
+    claim: 迪亚斯对墨西哥的统治一直延续到1910年，这一时期被称为“波费里奥时代”（Porfiriato）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-porfiriodiaz-153:
+    claim: 在他的统治下，墨西哥经历了一段强劲的经济增长期
+    outcome: supported
+    reason: 原文逐字支持
+  claim-porfiriodiaz-154:
+    claim: 但小部分富有精英和大量贫困未受教育的农民之间的贫富差距依然十分悬殊
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/ferrocarriles-nacionales:
+  claim-ferrocarrilesnacionales-155:
+    claim: 迪亚斯在一个由“科学家”（científicos）或知识分子组成的理事会的协助下执政，他们为迪亚斯提供了经济、社会规划及政策方面的建议
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ferrocarrilesnacionales-156:
+    claim: 1909年将不同的铁路线合并成一家统一的国营公司——墨西哥国家铁路（Ferrocarriles Nacionales de México，FNM）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ferrocarrilesnacionales-157:
+    claim: 迪亚斯逐步完成了墨西哥基础设施的建设
+    outcome: supported
+    reason: 原文逐字支持
+units/events/mexican-revolution-1910:
+  claim-mexicanrevolution1910-158:
+    claim: 墨西哥革命的一个主要诱因是失地大众的贫困状况
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanrevolution1910-159:
+    claim: 批评迪亚斯政权的人包括反再选举运动的领袖弗朗西斯科·马德罗（Francisco Madero）和几个叛军领导人，如埃米利亚诺·萨帕塔（Emiliano
+      Zapata）和潘科·维拉（Pancho Villa）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanrevolution1910-160:
+    claim: 他们都指挥着几支游击队伍
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanrevolution1910-161:
+    claim: 始于1910年的这场革命，与百年庆典恰好发生在同一年
+    outcome: supported
+    reason: 原文逐字支持
+units/events/venustiano-carranza-constitution-1917:
+  claim-venustianocarranzaconstitution1917-162:
+    claim: 1915 年 5 月，卡兰萨就任首相，很快，他组织了立宪大会，并在会上制定了新的墨西哥宪法
+    outcome: supported
+    reason: 原文逐字支持
+  claim-venustianocarranzaconstitution1917-163:
+    claim: 该宪法于 1917 年通过，其中包括赋予政府各种权力，包括重新分配土地，限制天主教会的势力，并为工人提出新的权利
+    outcome: supported
+    reason: 原文逐字支持
+  claim-venustianocarranzaconstitution1917-164:
+    claim: 1919年，卡兰萨的军队谋杀了萨帕塔
+    outcome: supported
+    reason: 原文逐字支持
+  claim-venustianocarranzaconstitution1917-165:
+    claim: 直接导致了卡兰萨的下台与阿尔瓦罗·奥布里贡（Álvaro Obregón）将军的上任
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/jose-vasconcelos:
+  claim-josevasconcelos-166:
+    claim: 奥布里贡任命作家、哲学家和政治人物乔斯·瓦斯康塞洛斯（José Vasconcelos）为公共教育部长
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josevasconcelos-167:
+    claim: 并拨出大笔资金用于一个雄心勃勃的教育工程，其中包括学校建设、招聘并培训教师，以及诸如露天学校（Open Air Schools）等特殊项目
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josevasconcelos-168:
+    claim: 瓦斯康塞洛斯创造了一种新型的乡村学校——人民之家（La Casa del Pueblo）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josevasconcelos-169:
+    claim: 在瓦斯康塞洛斯出任教育部长的四年任期内，他创办了一千多所这样的学校
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josevasconcelos-170:
+    claim: 在1925年出版的著作《宇宙种族》（La Raza Cósmica）中，瓦斯康塞洛斯写道
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/mexican-muralism:
+  claim-mexicanmuralism-171:
+    claim: 瓦斯康塞洛斯也是墨西哥壁画运动的发起人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanmuralism-172:
+    claim: 他聘用了许多艺术家如迭戈·里弗拉（Diego Rivera）、乔斯·奥罗兹科（José Orozco）和戴维·阿尔法罗·锡奎罗斯（David
+      Alfaro Siquieros）等在学校里及墨西哥城里的新公共教育秘书处
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanmuralism-173:
+    claim: 瓦斯康塞洛斯鼓励壁画家们利用本土题材创作，并将之作为一种强调民族身份的手段
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanmuralism-174:
+    claim: 他认为，人们的种族混合可能会成为充满活力的新文明的源泉
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/lazaro-cardenas:
+  claim-lazarocardenas-175:
+    claim: 土地改革一直等到拉扎罗·卡德纳斯（Lázaro Cárdenas）于1934年至1940年执政时才得以实现
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lazarocardenas-176:
+    claim: 他将4400万英亩的庄园土地划拨出来分给农民们，并主要通过一些被称为“村社”（ejidos）的集体组织实现
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lazarocardenas-177:
+    claim: 像莫里斯一样，卡德纳斯将资本主义与工业化的斑斑劣迹相联系，其中包括都市化、开发、浪费、劣质商品等等
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lazarocardenas-178:
+    claim: 他赞颂工匠是美的缔造者，并观察到如果他们能够恰到好处地使用机器，工匠的艺术感仍将得以表现
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lazarocardenas-179:
+    claim: 1938 年 3 月，卡德纳斯没收了全墨西哥的石油资源并将美国和英荷石油公司国有化
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lazarocardenas-180:
+    claim: 几个月后他创立了墨西哥石油公司（Petróleos Mexicanos, PEMEX）
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/ejido-collective-land:
+  claim-ejidocollectiveland-181:
+    claim: 在“村社”中，被划给各个村庄村民的土地是集体所有的，而且也是最经常一起耕种的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ejidocollectiveland-182:
+    claim: 卡德纳斯的“村社”想法可能源自苏联的集体农庄（kolkhoz）或者是20世纪20年代末期由约瑟夫·斯大林（Joseph Stalin）发起的合作农场运动
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ejidocollectiveland-183:
+    claim: 不同之处在于墨西哥总统不主张国家拥有土地的所有权，也不认为国家可以剥夺土地所带来的自然增长的利润
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/hannes-meyer-mexico:
+  claim-hannesmeyermexico-184:
+    claim: 他还邀请曾于1938年第一次访问墨西哥的包豪斯前任校长汉斯·麦耶（Hannes Meyer）为墨西哥城的国立理工学院设立一个城市规划研究所
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-hannesmeyermexico-185:
+    claim: 翌年，麦耶按要求圆满完成了任务
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-hannesmeyermexico-186:
+    claim: 并为墨西哥全国所有医院确定了建筑规范
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/mexico-deco-nationalist-motifs:
+  claim-mexicodeconationalistmotifs-187:
+    claim: 墨西哥的装饰艺术风格的设计师倾向于采用当地的民俗或前西班牙风格的主题，试图像其他拉丁美洲国家一样将现代主义和民族主义结合起来
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicodeconationalistmotifs-188:
+    claim: 陶艺家将来自玛雅或阿兹特克陶器的图案恰到好处地与现代陶瓷结合起来，因为这些图案可以从属于简单容器的造型
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicodeconationalistmotifs-189:
+    claim: 但是饰有该类图案的定制家具设计却没那么成功
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-mexicodeconationalistmotifs-190:
+    claim: 前西班牙装饰风格也被西班牙政府运用在1929年在西班牙塞利维亚（Seville）伊比利亚美洲展览（Iberoamerican Exhibition）的新玛雅展馆中
+    outcome: supported
+    reason: 原文逐字支持
+units/works/mexico-deco-public-buildings:
+  claim-mexicodecopublicbuildings-191:
+    claim: 装饰艺术风格的确对现代墨西哥建筑产生了强烈的影响，并且在墨西哥城的一些公共建筑和私人住宅上表现得尤为明显
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-mexicodecopublicbuildings-192:
+    claim: 其中比较有代表性的公共建筑包括：墨西哥铁路职工建设联盟（he Edificio de la Alianza de Ferrocarrileros
+      Mexicanos）、警局与消防局（the Estación de Policia y Bomberos）、安东尼奥·卡索中央电话（Central de
+      Teléfonos Antonio Caso）以及墨西哥银行（Banco de Mexico）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicodecopublicbuildings-193:
+    claim: 主要建在墨西哥城中的几个开发区或“科洛涅阿斯”（colonias）里
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicodecopublicbuildings-194:
+    claim: 铁匠设计了图案精巧的门和栏杆，现代照明设施是定制的，木匠负责安装装饰面板，而陶艺家则负责创造建筑的外墙装饰
+    outcome: supported
+    reason: 原文逐字支持
+units/works/mexican-single-handle-plow:
+  claim-mexicansinglehandleplow-195:
+    claim: 19世纪90年代，主要工具还是一只单把犁，使用时农民把犁钩在牛角上，依靠推力而非拉力使之工作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicansinglehandleplow-196:
+    claim: 当双把犁刚刚被引进时，农民经常会砍掉一只手柄，使之用起来像他们已经习惯的单把犁
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicansinglehandleplow-197:
+    claim: 一家美国农用器具公司开始专门为出口制造单把犁，而这些产品一直到了20世纪也颇有市场
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicansinglehandleplow-198:
+    claim: 本地工厂也开始制造农用设备，到20世纪30年代末，大约有了15家加工企业
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/anahuac-car:
+  claim-anahuaccar-199:
+    claim: 20世纪20年代初，还曾有一家墨西哥公司尝试着营销一种专门为国内市场消费而设计的汽车
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anahuaccar-200:
+    claim: 该车由一家美国公司制造，并依据阿兹特克文明中心将之命名为阿纳瓦克（Anáhuac）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anahuaccar-201:
+    claim: 不过总共也只生产了四台
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anahuaccar-202:
+    claim: 未曾制造过自己的汽车，虽然一些主要的美国汽车公司都在当地开设了汽车装配厂
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/tnca:
+  claim-tnca-203:
+    claim: 早在1915年，卡兰萨总统授权成立国家航空制造工厂（Talleres Nacionales de Construcciones Aeronáuticas，TNCA），开启了墨西哥的军用航空工业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tnca-204:
+    claim: TNCA由政府里新成立的航空部的领导古斯塔沃·萨利纳斯（Gustavo Salinas）负责监督
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tnca-205:
+    claim: 由两位工程师负责指导：其中一位是墨西哥人，胡安·吉列尔莫·维拉萨纳（Juan Guillermo Villasana，生卒不详）；另一位是意大利人，弗朗西斯科·桑塔里尼（Francisco
+      Santarini, 1883—1954）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tnca-206:
+    claim: 刚开始，TNCA作为一家维修店，为政府拥有的为数不多的几架外国飞机提供服务，但很快便开始制造自己设计的飞机
+    outcome: supported
+    reason: 原文逐字支持
+units/works/anahuac-propeller:
+  claim-anahuacpropeller-207:
+    claim: 维拉萨纳是墨西哥航空的先驱，1912年因其设计的新型螺旋桨而为人熟知
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-anahuacpropeller-208:
+    claim: 这种螺旋桨使用了几种不同的木材，使飞机能够更容易上升与下降
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anahuacpropeller-209:
+    claim: 该螺旋桨被称为阿纳瓦克螺旋桨（Anáhuac propeller），并在航空领域逐渐广为人知
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anahuacpropeller-210:
+    claim: A系列配备的所有零件都是在墨西哥设计的，特别是阿纳瓦克螺旋桨和那台旋转式引擎，后者同样有着一个爱国的名字，“阿扎塔尔”（Azatl，即纳瓦特语中的“白苍鹭”）
+    outcome: supported
+    reason: 原文逐字支持
+units/works/tnca-a-series:
+  claim-tncaaseries-211:
+    claim: 1916年，TNCA完成了首次出厂的两架飞机，其中一架是双翼飞机，也是第一架“A系列”的飞机
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-tncaaseries-212:
+    claim: 这两架飞机配备的是进口引擎
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tncaaseries-213:
+    claim: A系列配备的所有零件都是在墨西哥设计的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tncaaseries-214:
+    claim: 虽然TNCA继续设计并生产了包括B系列和E系列在内的一些新机型，但也开始拷贝外国飞机机型，并将进口发动机用于自己原有的机型中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tncaaseries-215:
+    claim: 到1940年工厂关闭时，政府关停了本国飞机的生产，并恢复了之前购买进口飞机的政策
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/el-mundo-ilustrado:
+  claim-elmundoilustrado-216:
+    claim: 其中最受欢迎的是《世界画报》（El Mundo Ilustrado），这是一本1894年创刊，原名为《世界画报周刊》（El Mundo Semanario
+      Ilustrado）的杂志，于1900年改名
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elmundoilustrado-217:
+    claim: 《世界画报》依然是一本严肃刊物，涵盖了经济、科学、文学和艺术等各领域
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elmundoilustrado-218:
+    claim: 该刊物的目标旨在表现的是迪亚斯执政期现代性的进程，而不是站在一个批评的对立面上
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elmundoilustrado-219:
+    claim: 括轮转印刷机和排字机。该杂志社有三个视觉创作部门：一个负责创作原创艺术作品，另一个负责版画制作，第三个负责摄影
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/julio-ruelas-ch29:
+  claim-julioruelasch29-220:
+    claim: 它的主编是律师、新闻记者兼学者杰斯·鲁塔（Jesús Urueta），而其首席艺术家是胡利奥·鲁拉斯，此人在刊物上留下了永久的 视觉印记
+    outcome: supported
+    reason: 原文逐字支持
+  claim-julioruelasch29-221:
+    claim: 鲁拉斯为《现代评论》撰稿前，他曾留学德国，并深受浪漫主义画派和丢勒的版画吸引
+    outcome: supported
+    reason: 原文逐字支持
+  claim-julioruelasch29-222:
+    claim: 法国象征主义对他影响也很大，在他很多绘画作品中都出现了某个死亡的元素
+    outcome: supported
+    reason: 原文逐字支持
+  claim-julioruelasch29-223:
+    claim: 鲁拉斯为《现代评论》设计的一个报头，描绘了一位被毒蛇缠绕，仰卧的裸体女性，蛇身将她绑定在题头的字母上
+    outcome: supported
+    reason: 原文逐字支持
+  claim-julioruelasch29-224:
+    claim: 而鲁拉斯则可比肩于《黄皮书》的首席艺术家奥博利·比亚兹莱（Aubrey Beardsley）
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/revista-moderna-ch29:
+  claim-revistamodernach29-225:
+    claim: 波费里奥时期主导性的文化杂志是在1898年至1911年间发行的《现代评论》（Revista Moderna）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-revistamodernach29-226:
+    claim: 并出版了许多西班牙语译作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-revistamodernach29-227:
+    claim: 在发行期间，《现代评论》被一些人认为是拉丁美洲的现代主义文学的主要声音
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-revistamodernach29-228:
+    claim: 在许多方面，《现代评论》都堪比于英国的《黄皮书》（The Yellow Book）
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/el-hijo-de-el-ahuizote-posada:
+  claim-elhijodeelahuizoteposada-229:
+    claim: 当时敢于批评政府的杂志很少，《阿胡维佐特之子》（El Hijo de El Ahuizote）是其中的代表
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elhijodeelahuizoteposada-230:
+    claim: 这本杂志创刊于1885年，并以讽刺漫画见长
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elhijodeelahuizoteposada-231:
+    claim: 它曾刊载过被视为墨西哥讽刺漫画和政治卡通之父的乔斯·瓜达卢佩·波萨达（José Guadalupe Posada）的许多作品
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/multicolor-transitional-magazine:
+  claim-multicolortransitionalmagazine-232:
+    claim: 这些新的周刊包括《缤纷》（Multicolor）、《插画周刊》（La Ilustración Semanal）、《墨西哥画报》（La Ilustración
+      Mexicana）以及《艺术评论》（Revista de Arte）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-multicolortransitionalmagazine-233:
+    claim: 《缤纷》是一份过渡性刊物，以刊载批判弗朗西斯科·马德罗的讽刺漫画而著称
+    outcome: supported
+    reason: 原文逐字支持
+  claim-multicolortransitionalmagazine-234:
+    claim: 在其短暂的出版时间内，《缤纷》刊发了许多在后来成就斐然的年轻艺术家的绘画作品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-multicolortransitionalmagazine-235:
+    claim: 其中包括埃内斯托·“厄尔尚戈”·加西亚·卡布拉尔（Ernesto “El Chango” García Cabral, 1890—1968），他后来成为了墨西哥的代表性插画家之一
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/revista-de-revistas:
+  claim-revistaderevistas-236:
+    claim: 另一份重要的周刊画报是创刊于1910年的《精品杂志》（Revista de Revistas）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-revistaderevistas-237:
+    claim: 到了20世纪20年代，它已经成为了当代墨西哥人生活的一本历史大事记
+    outcome: supported
+    reason: 原文逐字支持
+  claim-revistaderevistas-238:
+    claim: 相比于迪亚斯执政期间价格昂贵的各类画报，《精品杂志》相对便宜，并且更加面向大众
+    outcome: supported
+    reason: 原文逐字支持
+  claim-revistaderevistas-239:
+    claim: 许多《精品杂志》的封面都是由埃内斯托·加西亚·卡布拉尔完成的
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/miguel-covarrubias:
+  claim-miguelcovarrubias-240:
+    claim: 不同寻常的是，他并非在墨西哥，而是在纽约逐渐树立起自己的声誉
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-miguelcovarrubias-241:
+    claim: 在1924年迁居纽约之前，他曾为墨西哥的各类小型杂志社撰稿
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-miguelcovarrubias-242:
+    claim: 在纽约，他成为了一位服务于《名利场》和《纽约客》，声名卓著的插画家和讽刺漫画家
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-miguelcovarrubias-243:
+    claim: 1930年年初，他曾前往亚洲旅行，结果是完成了一本由他自己自作自画的著作《巴厘岛》（Island of Bali）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-miguelcovarrubias-244:
+    claim: 20世纪40年代初，回到墨西哥后，科瓦鲁比亚斯开始在国立艺术学院里教授人类学，并成为了舞蹈系的负责人
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/mexican-advertising-porfirian:
+  claim-mexicanadvertisingporfirian-245:
+    claim: 在迪亚斯执政期间，广告的受众绝大多数是城里的中产阶级
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanadvertisingporfirian-246:
+    claim: 墨西哥的广告主要出现在周刊杂志和日报上
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanadvertisingporfirian-247:
+    claim: 在波费里奥时代，大多数的商品依赖于进口，因而许多广告也是在国外设计制作，主要是法国和美国，然后会将之变成西班牙语版本在墨西哥出版
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanadvertisingporfirian-248:
+    claim: 大型的百货公司也设有自己的宣传部门用于制作自己的广告和产品目录
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/maxims-advertising-cav:
+  claim-maximsadvertisingcav-249:
+    claim: 马克西姆斯（Maxim's）是当时颇具代表性的广告公司之一，它由西班牙艺术家马克斯·拉莫斯（Máximo Ramos，生卒不详）于1909年创办
+    outcome: supported
+    reason: 原文逐字支持
+  claim-maximsadvertisingcav-250:
+    claim: 马克西姆斯是墨西哥广告公司中第一批创制自己作品的公司
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-maximsadvertisingcav-251:
+    claim: 该公司工作室中最杰出的艺术家是曼努埃尔·阿古斯丁·洛佩斯（Manuel Agustín López，生卒不详），人们通常称他为“凯武”（Cav）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-maximsadvertisingcav-252:
+    claim: 让人不由得想起德国海报艺术家路德维希·霍尔韦因（Ludwig Hohlwein）作品中的男性形象
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/mexican-chromo-calendar:
+  claim-mexicanchromocalendar-253:
+    claim: 年历之后发展起来的是插图日历或在20世纪30年代开始流行的所谓“克罗姆”（chromo，即彩色式版印画）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanchromocalendar-254:
+    claim: “克罗姆”所具有的吸引力直接导致了人们开始抵制对曾经处于市场主导地位，以循环图像为特点的美国日历
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanchromocalendar-255:
+    claim: 主要广告商家是香烟和啤酒公司，它们将自己的产品融入了民族主义意象之中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicanchromocalendar-256:
+    claim: 从前西班牙时代的传说故事到描绘微笑着的乡村劳工和“墨西哥骑手”的画面
+    outcome: supported
+    reason: 原文逐字支持
+units/works/leyenda-de-los-volcanes-calendar:
+  claim-leyendadelosvolcanescalendar-257:
+    claim: 其中一个最受欢迎的图像是1941年为鹰牌(El Aguila)香烟设计的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-leyendadelosvolcanescalendar-258:
+    claim: 这幅作品被命名为《火山传说》（La leyenda de los volcanes）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-leyendadelosvolcanescalendar-259:
+    claim: 展示的是一个源自伊斯塔西瓦特尔火山（Iztacíhuatl）传说的场景，描述了阿兹特克公主嫁给另一个部落的王子的故事
+    outcome: supported
+    reason: 原文逐字支持
+  claim-leyendadelosvolcanescalendar-260:
+    claim: 这幅由杰斯·埃尔格拉（Jesús de la Helguera, 1910—1971）创作的绘画
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/mexican-cinema-golden-age:
+  claim-mexicancinemagoldenage-261:
+    claim: 不过，1931年引入有声电影之后，这些美国工作室的优势丧失了，因为它们很难找到具有令人信服的西班牙语口音的演员
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicancinemagoldenage-262:
+    claim: 经历了20世纪20年代十余年的原地踏步状态，墨西哥电影产业得以复兴并进入了一个“黄金时代”
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicancinemagoldenage-263:
+    claim: 墨西哥明星如坎蒂纳弗拉斯（Cantinflas）、乔奇·内格雷特（Jorge Negrete）以及多洛雷斯·戴尔·里奥（Dolores del
+      Rio）等主宰了墨西哥及其他许多拉美国家的屏幕
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mexicancinemagoldenage-264:
+    claim: 强有力的视觉电影海报则出现在早期的有声电影中，并在此后繁荣发展
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/vargas-publicidad:
+  claim-vargaspublicidad-265:
+    claim: 20世纪30年代最大的宣传机构是瓦加斯广告（Vargas Publicidad）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-vargaspublicidad-266:
+    claim: 该公司由胡安·安东尼奥·瓦加斯·奥坎波（Juan Antonio Vargas Ocampo, 1901—1955）领导
+    outcome: supported
+    reason: 原文逐字支持
+  claim-vargaspublicidad-267:
+    claim: 此前他还曾创办过流行杂志《蜿蜒》和《精品杂志》，他自1931年起涉足电影宣传领域
+    outcome: supported
+    reason: 原文逐字支持
+  claim-vargaspublicidad-268:
+    claim: 公司创办的头几年里，瓦加斯麾下聚集了一大批年轻艺术家，其中包括莱奥波多·门多萨（Leopoldo Mendoza, 1921—1994），他是在瓦加斯工作室从学徒起步的
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/josep-renau-film-posters:
+  claim-joseprenaufilmposters-269:
+    claim: 在戏剧和历史电影中，一种独特的风格也在逐渐形成
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joseprenaufilmposters-270:
+    claim: 该风格主要由因西班牙内战而作为难民移民至墨西哥的约瑟夫·雷诺（Josep Renau, 1907—1982）塑造
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-joseprenaufilmposters-271:
+    claim: 雷诺曾受约翰·哈特菲尔德（John Heartfield）的照片蒙太奇技术、各类先锋艺术家充满棱角的绘画风格以及俄罗斯先锋派平面设计的影响
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-joseprenaufilmposters-272:
+    claim: 将海报视为一个整体，而不仅是饰以字体的插画
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/francisco-diaz-de-leon:
+  claim-franciscodiazdeleon-273:
+    claim: 部分该出版社的早期出版物主要是由弗朗西斯科·迪亚斯·德·莱昂（Francisco Diaz de León, 1897—1975）设计的，后来他还成立了书籍艺术学院（Escuela
+      de Artes del Libro）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-franciscodiazdeleon-274:
+    claim: 通过法国艺术家吉恩·查洛（Jean Charlot），迪亚斯·德·莱昂对木刻产生了浓厚的兴趣，他重新发现了乔斯·瓜达卢佩·波萨达
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franciscodiazdeleon-275:
+    claim: 在1925年的迪亚斯·德·莱昂为编辑文化出版的马里亚诺·席尔瓦和阿瑟维思（Mariano Silva y Aceves）的诗集
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franciscodiazdeleon-276:
+    claim: 翌年，他设计了曼努埃尔·图森（Manuel Toussaint）的《瓦哈卡》（Oaxaca），创作了风格鲜明的木刻版画封面和内页插图
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franciscodiazdeleon-277:
+    claim: 1937年，公共教育部批准迪亚斯·德·莱昂的提议，资助成立墨西哥书籍艺术学院
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franciscodiazdeleon-278:
+    claim: 直到1956年，迪亚斯·德·莱昂都一直是学校的负责人
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/estridentismo:
+  claim-estridentismo-279:
+    claim: 这是一个由诗人曼努埃尔·梅普尔斯·阿瑟斯（Manuel Maples Arces, 1898—1981）于 1922 年至 1927 年间领导的先锋组织
+    outcome: supported
+    reason: 原文逐字支持
+  claim-estridentismo-280:
+    claim: 1921 年年末，梅普尔斯·阿瑟斯在《环球画报》上发表了首个 Estridentistas 宣言
+    outcome: supported
+    reason: 原文逐字支持
+  claim-estridentismo-281:
+    claim: 阿瑟斯极力赞美了现代机器，同时，他还批判了墨西哥过去的文化，并提出了一种新的前卫美学
+    outcome: supported
+    reason: 原文逐字支持
+  claim-estridentismo-282:
+    claim: 立体主义、达达、未来主义、俄国构成主义，以及德国表现主义都对 Estridentistas 的诗人和艺术家产生 了影响
+    outcome: supported
+    reason: 原文逐字支持
+units/works/urbe-suppoema-cover:
+  claim-urbesuppoemacover-283:
+    claim: '随后出版的是阿瑟斯的长诗《城市：五章回布尔什维克超级诗歌》（Urbe: superpoemabolchevique en 5 cantos）'
+    outcome: supported
+    reason: 原文逐字支持
+  claim-urbesuppoemacover-284:
+    claim: 并由吉恩·查洛（Jean Charlot）设计了木刻版画封面
+    outcome: supported
+    reason: 原文逐字支持
+  claim-urbesuppoemacover-285:
+    claim: 封面上放置了一个大标题字，并配上模板字体及两座大型公寓楼的图像，以象征书中诗歌的城市主题
+    outcome: supported
+    reason: 原文逐字支持
+  claim-urbesuppoemacover-286:
+    claim: 中性色背景上所选择的红色和黑色让人不由得联想到俄罗斯构成主义对于颜色的偏爱
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/irradiador-horizonte-covers:
+  claim-irradiadorhorizontecovers-287:
+    claim: '该社发行了两本杂志：《照明者：国际先锋评论》(Irradiador: Revista Internacional de Vanguardia)
+      和《地平线》'
+    outcome: supported
+    reason: 原文逐字支持
+  claim-irradiadorhorizontecovers-288:
+    claim: 《照明者》的块状封面标题字母和大数字显示了该组织对俄罗斯构成主义的兴趣
+    outcome: supported
+    reason: 原文逐字支持
+  claim-irradiadorhorizontecovers-289:
+    claim: 并体现了亚历山大·罗琴科（Alexander Rodchenko）一年前为苏联文学杂志Lef的类似设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-irradiadorhorizontecovers-290:
+    claim: 《地平线》的封面则是由其编辑操刀——他们是两位与Estridentistas有关联的艺术家，莱奥波多·门迪兹（Leopoldo Méndez,
+      1902—1969）和拉蒙·阿尔瓦·德·拉·加农
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/editorial-cultura:
+  claim-editorialcultura-291:
+    claim: 1916年，胡里奥·托里（Julio Torri）、拉斐尔·洛拉和查韦斯（Rafael Loera y Chávez）、阿古斯丁·洛拉和查韦斯（Agustín
+      Loera y Chávez），以及历史学家曼努埃尔·图森（Manuel Toussaint），所有当时的文化领军人物，合办了编辑文化（Editorial
+      Cultura）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-editorialcultura-292:
+    claim: 他们不仅对在国内传播经典文学著作，而且对关于墨西哥文化的书籍有着浓厚的兴趣
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-editorialcultura-293:
+    claim: 他们出版了许多由墨西哥艺术新革命的有力支持者杰拉尔多·马利洛（Gerardo Murillo）以笔名阿托博士出版（Dr. Atl）的著作
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/sep-education-publishing:
+  claim-sepeducationpublishing-294:
+    claim: 1920年，乔斯·瓦斯康塞洛斯成为墨西哥的第一任公共教育部部长，他启动了一个教育和文化计划
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sepeducationpublishing-295:
+    claim: 涉及大量书籍、小册子、传单和其他宣传材料的出版
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sepeducationpublishing-296:
+    claim: 由于瓦斯康塞洛斯主管的印刷材料都要求必须着重关注设计
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sepeducationpublishing-297:
+    claim: 政府出版物的水平得到很大提高
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/valerio-prieto-book-design:
+  claim-valerioprietobookdesign-298:
+    claim: 这些书很有可能是由画家瓦莱里奥·普列托（Valerio Prieto, 1882—1932）设计的，因为这位艺术家之前有过设计藏书票的经验
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-valerioprietobookdesign-299:
+    claim: 普列托的设计手法是从印刷史中汲取最佳案例为己所用
+    outcome: supported
+    reason: 原文逐字支持
+  claim-valerioprietobookdesign-300:
+    claim: 为荷马的《伊利亚特》（Iliad）设计的页面布局
+    outcome: supported
+    reason: 原文逐字支持
+  claim-valerioprietobookdesign-301:
+    claim: 威廉·莫里斯的凯尔姆斯科特出版社（The Kelmscott Press）出版的书籍也对其产生了影响
+    outcome: supported
+    reason: 原文逐字支持
+units/works/lecturas-clasicas-para-ninos:
+  claim-lecturasclasicasparaninos-302:
+    claim: 这部两卷本的图书出版于1924年和1925年
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lecturasclasicasparaninos-303:
+    claim: 该书由瓦斯康塞洛斯发起，并由艺术家罗伯托·蒙特内格罗和加布里埃尔·费尔南德斯·莱德斯马（Gabriel Fernández Ledesma,
+      1900—1983）设计并绘制
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lecturasclasicasparaninos-304:
+    claim: 但他们在每个故事中都加入了小幅的木刻版画插图和放大的首字母，以保持全书版面上的一致性
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lecturasclasicasparaninos-305:
+    claim: 在每个故事结尾，都会出现一个小小的装饰图形，要么是前西班牙图案，要么是动物的造型
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/grupo-30-30:
+  claim-grupo3030-306:
+    claim: 也正是在那年，他和费尔南德斯·莱德斯马以及其他28位艺术家一起创立了“30-30集团”（i30—30；Group）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-grupo3030-307:
+    claim: 旨在挑战美术院校的传统艺术教育，寻求将之与贸易学校融合的机会
+    outcome: supported
+    reason: 原文逐字支持
+  claim-grupo3030-308:
+    claim: 并希望将之转变成服务于大众，而非精英小团体的一所公共艺术学校
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-grupo3030-309:
+    claim: 1929年，美术学院的主任任命迪亚斯·德·莱昂负责一间印刷工坊
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/francisco-eppens-stamps:
+  claim-franciscoeppensstamps-310:
+    claim: 其中艺术家弗朗西斯科·彭斯（Francisco Eppens, 1913—1990）在 1935 年到 1953 年间
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franciscoeppensstamps-311:
+    claim: 运用艺术装饰风格的绘画和字体根据不同主题创作了几百枚邮票的创新设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franciscoeppensstamps-312:
+    claim: 彭斯的设计不仅用凹版印刷替代了木刻版画，而且还运用了复杂的喷枪绘画
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franciscoeppensstamps-313:
+    claim: 卡德纳斯执政期间，邮票史诗般 地描绘了农村和工厂工人，同时也表现了政府的抗疟疾、文化建设和再造林等运动
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/sotpe-machete:
+  claim-sotpemachete-314:
+    claim: 技工、画家及雕塑家联盟（Sindicato de Obreros Técnicos, Pintores y Sculptores，缩写为SOTPE）于1923年成立
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sotpemachete-315:
+    claim: 在SOTPE，第一个由艺术家组织的社团的领袖中，包括泽维尔·格雷罗（Xavier Guerrero，1896—1974）、迭戈·里弗拉、戴维·锡奎罗斯（David
+      Siqueiros，1896—1974）和乔斯·克莱芒特·奥罗兹科（José Clemente Orozco，1883—1949）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sotpemachete-316:
+    claim: 1924年，STOPE的成员采用木刻作为表现形式，向那些他们认为没有看到他们所创作的壁画的都市工人群体宣扬革命理念
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sotpemachete-317:
+    claim: 这些艺术家创办了一本名为《开山刀》（El Machete）的报纸，这是对19世纪的政治简报的复兴
+    outcome: supported
+    reason: 原文逐字支持
+units/works/guerrero-machete-masthead:
+  claim-guerreromachetemasthead-318:
+    claim: 在泽维尔·格雷罗为其所作的报头绘画中，《开山刀》好争论的特点一目了然
+    outcome: supported
+    reason: 原文逐字支持
+  claim-guerreromachetemasthead-319:
+    claim: 画中一只手紧握砍刀手柄，刀刃上标明着报纸的名字
+    outcome: supported
+    reason: 原文逐字支持
+  claim-guerreromachetemasthead-320:
+    claim: 除了恢复这一简报传统，《开山刀》延续了几年前由一些讽刺漫画杂志
+    outcome: supported
+    reason: 原文逐字支持
+  claim-guerreromachetemasthead-321:
+    claim: 只有这份报纸的媒介采用了木刻版画而非线条绘画，同时《开山刀》的批评对象针对的是整个统治阶级而非个别政客
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/frente-a-frente:
+  claim-frenteafrente-322:
+    claim: 从1934年开始，LEAR出版了一本名为《前线对前线》（Frente a Frente）的杂志，这本杂志以阶级斗争的理念为出发点
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenteafrente-323:
+    claim: 这本杂志的头三期一般被视为其发展初期，编辑只用木刻版画作为插图
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenteafrente-324:
+    claim: 第一期的封面由莱奥波多·门迪兹（Leopoldo Mendez, 1902—1969）设计，他用了一种被称作“骷髅”（calavera）的19世纪版画风格
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-frenteafrente-325:
+    claim: 以摄影和照片蒙太奇为特色的封面，也被更多地用于展现世界大事
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenteafrente-326:
+    claim: 当时，约翰·哈特菲尔德和俄国构成主义的作品在墨西哥家喻户晓
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/taller-de-grafica-popular:
+  claim-tallerdegraficapopular-327:
+    claim: 从LEAR的灰烬中，大众图形工作室（Taller de Gráfica Popular，缩写为TGP）得以降生
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tallerdegraficapopular-328:
+    claim: 创办工作室的想法来自莱奥波多·门迪兹，他与路易斯·阿雷纳尔（Luis Arenal，1908/1909—1985）和保罗·O.希金斯（Pablo
+      O'Higgins, 1904—1983）一起，成立了这个工作室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tallerdegraficapopular-329:
+    claim: 在这里艺术家们不仅能够设计平面图形，还能制作自己的版画来宣传政治事件，促进社会事业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tallerdegraficapopular-330:
+    claim: 在其成立宣言中，TGP的成员们宣布了他们的承诺：为了服务墨西哥人民，而共同合作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tallerdegraficapopular-331:
+    claim: 最受欢迎的媒介是传单或茶盘，因为它可以结合各种媒体制作，且造价低廉
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tallerdegraficapopular-332:
+    claim: 早期活跃的艺术家包括阿尔贝托·贝尔川（Alberto Beltrán, 1923—2002）、安杰尔·布雷科（Angel Bracho, 1911—2005）
+    outcome: supported
+    reason: 原文逐字支持
+units/events/brazil-republic-1889:
+  claim-brazilrepublic1889-333:
+    claim: 在 1889 年政变推翻巴西君主制后，巴西成为共和国，现代化进程得到加速
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilrepublic1889-334:
+    claim: 在 20 世纪初，咖啡是巴西主要的出口项目，咖啡工业的成功推动了首都里约热内卢的城市化扩张进程
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-brazilrepublic1889-335:
+    claim: 大批涌入巴西的移民，主要来自意大利、葡萄牙、西班牙和德国
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilrepublic1889-336:
+    claim: 里约热内卢和圣保罗的印刷业便主要由移民，特别是意大利人创立的
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/getulio-vargas:
+  claim-getuliovargas-337:
+    claim: 1930年，统治精英被推翻，热图利奥·瓦加斯（Getúlio Vargas），巴西最南部州南里奥格兰德州（Rio Grande do Sul）的前任州长，成为新任总统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-getuliovargas-338:
+    claim: 1937年，瓦加斯独揽大权，并建立了新的国家体制（Estado Novo），直到1945年军事政变使他被迫下野
+    outcome: supported
+    reason: 原文逐字支持
+  claim-getuliovargas-339:
+    claim: 瓦加斯坚定地致力于工业化，他集中力量以加强巴西的工业独立性，特别是在军事设备生产方面
+    outcome: supported
+    reason: 原文逐字支持
+  claim-getuliovargas-340:
+    claim: 在其执政期间，瓦加斯培育出了国立钢铁工业，成立了国立汽车厂（Fábrica Nacional de Motores），并资助了当时拉丁美洲最先进的飞机工业
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/liceu-de-artes-e-oficios-sao-paulo:
+  claim-liceudearteseoficiossaopaulo-341:
+    claim: 在装饰艺术领域为熟练工人设立的巴西第一所培训学校是圣保罗艺术与贸易学院（Liceu de Artes e Oficios de Sao Paulo）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-liceudearteseoficiossaopaulo-342:
+    claim: 其前身是1873年成立的大众教学传播协会（Society for the Propagation of Popular Instruction），1882年课程改革后随之改名
+    outcome: supported
+    reason: 原文逐字支持
+  claim-liceudearteseoficiossaopaulo-343:
+    claim: 追随威廉·莫里斯的理想和英国的工艺美术运动，学校旨在为本地工业训练工匠和工人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-liceudearteseoficiossaopaulo-344:
+    claim: 它引入了一系列课程，其中既涉及机械设计，又涵盖许多实践课目，如家具制造、木工和金工以及锁具加工等
+    outcome: supported
+    reason: 原文逐字支持
+  claim-liceudearteseoficiossaopaulo-345:
+    claim: 在1905年之后，学院获得许可，开始销售来自其工作坊的家具及其他产品，就像包豪斯若干年后做的那样
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/teodoro-braga-ceramics:
+  claim-teodorobragaceramics-346:
+    claim: 在陶瓷方面，巴西的领军人物包括特奥多·罗布拉加（Teodoro Braga, 1872—1935）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-teodorobragaceramics-347:
+    claim: 罗布拉加和帕斯塔纳来自亚马逊地区的贝伦（Belém），其作品很明显地受到该地区前哥伦比亚时代马拉加拉文化（Marajoara culture）的影响
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-teodorobragaceramics-348:
+    claim: 被认为是出自罗布拉加之手的陶瓷花瓶提升了亚马逊动物的形象——尤其是甲壳虫和短吻鳄
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-teodorobragaceramics-349:
+    claim: 就像传统的马拉加拉陶器一样，罗布拉加并没有赋予这些形象象征意义
+    outcome: supported
+    reason: 原文逐字支持
+  claim-teodorobragaceramics-350:
+    claim: 罗布拉加展示了一组锻制金属的花瓶，他将马拉加拉装饰的象征性语言改造成了符合装饰艺术风格的现代主题
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/manuel-pastana-designs:
+  claim-manuelpastanadesigns-351:
+    claim: 及其学生马努尔·帕斯塔纳（Manocel Pastana, 1888—？）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-manuelpastanadesigns-352:
+    claim: 像罗布拉加一样，马努尔·帕斯塔纳也用金属创作了许多运用了动物造型的花瓶和其他物品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-manuelpastanadesigns-353:
+    claim: 除了完成的作品，帕斯塔纳还绘制了许多产品设计效果图，通常也是以亚马逊植物和动物形象进行装饰
+    outcome: supported
+    reason: 原文逐字支持
+  claim-manuelpastanadesigns-354:
+    claim: 例如，他绘制的饰以巨嘴鸟和棕榈树装饰母题的一套咖啡及茶具
+    outcome: supported
+    reason: 原文逐字支持
+  claim-manuelpastanadesigns-355:
+    claim: 便让人联想到从水果和蔬菜中获得造型灵感的韦奇伍德（Wedgwood）茶壶
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/fernando-correia-dias:
+  claim-fernandocorreiadias-356:
+    claim: 于1914年从葡萄牙移居到里约热内卢的艺术家费尔南多·科里亚·迪亚士（Fernando Correia Dias, 1893—1935）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-fernandocorreiadias-357:
+    claim: 则以绘有本土母题的陶瓷罐、盘和缸而闻名
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fernandocorreiadias-358:
+    claim: 迪亚主业是平面设计师，因此他也绘制了许多基于马拉加拉图案或亚马逊植物或动物的小插图
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fernandocorreiadias-359:
+    claim: 迪亚以“民族主义”来描述自己的小插画和陶瓷设计，并认为它们是对一种全新的巴西文化身份的确认
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/john-graz-brazil-interior:
+  claim-johngrazbrazilinterior-360:
+    claim: 欧洲现代设计在巴西第一次产生影响是通过约翰·格拉茨（John Graz, 1891—1980）的作品，他是一位在1920年来到圣保罗的瑞士艺术家
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-johngrazbrazilinterior-361:
+    claim: 他曾在日内瓦美术学院（École de Beaux Arts in Geneva）主修装饰艺术、海报设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-johngrazbrazilinterior-362:
+    claim: 也是在那里，他熟悉了路德维希·霍尔温（Ludwig Hohlwein）和其他设计师的现代海报作品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-johngrazbrazilinterior-363:
+    claim: 刚开始，格拉茨是一名插画家，并创作了不少绘画作品，但到了20世纪20年代末，他开始专注于室内设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-johngrazbrazilinterior-364:
+    claim: 他曾将钢管材料运用到自己设计的家具中，而且还曾采用铜和钢板用于其他装饰目的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-johngrazbrazilinterior-365:
+    claim: 有时，人们不仅会把格拉茨当作巴西综合设计师第一人，也会降至视他为巴西第一位在室内设计中使用金属的设计师
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/gregori-warchavchik-furniture:
+  claim-gregoriwarchavchikfurniture-366:
+    claim: 其中便包括俄罗斯移民建筑师格雷戈里·沃彻维奇克（Gregori Warchavchik，1896—1972），正是他将现代建筑引入巴西
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-gregoriwarchavchikfurniture-367:
+    claim: 格雷戈里于1923年来到圣保罗，到1928年，他为自己建造了一座房子，被认为是该国的第一个现代住宅
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-gregoriwarchavchikfurniture-368:
+    claim: 两年后，格雷戈里又建了第二所房子，即“现代主义房屋”（Casa Modernista），并将之作为展厅向公众开放
+    outcome: supported
+    reason: 原文逐字支持
+  claim-gregoriwarchavchikfurniture-369:
+    claim: 格雷戈里所设计的大量现代家具都在该展厅的不同房间里展示，这也让公众有机会看到现代室内可能的样子
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/warchavchik-furniture-series:
+  claim-warchavchikfurnitureseries-370:
+    claim: 1928年至1933年间，沃彻维奇克开发了 完整的一系列家具
+    outcome: supported
+    reason: 原文逐字支持
+  claim-warchavchikfurnitureseries-371:
+    claim: 所有的部件都遵从现代主义原则进行了设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-warchavchikfurnitureseries-372:
+    claim: 他以木材进行制作，运用不同的几何平面和体量来设计餐桌、椅子、书桌和书架
+    outcome: supported
+    reason: 原文逐字支持
+  claim-warchavchikfurnitureseries-373:
+    claim: 他用弯曲的镀铬钢管和软垫设计过椅子
+    outcome: supported
+    reason: 原文逐字支持
+  claim-warchavchikfurnitureseries-374:
+    claim: 沃彻维奇克还为保利斯塔医学协会（Paulista Association of Medicine）的阅览室设计过一张主要由不同形状的木制平面构成的长条桌、椅
+    outcome: supported
+    reason: 原文逐字支持
+units/works/brazil-philips-bakelite-radio:
+  claim-brazilphilipsbakeliteradio-375:
+    claim: 直到20世纪20年代和30年代，巴西的工厂才开始大量生产重型机械、运输设备和电器
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilphilipsbakeliteradio-376:
+    claim: 这些工厂大多是外国公司的子公司，它们的产品在国外设计，在巴西制造
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilphilipsbakeliteradio-377:
+    claim: 20世纪30年代，荷兰电子集团飞利浦制造了具有流线型外观的胶木（Bakelite）收音机
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilphilipsbakeliteradio-378:
+    claim: 当时广播刚刚流行，该产品得到了广泛销售
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/companhia-grassi-bus:
+  claim-companhiagrassibus-379:
+    claim: 位于圣保罗的格拉西公司（Companhia Grassi），一家本地的客车制造公司，在进口底盘的基础上设计并生产了许多城际巴士和其他类型的车辆
+    outcome: supported
+    reason: 原文逐字支持
+  claim-companhiagrassibus-380:
+    claim: 格拉西为圣保罗铁路公司（Sao Paulo Railway Company）的子公司通用运输公司（General Transport Company）设计了一辆公共汽车
+    outcome: supported
+    reason: 原文逐字支持
+  claim-companhiagrassibus-381:
+    claim: 因为该车气宇轩昂的外观，得到了“金刚”（King Kong）的美誉
+    outcome: supported
+    reason: 原文逐字支持
+  claim-companhiagrassibus-382:
+    claim: 格拉西的设计师还引入了流线型的公共汽车，采用了美国汽车造型的技术
+    outcome: supported
+    reason: 原文逐字支持
+  claim-companhiagrassibus-383:
+    claim: 格拉西的车辆不再具有加长的发动机架，取而代之的是一个颇具特色的汽车前脸
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/companhia-mogiana-tram:
+  claim-companhiamogianatram-384:
+    claim: 首批巴西的铁路公司中便包括成立于1872年，服务于圣保罗州和米纳斯吉拉斯州的莫吉亚铁路公司（Companhia Mogiana de Estradas
+      de Ferro）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-companhiamogianatram-385:
+    claim: 1921年，该公司生产了一种名为米卡多(Mikado)的蒸汽机车
+    outcome: supported
+    reason: 原文逐字支持
+  claim-companhiamogianatram-386:
+    claim: 并在1922年于里约举办的庆祝巴西脱离葡萄牙获得独立一百周年的纪念展会上获得了一个大奖
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-companhiamogianatram-387:
+    claim: 在1937年，该公司又推出了第一辆有轨电车，一种拥有引擎，不需要被机车头牵引的轨道车
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/novo-estado-exhibition:
+  claim-novoestadoexhibition-388:
+    claim: 但1936年瓦加斯却支持了一个举办全国活动的提案，即新国家展览（Exposição do Estado Novo）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-novoestadoexhibition-389:
+    claim: 该提案获得批准，计划启动，展览在1938年12月在里约热内卢开幕
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-novoestadoexhibition-390:
+    claim: 其目的是对抗上一个时期的分裂政治文化，并展示消除区域差异的统一政治国家的形象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-novoestadoexhibition-391:
+    claim: 巴西统一新形象的标志是一座安置在展馆入口处的直线型纪念塔，上面用巨大的浮雕字母写着“新巴西1930—1938”
+    outcome: supported
+    reason: 原文逐字支持
+units/works/brazil-new-york-fair-1939-pavilion:
+  claim-brazilnewyorkfair1939pavilion-392:
+    claim: 纽约世博会展馆由建筑师卢西奥·科斯塔（Lucio Costa, 1902—1998）和奥斯卡·尼迈耶（Oscar Niemeyer, 1907—2012）设计
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-brazilnewyorkfair1939pavilion-393:
+    claim: 他们都是勒·柯布西耶的忠实门徒
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilnewyorkfair1939pavilion-394:
+    claim: 为了在纽约博览会创造一座现代化的展馆，政府不得不推翻一项现有法令
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-brazilnewyorkfair1939pavilion-395:
+    claim: 展馆内展出了各类巴西商品，包括各种热带硬木、纤维和矿石
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilnewyorkfair1939pavilion-396:
+    claim: 重点展示的产品除了原材料之外，还有咖啡，这仍然是巴西的主要消费产品
+    outcome: supported
+    reason: 原文逐字支持
+units/events/brazil-builds-moma-1943:
+  claim-brazilbuildsmoma1943-397:
+    claim: 其中尤为重要的是现代艺术博物馆（MOMA）于1943年举办的巴西建筑展（Brazil Builds exhibition）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-brazilbuildsmoma1943-398:
+    claim: 展览全面展示了瓦加斯时期建成的各类新建筑，并与大量的巴西的既往建筑形成了鲜明的对比
+    outcome: supported
+    reason: 原文逐字支持
+  claim-brazilbuildsmoma1943-399:
+    claim: 这次展览是富兰克林·罗斯福（Franklin Roosevelt）总统的“睦邻政策”（Good Neighbor Policy）的一部分
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-brazilbuildsmoma1943-400:
+    claim: 成果之一便是迪士尼的动画角色巴西鹦鹉泽·卡里奥卡（Zé Carioca）的诞生
+    outcome: supported
+    reason: 原文逐字支持
+units/events/semana-de-arte-moderna-1922:
+  claim-semanadeartemoderna1922-401:
+    claim: 现代艺术是通过1922年在圣保罗举行的现代艺术周引入巴西的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-semanadeartemoderna1922-402:
+    claim: 这次活动是为了与纪念巴西脱离葡萄牙获得独立而举办的巴西独立百周年国际展览会
+    outcome: supported
+    reason: 原文逐字支持
+  claim-semanadeartemoderna1922-403:
+    claim: 组织者是想将巴西的现代主义与发源于欧洲的现代主义区分开来
+    outcome: supported
+    reason: 原文逐字支持
+  claim-semanadeartemoderna1922-404:
+    claim: 他们试图用一种巴西特性来定义现代主义，不仅仅涉及绘画雕塑领域的现代主义，还包括建筑、文学及音乐等领域
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/oswald-de-andrade-manifesto:
+  claim-oswalddeandrademanifesto-405:
+    claim: 诗人和辩论家奥斯瓦尔德·德·安德拉德（Oswald de Andrade, 1890—1954）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-oswalddeandrademanifesto-406:
+    claim: 1924年的宣言《巴西木》（Pau-Brasil）和1928年《食人族宣言》（Manifesto Antropófago）的作者
+    outcome: supported
+    reason: 原文逐字支持
+  claim-oswalddeandrademanifesto-407:
+    claim: 在《巴西木》宣言和《食人族宣言》中，奥斯瓦尔德描绘了巴西现代主义的特征，即其通过拆解欧洲文化，化为己用的能力
+    outcome: supported
+    reason: 原文逐字支持
+  claim-oswalddeandrademanifesto-408:
+    claim: 他和其他同巴西现代运动相关的人都同时表达了自己对现代化的渴望和对效仿欧洲范例的抗拒
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/klaxon-journal:
+  claim-klaxonjournal-409:
+    claim: 紧随艺术周，包括马里奥·德·安德拉德在内的一些展览组织者创办了一本文化评论期刊，并命名为《号角》（Klaxon）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-klaxonjournal-410:
+    claim: 这本评论期刊，持续了仅9期，完全引入了苏联先锋派的视觉语言
+    outcome: supported
+    reason: 原文逐字支持
+  claim-klaxonjournal-411:
+    claim: 因此，这个由构成主义者语汇设计而成的封面与达达主义的精神融合在一起
+    outcome: supported
+    reason: 原文逐字支持
+  claim-klaxonjournal-412:
+    claim: 它们均由圣保罗的保利斯塔排版公司（Typografia Paulista）印制
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/monteiro-lobato-publishing:
+  claim-monteirolobatopublishing-413:
+    claim: 巴西现代出版业的开山鼻祖通常被认为是何塞·本尼迪克特·蒙泰罗·洛巴托（José Bento Monteiro Lobato, 1882—1948）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-monteirolobatopublishing-414:
+    claim: 1918年，蒙泰罗·洛巴托出版了一套极其成功的故事书——《白色真菌》（Urupês）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-monteirolobatopublishing-415:
+    claim: 蒙泰罗·洛巴托又买下了《巴西杂志》（Revista do Brasil），为这本刊物重新设计了版式、封面，并使用植物作为装饰元素
+    outcome: supported
+    reason: 原文逐字支持
+  claim-monteirolobatopublishing-416:
+    claim: 并在1926年左右，与另一个商业伙伴合作成立了国家出版公司（Companhia Editora Nacional）
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/tomas-santa-rosa-book-design:
+  claim-tomassantarosabookdesign-417:
+    claim: 奥林匹亚出版之所以能够赢得精美图书的美誉，还要归功于托马斯·圣·罗沙（Tomás Santa Rosa, 1909—1956）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tomassantarosabookdesign-418:
+    claim: 圣·罗沙为阿马多的小说《可可》（Cacáu）创作了一个封面，将极富表现力的粗体标题与栩栩如生的插画结合起来
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tomassantarosabookdesign-419:
+    claim: 圣·罗沙以黑白插画的形式，刻画了一位坐着的农民
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tomassantarosabookdesign-420:
+    claim: 他为奥林匹亚出版社的系列图书发展了独特的视觉识别体系，随后便对该社的整体识别产生了影响
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/ernst-zeuner-globo:
+  claim-ernstzeunerglobo-421:
+    claim: 环球书店的主要设计师是恩斯特·泽恩(Ernst Zeuner)，一位1922年来到巴西的德国移民
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ernstzeunerglobo-422:
+    claim: 在德国时，他曾在莱比锡图形艺术与书籍设计学院（Leipzig Hochschule für Graphische Kunst und Buchgewerbe）求学
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ernstzeunerglobo-423:
+    claim: 两人都深受当时在莱比锡学院教授刻字与字体设计的教师瓦特·蒂曼（Walter Tiemann）的影响
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ernstzeunerglobo-424:
+    claim: 管理层在出版社内创立了设计部，并指派泽恩作为主管
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ernstzeunerglobo-425:
+    claim: 因而泽恩充当了导师，指导了为公司工作的许多年轻艺术家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ernstzeunerglobo-426:
+    claim: 环球书店的书籍封面设计总是能在富于表现力的字体和鲜明的插画之间呈现出一种恰到好处的平衡
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/j-carlos-brazilian-caricature:
+  claim-jcarlosbraziliancaricature-427:
+    claim: J.卡洛斯（J.Carlos,1884—1950）是个中翘楚，其全名为何塞·卡洛斯·德·布里托·厄·寸哈（José Carlos de Brito
+      e Cunha）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jcarlosbraziliancaricature-428:
+    claim: 卡洛斯有一双敏锐的眼睛，他擅长夸张所表现 主体的特征，并以喜剧的效果再现出来
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jcarlosbraziliancaricature-429:
+    claim: 其画作线条流畅，并借助各种色彩的平涂来替代法国漫画家那种复杂的纹理阴影
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jcarlosbraziliancaricature-430:
+    claim: 根据艺术史学家拉斐尔·丹尼斯（Rafael Denis）所述，这两人和 J. 卡洛斯形成了巴西漫画的“黄金三重奏”
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/ary-fagundes-poster:
+  claim-aryfagundesposter-431:
+    claim: 明加洛夫斯基是一位移民到巴西的波兰艺术家，是现代巴西海报风格创立的至关重要的人物
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-aryfagundesposter-432:
+    claim: 20至30年代，为这种海报风格做出贡献的人还包括巴西设计师阿雷·法贡德斯（Ary Fagundes，1903—？）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-aryfagundesposter-433:
+    claim: 法贡德斯的作品通常会让人联想到现代欧洲和美国的海报设计师，如卡桑德尔（A. M. Cassandre）、约瑟夫·宾德（Joseph Binder）以及爱德华·麦克奈特·考弗
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-aryfagundesposter-434:
+    claim: 如巴西城市规划大会（Brazilian Congress of Urbanism）、支持巴西参与第二次世界大战行动、呼吁劳工加入国家工业化等
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/chile-worker-parties:
+  claim-chileworkerparties-001:
+    claim: 1909年，第一个国家劳动组织——智利工人联合会（Federación Obrera de Chile，简称FOCh）成立
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chileworkerparties-002:
+    claim: 社会主义工人党（Partido Obrero Socialista，POS），由排字工人和政治活动家路易斯·埃米利奥·雷卡瓦伦
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileworkerparties-003:
+    claim: 1922年，该党变成了新智利共产党（CPCh），其缔造者依然是雷卡瓦伦
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileworkerparties-004:
+    claim: 1933年，新的智利社会党（Partido Socialista de Chile）成立
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/luis-recabarren:
+  claim-luisrecabarren-005:
+    claim: 由排字工人和政治活动家路易斯·埃米利奥·雷卡瓦伦（Luis Emilio Recabarren, 1876—1924）创办
+    outcome: supported
+    reason: 原文逐字支持
+  claim-luisrecabarren-006:
+    claim: 最初，社会主义工人党渴望创造一个能平等分享生产成果、单一的工人阶级
+    outcome: supported
+    reason: 原文逐字支持
+  claim-luisrecabarren-007:
+    claim: 1922年，该党变成了新智利共产党（CPCh），其缔造者依然是雷卡瓦伦
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/chile-popular-front:
+  claim-chilepopularfront-008:
+    claim: 在亚历山德里执政期间，左派政党集合一些温和派形成了人民阵线（Popular Front）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilepopularfront-009:
+    claim: 它围绕民主、社会福利和工业化的目标，将中产阶级和工人阶级团结在一起
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilepopularfront-010:
+    claim: 同时它强烈反对欧洲的法西斯运动
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilepopularfront-011:
+    claim: 因此，人民阵线采取了一种更为务实的经济立场，并推迟了最初进行全面革命的号召
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/pedro-aguirre-cerda:
+  claim-pedroaguirrecerda-012:
+    claim: 1938年，人民阵线势力逐渐壮大，并选举激进党(Radical Party)成员佩德罗·阿吉雷尔·塞 尔达
+    outcome: supported
+    reason: 原文逐字支持
+  claim-pedroaguirrecerda-013:
+    claim: 作为总统，但此人代表的是中立派而非左派
+    outcome: supported
+    reason: 原文逐字支持
+  claim-pedroaguirrecerda-014:
+    claim: 因为他在1939年创立了智利经济发展局（Corporación de Fomento de la Producción，简称CORFO）
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/carlos-ibanez:
+  claim-carlosibanez-015:
+    claim: 1927年，逐渐衰退的经济环境使一位军界人物卡洛斯·伊瓦涅斯（Carlos Ibáñez），通过操纵选举成为了总统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carlosibanez-016:
+    claim: 伊瓦涅斯往往被称为智利的墨索里尼，他坚称独裁权力可以对工会成员、记者及左派政党采取镇压措施
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carlosibanez-017:
+    claim: 他将推动工业及公共项目视为一种经济政策，对智利经济产生了积极影响
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carlosibanez-018:
+    claim: 1931年年中，由于人们对伊瓦涅斯的各种高压政治措施及其在解决国家严重经济问题时所表现的无能为力普遍感到不满，伊瓦涅斯不得不逃往阿根廷
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/chile-nacistas:
+  claim-chilenacistas-019:
+    claim: 由律师豪尔赫·冈萨雷斯·冯·马雷斯（Jorge González von Marées）和经济学家卡洛斯·凯勒（Carlos Keller）于1932年发起
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilenacistas-020:
+    claim: 该组织的意识形态被称为nacistas，源自德国纳粹党以及意大利法西斯，其中也加入了一些本土想法
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilenacistas-021:
+    claim: 他们宣传组织理念的方法主要是通过统一制服，或是采用类似的策略，如街头示威、自行出版《工作》（Trabajo）之类的日报等
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilenacistas-022:
+    claim: 即在原来智利国旗的基础上，增加了一道呈对角线画过的闪电
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/chile-national-fascist-party:
+  claim-chilenationalfascistparty-023:
+    claim: 1938年，另一个名字直接取自意大利法西斯党的集团，国家法西斯党（Partido Nacional Facista，简称PNF）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilenationalfascistparty-024:
+    claim: 出台了一个反犹太 人的方案，比原来MNS采取的策略更甚
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilenationalfascistparty-025:
+    claim: PNF也拥有自己的出版物《祖国》（La Patria），但它在成立几年后就垮台了
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/corfo:
+  claim-corfo-026:
+    claim: 因为他在1939年创立了智利经济发展局（Corporación de Fomento de la Producción，简称CORFO）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-corfo-027:
+    claim: 该机构成立的初衷是为1939年大地震灾民提供救济，但很快就开始向所有经济部门的公司提供贷款
+    outcome: supported
+    reason: 原文逐字支持
+  claim-corfo-028:
+    claim: 大量资金来自美国政府设立的进出口银行
+    outcome: supported
+    reason: 原文逐字支持
+  claim-corfo-029:
+    claim: 智利经济发展局通过为智利企业提供贷款和其他支持，在国家经济发展中扮演了一个积极的角色
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/chile-state-companies:
+  claim-chilestatecompanies-030:
+    claim: 这一举措促成了三个国家公司的诞生，分别是1943年的国家电力公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilestatecompanies-031:
+    claim: 1945年的国家石油公司（Empresa Nacional de Petróleos，简称ENAP）和1946年的太平洋钢铁公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilestatecompanies-032:
+    claim: 这三家公司开始联合运营一家规模巨大的钢铁厂，即毗邻塔尔卡瓦诺(Talcahuano)港的瓦奇巴托(Huachipato)钢铁厂
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilestatecompanies-033:
+    claim: 但他对政府介入工业发展的支持使智利经济在二战后成为拉美经济最强的国家之一
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/chile-nitrate-export-economy:
+  claim-chilenitrateexporteconomy-034:
+    claim: 19世纪末，智利在边境上开发了曾属于秘鲁和玻利维亚的硝酸盐矿，其矿工成为国家新工人阶级的基础
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilenitrateexporteconomy-035:
+    claim: 战前，国家极度依赖出口，特别是硝酸盐，同时进口大量商品用于国内消费
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilenitrateexporteconomy-036:
+    claim: 战争结束时， 智利与其传统贸易伙伴英国和德国之间的关系遭到了破坏，智利开始更加重视进口替代（import substitution）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilenitrateexporteconomy-037:
+    claim: 从20世纪20年代开始，美国取代上述国家成为智利国内主要的国外经济力量
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/sff-chile:
+  claim-sffchile-038:
+    claim: 这是一个于 1883 年成立的实业家组织
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sffchile-039:
+    claim: SFF 的早期活动中，创建了大量工业培训学校，促进智利参与国际展览，以及倡导高进口税以防止外国竞争
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sffchile-040:
+    claim: 在一定程度上，SFF 堪比德意志制造联盟，但 SFF 没有应用艺术家参与
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sffchile-041:
+    claim: 1904 年，SFF 主办了一次工业和农业展览，展出了智利许多行业的高品质产品
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/famae:
+  claim-famae-042:
+    claim: 主要武器制造商是一家巨型军工厂，成立于1811年的智利军工厂和军械库
+    outcome: supported
+    reason: 原文逐字支持
+  claim-famae-043:
+    claim: 19世纪末工业化的主要推动力是南美太平洋战争（War of the Pacific），这是1879年至1883年期间
+    outcome: supported
+    reason: 原文逐字支持
+  claim-famae-044:
+    claim: 为了满足政府的订单，铸造厂和钢铁厂面临巨大的压力，这就要求它们寻求更为有效的生产方式
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/cic-bed-industry:
+  claim-cicbedindustry-045:
+    claim: 1912年，奥斯卡·斯密斯·龙顿（Oscar Smits Longton）将几家小型床具制造商合并到工业化床具公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cicbedindustry-046:
+    claim: 到一战结束时，CIC已经在家具市场占据了相当大的份额
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cicbedindustry-047:
+    claim: 凭借其在生产金属家具方面的专业知识，公司在20世纪30年代末扩大了产品线，涉及冰箱、自行车和摩托车
+    outcome: supported
+    reason: 原文逐字支持
+units/works/chile-locomotive-foundries:
+  claim-chilelocomotivefoundries-048:
+    claim: 智利于1886年在圣地亚哥的国有铸造厂制造了第一台机车
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chilelocomotivefoundries-049:
+    claim: 1887年，主要的私营桥梁和机车制造商智利社会铸造厂（Sociedad Fundición de Chile）生产了第126号机车
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chilelocomotivefoundries-050:
+    claim: 但当地制造的少数机车对于智利重型货物工业的形成的确做出了重要的贡献
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/francisco-encina:
+  claim-franciscoencina-051:
+    claim: 早在1912年，历史学家和政治理论家弗朗西斯科·安东尼奥·恩西纳
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franciscoencina-052:
+    claim: 在他那本开创性的著作《我们的经济劣势，其原因及其后果》
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-franciscoencina-053:
+    claim: 如果智利想要成为一个现代化的国家，它必须发展自己的技术技能和企业精神
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/us-firms-chile:
+  claim-usfirmschile-054:
+    claim: 从20世纪20年代开始，美国公司主导了大规模私营工业的发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-usfirmschile-055:
+    claim: 美国公司在智利建立子公司，或者基于智利现有业务进行建设
+    outcome: supported
+    reason: 原文逐字支持
+  claim-usfirmschile-056:
+    claim: 1920年至1932年间活跃在智利的外国公司包括汽车制造商福特和通用汽车公司，胜家缝纫公司，生产收音机、留声机的美国胜利唱机公司（RCA Victor）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-usfirmschile-057:
+    claim: 这些公司在智利拥有能组装产品的工厂，而产品的零件主要从美国进口
+    outcome: supported
+    reason: 原文逐字支持
+units/events/chile-ibero-american-exposition:
+  claim-chileiberoamericanexposition-058:
+    claim: 伊瓦涅斯政权为1929年在西班牙塞维利亚举行的伊比利亚美洲博览会（Ibero-American Exposition）上占据了一个展馆
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileiberoamericanexposition-059:
+    claim: 并委托建筑师何塞·马丁内斯（José Martinez，生卒不详）设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileiberoamericanexposition-060:
+    claim: 该展馆是一个新殖民地风格的保守的三层建筑，强调智利当地建筑的传统样式
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileiberoamericanexposition-061:
+    claim: 展馆里陈列着该国采矿业，特别是硝酸盐矿和铜厂的模型，以及由马普切印第安（Mapuche Indian）部落制作的一些工艺品
+    outcome: supported
+    reason: 原文逐字支持
+units/events/chile-1939-fair-pavilion:
+  claim-chile1939fairpavilion-062:
+    claim: 这个由纽约建筑师特奥多·史密斯-米勒（Theodore Smith-Miller，生卒不详）设计的展馆
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chile1939fairpavilion-063:
+    claim: 与之不同的是，本次展览还包括一个促进旅游的部分
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chile1939fairpavilion-064:
+    claim: 展馆装饰由画家兼海报艺术家卡米洛·莫里（Camilo Mori, 1896—1973）监督，他也为展馆创作了一幅大型室内壁画
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/choose-chilean-products:
+  claim-choosechileanproducts-065:
+    claim: 为了消解大萧条对智利经济的影响，伊瓦涅斯发起了一场名为“选择智利产品”（Choose Chilean Products）的运动
+    outcome: supported
+    reason: 原文逐字支持
+  claim-choosechileanproducts-066:
+    claim: 贴上了“智利产品”和“智利制造”等识别标签
+    outcome: supported
+    reason: 原文逐字支持
+  claim-choosechileanproducts-067:
+    claim: 这场运动不足以规避大萧条所造成的经济破坏
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/escuela-artes-oficios-chile:
+  claim-escuelaartesoficioschile-068:
+    claim: 1849年，政府在圣地亚哥创办了艺术和贸易学院（Escuela de Artes y Oficios）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-escuelaartesoficioschile-069:
+    claim: 来培养熟练铸造、金属建材、锅炉制造、木工和电工的工业工人和工匠
+    outcome: supported
+    reason: 原文逐字支持
+  claim-escuelaartesoficioschile-070:
+    claim: 共同创办了一本名为《工业艺术》（El Arte Industrial）的月刊，他们在杂志上刊载了不少适用于广告设计的标签、字体和其他广告图形的案例
+    outcome: supported
+    reason: 原文逐字支持
+  claim-escuelaartesoficioschile-071:
+    claim: 1927年，作为伊瓦涅斯政权承诺的大规模教育改革的一部分，艺术和贸易学院的课程进行了修订
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/carlos-isamitt:
+  claim-carlosisamitt-072:
+    claim: 1928年，画家和作曲家、美术学院院长卡洛斯·伊斯米特（Carlos Isamitt, 1887—1974）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carlosisamitt-073:
+    claim: 决定关闭装饰艺术学院，将其替换为一所新的、课程设置与智利经济需要联系更加紧密的应用艺术学校
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carlosisamitt-074:
+    claim: 他对马普切印第安人的土著文化和智利的民俗抱有极大兴趣，并将这些话题引入对应用艺术的当代教育的探讨中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carlosisamitt-075:
+    claim: 呼吁一种能体现国家种族、土地和日常生活的本质特点的新文化
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/abel-gutierrez-dibujos:
+  claim-abelgutierrezdibujos-076:
+    claim: 应用艺术学院所在的智利大学建筑师兼教授亚伯·古铁雷斯（Abel Gutiérrez，生卒不详）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-abelgutierrezdibujos-077:
+    claim: 其中包含一系列从土著陶器中提取的，可用作工业产品或建筑装饰的图案
+    outcome: supported
+    reason: 原文逐字支持
+  claim-abelgutierrezdibujos-078:
+    claim: 这本书还包括古铁雷斯教授的学生们受图案启发所设计的地毯、彩色玻璃和建筑细节等项目的案例
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/jose-perotti:
+  claim-joseperotti-079:
+    claim: 身为画家、雕塑家和擅长搪瓷及陶瓷的手工艺者何塞·佩罗蒂（José Perotti, 1893—1956）成为应用艺术学院的院长
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joseperotti-080:
+    claim: 20 世纪 20 年代初，佩罗蒂成为蒙帕纳斯集团（Grupo Montparnasse）的一员
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joseperotti-081:
+    claim: 佩罗蒂本人也提出了提升工匠地位的观点
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joseperotti-082:
+    claim: 和威廉·莫里斯一样，他也相信艺术是大众的
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/chile-printing-houses:
+  claim-chileprintinghouses-083:
+    claim: 当时智利国内拥有约200家印刷厂，尽管大多数规模较小且类型有限
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chileprintinghouses-084:
+    claim: 最大的三家印刷工厂是塞万提斯印刷（Imprenta Cervantes）、圣地亚哥的巴塞罗那平版印刷
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chileprintinghouses-085:
+    claim: 印刷用的各种字体和小插图主要来自英国和法国
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileprintinghouses-086:
+    claim: 照相制版逐渐开始取代平版印刷，这也促成了流行杂志上出现了越来越多的照片
+    outcome: supported
+    reason: 原文逐字支持
+units/works/broadway-type-chile:
+  claim-broadwaytypechile-087:
+    claim: 由莫里斯·富勒·本顿（Morris Fuller Benton）设计的百老汇（Broadway）字体
+    outcome: supported
+    reason: 原文逐字支持
+  claim-broadwaytypechile-088:
+    claim: 就是受法国字体影响的一种艺术装饰风格的字体
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/chile-printers-union:
+  claim-chileprintersunion-089:
+    claim: 创办于1878年的《排版人》（El Tipógrafo），可能是首个推动印刷行业工人运动的出版物
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chileprintersunion-090:
+    claim: 旨在捍卫印刷厂工人权利的智利印刷艺术总会
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chileprintersunion-091:
+    claim: 1921年智利印刷工人联合会（Federación Obrera de la Imprenta de Chile, FOICH）得以成立，成为一家全国性的机构
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/alejandro-faure:
+  claim-alejandrofaure-092:
+    claim: 这两位可以算得上是智利首批商业艺术家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alejandrofaure-093:
+    claim: 十年间，弗雷一直为所有主流插图杂志绘制封面
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alejandrofaure-094:
+    claim: 并担任其中两本杂志，即《智利歌剧》（La Lira Chilena）和《图文新闻》（Noticias Graficas）的艺术总监
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alejandrofaure-095:
+    claim: 他的大部分绘画和字体设计的灵感却源自欧洲
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/luis-fernando-rojas:
+  claim-luisfernandorojas-096:
+    claim: 这两位可以算得上是智利首批商业艺术家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-luisfernandorojas-097:
+    claim: 并成为军事人物画像和战斗场面描写的专家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-luisfernandorojas-098:
+    claim: 他还与人合作创作了几本大型图册，比如《智利荣耀专辑》
+    outcome: supported
+    reason: 原文逐字支持
+  claim-luisfernandorojas-099:
+    claim: 罗哈斯首先还是一位19世纪现实主义画家，并尤为擅长平版印刷艺术
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/el-payaso-chile:
+  claim-elpayasochile-100:
+    claim: 第一份使用照相制版技术印刷的插图杂志是《小丑》（El Payaso），1897年创刊
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-elpayasochile-101:
+    claim: 其艺术总监是曾在美国学习并周游欧洲的著名建筑师约书亚·史密斯·梭罗
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-elpayasochile-102:
+    claim: 和智利第一本插图杂志《漫画评论》（La Revista Cómica）一样，《小丑》通过使用彩印增强了它的图形效果
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/editorial-zigzag:
+  claim-editorialzigzag-103:
+    claim: 在圣地亚哥创办了蜿蜒出版社（Editorial Zig-Zag）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-editorialzigzag-104:
+    claim: 仅仅几年之内，便发展成为一家拥有众多杂志和报纸的 大型出版集团
+    outcome: supported
+    reason: 原文逐字支持
+  claim-editorialzigzag-105:
+    claim: 他成立蜿蜒出版社的目的之一是与位于瓦尔帕莱索的宇宙印刷公司（Imprenta Universo）竞争
+    outcome: supported
+    reason: 原文逐字支持
+  claim-editorialzigzag-106:
+    claim: 该封面的设计者是法国艺术家保罗·杜弗雷斯（Paul Dufresne，生卒不详），爱德华兹·马克-克鲁尔从巴黎聘了他
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/mauricio-amster:
+  claim-mauricioamster-107:
+    claim: 1940年，蜿蜒出版社聘请毛里西奥·阿姆斯特（Mauricio Amster）担任艺术总监
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mauricioamster-108:
+    claim: 此人是一位波兰移民，他曾于1930年移民西班牙，后于1939年移居智利
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mauricioamster-109:
+    claim: 在蜿蜒出版社，阿姆斯特与诸如“核心”这样的插画家一起工作，有时候其一天设计的书籍可多达三到四本
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mauricioamster-110:
+    claim: 1944年，他创办了一本文化评论《巴贝尔》（Babel），并为之进行了书籍设计
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/chile-advertising-agencies:
+  claim-chileadvertisingagencies-111:
+    claim: 1906年，第一家广告公司南美洲（La Sudamérica）开业
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chileadvertisingagencies-112:
+    claim: 1928年，卡洛斯·博菲尔（Carlos Bofill，1887—？）开设了一家类似现代宣传机构的广告工作室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileadvertisingagencies-113:
+    claim: 1935年，博菲尔将自己的工作室与阿图罗·爱德华兹（Arturo Edwards）的工作室合并
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileadvertisingagencies-114:
+    claim: 博菲尔-爱德华兹公司的竞争对手包括由德国移民奥斯卡·芬克（Oscar Fonck）创办于1931年的芬克宣传公司
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/chile-trademarks:
+  claim-chiletrademarks-115:
+    claim: 商标在20世纪20年代和30年代也开始流行，当时所创造的许多商标，还曾沿用多年
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chiletrademarks-116:
+    claim: 圣·卡洛琳娜葡萄园（Viña Santa Carolina）的商标归功于漫画家埃德蒙·塞尔
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chiletrademarks-117:
+    claim: 让人联想起美国荷兰女佣（American Dutch Maid）商标的克洛赞洗涤剂
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chiletrademarks-118:
+    claim: 为一家拥有大量广告预算的高级百货公司迦特与查韦斯（Gathy Chaves）所进行的字体设计
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/isaías-cabezón:
+  claim-isaíascabezón-119:
+    claim: 接下来的三年中，学生海报比赛的冠军由另一位艺术家以赛亚·卡韦松（Isaías Cabezón, 1891—1963）赢得
+    outcome: supported
+    reason: 原文逐字支持
+  claim-isaíascabezón-120:
+    claim: 卡韦松在巴黎学习绘画并参加了几个沙龙，熟悉了包括野兽派和表现主义在内的欧洲艺术的现代趋势
+    outcome: supported
+    reason: 原文逐字支持
+  claim-isaíascabezón-121:
+    claim: 1928年年初，美术学院院长卡洛斯·伊斯米特邀请卡韦松领导一个装饰构成和海报设计工作室，这也是智利第一个此类的工作室
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/ana-cortes-poster:
+  claim-anacortesposter-122:
+    claim: 她是第一位在智利艺术或应用艺术学校任教的女性
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-anacortesposter-123:
+    claim: 1925年，科尔特斯曾去往巴黎，与立体主义艺术家安德烈·洛奇（André Lhote）一起学习研究
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anacortesposter-124:
+    claim: 在其课程中，科尔特斯引入了一种新的设计方法论，她不仅强调构图的基本要素，而且明确指出海报首先是一种设计，而不是插图
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/kitty-goldmann-francisco-otta:
+  claim-kittygoldmannfranciscootta-125:
+    claim: 尤其是来自奥地利的凯蒂·戈德曼（KittyGoldmann，生卒不详），以及来自捷克斯洛伐克的弗朗西斯科·奥塔
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kittygoldmannfranciscootta-126:
+    claim: 两者的设计促成了一种现代风格的诞生
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kittygoldmannfranciscootta-127:
+    claim: 奥塔的重要商业客户之一是壳牌石油(Shell Oil)，他曾为之设计了一系列海报
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/chile-poster-designers-union:
+  claim-chileposterdesignersunion-128:
+    claim: 1942年，一群海报设计师决定成立智利海报设计师联盟（Unión Cartelistas de Chile）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileposterdesignersunion-129:
+    claim: 联盟主席是左翼政治活动家卡米洛·莫里
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileposterdesignersunion-130:
+    claim: 但该联盟还是在1944年成功组织了一个当代海报的展览
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/fernando-marcos-poster:
+  claim-fernandomarcosposter-131:
+    claim: 毕业于学院的费尔南多·马科斯（Fernando Marcos，生卒不详），是一位为社会主义青年联合会服务的活跃设计师
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fernandomarcosposter-132:
+    claim: 他为青年联合会的杂志《方向》工作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fernandomarcosposter-133:
+    claim: 马科斯从俄罗斯革命（Russian Revolution）的海报以及墨西哥革命后衍变的图形中吸取视觉参考元素
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fernandomarcosposter-134:
+    claim: 西班牙内战（Spanish Civil War）的海报对马科斯也有影响
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/chile-leftist-graphics-publications:
+  claim-chileleftistgraphicspublications-135:
+    claim: 都有自己的出版物，包括《社会主义者》（El Socialista）、《命令》（Consigna）、《方向》（Rumbos）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileleftistgraphicspublications-136:
+    claim: 《阻塞》（Barricada）、《人民的觉醒》（El Despertar del Pueblo）、《世纪》（El Siglo）和《红旗》（Bandera
+      Roja）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileleftistgraphicspublications-137:
+    claim: 为社会主义或共产党制作海报的大多数艺术家都是应用艺术学院的毕业生
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chileleftistgraphicspublications-138:
+    claim: 爱德华多·卡斯蒂略·埃斯皮诺萨曾表示该学院的政治气氛极其开放
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/argentina-middle-class:
+  claim-argentinamiddleclass-139:
+    claim: 到世纪之交，阿根廷已经拥有了拉丁美洲规模最大、最明显的中产阶级
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-argentinamiddleclass-140:
+    claim: 这部分要归功于其出口活动的成功，同时也是由于其巨大的移民数量
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-argentinamiddleclass-141:
+    claim: 其结果是阿根廷工业在第一次世界大战之前发展缓慢
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-argentinamiddleclass-142:
+    claim: 到1914年，阿根廷三分之二的工业企业仍为外国人所有
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/harrods-buenos-aires:
+  claim-harrodsbuenosaires-143:
+    claim: 英国公司甚至早在1912年就在阿根廷开展业务，设立了伦敦哈罗兹（Harrods）商场的分公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-harrodsbuenosaires-144:
+    claim: 这也是布宜诺斯艾利斯首批百货公司之一
+    outcome: supported
+    reason: 原文逐字支持
+  claim-harrodsbuenosaires-145:
+    claim: 如于1905年开业的加斯&查韦斯（Gath & Chávez）、月亮集市（Bazar La Luna）和巴黎集市
+    outcome: supported
+    reason: 原文逐字支持
+  claim-harrodsbuenosaires-146:
+    claim: 到20世纪20年代，阿根廷城市中中产阶级的生活水平可与美国和欧洲的相媲美
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/alpargatas:
+  claim-alpargatas-147:
+    claim: 是一家由来自西班牙巴斯克的移民企业家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alpargatas-148:
+    claim: 该公司最初生产以帆布为鞋面、以黄麻绳或者麻线做鞋底的廉价鞋子
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alpargatas-149:
+    claim: 1907年，阿尔帕戈塔斯股份公司的产业扩展到巴西
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alpargatas-150:
+    claim: 1933年，公司停止生产大麻鞋底，转而制作硫化橡胶鞋底的鞋子
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/argentina-industrial-union-gm:
+  claim-argentinaindustrialuniongm-151:
+    claim: 20 世纪 20 年代，阿根廷工业逐步发展，部分是由于诸如阿根廷工业联盟（Unión Industrial Argentina）之类社团的推动
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-argentinaindustrialuniongm-152:
+    claim: 1924 年，通用汽车公司开始向阿根廷出口雪佛兰双辉腾（Chevrolet Double Phaeton）车型
+    outcome: supported
+    reason: 原文逐字支持
+  claim-argentinaindustrialuniongm-153:
+    claim: 次年，通用汽车公司决定通过建立装配线来降低成本
+    outcome: supported
+    reason: 原文逐字支持
+  claim-argentinaindustrialuniongm-154:
+    claim: 其中包括一款被称为“特别阿根廷”（Especial Argentino），专为阿根廷市场而设计的双辉腾版本
+    outcome: supported
+    reason: 原文逐字支持
+units/works/colectivo:
+  claim-colectivo-155:
+    claim: 1928年，雪佛兰双辉腾的底盘被用于阿根廷本土设计的被称为“集体”（colectivo）的新公共交通工具
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colectivo-156:
+    claim: 其目标消费群是私家车用户，因此成千上 万辆该车型得以生产
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colectivo-157:
+    claim: 它们被用于城市交通，并与布宜诺斯艾利斯过时的英式有轨电车系统产生了激烈竞争
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colectivo-158:
+    claim: 布宜诺斯艾利斯市市民为了抵制英国电车，经常乘坐这些交通工具
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/alejandro-bustillo:
+  claim-alejandrobustillo-159:
+    claim: 1939年他在圣卡洛斯-德巴里洛切设计了李奥-李奥宾馆（Llao-Llao Hotel）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alejandrobustillo-160:
+    claim: 最初酒店是木结构的，但在完工的当年被烧毁，于是第 二年用混凝土进行了重建
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alejandrobustillo-161:
+    claim: 但布斯蒂略也擅长设计现代主义住宅，不仅如此，他还在自己的建筑设计中广泛运用了法国新古典风格
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alejandrobustillo-162:
+    claim: 为这些建筑物设计了包括酒店躺椅和银行办公家具在内的家具
+    outcome: supported
+    reason: 原文逐字支持
+units/works/jean-michel-frank-elephant-chair:
+  claim-jeanmichelfrankelephantchair-163:
+    claim: 成为团队一员，孔德小组因此名声大振
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jeanmichelfrankelephantchair-164:
+    claim: 他为李奥-李奥宾馆的休息室设计了一把舒适的椅子，并发展了几种版本
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jeanmichelfrankelephantchair-165:
+    claim: 因为椅子的体积很大，它又被称作“大象椅”
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jeanmichelfrankelephantchair-166:
+    claim: 为了加强酒店的乡村氛围，椅子上还会铺上昂贵的动物毛皮
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/wladimiro-acosta-steel-chair:
+  claim-wladimiroacostasteelchair-167:
+    claim: 俄罗斯建筑师瓦拉迪米若·阿科斯塔（Wladimiro Acosta, 1900—1967）于1929年来到阿根廷
+    outcome: supported
+    reason: 原文逐字支持
+  claim-wladimiroacostasteelchair-168:
+    claim: 他深受德国及瑞士的一些理性主义规划师和建筑师的影响
+    outcome: supported
+    reason: 原文逐字支持
+  claim-wladimiroacostasteelchair-169:
+    claim: 因此他设计了悬臂式钢管椅，这在拉丁美洲的现代家居设计中也是很少见的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-wladimiroacostasteelchair-170:
+    claim: 他深刻影响了阿根廷建筑学院的学生
+    outcome: supported
+    reason: 原文逐字支持
+units/works/bkf-chair:
+  claim-bkfchair-171:
+    claim: 它由三名建筑师合作组成的南方集团（Grupo Austral）在1938年至1939年设计而成
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bkfchair-172:
+    claim: 因为西班牙内战而从西班牙移民到阿根廷的安东尼·波内特（Antoni Bonet, 1913—1989）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bkfchair-173:
+    claim: 在阿根廷建筑师设计的现代家具中，有一把椅子获得了国际认可
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bkfchair-174:
+    claim: 作品的雏形由一个铁框组成，铁框上拉伸着悬挂的皮革吊带
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bkfchair-175:
+    claim: 但随着椅子得到广泛生产，便宜的帆布吊带取代了皮革吊带
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/hogar-obrero-cooperativa:
+  claim-hogarobrerocooperativa-176:
+    claim: 1905年，该合作社由阿根廷社会党（Argentine Socialist Party）成员包括
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hogarobrerocooperativa-177:
+    claim: 它为工人阶级消费者建造了成千上万的廉价住房
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hogarobrerocooperativa-178:
+    claim: 1934年，合作社在布宜诺斯艾利斯举办了一次致力创建理想家园的展览
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hogarobrerocooperativa-179:
+    claim: 工人住房合作社还在整个阿根廷建立了一个名为“超级合作”（Supercoops）的合作超市网络
+    outcome: supported
+    reason: 原文逐字支持
+units/events/argentina-1939-fair-pavilion:
+  claim-argentina1939fairpavilion-180:
+    claim: 该展馆由阿曼多·安斯（Armando d'Ans，生卒不详）和美国建筑师艾玛·伯格
+    outcome: supported
+    reason: 原文逐字支持
+  claim-argentina1939fairpavilion-181:
+    claim: 展馆前方是四个巨大的纪念塔，并配以由巨大的彩色字母拼写出的“阿根廷”
+    outcome: supported
+    reason: 原文逐字支持
+  claim-argentina1939fairpavilion-182:
+    claim: 入口大厅的墙壁由玻璃展示柜组成，陈列了重要产品和反映阿根廷生活的立体模型
+    outcome: supported
+    reason: 原文逐字支持
+  claim-argentina1939fairpavilion-183:
+    claim: 展馆和展览设计成功地将阿根廷定位为拉美国家中的工业领导者
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/publications/don-quijote-argentina:
+  claim-donquijoteargentina-184:
+    claim: 在新首都出版的第一本插图杂志是《唐吉诃德》（Don Quijote），该刊从1884年诞生一直出版到1905年
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-donquijoteargentina-185:
+    claim: 在法国政治讽刺和漫画的丰富遗产、英国《庞奇》（Punch）的幽默写作和插图的基础上
+    outcome: supported
+    reason: 原文逐字支持
+  claim-donquijoteargentina-186:
+    claim: 创造了自己的政治文化新闻传统
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/caras-y-caretas-ch30:
+  claim-carasycaretasch30-187:
+    claim: 堪称阿根廷插图杂志楷模的是1890年首次于乌拉圭的蒙得维的亚发刊的杂志《面孔与面具》
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carasycaretasch30-188:
+    claim: 1898年，佩利塞尔和西班牙同伴、艺术家曼努埃尔·梅奥尔
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carasycaretasch30-189:
+    claim: 它有着大量插图，并成功地将幽默与严肃的新闻相结合
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-carasycaretasch30-190:
+    claim: 《面孔与面具》和其他插图杂志的艺术总监选择艺术家来为封面、文章和故事绘制插图
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/jose-maria-cao-ch30:
+  claim-josemariacaoch30-191:
+    claim: 为《面孔与面具》杂志进行设计的艺术家中最突出的当属何塞·马利亚·曹
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josemariacaoch30-192:
+    claim: 他年轻时就从西班牙东北部的加利西亚省来到了布宜诺斯艾利斯
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josemariacaoch30-193:
+    claim: 曹擅长政治漫画，在他职业生涯初期，还曾因为画了一位阿根廷政治领袖人物而被短期监禁
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/alejandro-sirio:
+  claim-alejandrosirio-194:
+    claim: 西里奥可能是阿根廷第一位全能的商业艺术家
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-alejandrosirio-195:
+    claim: 他能为周刊和日刊作画，也能创作电影海报或为书籍绘制插图
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alejandrosirio-196:
+    claim: 于是将优雅的线条风格与复杂的纹理结合起来，偶尔与黑色块区形成强烈对 比
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-alejandrosirio-197:
+    claim: 所创作的一系列紧凑完整的戏剧插画（图30.06）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alejandrosirio-198:
+    claim: 人们很容易便将西里奥视为阿根廷的奥博利·比亚兹莱
+    outcome: supported
+    reason: 原文逐字支持
+units/works/la-gloria-de-don-ramiro-illustrations:
+  claim-lagloriadedonramiroillustrations-199:
+    claim: 西里奥最让人记忆犹新的作品是为恩里克·拉雷塔
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lagloriadedonramiroillustrations-200:
+    claim: 1908年的历史小说《唐拉米罗的荣耀》（La Gloria de Don Ramiro）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lagloriadedonramiroillustrations-201:
+    claim: 所创作的一系列紧凑完整的戏剧插画（图30.06）
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/oscar-steimberg-advertising-transition:
+  claim-oscarsteimbergadvertisingtransition-202:
+    claim: 媒体学者奥斯卡·史蒂伯格（Oscar Steimberg）和奥斯卡·特拉维萨
+    outcome: supported
+    reason: 原文逐字支持
+  claim-oscarsteimbergadvertisingtransition-203:
+    claim: 曾对这一时期阿根廷广告中的过渡变化进行过研究界定
+    outcome: supported
+    reason: 原文逐字支持
+  claim-oscarsteimbergadvertisingtransition-204:
+    claim: 其转变是从19世纪的轶事插图转变为新艺术风格，然后到20世纪20年代和30年代美国风格的装饰艺术风格
+    outcome: supported
+    reason: 原文逐字支持
+  claim-oscarsteimbergadvertisingtransition-205:
+    claim: 到此时，摄影也取代插图，得到了广泛使用
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/achille-mauzan-ch30:
+  claim-achillemauzanch30-206:
+    claim: 海报艺术家阿喀琉斯·马泽西(Achille Mauzan)
+    outcome: supported
+    reason: 原文逐字支持
+  claim-achillemauzanch30-207:
+    claim: 马泽西在1927年抵达布宜诺斯艾利斯，并在此一直待到1932年
+    outcome: supported
+    reason: 原文逐字支持
+  claim-achillemauzanch30-208:
+    claim: 他建立了一个名为“马泽西海报出版社”（Editorial Affiches Mauzan）的工作室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-achillemauzanch30-209:
+    claim: 马泽西的海报的精细复杂程度远远超过了当时在阿根廷生产的任何设计
+    outcome: supported
+    reason: 原文逐字支持
+units/works/mauzan-geniol-posters:
+  claim-mauzangeniolposters-210:
+    claim: 包括许多国际企业和阿根廷公司，如拜耳阿司匹林
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mauzangeniolposters-211:
+    claim: 马泽西为季里奥公司创造了一系列表现产品镇痛能力的海报
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mauzangeniolposters-212:
+    claim: 其中有一张颇具幽默感的海报，刻画了一位承受着钉子和钢针锥头的痛苦
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mauzangeniolposters-213:
+    claim: 因为马泽西，季里奥公司的广告变得非常流行
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/argentina-book-publishing-1936:
+  claim-argentinabookpublishing1936-214:
+    claim: 到 1936 年，阿根廷已经成为世界上最大的西班牙语书籍出版商
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-argentinabookpublishing1936-215:
+    claim: 大量知识分子、艺术家甚至印刷工作者都从欧洲和拉丁美洲其他地方移民到阿根廷
+    outcome: supported
+    reason: 原文逐字支持
+  claim-argentinabookpublishing1936-216:
+    claim: 因为这里是阿根廷国内最大的印刷企业聚集地，有着装订厂、纸张供应商
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-argentinabookpublishing1936-217:
+    claim: 许多移民都受过良好教育，成为阿根廷中产阶级并购买书籍、杂志和报纸
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/antonio-zamora-claridad:
+  claim-antoniozamoraclaridad-218:
+    claim: 明晰出版社是由爱好社会主义的西班牙移民安东尼奥·萨莫拉（Antonio Zamora, 1896—1976）于1922年创办的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-antoniozamoraclaridad-219:
+    claim: 出版一系列的平价小书《思想家》（Los Pensadores）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-antoniozamoraclaridad-220:
+    claim: 但最终自己购买了莱诺铸排机（linotype machine），得以自行打印并设计书籍
+    outcome: supported
+    reason: 原文逐字支持
+  claim-antoniozamoraclaridad-221:
+    claim: 1926年，萨莫拉开始出版一本名为《明晰》（Claridad）的杂志，这本杂志很快成为左翼作家的喉舌
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/attilio-rossi-losada:
+  claim-attiliorossilosada-222:
+    claim: 其创始人之一是意 大利画家和平面设计师阿蒂利奥·罗西
+    outcome: supported
+    reason: 原文逐字支持
+  claim-attiliorossilosada-223:
+    claim: 1933年，罗西曾帮助建立并共同编辑了第一个致力于现代平面设计的意大利杂志《坎普画报》
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-attiliorossilosada-224:
+    claim: 1933年，罗西为逃离墨索里尼和意大利法西斯，搬到了布宜诺斯艾利斯
+    outcome: supported
+    reason: 原文逐字支持
+  claim-attiliorossilosada-225:
+    claim: 他把现代欧洲设计的知识带到了工作中，首次尝试提高当时正要在布宜诺斯艾利斯发行的大规模生产的书籍质量
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/luis-seoane:
+  claim-luisseoane-226:
+    claim: 西班牙艺术家、印刷制作人路易斯·塞亚内
+    outcome: supported
+    reason: 原文逐字支持
+  claim-luisseoane-227:
+    claim: 从1939年开始，塞亚内为艾莫西出版社（Emecé Editores）设计了重要的系列书籍
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-luisseoane-228:
+    claim: 1943年，他创建了诺瓦出版社（Editorial Nova）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-luisseoane-229:
+    claim: 他与人合伙创立了文学评论《文学邮件》（Correo Literario）
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colombia-coffee-economy:
+  claim-colombiacoffeeeconomy-230:
+    claim: 20世纪初，咖啡主导了哥伦比亚的经济，哥伦比亚约占世界咖啡出口 $3\%$ 的份额
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colombiacoffeeeconomy-231:
+    claim: 担任总统，他将发展重点转移到工业上
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiacoffeeeconomy-232:
+    claim: 并在自己的任期内给予了长达6年的大力支持，直至1909年下台
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiacoffeeeconomy-233:
+    claim: 他坚信工业能力是一个国家现代性的重要体现
+    outcome: supported
+    reason: 原文逐字支持
+units/events/colombia-thousand-days-war-panama:
+  claim-colombiathousanddayswarpanama-234:
+    claim: 哥伦比亚在保守党和自由党之间的千日战争（Thousand Days War）中迎来了20世纪
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiathousanddayswarpanama-235:
+    claim: 从1899年到1902年，战争导致了自由党的失败和大量人员的死亡
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiathousanddayswarpanama-236:
+    claim: 1903年年初，哥伦比亚议会拒绝了美国提出的建造一条横跨巴拿马地峡（Isthmus of Panama）运河的建议
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colombiathousanddayswarpanama-237:
+    claim: 导致巴拿马人奋起反抗哥伦比亚，并与美国商定建造运河的条约
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/coltejer:
+  claim-coltejer-238:
+    claim: 柯特耶尔（Coltejer）作为一家1907年成立于麦德林的纺织厂
+    outcome: supported
+    reason: 原文逐字支持
+  claim-coltejer-239:
+    claim: 雷耶斯建立了高关税制度，以保护本土工业免受外国进口冲击
+    outcome: supported
+    reason: 原文逐字支持
+  claim-coltejer-240:
+    claim: 支持这些工厂顺利运营的关键是电力的引入，它是工厂机器运行的必备条件
+    outcome: supported
+    reason: 原文逐字支持
+  claim-coltejer-241:
+    claim: 一种用于分离本土植物剑麻纤维的机器，就是由安蒂奥基亚省一名工程师发明的
+    outcome: supported
+    reason: 原文逐字支持
+units/works/panama-hat:
+  claim-panamahat-242:
+    claim: 这些作坊的主要产品是巴拿马帽子，大部分由女性手工艺人用当地纤维制成
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-panamahat-243:
+    claim: 1892年，约有32万顶帽子出口到世界不同地区
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-panamahat-244:
+    claim: 哥伦比亚创办了几所学校以训练工人生产巴拿马帽子，不过这些学校大都倾向于保留传统工艺方法
+    outcome: supported
+    reason: 原文逐字支持
+  claim-panamahat-245:
+    claim: 19世纪90年代早期，桑坦德省1600多个小型编织车间补充了安蒂奥基亚省巴拿马帽子的生产
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colombia-workshops-craft:
+  claim-colombiaworkshopscraft-246:
+    claim: 哥伦比亚经济主要由成千上万的小作坊组成，其中商品主要是依赖于手工生产
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiaworkshopscraft-247:
+    claim: 城市的小型车间由木匠、家具制造商、锁匠、鞋匠、裁缝、炼铁工人和铁匠组成
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiaworkshopscraft-248:
+    claim: 这些车间大部分由家庭成员组成，一般不超过四五名员工
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colombiaworkshopscraft-249:
+    claim: 到19世纪80年代后期，一些车间已经开始使用进口机器，少数车间正自己制造机器
+    outcome: supported
+    reason: 原文逐字支持
+units/events/colombia-centenary-exhibition:
+  claim-colombiacentenaryexhibition-250:
+    claim: 雷耶斯总统在1907年成立了一个组织百年纪念活动的委员会
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiacentenaryexhibition-251:
+    claim: 委员会建造了两个展馆，一个专门用于展出工业产品，另一个则用于机械设备
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiacentenaryexhibition-252:
+    claim: 后者无疑仿照了1889年巴黎世博会中杜特尔特(Duter)与康泰明(Contamin)的“机器展廊”
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colombiacentenaryexhibition-253:
+    claim: 工业馆的首席建筑师是马里亚诺·桑斯
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colombia-industrialization-1925-1930:
+  claim-colombiaindustrialization19251930-254:
+    claim: 在 1925 年至 1930 年期间，哥伦比亚和其他拉美国家难以从国外进口货物，不得不采取进口替代方案
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colombiaindustrialization19251930-255:
+    claim: 新一代的企业家意识到，如果哥伦比亚工业要在和欧洲、美国制造的产品的竞争中成功
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colombiaindustrialization19251930-256:
+    claim: 则需要最先进的生产技术
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colombiaindustrialization19251930-257:
+    claim: 工业工 程师受到了主要工业的高度重视
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/escuela-artes-decorativas-colombia:
+  claim-escuelaartesdecorativascolombia-258:
+    claim: 1904年，雷耶斯总统在波哥大成立了装饰工业艺术专业学校
+    outcome: supported
+    reason: 原文逐字支持
+  claim-escuelaartesdecorativascolombia-259:
+    claim: 他们的课程是遵循欧洲装饰艺术学校的传统路线设置的，包括银器、陶瓷、金属制品、木雕和石雕
+    outcome: supported
+    reason: 原文逐字支持
+  claim-escuelaartesdecorativascolombia-260:
+    claim: 学校的创始人和第一任校长是画家安德烈斯·德·圣塔·马利亚
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-escuelaartesdecorativascolombia-261:
+    claim: 圣塔·马利亚一直担任该校的校长，直到1911年返回欧洲为止
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/los-panidas:
+  claim-lospanidas-262:
+    claim: 伦多和墨西亚都是“洛斯·潘尼达斯”（Los Panidas）的创始人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lospanidas-263:
+    claim: 是一个以牧神潘（god Pan）之名来命名的组织，它拥护各种艺术、文学和哲学的最新观点
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lospanidas-264:
+    claim: 1915年《潘尼达斯评论》（Revista las Panidas）出版时，该组织达到了顶峰
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lospanidas-265:
+    claim: 虽然存在时间短，但它对哥伦比亚艺术和文学新趋势的发展产生了强烈影响
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/ricardo-rendon:
+  claim-ricardorendon-266:
+    claim: 其中一部分人曾在创办于1910年的麦德林美术学院学习，包括里卡多·伦多
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ricardorendon-267:
+    claim: 柯塔巴科聘请里卡多·伦多为一个全新的卷烟品牌“北美印第安人”（Pielroja）设计包装
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ricardorendon-268:
+    claim: 伦多绘制了一名戴着羽毛头饰的美国印第安人的形象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ricardorendon-269:
+    claim: 伦多也是20世纪20年代哥伦比亚最具争议的政治漫画家
+    outcome: supported
+    reason: 原文逐字支持
+units/works/pepe-mexia-freskola:
+  claim-pepemexiafreskola-270:
+    claim: 另一家制造软饮料的麦德林公司珀斯托博恩（Postobón），雇佣了佩佩·墨西亚为其新产品弗里斯克拉(Freskola)制作广告
+    outcome: supported
+    reason: 原文逐字支持
+  claim-pepemexiafreskola-271:
+    claim: 墨西亚创造了一个怪诞的广告，以线条勾勒出的两名男子各自坐在一张咖啡桌旁
+    outcome: supported
+    reason: 原文逐字支持
+  claim-pepemexiafreskola-272:
+    claim: 该广告中还加入了一条漫画风格的台词，来鼓吹弗里斯克拉是一种在过量饮酒后能起醒酒作用的饮料
+    outcome: supported
+    reason: 原文逐字支持
+  claim-pepemexiafreskola-273:
+    claim: 墨西亚的弗里斯克拉广告是哥伦比亚早期广告的里程碑
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/jose-posada-echeverri:
+  claim-joseposadaecheverri-274:
+    claim: 包括里卡多·伦多（Ricardo Rendón, 1894—1931）、佩佩·墨西亚（Pepe Mexía, 1895—1978）、何塞·波萨达·埃切维里
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joseposadaecheverri-275:
+    claim: 柯塔巴科（Coltabaco），创建了一个广告部，画家、插画师兼漫画家何塞·波萨达·埃切维里被委任为艺术总监
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joseposadaecheverri-276:
+    claim: 也为许多出版物如《图形》《明晰》《科洛莫斯》《静物》（El Bodegón）和《潘》（Pan）制作插画
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joseposadaecheverri-277:
+    claim: 波萨达·埃切维里的风格类似于吉尔特、乔治·莱皮佩
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/sergio-trujillo-magnenat:
+  claim-sergiotrujillomagnenat-278:
+    claim: 被选为创作同时纪念比赛和波哥大成立的一系列海报的艺术家是塞尔吉奥·特鲁希略·马格纳特
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sergiotrujillomagnenat-279:
+    claim: 特鲁希略·马格纳特的系列海报描绘了富有肌肉的男女运动员积极从事各种体育赛事
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sergiotrujillomagnenat-280:
+    claim: 海报风格的参考范围涵盖路德维希·霍尔文（Ludwig Hohlwein）到法国的时尚 插图
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sergiotrujillomagnenat-281:
+    claim: 特鲁希略·马格纳特是波哥大平面设计师先驱
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/bolivarian-games-1938:
+  claim-bolivariangames1938-282:
+    claim: 1938年，哥伦比亚主办了第1届玻利瓦尔运动会（Juegos Deportivos Bolivarianos）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bolivariangames1938-283:
+    claim: 这是南美洲北部国家，包括巴拿马在内的地区性体育赛事
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bolivariangames1938-284:
+    claim: 这场比赛也恰逢波哥大成立400周年
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/santiago-martinez-delgado:
+  claim-santiagomartinezdelgado-285:
+    claim: 另一位著名的艺术总监和插画师是圣地亚哥·马丁内斯·德尔加多
+    outcome: supported
+    reason: 原文逐字支持
+  claim-santiagomartinezdelgado-286:
+    claim: 马丁内斯·德尔加多是少有的在美国而不是欧洲学习的拉美艺术家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-santiagomartinezdelgado-287:
+    claim: 并且在塔里辛成为弗兰克·劳埃德·赖特的学生
+    outcome: supported
+    reason: 原文逐字支持
+  claim-santiagomartinezdelgado-288:
+    claim: 他成为了哥伦比亚保险公司（Compañía Colombiana de Seguros）文化 出版物《文化》（Vida）的艺术总监
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/venezuela-caudillos:
+  claim-venezuelacaudillos-289:
+    claim: 19世纪大部分时间里，委内瑞拉都饱受着军阀（caudillos）或军事强人的统治
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-venezuelacaudillos-290:
+    claim: 并于1899年接管了政府
+    outcome: supported
+    reason: 原文逐字支持
+  claim-venezuelacaudillos-291:
+    claim: 继承了卡斯特罗的位置，并从虚弱的总统那里夺取了权力
+    outcome: supported
+    reason: 原文逐字支持
+  claim-venezuelacaudillos-292:
+    claim: 随后铁腕控制委内瑞拉，直到1935年他去世为止
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/venezuela-oil-economy:
+  claim-venezuelaoileconomy-293:
+    claim: 委内瑞拉主要是一个出口咖啡和可可的农业国家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-venezuelaoileconomy-294:
+    claim: 油田的投资者主要包括三大美国石油公司，标准石油（Standard Oil）、壳牌（Shell）和海湾石油（Gulf）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-venezuelaoileconomy-295:
+    claim: 卡斯特罗不像哥伦比亚雷耶斯总统那样强烈鼓励国家的工业发展，他并没有采取任何方式促进工业发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-venezuelaoileconomy-296:
+    claim: 20世纪30年代，委内瑞拉已经成为拉美最富有的国家，也是世界上最大的石油出口国
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/escuela-artes-caracas:
+  claim-escuelaartescaracas-297:
+    claim: 美术学院（Academia de Bellas Artes）得以重组，并更名为加拉加斯造型艺术与应用艺术学院
+    outcome: supported
+    reason: 原文逐字支持
+  claim-escuelaartescaracas-298:
+    claim: 该校的新校长是安东尼奥·埃多蒙·孟山都
+    outcome: supported
+    reason: 原文逐字支持
+  claim-escuelaartescaracas-299:
+    claim: 他认为艺术不能独立于社会，必须与社会相联系
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-escuelaartescaracas-300:
+    claim: 他创办了应用艺术科，成立了平面艺术、彩色玻璃、技术绘画、纺织品、壁画、陶瓷和石雕、木雕的各类工作室
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/antonio-monsanto:
+  claim-antoniomonsanto-301:
+    claim: 该校的新校长是安东尼奥·埃多蒙·孟山都
+    outcome: supported
+    reason: 原文逐字支持
+  claim-antoniomonsanto-302:
+    claim: 他认为艺术不能独立于社会，必须与社会相联系
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-antoniomonsanto-303:
+    claim: 艺术学院的重组是因为国家认识到委内瑞拉亟需应用艺术家来推动工业发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-antoniomonsanto-304:
+    claim: 因此，这所学校成为战后国家培养最重要的设计师的主要场所
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/venezuela-1939-fair-pavilion:
+  claim-venezuela1939fairpavilion-305:
+    claim: 他还为1939年的纽约世博会主办了一个展馆
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-venezuela1939fairpavilion-306:
+    claim: 但政府依旧委托美国建筑师斯基德莫尔 & 奥因斯（Skidmore & Owings）和约翰·莫尔斯
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-venezuela1939fairpavilion-307:
+    claim: 玻璃幕墙和悬臂式屋顶等最先进的现代建筑技术被建筑师们融合在一起
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-venezuela1939fairpavilion-308:
+    claim: 展馆也是进口商品的另一个佐例
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/el-cojo-ilustrado:
+  claim-elcojoilustrado-309:
+    claim: 领军杂志就是在加拉加斯出版的《插图跛子》（El Cojo Ilustrado）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elcojoilustrado-310:
+    claim: 它实际上是跛脚烟草厂（Fábrica de Tabacos “El Cojo”）的促销刊物
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elcojoilustrado-311:
+    claim: 刊登着委内瑞拉最优秀的作家作品，并且展现了非常高的印刷质量
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-elcojoilustrado-312:
+    claim: 它采用了三栏式的排版，其封面是精美艺术的复制品以及进口插图
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/tipografia-vargas:
+  claim-tipografiavargas-313:
+    claim: 瓦加斯活版印刷（Tipografia Vargas）发展的样板
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tipografiavargas-314:
+    claim: 这是一个很全面的集团，包括一家印刷厂、一个名为编辑精英（Editorial Elite）的出版社
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tipografiavargas-315:
+    claim: 1925年，德·古鲁萨加推出了《精英》（Elite），这本插图周刊成为了当时的主要文化杂志
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tipografiavargas-316:
+    claim: 瓦加斯活版印刷与许多作家、平面艺术家和插画家合作
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/leoncio-martinez:
+  claim-leonciomartinez-317:
+    claim: 笔名为“莱昂”（Leo）的滑稽演员、记者、商业艺术家兼漫画家莱昂西奥·马丁内斯
+    outcome: supported
+    reason: 原文逐字支持
+  claim-leonciomartinez-318:
+    claim: 1912年，马丁内斯出版了一篇敦促艺术复兴的报纸文章
+    outcome: supported
+    reason: 原文逐字支持
+  claim-leonciomartinez-319:
+    claim: 一批艺术家和作家创立了旨在反对美术学院保守政策的“美术圈”（Circulo de Bellas Artes）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-leonciomartinez-320:
+    claim: 共同创办了周刊《面具》（Fantoches）
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/rafael-rivero-oramas:
+  claim-rafaelriverooramas-321:
+    claim: 艺术家、艺术总监、插画师、电影导演兼作家拉斐尔·里 奥罗·奥拉马斯
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rafaelriverooramas-322:
+    claim: 他编辑、设计了其他两本由教育部出版的儿童杂志并为之创作插画
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rafaelriverooramas-323:
+    claim: 里奥罗·奥拉马斯还为《精英》做过平面设计，包括设计封面，提供插图
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rafaelriverooramas-324:
+    claim: 认为他是委内瑞拉第一位平面设计师
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/donas-barbara-cover:
+  claim-donasbarbaracover-325:
+    claim: 他还为编辑精英出版社的书籍设计了许多封面
+    outcome: supported
+    reason: 原文逐字支持
+  claim-donasbarbaracover-326:
+    claim: 里奥罗·奥拉马斯为加列戈斯经典小说《芭芭拉夫人》（Doña Bárbara, 1929）设计的封面
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-donasbarbaracover-327:
+    claim: 通过各种抽象元素的碰撞，来表现现代文明与严酷环境中委内瑞拉农村平原之间的冲突
+    outcome: supported
+    reason: 原文逐字支持
+  claim-donasbarbaracover-328:
+    claim: 更偏向于抽象或半抽象的设计
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/raul-santana-advertising:
+  claim-raulsantanaadvertising-329:
+    claim: 曾在美国学习的画家劳尔·桑塔纳（Raúl Santana, 1883—1966）在委内瑞拉开办了第一家广告工作室
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-raulsantanaadvertising-330:
+    claim: 在他的帮助下，广告设计的水平有所提高
+    outcome: supported
+    reason: 原文逐字支持
+  claim-raulsantanaadvertising-331:
+    claim: 特别是如巴黎的品牌娇兰（Guerlain）等时尚产品和香水领域的广告
+    outcome: supported
+    reason: 原文逐字支持
+  claim-raulsantanaadvertising-332:
+    claim: 桑塔纳还在20世纪30年代以笔名“桑蒂科”（Santico）在《精英》上发表漫画
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/ars-publicidad:
+  claim-arspublicidad-333:
+    claim: 第二次世界大战之前最重要的广告机构是 ARS 广告（ARS Publicidad）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-arspublicidad-334:
+    claim: 他们创建了不同的部门分别负责广播、电影、海报和新闻界
+    outcome: supported
+    reason: 原文逐字支持
+  claim-arspublicidad-335:
+    claim: 创始人将广告视为一种现代实践，并仿照美国模式发展了公司整合运动的能力
+    outcome: supported
+    reason: 原文逐字支持
+  claim-arspublicidad-336:
+    claim: 弗里亚斯认为广告是一种文化活动
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/jose-batlle-ordonez:
+  claim-josebatlleordonez-337:
+    claim: 是1903年至1907年和1911年至1915 年两届任期的总统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josebatlleordonez-338:
+    claim: 他实行大量经济、社会和政治改革，包括通过总统和国家行政委员会分权的宪法修正案
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josebatlleordonez-339:
+    claim: 与拉丁美洲其他领导人不同，巴特列·奥多涅斯坚决致力于该国的工业发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-josebatlleordonez-340:
+    claim: 结果之一就是广泛的工业艺术教育计划
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/uruguay-circulo-bellas-artes:
+  claim-uruguaycirculobellasartes-341:
+    claim: 一群商人、知识分子和艺术家在蒙得维的亚举行会议，成立了“美术圈”（Circulo de Bellas Artes）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-uruguaycirculobellasartes-342:
+    claim: 该团体对画家和雕塑家的教育兴致勃勃，但也提供工业艺术和平面艺术的培训
+    outcome: supported
+    reason: 原文逐字支持
+  claim-uruguaycirculobellasartes-343:
+    claim: 为此新学校中建立了石膏作业、铁工、木工、建筑装饰物的工作室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-uruguaycirculobellasartes-344:
+    claim: “美术圈”的毕业生却形成了乌拉圭现代艺术运动的核心普兰西莫（Planismo）
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/pedro-figari:
+  claim-pedrofigari-345:
+    claim: 律师和艺术家佩德罗·菲加里（Pedro Figari, 1861—1938）在1915年至1917年间担任该校的校长
+    outcome: supported
+    reason: 原文逐字支持
+  claim-pedrofigari-346:
+    claim: 菲加里是一个有争议的人物，因为他在课程中引进了土著设计研究
+    outcome: supported
+    reason: 原文逐字支持
+  claim-pedrofigari-347:
+    claim: 他认为将源自乌拉圭印第安文化的视觉图案和形式结合起来，以此创造国家认同是十分重要的
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-pedrofigari-348:
+    claim: 由于菲加里本人和其课程的争议，他的教学生涯终止于1917年
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/uruguay-industrial-schools:
+  claim-uruguayindustrialschools-349:
+    claim: 同年还通过一项法律，要求成立一个高等工业教育委员会
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-uruguayindustrialschools-350:
+    claim: 维亚勒督导了首都蒙得维的亚三所工业学校的创建
+    outcome: supported
+    reason: 原文逐字支持
+  claim-uruguayindustrialschools-351:
+    claim: 高等工业教育委员会出版了一本杂志《工作》（Trabajo），其中记载了各类学生的设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-uruguayindustrialschools-352:
+    claim: 政府在1942年成立了新的机构——工作大学（Universidad del Trabajo）
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/guillermo-laborde:
+  claim-guillermolaborde-353:
+    claim: 一些艺术家，如吉列尔莫·拉博德，同时在“美术圈”和工业艺术学院教授课程
+    outcome: supported
+    reason: 原文逐字支持
+  claim-guillermolaborde-354:
+    claim: 尽管主要以画家身份活动，但拉博德也是一个多才多艺的人，在乌拉圭艺术装饰精神的宣扬上发挥了重要作用
+    outcome: supported
+    reason: 原文逐字支持
+  claim-guillermolaborde-355:
+    claim: 并在为乌拉圭百年庆典创造体育海报的比赛中赢得过若干奖项
+    outcome: supported
+    reason: 原文逐字支持
+  claim-guillermolaborde-356:
+    claim: 拉博德的学生们采用了风格化的花朵、叶子、鸟类和其他自然形式的一系列图案
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/mundo-uruguay:
+  claim-mundouruguay-357:
+    claim: 1919年，《乌拉圭世界》（Mundo Uruguay）紧随着《年鉴》发布
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mundouruguay-358:
+    claim: 密切模仿布宜诺斯艾利斯的《阿根廷的世界》（Mundo Argentino）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mundouruguay-359:
+    claim: 《乌拉圭世界》在20世纪20年代成为乌拉圭领军插画杂志，以摄影而不是插图为特色
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mundouruguay-360:
+    claim: 聘请了一些蒙得维的亚的顶尖摄影师
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/anales-mundanos:
+  claim-analesmundanos-361:
+    claim: 1916年，一本瞄准乌拉圭富裕阶层的杂志《世界年鉴》（Anales Mundanos）创刊
+    outcome: supported
+    reason: 原文逐字支持
+  claim-analesmundanos-362:
+    claim: 涉及内容涵盖社会生活、艺术、文学和体育运动等各方面
+    outcome: supported
+    reason: 原文逐字支持
+  claim-analesmundanos-363:
+    claim: 杂志的图形质量非常出色
+    outcome: supported
+    reason: 原文逐字支持
+  claim-analesmundanos-364:
+    claim: 卡斯特拉诺斯是一位现代主义画家，他坚持用法国风格的装饰和字体为杂志设计标志
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/uruguay-advertising-agencies:
+  claim-uruguayadvertisingagencies-365:
+    claim: 蒙得维的亚的广告产业得到了蓬勃发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-uruguayadvertisingagencies-366:
+    claim: 国内企业包括香烟、啤酒、化妆品和食品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-uruguayadvertisingagencies-367:
+    claim: 其他香烟品牌的名字，如“拉巴斯”（La Paz）和“唐佩佩”（Don Pepe）是取自乌拉圭历史中的情节
+    outcome: supported
+    reason: 原文逐字支持
+  claim-uruguayadvertisingagencies-368:
+    claim: 当时的一位海报艺术家，画家米洛·贝雷塔
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/el-hombre-que-se-comio-un-autobus:
+  claim-elhombrequesecomiounautobus-369:
+    claim: 受运动影响的乌拉圭诗人之一是阿尔弗雷多·马里奥·费雷罗
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elhombrequesecomiounautobus-370:
+    claim: 1927年出版了自己的诗集《吃巴士的人：有石脑油气味的诗》
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elhombrequesecomiounautobus-371:
+    claim: 由艺术家梅尔基奥·梅登德·马格里诺斯（Melchior Méndez Magariños, 1885—1945）设计的封面
+    outcome: supported
+    reason: 原文逐字支持
+  claim-elhombrequesecomiounautobus-372:
+    claim: 但是这种手法比较笨拙，字体缺乏可读性
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/joaquin-torres-garcia:
+  claim-joaquintorresgarcia-373:
+    claim: 艺术家华金·托雷斯-加西亚（Joaquin Torres-Garcia, 1874—1949）是一个例外
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joaquintorresgarcia-374:
+    claim: 托雷斯-加西亚是巴黎抽象艺术家团体圆和方（Cercle et Carré）的创始人之一
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joaquintorresgarcia-375:
+    claim: 并于1934年回到蒙得维的亚，随后创立了建筑艺术协会
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joaquintorresgarcia-376:
+    claim: 在为自己的书中文字进行设计时，他没有应用既有的字体，而是动手设计了自己的字体
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joaquintorresgarcia-377:
+    claim: 并创办了一本新的构成主义杂志《瑞莫乌多》（Removedor）
+    outcome: supported
+    reason: 原文逐字支持

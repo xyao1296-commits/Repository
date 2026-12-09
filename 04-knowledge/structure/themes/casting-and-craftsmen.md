@@ -6,6 +6,11 @@ code: T4
 dimension: materials-craft-manufacture
 status: proposed
 topics:
+  - ../topics/uruguay-regionalism-figari.md
+  - ../topics/colombia-panama-hat-craft.md
+  - ../topics/chile-applied-arts-native-identity.md
+  - ../topics/brazil-art-deco-native-ceramics.md
+  - ../topics/mexico-deco-nationalism-craft.md
   - ../topics/us-glassware.md
   - ../topics/us-tableware-ceramics.md
   - ../topics/british-ceramics-textiles-carpets.md
@@ -109,3 +114,7 @@ topics:
 **第 23 章增补**：接入 [british-ceramics-textiles-carpets](../topics/british-ceramics-textiles-carpets.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 28 章增补**：接入 [us-tableware-ceramics](../topics/us-tableware-ceramics.md)、[us-glassware](../topics/us-glassware.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 29 章增补**：接入 [mexico-deco-nationalism-craft](../topics/mexico-deco-nationalism-craft.md)、[brazil-art-deco-native-ceramics](../topics/brazil-art-deco-native-ceramics.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 30 章增补**：接入 [chile-applied-arts-native-identity](../topics/chile-applied-arts-native-identity.md)、[colombia-panama-hat-craft](../topics/colombia-panama-hat-craft.md)、[uruguay-regionalism-figari](../topics/uruguay-regionalism-figari.md)；新话题按来源分卡，不合并既有章节内容。

@@ -2,7 +2,7 @@
   "generated": "2026-12-09",
   "dimension_count": 4,
   "theme_count": 7,
-  "topic_count": 460,
+  "topic_count": 538,
   "dimensions": [
     {
       "path": "04-knowledge/structure/dimensions/design-knowledge-concepts.md",
@@ -41,8 +41,18 @@
       "name_en": "Artefact Form and Everyday Design",
       "dimension": "objects-systems-design",
       "status": "proposed",
-      "topic_count": 64,
+      "topic_count": 74,
       "topics": [
+        "04-knowledge/structure/topics/colombia-centenary-industrial-exhibition.md",
+        "04-knowledge/structure/topics/argentina-1939-worlds-fair-pavilion.md",
+        "04-knowledge/structure/topics/argentina-worker-housing-coop.md",
+        "04-knowledge/structure/topics/argentina-bkf-chair-austral-group.md",
+        "04-knowledge/structure/topics/argentina-modern-furniture-bauhaus.md",
+        "04-knowledge/structure/topics/chile-state-industry-support-exhibitions.md",
+        "04-knowledge/structure/topics/brazil-1930s-exhibitions-state-image.md",
+        "04-knowledge/structure/topics/brazil-modern-furniture-interiors.md",
+        "04-knowledge/structure/topics/cuba-art-deco-architecture-metalwork.md",
+        "04-knowledge/structure/topics/latam-art-deco-product-design.md",
         "04-knowledge/structure/topics/us-new-york-worlds-fair.md",
         "04-knowledge/structure/topics/us-century-of-progress-fair.md",
         "04-knowledge/structure/topics/us-textiles.md",
@@ -116,8 +126,13 @@
       "name_en": "Casting, Craftsmen and Invention",
       "dimension": "materials-craft-manufacture",
       "status": "proposed",
-      "topic_count": 39,
+      "topic_count": 44,
       "topics": [
+        "04-knowledge/structure/topics/uruguay-regionalism-figari.md",
+        "04-knowledge/structure/topics/colombia-panama-hat-craft.md",
+        "04-knowledge/structure/topics/chile-applied-arts-native-identity.md",
+        "04-knowledge/structure/topics/brazil-art-deco-native-ceramics.md",
+        "04-knowledge/structure/topics/mexico-deco-nationalism-craft.md",
         "04-knowledge/structure/topics/us-glassware.md",
         "04-knowledge/structure/topics/us-tableware-ceramics.md",
         "04-knowledge/structure/topics/british-ceramics-textiles-carpets.md",
@@ -166,8 +181,31 @@
       "name_en": "Defining Design and Systematising Design Knowledge",
       "dimension": "design-knowledge-concepts",
       "status": "proposed",
-      "topic_count": 114,
+      "topic_count": 137,
       "topics": [
+        "04-knowledge/structure/topics/uruguay-industrial-schools-university-work.md",
+        "04-knowledge/structure/topics/uruguay-circulo-bellas-artes.md",
+        "04-knowledge/structure/topics/uruguay-battle-ordonez-reforms.md",
+        "04-knowledge/structure/topics/venezuela-art-schools-reform.md",
+        "04-knowledge/structure/topics/venezuela-caudillos-oil-economy.md",
+        "04-knowledge/structure/topics/colombia-coffee-economy-industrialization.md",
+        "04-knowledge/structure/topics/argentina-middle-class-british-investment.md",
+        "04-knowledge/structure/topics/chile-art-industry-education-schools.md",
+        "04-knowledge/structure/topics/chile-export-economy-import-substitution.md",
+        "04-knowledge/structure/topics/chile-ibanez-authoritarianism-national-socialism.md",
+        "04-knowledge/structure/topics/chile-parliamentary-democracy-popular-front.md",
+        "04-knowledge/structure/topics/brazil-republic-vargas-industrialization.md",
+        "04-knowledge/structure/topics/mexico-cardenas-reforms.md",
+        "04-knowledge/structure/topics/mexico-vasconcelos-education-muralism.md",
+        "04-knowledge/structure/topics/mexico-porfiriato-revolution.md",
+        "04-knowledge/structure/topics/clara-porset-interior-design.md",
+        "04-knowledge/structure/topics/cuba-art-deco-craft-schools.md",
+        "04-knowledge/structure/topics/cuba-platt-amendment-politics.md",
+        "04-knowledge/structure/topics/latam-foreign-modernism-national-identity.md",
+        "04-knowledge/structure/topics/latam-moma-1940-design-competition.md",
+        "04-knowledge/structure/topics/latam-us-good-neighbor-policy.md",
+        "04-knowledge/structure/topics/latam-industrialization-import-substitution.md",
+        "04-knowledge/structure/topics/latam-export-economy.md",
         "04-knowledge/structure/topics/us-new-bauhaus-chicago.md",
         "04-knowledge/structure/topics/us-cranbrook-black-mountain.md",
         "04-knowledge/structure/topics/us-design-education-professional.md",
@@ -291,8 +329,18 @@
       "name_en": "Engineering Systems and Construction",
       "dimension": "objects-systems-design",
       "status": "proposed",
-      "topic_count": 91,
+      "topic_count": 101,
       "topics": [
+        "04-knowledge/structure/topics/argentina-colectivo-urban-transit.md",
+        "04-knowledge/structure/topics/argentina-import-substitution-industry.md",
+        "04-knowledge/structure/topics/chile-us-corporations-local-assembly.md",
+        "04-knowledge/structure/topics/chile-private-enterprise-industrial-association.md",
+        "04-knowledge/structure/topics/chile-corporfo-state-capitalism.md",
+        "04-knowledge/structure/topics/brazil-industrial-products-transport.md",
+        "04-knowledge/structure/topics/mexico-tnca-aircraft-industry.md",
+        "04-knowledge/structure/topics/mexico-agricultural-equipment-automobiles.md",
+        "04-knowledge/structure/topics/cuba-us-consumer-market.md",
+        "04-knowledge/structure/topics/latam-us-products-marketing-types.md",
         "04-knowledge/structure/topics/us-aircraft-design.md",
         "04-knowledge/structure/topics/us-streamlined-trains.md",
         "04-knowledge/structure/topics/us-automobile-design.md",
@@ -423,8 +471,38 @@
       "name_en": "The Invention of Writing Systems and Lettering",
       "dimension": "visual-information-symbols",
       "status": "proposed",
-      "topic_count": 145,
+      "topic_count": 175,
       "topics": [
+        "04-knowledge/structure/topics/uruguay-torres-garcia-constructivism.md",
+        "04-knowledge/structure/topics/uruguay-graphic-design-magazines.md",
+        "04-knowledge/structure/topics/venezuela-advertising-agencies.md",
+        "04-knowledge/structure/topics/venezuela-rivero-oramas-graphic-design.md",
+        "04-knowledge/structure/topics/venezuela-illustrated-press-magazines.md",
+        "04-knowledge/structure/topics/colombia-posters-trujillo-magnenat.md",
+        "04-knowledge/structure/topics/colombia-graphic-design-advertising.md",
+        "04-knowledge/structure/topics/argentina-book-design-immigrant-designers.md",
+        "04-knowledge/structure/topics/argentina-advertising-mauzan.md",
+        "04-knowledge/structure/topics/argentina-sirio-commercial-art.md",
+        "04-knowledge/structure/topics/argentina-illustrated-press-caras-y-caretas.md",
+        "04-knowledge/structure/topics/chile-leftist-graphics.md",
+        "04-knowledge/structure/topics/chile-poster-golden-age.md",
+        "04-knowledge/structure/topics/chile-advertising-trademarks.md",
+        "04-knowledge/structure/topics/chile-zigzag-publishing-empire.md",
+        "04-knowledge/structure/topics/chile-illustrated-press-magazines.md",
+        "04-knowledge/structure/topics/chile-printing-typography-labor-unions.md",
+        "04-knowledge/structure/topics/brazil-printing-publishing-magazines-advertising.md",
+        "04-knowledge/structure/topics/brazil-modern-art-week-avant-garde-typography.md",
+        "04-knowledge/structure/topics/mexico-leftist-political-graphics-tgp.md",
+        "04-knowledge/structure/topics/mexico-sep-government-graphic-design.md",
+        "04-knowledge/structure/topics/mexico-book-design-estridentismo.md",
+        "04-knowledge/structure/topics/mexico-film-posters-golden-age.md",
+        "04-knowledge/structure/topics/mexico-advertising-calendar-art.md",
+        "04-knowledge/structure/topics/mexico-postrevolution-magazines-caricature.md",
+        "04-knowledge/structure/topics/mexico-porfirian-illustrated-press.md",
+        "04-knowledge/structure/topics/cuba-cinema-posters-silkscreen.md",
+        "04-knowledge/structure/topics/cuba-advertising-magazines.md",
+        "04-knowledge/structure/topics/cuba-tourism-tropical-image.md",
+        "04-knowledge/structure/topics/latam-commercial-artists-publishing.md",
         "04-knowledge/structure/topics/us-government-poster-projects.md",
         "04-knowledge/structure/topics/us-graphic-design.md",
         "04-knowledge/structure/topics/us-typography.md",
@@ -1847,6 +1925,214 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/argentina-1939-worlds-fair-pavilion.md",
+      "title": "阿根廷1939年世博展馆",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/events/argentina-1939-fair-pavilion.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-advertising-mauzan.md",
+      "title": "阿根廷广告与马泽西",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/achille-mauzan-ch30.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/oscar-steimberg-advertising-transition.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/mauzan-geniol-posters.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-bkf-chair-austral-group.md",
+      "title": "BKF 蝴蝶椅与南方集团",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/bkf-chair.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-book-design-immigrant-designers.md",
+      "title": "阿根廷书籍设计与移民设计师",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/antonio-zamora-claridad.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/attilio-rossi-losada.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/luis-seoane.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/argentina-book-publishing-1936.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-colectivo-urban-transit.md",
+      "title": "集体巴士与城市交通",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/colectivo.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-illustrated-press-caras-y-caretas.md",
+      "title": "阿根廷插图杂志与面孔面具",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/jose-maria-cao-ch30.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/caras-y-caretas-ch30.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/don-quijote-argentina.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-import-substitution-industry.md",
+      "title": "阿根廷进口替代工业",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/alpargatas.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/argentina-industrial-union-gm.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-middle-class-british-investment.md",
+      "title": "阿根廷中产与英国资本",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/harrods-buenos-aires.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/argentina-middle-class.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-modern-furniture-bauhaus.md",
+      "title": "阿根廷现代家具与建筑师",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/alejandro-bustillo.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/wladimiro-acosta-steel-chair.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/jean-michel-frank-elephant-chair.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/argentina-poster-and-press.md",
       "title": "阿根廷海报与报刊",
       "dimension": "visual-information-symbols",
@@ -1884,6 +2170,45 @@
         {
           "card": "04-knowledge/units/events/paris-cigarette-poster-contest.md",
           "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-sirio-commercial-art.md",
+      "title": "西里奥与全能商业艺术家",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/alejandro-sirio.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/la-gloria-de-don-ramiro-illustrations.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/argentina-worker-housing-coop.md",
+      "title": "工人住房合作社",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/hogar-obrero-cooperativa.md",
+          "role": "key_institution",
           "primary": true
         }
       ]
@@ -3629,6 +3954,146 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/brazil-1930s-exhibitions-state-image.md",
+      "title": "巴西1930年代展览与国家形象",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/brazil-new-york-fair-1939-pavilion.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/brazil-builds-moma-1943.md",
+          "role": "key_event",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/novo-estado-exhibition.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/brazil-art-deco-native-ceramics.md",
+      "title": "巴西装饰艺术与本土陶瓷",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/fernando-correia-dias.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/manuel-pastana-designs.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/teodoro-braga-ceramics.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/liceu-de-artes-e-oficios-sao-paulo.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/brazil-industrial-products-transport.md",
+      "title": "巴西工业产品与交通",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/companhia-grassi-bus.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/companhia-mogiana-tram.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/brazil-philips-bakelite-radio.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/brazil-modern-art-week-avant-garde-typography.md",
+      "title": "巴西现代艺术周与先锋排版",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/oswald-de-andrade-manifesto.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/klaxon-journal.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/semana-de-arte-moderna-1922.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/brazil-modern-furniture-interiors.md",
+      "title": "巴西现代家具与室内设计",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/gregori-warchavchik-furniture.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/john-graz-brazil-interior.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/warchavchik-furniture-series.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/brazil-print-illustrated-press.md",
       "title": "巴西印刷与画报",
       "dimension": "visual-information-symbols",
@@ -3686,6 +4151,65 @@
         {
           "card": "04-knowledge/units/publications/semana-ilustrada.md",
           "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/brazil-printing-publishing-magazines-advertising.md",
+      "title": "巴西印刷出版与广告",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 5,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/ary-fagundes-poster.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/ernst-zeuner-globo.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/j-carlos-brazilian-caricature.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/monteiro-lobato-publishing.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/tomas-santa-rosa-book-design.md",
+          "role": "key_person",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/brazil-republic-vargas-industrialization.md",
+      "title": "巴西共和国与瓦加斯工业化",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/getulio-vargas.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/brazil-republic-1889.md",
+          "role": "key_event",
           "primary": true
         }
       ]
@@ -5007,6 +5531,381 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/chile-advertising-trademarks.md",
+      "title": "智利广告与商标文化",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/chile-advertising-agencies.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/chile-trademarks.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-applied-arts-native-identity.md",
+      "title": "智利应用艺术与本土身份",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/carlos-isamitt.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/jose-perotti.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/abel-gutierrez-dibujos.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-art-industry-education-schools.md",
+      "title": "智利工业与应用艺术教育",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/escuela-artes-oficios-chile.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-corporfo-state-capitalism.md",
+      "title": "智利经济发展局与国家资本主义",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/chile-state-companies.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/corfo.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-export-economy-import-substitution.md",
+      "title": "智利出口经济与进口替代",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/chile-nitrate-export-economy.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-ibanez-authoritarianism-national-socialism.md",
+      "title": "伊瓦涅斯独裁与本土法西斯",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/carlos-ibanez.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/chile-national-fascist-party.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/chile-nacistas.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-illustrated-press-magazines.md",
+      "title": "智利画报与首批商业艺术家",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/alejandro-faure.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/luis-fernando-rojas.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/el-payaso-chile.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-leftist-graphics.md",
+      "title": "智利左翼政治图形",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/fernando-marcos-poster.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/chile-leftist-graphics-publications.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-parliamentary-democracy-popular-front.md",
+      "title": "智利议会民主与人民阵线",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/luis-recabarren.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/pedro-aguirre-cerda.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/chile-popular-front.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/chile-worker-parties.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-poster-golden-age.md",
+      "title": "智利海报黄金时代",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/ana-cortes-poster.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/isaías-cabezón.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/kitty-goldmann-francisco-otta.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/chile-poster-designers-union.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-printing-typography-labor-unions.md",
+      "title": "智利印刷排版与工人组织",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/chile-printers-union.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/chile-printing-houses.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/broadway-type-chile.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-private-enterprise-industrial-association.md",
+      "title": "智利私营企业与工业促进协会",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/cic-bed-industry.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/famae.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/sff-chile.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/chile-locomotive-foundries.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-state-industry-support-exhibitions.md",
+      "title": "智利政府工业支持与博览展馆",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/choose-chilean-products.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/chile-1939-fair-pavilion.md",
+          "role": "key_event",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/chile-ibero-american-exposition.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-us-corporations-local-assembly.md",
+      "title": "美国公司在智利与本地装配",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/francisco-encina.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/us-firms-chile.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/chile-zigzag-publishing-empire.md",
+      "title": "蜿蜒出版社与出版帝国",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/mauricio-amster.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/editorial-zigzag.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/china-advertising-calendar.md",
       "title": "中国广告与月份牌",
       "dimension": "visual-information-symbols",
@@ -5318,6 +6217,158 @@
         {
           "card": "04-knowledge/units/publications/wujing-zongyao.md",
           "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/clara-porset-interior-design.md",
+      "title": "克拉拉·波塞特与室内设计",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/clara-porset.md",
+          "role": "key_person",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/colombia-centenary-industrial-exhibition.md",
+      "title": "哥伦比亚百年工业展览",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/escuela-artes-decorativas-colombia.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/colombia-industrialization-1925-1930.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/colombia-centenary-exhibition.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/colombia-coffee-economy-industrialization.md",
+      "title": "哥伦比亚咖啡经济与工业化",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/coltejer.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/colombia-coffee-economy.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/colombia-thousand-days-war-panama.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/colombia-graphic-design-advertising.md",
+      "title": "哥伦比亚平面设计与广告",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/jose-posada-echeverri.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/ricardo-rendon.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/los-panidas.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/pepe-mexia-freskola.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/colombia-panama-hat-craft.md",
+      "title": "巴拿马帽子与手工艺",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/panama-hat.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/colombia-workshops-craft.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/colombia-posters-trujillo-magnenat.md",
+      "title": "玻利瓦尔运动会海报",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/santiago-martinez-delgado.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/sergio-trujillo-magnenat.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/bolivarian-games-1938.md",
+          "role": "key_event",
           "primary": true
         }
       ]
@@ -5755,6 +6806,97 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/cuba-advertising-magazines.md",
+      "title": "古巴广告与画报杂志",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 6,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/conrado-massaguer.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/jaime-valls.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/us-ad-agencies-cuba.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/cuban-magazines-bohemia-social-carteles.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/social-magazine-design.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/afro-cuban-magazine-covers.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/cuba-art-deco-architecture-metalwork.md",
+      "title": "古巴装饰艺术建筑与金属工艺",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/la-insular-foundry.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/bacardi-building.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/cuban-furniture-climate-adaptation.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/cuba-art-deco-craft-schools.md",
+      "title": "古巴职业学校与装饰艺术教育",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/enrique-garcia-cabrera.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/fernando-aguado-trade-school.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/cuba-cigar-label.md",
       "title": "古巴雪茄商标",
       "dimension": "visual-information-symbols",
@@ -5782,6 +6924,99 @@
         {
           "card": "04-knowledge/units/terms/cigar-label-imagery.md",
           "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/cuba-cinema-posters-silkscreen.md",
+      "title": "古巴电影海报与丝网印刷",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/rivadulla-tarzan-poster.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/procedures/cuban-film-poster-silkscreen.md",
+          "role": "procedure",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/cuba-platt-amendment-politics.md",
+      "title": "普拉特修正案与古巴政治",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/fulgencio-batista.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/gerardo-machado.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/platt-amendment.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/cuba-tourism-tropical-image.md",
+      "title": "古巴旅游与热带天堂形象",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/cuba-tourism-paradise-image.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/cuba-tourism-visual-culture.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/cuba-us-consumer-market.md",
+      "title": "古巴美国消费市场",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/el-encanto-havana.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/cuba-fotingo-ford.md",
+          "role": "representative_work",
           "primary": true
         }
       ]
@@ -12480,6 +13715,186 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/latam-art-deco-product-design.md",
+      "title": "拉美装饰艺术产品设计",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/latam-art-deco-product-dominance.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/latam-commercial-artists-publishing.md",
+      "title": "拉美商业艺术家与出版繁荣",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/latam-commercial-artists.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/latam-publishing-boom.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/latam-export-economy.md",
+      "title": "拉美出口经济",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/latam-elite-authoritarianism.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/latam-export-crops-minerals.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/latam-foreign-modernism-national-identity.md",
+      "title": "外来现代潮流与民族身份",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/latam-film-hollywood-influence.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/latam-national-identity-appropriation.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/latam-industrialization-import-substitution.md",
+      "title": "进口替代与零散工业化",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/colin-lewis-workshops.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/brazil-arms-aircraft-industry.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/latam-import-substitution.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/latam-moma-1940-design-competition.md",
+      "title": "1940年MOMA拉美工业设计竞赛",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/clara-porset-guerrero-award-furniture.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/moma-1940-latin-american-competition.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/latam-us-good-neighbor-policy.md",
+      "title": "睦邻政策与泛美联盟",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 5,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/otis-elevator-latam.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/pan-american-union.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/good-neighbor-policy.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/us-firms-latam-marketing.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/us-six-marketing-types.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/latam-us-products-marketing-types.md",
+      "title": "美国产品在拉美的营销六型",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 0,
+      "members": []
+    },
+    {
       "path": "04-knowledge/structure/topics/latin-america-industrialization.md",
       "title": "拉美工业化与基础设施",
       "dimension": "objects-systems-design",
@@ -12962,6 +14377,296 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/mexico-advertising-calendar-art.md",
+      "title": "墨西哥广告与日历艺术",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/maxims-advertising-cav.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/leyenda-de-los-volcanes-calendar.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/mexican-advertising-porfirian.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/mexican-chromo-calendar.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-agricultural-equipment-automobiles.md",
+      "title": "墨西哥农业设备与汽车装配",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/anahuac-car.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/mexican-single-handle-plow.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-book-design-estridentismo.md",
+      "title": "墨西哥书籍设计与先锋排版",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 5,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/francisco-diaz-de-leon.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/editorial-cultura.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/urbe-suppoema-cover.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/irradiador-horizonte-covers.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/estridentismo.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-cardenas-reforms.md",
+      "title": "卡德纳斯改革",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/hannes-meyer-mexico.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/lazaro-cardenas.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/ejido-collective-land.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-deco-nationalism-craft.md",
+      "title": "墨西哥装饰艺术与民族主义工艺",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/mexico-deco-public-buildings.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/mexico-deco-nationalist-motifs.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-film-posters-golden-age.md",
+      "title": "墨西哥电影海报黄金时代",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/josep-renau-film-posters.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/vargas-publicidad.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/mexican-cinema-golden-age.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-leftist-political-graphics-tgp.md",
+      "title": "墨西哥左派政治图形与TGP",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/sotpe-machete.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/taller-de-grafica-popular.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/guerrero-machete-masthead.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/frente-a-frente.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-porfirian-illustrated-press.md",
+      "title": "波费里奥时期画报出版",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/julio-ruelas-ch29.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/el-hijo-de-el-ahuizote-posada.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/el-mundo-ilustrado.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/revista-moderna-ch29.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-porfiriato-revolution.md",
+      "title": "波费里奥时代与墨西哥革命",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/porfirio-diaz.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/ferrocarriles-nacionales.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/mexican-revolution-1910.md",
+          "role": "key_event",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/venustiano-carranza-constitution-1917.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-postrevolution-magazines-caricature.md",
+      "title": "革命后杂志与幽默漫画",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/miguel-covarrubias.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/multicolor-transitional-magazine.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/revista-de-revistas.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/mexico-print-graphic-design.md",
       "title": "墨西哥印刷与平面设计",
       "dimension": "visual-information-symbols",
@@ -13003,6 +14708,92 @@
         },
         {
           "card": "04-knowledge/units/terms/didot-type.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-sep-government-graphic-design.md",
+      "title": "墨西哥公共教育部平面设计",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 5,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/francisco-eppens-stamps.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/valerio-prieto-book-design.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/grupo-30-30.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/sep-education-publishing.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/lecturas-clasicas-para-ninos.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-tnca-aircraft-industry.md",
+      "title": "墨西哥国家航空工业TNCA",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/tnca.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/anahuac-propeller.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/tnca-a-series.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/mexico-vasconcelos-education-muralism.md",
+      "title": "瓦斯康塞洛斯教育与墨西哥壁画运动",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/jose-vasconcelos.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/mexican-muralism.md",
           "role": "term_anchor",
           "primary": true
         }
@@ -18987,6 +20778,128 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/uruguay-battle-ordonez-reforms.md",
+      "title": "巴特列改革与乌拉圭工业",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/jose-batlle-ordonez.md",
+          "role": "key_person",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/uruguay-circulo-bellas-artes.md",
+      "title": "乌拉圭美术圈与装饰艺术",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/uruguay-circulo-bellas-artes.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/uruguay-graphic-design-magazines.md",
+      "title": "乌拉圭平面设计与杂志",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/uruguay-advertising-agencies.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/anales-mundanos.md",
+          "role": "source_publication",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/mundo-uruguay.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/uruguay-industrial-schools-university-work.md",
+      "title": "乌拉圭工业学校与工作大学",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/guillermo-laborde.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/uruguay-industrial-schools.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/uruguay-regionalism-figari.md",
+      "title": "地域主义与菲加里",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/pedro-figari.md",
+          "role": "key_person",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/uruguay-torres-garcia-constructivism.md",
+      "title": "托雷斯-加西亚与构成主义",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/joaquin-torres-garcia.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/el-hombre-que-se-comio-un-autobus.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/us-advertising.md",
       "title": "广告与广告摄影师",
       "dimension": "visual-information-symbols",
@@ -20164,6 +22077,126 @@
         {
           "card": "04-knowledge/units/institutions/isad-ch24.md",
           "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/venezuela-advertising-agencies.md",
+      "title": "委内瑞拉广告公司",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/raul-santana-advertising.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/ars-publicidad.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/venezuela-art-schools-reform.md",
+      "title": "委内瑞拉艺术学院改革",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/antonio-monsanto.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/escuela-artes-caracas.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/venezuela-1939-fair-pavilion.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/venezuela-caudillos-oil-economy.md",
+      "title": "委内瑞拉军阀与石油经济",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/venezuela-caudillos.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/venezuela-oil-economy.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/venezuela-illustrated-press-magazines.md",
+      "title": "委内瑞拉画报与杂志",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/leoncio-martinez.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/tipografia-vargas.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/el-cojo-ilustrado.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/venezuela-rivero-oramas-graphic-design.md",
+      "title": "里奥罗·奥拉马斯与平面设计",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/rafael-rivero-oramas.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/donas-barbara-cover.md",
+          "role": "representative_work",
           "primary": true
         }
       ]

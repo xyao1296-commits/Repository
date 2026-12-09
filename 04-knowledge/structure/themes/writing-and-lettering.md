@@ -6,6 +6,36 @@ code: T1
 dimension: visual-information-symbols
 status: proposed
 topics:
+  - ../topics/uruguay-torres-garcia-constructivism.md
+  - ../topics/uruguay-graphic-design-magazines.md
+  - ../topics/venezuela-advertising-agencies.md
+  - ../topics/venezuela-rivero-oramas-graphic-design.md
+  - ../topics/venezuela-illustrated-press-magazines.md
+  - ../topics/colombia-posters-trujillo-magnenat.md
+  - ../topics/colombia-graphic-design-advertising.md
+  - ../topics/argentina-book-design-immigrant-designers.md
+  - ../topics/argentina-advertising-mauzan.md
+  - ../topics/argentina-sirio-commercial-art.md
+  - ../topics/argentina-illustrated-press-caras-y-caretas.md
+  - ../topics/chile-leftist-graphics.md
+  - ../topics/chile-poster-golden-age.md
+  - ../topics/chile-advertising-trademarks.md
+  - ../topics/chile-zigzag-publishing-empire.md
+  - ../topics/chile-illustrated-press-magazines.md
+  - ../topics/chile-printing-typography-labor-unions.md
+  - ../topics/brazil-printing-publishing-magazines-advertising.md
+  - ../topics/brazil-modern-art-week-avant-garde-typography.md
+  - ../topics/mexico-leftist-political-graphics-tgp.md
+  - ../topics/mexico-sep-government-graphic-design.md
+  - ../topics/mexico-book-design-estridentismo.md
+  - ../topics/mexico-film-posters-golden-age.md
+  - ../topics/mexico-advertising-calendar-art.md
+  - ../topics/mexico-postrevolution-magazines-caricature.md
+  - ../topics/mexico-porfirian-illustrated-press.md
+  - ../topics/cuba-cinema-posters-silkscreen.md
+  - ../topics/cuba-advertising-magazines.md
+  - ../topics/cuba-tourism-tropical-image.md
+  - ../topics/latam-commercial-artists-publishing.md
   - ../topics/us-government-poster-projects.md
   - ../topics/us-graphic-design.md
   - ../topics/us-typography.md
@@ -237,3 +267,7 @@ topics:
 **第 27 章增补**：接入 [italy-futurist-graphic](../topics/italy-futurist-graphic.md)、[italy-commercial-graphic](../topics/italy-commercial-graphic.md)、[italy-typography-book-design](../topics/italy-typography-book-design.md)、[italy-modernist-graphic](../topics/italy-modernist-graphic.md)、[germany-nazi-graphic-exhibitions](../topics/germany-nazi-graphic-exhibitions.md)、[germany-type-foundries](../topics/germany-type-foundries.md)、[germany-d-orland-bayer](../topics/germany-d-orland-bayer.md)、[ussr-publications-construction](../topics/ussr-publications-construction.md)、[portugal-first-republic-advertising](../topics/portugal-first-republic-advertising.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 28 章增补**：接入 [us-advertising](../topics/us-advertising.md)、[us-magazines](../topics/us-magazines.md)、[us-book-design](../topics/us-book-design.md)、[us-typography](../topics/us-typography.md)、[us-graphic-design](../topics/us-graphic-design.md)、[us-government-poster-projects](../topics/us-government-poster-projects.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 29 章增补**：接入 [latam-commercial-artists-publishing](../topics/latam-commercial-artists-publishing.md)、[cuba-tourism-tropical-image](../topics/cuba-tourism-tropical-image.md)、[cuba-advertising-magazines](../topics/cuba-advertising-magazines.md)、[cuba-cinema-posters-silkscreen](../topics/cuba-cinema-posters-silkscreen.md)、[mexico-porfirian-illustrated-press](../topics/mexico-porfirian-illustrated-press.md)、[mexico-postrevolution-magazines-caricature](../topics/mexico-postrevolution-magazines-caricature.md)、[mexico-advertising-calendar-art](../topics/mexico-advertising-calendar-art.md)、[mexico-film-posters-golden-age](../topics/mexico-film-posters-golden-age.md)、[mexico-book-design-estridentismo](../topics/mexico-book-design-estridentismo.md)、[mexico-sep-government-graphic-design](../topics/mexico-sep-government-graphic-design.md)、[mexico-leftist-political-graphics-tgp](../topics/mexico-leftist-political-graphics-tgp.md)、[brazil-modern-art-week-avant-garde-typography](../topics/brazil-modern-art-week-avant-garde-typography.md)、[brazil-printing-publishing-magazines-advertising](../topics/brazil-printing-publishing-magazines-advertising.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 30 章增补**：接入 [chile-printing-typography-labor-unions](../topics/chile-printing-typography-labor-unions.md)、[chile-illustrated-press-magazines](../topics/chile-illustrated-press-magazines.md)、[chile-zigzag-publishing-empire](../topics/chile-zigzag-publishing-empire.md)、[chile-advertising-trademarks](../topics/chile-advertising-trademarks.md)、[chile-poster-golden-age](../topics/chile-poster-golden-age.md)、[chile-leftist-graphics](../topics/chile-leftist-graphics.md)、[argentina-illustrated-press-caras-y-caretas](../topics/argentina-illustrated-press-caras-y-caretas.md)、[argentina-sirio-commercial-art](../topics/argentina-sirio-commercial-art.md)、[argentina-advertising-mauzan](../topics/argentina-advertising-mauzan.md)、[argentina-book-design-immigrant-designers](../topics/argentina-book-design-immigrant-designers.md)、[colombia-graphic-design-advertising](../topics/colombia-graphic-design-advertising.md)、[colombia-posters-trujillo-magnenat](../topics/colombia-posters-trujillo-magnenat.md)、[venezuela-illustrated-press-magazines](../topics/venezuela-illustrated-press-magazines.md)、[venezuela-rivero-oramas-graphic-design](../topics/venezuela-rivero-oramas-graphic-design.md)、[venezuela-advertising-agencies](../topics/venezuela-advertising-agencies.md)、[uruguay-graphic-design-magazines](../topics/uruguay-graphic-design-magazines.md)、[uruguay-torres-garcia-constructivism](../topics/uruguay-torres-garcia-constructivism.md)；新话题按来源分卡，不合并既有章节内容。

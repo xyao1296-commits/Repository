@@ -6,6 +6,16 @@ code: T5
 dimension: objects-systems-design
 status: proposed
 topics:
+  - ../topics/colombia-centenary-industrial-exhibition.md
+  - ../topics/argentina-1939-worlds-fair-pavilion.md
+  - ../topics/argentina-worker-housing-coop.md
+  - ../topics/argentina-bkf-chair-austral-group.md
+  - ../topics/argentina-modern-furniture-bauhaus.md
+  - ../topics/chile-state-industry-support-exhibitions.md
+  - ../topics/brazil-1930s-exhibitions-state-image.md
+  - ../topics/brazil-modern-furniture-interiors.md
+  - ../topics/cuba-art-deco-architecture-metalwork.md
+  - ../topics/latam-art-deco-product-design.md
   - ../topics/us-new-york-worlds-fair.md
   - ../topics/us-century-of-progress-fair.md
   - ../topics/us-textiles.md
@@ -136,3 +146,7 @@ topics:
 **第 27 章增补**：接入 [italy-fascist-exhibitions](../topics/italy-fascist-exhibitions.md)、[italy-futurism-crafts](../topics/italy-futurism-crafts.md)、[italy-rationalism-triennale](../topics/italy-rationalism-triennale.md)、[germany-furniture-uniform](../topics/germany-furniture-uniform.md)、[ussr-exhibitions-lissitzky](../topics/ussr-exhibitions-lissitzky.md)、[portugal-exhibitions-1940](../topics/portugal-exhibitions-1940.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 28 章增补**：接入 [us-first-wave-modernists-immigrants](../topics/us-first-wave-modernists-immigrants.md)、[us-radio-city-modern-interior](../topics/us-radio-city-modern-interior.md)、[us-textiles](../topics/us-textiles.md)、[us-century-of-progress-fair](../topics/us-century-of-progress-fair.md)、[us-new-york-worlds-fair](../topics/us-new-york-worlds-fair.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 29 章增补**：接入 [latam-art-deco-product-design](../topics/latam-art-deco-product-design.md)、[cuba-art-deco-architecture-metalwork](../topics/cuba-art-deco-architecture-metalwork.md)、[brazil-modern-furniture-interiors](../topics/brazil-modern-furniture-interiors.md)、[brazil-1930s-exhibitions-state-image](../topics/brazil-1930s-exhibitions-state-image.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 30 章增补**：接入 [chile-state-industry-support-exhibitions](../topics/chile-state-industry-support-exhibitions.md)、[argentina-modern-furniture-bauhaus](../topics/argentina-modern-furniture-bauhaus.md)、[argentina-bkf-chair-austral-group](../topics/argentina-bkf-chair-austral-group.md)、[argentina-worker-housing-coop](../topics/argentina-worker-housing-coop.md)、[argentina-1939-worlds-fair-pavilion](../topics/argentina-1939-worlds-fair-pavilion.md)、[colombia-centenary-industrial-exhibition](../topics/colombia-centenary-industrial-exhibition.md)；新话题按来源分卡，不合并既有章节内容。

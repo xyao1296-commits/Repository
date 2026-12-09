@@ -34,6 +34,12 @@
       "title": "艾布拉姆·盖姆斯"
     },
     {
+      "id": "04-knowledge/units/persons/achille-mauzan-ch30.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "阿喀琉斯·马泽西"
+    },
+    {
       "id": "04-knowledge/units/persons/achille-mauzan.md",
       "kind": "ku",
       "type": "person",
@@ -140,6 +146,24 @@
       "kind": "ku",
       "type": "person",
       "title": "阿尔多·马涅利"
+    },
+    {
+      "id": "04-knowledge/units/persons/alejandro-bustillo.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "亚历杭德罗·布斯蒂略"
+    },
+    {
+      "id": "04-knowledge/units/persons/alejandro-faure.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "亚历山大·弗雷"
+    },
+    {
+      "id": "04-knowledge/units/persons/alejandro-sirio.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "亚历杭德罗·西里奥"
     },
     {
       "id": "04-knowledge/units/persons/aleksandra-belcova-ch25.md",
@@ -304,6 +328,12 @@
       "title": "阿米尔·卡比尔"
     },
     {
+      "id": "04-knowledge/units/persons/ana-cortes-poster.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "阿纳·科尔特斯"
+    },
+    {
       "id": "04-knowledge/units/persons/anders-beckman-ch26.md",
       "kind": "ku",
       "type": "person",
@@ -466,6 +496,12 @@
       "title": "安东尼奥·费罗"
     },
     {
+      "id": "04-knowledge/units/persons/antonio-monsanto.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "安东尼奥·埃多蒙·孟山都"
+    },
+    {
       "id": "04-knowledge/units/persons/antonio-salazar-ch27.md",
       "kind": "ku",
       "type": "person",
@@ -476,6 +512,12 @@
       "kind": "ku",
       "type": "person",
       "title": "安东尼奥·贝内加斯·阿罗约"
+    },
+    {
+      "id": "04-knowledge/units/persons/antonio-zamora-claridad.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "安东尼奥·萨莫拉"
     },
     {
       "id": "04-knowledge/units/persons/antony-fokker.md",
@@ -556,6 +598,12 @@
       "title": "奥托·布鲁诺"
     },
     {
+      "id": "04-knowledge/units/persons/ary-fagundes-poster.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "阿雷·法贡德斯"
+    },
+    {
       "id": "04-knowledge/units/persons/ashley-havinden-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -566,6 +614,12 @@
       "kind": "ku",
       "type": "person",
       "title": "安提里奥·卡泽瓦若"
+    },
+    {
+      "id": "04-knowledge/units/persons/attilio-rossi-losada.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "阿蒂利奥·罗西"
     },
     {
       "id": "04-knowledge/units/persons/aubrey-beardsley.md",
@@ -928,6 +982,18 @@
       "title": "卡罗·布加迪"
     },
     {
+      "id": "04-knowledge/units/persons/carlos-ibanez.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "卡洛斯·伊瓦涅斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/carlos-isamitt.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "卡洛斯·伊斯米特"
+    },
+    {
       "id": "04-knowledge/units/persons/cassandre-ch24.md",
       "kind": "ku",
       "type": "person",
@@ -1144,6 +1210,12 @@
       "title": "克里斯托夫·拉森·肖尔斯"
     },
     {
+      "id": "04-knowledge/units/persons/clara-porset.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "克拉拉·波塞特"
+    },
+    {
       "id": "04-knowledge/units/persons/clarice-cliff-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -1156,6 +1228,12 @@
       "title": "克林·安德森"
     },
     {
+      "id": "04-knowledge/units/persons/colin-lewis-workshops.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "科林·刘易斯"
+    },
+    {
       "id": "04-knowledge/units/persons/colwell-handletter.md",
       "kind": "ku",
       "type": "person",
@@ -1166,6 +1244,12 @@
       "kind": "ku",
       "type": "person",
       "title": "苏珊·康普顿"
+    },
+    {
+      "id": "04-knowledge/units/persons/conrado-massaguer.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "康纳德·马萨格尔"
     },
     {
       "id": "04-knowledge/units/persons/constantine.md",
@@ -1576,6 +1660,12 @@
       "title": "安里科·普兰波利尼"
     },
     {
+      "id": "04-knowledge/units/persons/enrique-garcia-cabrera.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "恩里克·加西亚·卡布雷拉"
+    },
+    {
       "id": "04-knowledge/units/persons/eric-gardberg-ch26.md",
       "kind": "ku",
       "type": "person",
@@ -1652,6 +1742,12 @@
       "kind": "ku",
       "type": "person",
       "title": "恩斯特·诺伊曼－奈安德"
+    },
+    {
+      "id": "04-knowledge/units/persons/ernst-zeuner-globo.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "恩斯特·泽恩"
     },
     {
       "id": "04-knowledge/units/persons/erte-ch22.md",
@@ -1810,6 +1906,18 @@
       "title": "费尔南达·雷格尔"
     },
     {
+      "id": "04-knowledge/units/persons/fernando-correia-dias.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "费尔南多·科里亚·迪亚士"
+    },
+    {
+      "id": "04-knowledge/units/persons/fernando-marcos-poster.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "费尔南多·马科斯"
+    },
+    {
       "id": "04-knowledge/units/persons/filippo-marinetti-ch27.md",
       "kind": "ku",
       "type": "person",
@@ -1880,6 +1988,24 @@
       "kind": "ku",
       "type": "person",
       "title": "弗朗西斯科·德·保拉·布里托"
+    },
+    {
+      "id": "04-knowledge/units/persons/francisco-diaz-de-leon.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "弗朗西斯科·迪亚斯·德·莱昂"
+    },
+    {
+      "id": "04-knowledge/units/persons/francisco-encina.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "弗朗西斯科·安东尼奥·恩西纳"
+    },
+    {
+      "id": "04-knowledge/units/persons/francisco-eppens-stamps.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "弗朗西斯科·彭斯"
     },
     {
       "id": "04-knowledge/units/persons/franco-albini-ch27.md",
@@ -2030,6 +2156,12 @@
       "kind": "ku",
       "type": "person",
       "title": "福泽谕吉"
+    },
+    {
+      "id": "04-knowledge/units/persons/fulgencio-batista.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "富尔亨西奥·巴蒂斯塔"
     },
     {
       "id": "04-knowledge/units/persons/gabriel-voisin-ch22.md",
@@ -2230,6 +2362,12 @@
       "title": "杰勒德·基尔扬"
     },
     {
+      "id": "04-knowledge/units/persons/gerardo-machado.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "格拉多·马查多"
+    },
+    {
       "id": "04-knowledge/units/persons/gerd-arntz-ch25.md",
       "kind": "ku",
       "type": "person",
@@ -2264,6 +2402,12 @@
       "kind": "ku",
       "type": "person",
       "title": "格里特·里特维德"
+    },
+    {
+      "id": "04-knowledge/units/persons/getulio-vargas.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "热图利奥·瓦加斯"
     },
     {
       "id": "04-knowledge/units/persons/giacomo-balla-ch27.md",
@@ -2362,6 +2506,12 @@
       "title": "格雷格尔·波尔森"
     },
     {
+      "id": "04-knowledge/units/persons/gregori-warchavchik-furniture.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "格雷戈里·沃彻维奇克"
+    },
+    {
       "id": "04-knowledge/units/persons/greta-lisa-jaderholm-snellman-ch26.md",
       "kind": "ku",
       "type": "person",
@@ -2402,6 +2552,12 @@
       "kind": "ku",
       "type": "person",
       "title": "纪尧姆·阿波利奈尔"
+    },
+    {
+      "id": "04-knowledge/units/persons/guillermo-laborde.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "吉列尔莫·拉博德"
     },
     {
       "id": "04-knowledge/units/persons/gunar-asplund-ch26.md",
@@ -2558,6 +2714,12 @@
       "kind": "ku",
       "type": "person",
       "title": "汉斯·迈耶"
+    },
+    {
+      "id": "04-knowledge/units/persons/hannes-meyer-mexico.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "汉斯·麦耶在墨西哥"
     },
     {
       "id": "04-knowledge/units/persons/hans-aall-ch26.md",
@@ -3070,10 +3232,22 @@
       "title": "艾萨姆博·垦丁·布鲁诺"
     },
     {
+      "id": "04-knowledge/units/persons/isaías-cabezón.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "以赛亚·卡韦松"
+    },
+    {
       "id": "04-knowledge/units/persons/ivo-spincic-ch25.md",
       "kind": "ku",
       "type": "person",
       "title": "伊沃·斯宾切奇"
+    },
+    {
+      "id": "04-knowledge/units/persons/j-carlos-brazilian-caricature.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "J.卡洛斯"
     },
     {
       "id": "04-knowledge/units/persons/jac-jongert-ch24.md",
@@ -3128,6 +3302,12 @@
       "kind": "ku",
       "type": "person",
       "title": "雅克-埃米尔·鲁尔曼"
+    },
+    {
+      "id": "04-knowledge/units/persons/jaime-valls.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "杰米·瓦尔斯"
     },
     {
       "id": "04-knowledge/units/persons/james-crossen.md",
@@ -3358,6 +3538,12 @@
       "title": "若昂六世与巴西皇家印刷所"
     },
     {
+      "id": "04-knowledge/units/persons/joaquin-torres-garcia.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "华金·托雷斯-加西亚"
+    },
+    {
       "id": "04-knowledge/units/persons/johan-bjerknes-ch26.md",
       "kind": "ku",
       "type": "person",
@@ -3436,6 +3622,12 @@
       "title": "约翰·格劳克"
     },
     {
+      "id": "04-knowledge/units/persons/john-graz-brazil-interior.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "约翰·格拉茨"
+    },
+    {
       "id": "04-knowledge/units/persons/john-grierson-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -3508,10 +3700,22 @@
       "title": "乔尔玛·萨霍勒"
     },
     {
+      "id": "04-knowledge/units/persons/jose-batlle-ordonez.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "何塞·巴特列·奥多涅斯"
+    },
+    {
       "id": "04-knowledge/units/persons/jose-guadalupe-posada.md",
       "kind": "ku",
       "type": "person",
       "title": "何塞·瓜达卢普·波萨达"
+    },
+    {
+      "id": "04-knowledge/units/persons/jose-maria-cao-ch30.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "何塞·马利亚·曹"
     },
     {
       "id": "04-knowledge/units/persons/jose-maria-cao.md",
@@ -3524,6 +3728,24 @@
       "kind": "ku",
       "type": "person",
       "title": "何塞·马里亚诺·劳拉"
+    },
+    {
+      "id": "04-knowledge/units/persons/jose-perotti.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "何塞·佩罗蒂"
+    },
+    {
+      "id": "04-knowledge/units/persons/jose-posada-echeverri.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "何塞·波萨达·埃切维里"
+    },
+    {
+      "id": "04-knowledge/units/persons/jose-vasconcelos.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "乔斯·瓦斯康塞洛斯"
     },
     {
       "id": "04-knowledge/units/persons/josef-albers-ch21.md",
@@ -3572,6 +3794,12 @@
       "kind": "ku",
       "type": "person",
       "title": "何塞普·雷诺"
+    },
+    {
+      "id": "04-knowledge/units/persons/josep-renau-film-posters.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "约瑟夫·雷诺"
     },
     {
       "id": "04-knowledge/units/persons/joseph-augustine-clarke.md",
@@ -3698,6 +3926,12 @@
       "kind": "ku",
       "type": "person",
       "title": "朱莉娅·米奇·佩卡里克"
+    },
+    {
+      "id": "04-knowledge/units/persons/julio-ruelas-ch29.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "胡利奥·鲁拉斯"
     },
     {
       "id": "04-knowledge/units/persons/julio-ruelas.md",
@@ -3874,6 +4108,12 @@
       "title": "基奇纳勋爵"
     },
     {
+      "id": "04-knowledge/units/persons/kitty-goldmann-francisco-otta.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "戈德曼与奥塔"
+    },
+    {
       "id": "04-knowledge/units/persons/knud-engelhardt-ch26.md",
       "kind": "ku",
       "type": "person",
@@ -3970,6 +4210,12 @@
       "title": "加布里埃尔·德西雷·拉夫丹"
     },
     {
+      "id": "04-knowledge/units/persons/lazaro-cardenas.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "拉扎罗·卡德纳斯"
+    },
+    {
       "id": "04-knowledge/units/persons/le-corbusier-ch22.md",
       "kind": "ku",
       "type": "person",
@@ -4022,6 +4268,12 @@
       "kind": "ku",
       "type": "person",
       "title": "达·芬奇：画师与工程师"
+    },
+    {
+      "id": "04-knowledge/units/persons/leoncio-martinez.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "莱昂西奥·马丁内斯"
     },
     {
       "id": "04-knowledge/units/persons/leonetto-cappiello-ch22.md",
@@ -4252,6 +4504,24 @@
       "title": "路德维希·霍尔维恩"
     },
     {
+      "id": "04-knowledge/units/persons/luis-fernando-rojas.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "路易斯·费尔南多·罗哈斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/luis-recabarren.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "路易斯·埃米利奥·雷卡瓦伦"
+    },
+    {
+      "id": "04-knowledge/units/persons/luis-seoane.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "路易斯·塞亚内"
+    },
+    {
       "id": "04-knowledge/units/persons/lyonel-feininger-ch21.md",
       "kind": "ku",
       "type": "person",
@@ -4352,6 +4622,12 @@
       "kind": "ku",
       "type": "person",
       "title": "曼努埃尔·马尼拉"
+    },
+    {
+      "id": "04-knowledge/units/persons/manuel-pastana-designs.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "马努尔·帕斯塔纳"
     },
     {
       "id": "04-knowledge/units/persons/marcel-baugniet-ch24.md",
@@ -4564,6 +4840,12 @@
       "title": "毛里斯·玛泰特"
     },
     {
+      "id": "04-knowledge/units/persons/mauricio-amster.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "毛里西奥·阿姆斯特"
+    },
+    {
       "id": "04-knowledge/units/persons/max-bill-ch24.md",
       "kind": "ku",
       "type": "person",
@@ -4672,6 +4954,12 @@
       "title": "密斯·凡·德·罗"
     },
     {
+      "id": "04-knowledge/units/persons/miguel-covarrubias.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "米格尔·科瓦鲁比亚斯"
+    },
+    {
       "id": "04-knowledge/units/persons/mihaly-biro-ch25.md",
       "kind": "ku",
       "type": "person",
@@ -4736,6 +5024,12 @@
       "kind": "ku",
       "type": "person",
       "title": "拉兹洛·莫霍利-纳吉"
+    },
+    {
+      "id": "04-knowledge/units/persons/monteiro-lobato-publishing.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "蒙泰罗·洛巴托出版"
     },
     {
       "id": "04-knowledge/units/persons/morris-fuller-benton-ch28.md",
@@ -4930,6 +5224,12 @@
       "title": "奥斯卡·洛弗尔·特里格斯"
     },
     {
+      "id": "04-knowledge/units/persons/oscar-steimberg-advertising-transition.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "奥斯卡·史蒂伯格与特拉维萨"
+    },
+    {
       "id": "04-knowledge/units/persons/oscar-wilde-ch13.md",
       "kind": "ku",
       "type": "person",
@@ -4952,6 +5252,12 @@
       "kind": "ku",
       "type": "person",
       "title": "奥斯卡·施莱默"
+    },
+    {
+      "id": "04-knowledge/units/persons/oswald-de-andrade-manifesto.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "奥斯瓦尔德·德·安德拉德"
     },
     {
       "id": "04-knowledge/units/persons/ottmar-mergenthaler.md",
@@ -5200,6 +5506,18 @@
       "title": "佩德·A.菲斯克"
     },
     {
+      "id": "04-knowledge/units/persons/pedro-aguirre-cerda.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "佩德罗·阿吉雷尔·塞尔达"
+    },
+    {
+      "id": "04-knowledge/units/persons/pedro-figari.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "佩德罗·菲加里"
+    },
+    {
       "id": "04-knowledge/units/persons/peet-aren-ch25.md",
       "kind": "ku",
       "type": "person",
@@ -5344,6 +5662,12 @@
       "title": "波留克列特斯（Polykleitos）"
     },
     {
+      "id": "04-knowledge/units/persons/porfirio-diaz.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "波费里奥·迪亚斯"
+    },
+    {
       "id": "04-knowledge/units/persons/poul-henningsen-ch26.md",
       "kind": "ku",
       "type": "person",
@@ -5384,6 +5708,12 @@
       "kind": "ku",
       "type": "person",
       "title": "拉斐尔·佩纳戈斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/rafael-rivero-oramas.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "拉斐尔·里奥罗·奥拉马斯"
     },
     {
       "id": "04-knowledge/units/persons/raffaello-bertieri-ch27.md",
@@ -5432,6 +5762,12 @@
       "kind": "ku",
       "type": "person",
       "title": "劳尔·德·卡德维拉"
+    },
+    {
+      "id": "04-knowledge/units/persons/raul-santana-advertising.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "劳尔·桑塔纳"
     },
     {
       "id": "04-knowledge/units/persons/ravi-varma.md",
@@ -5504,6 +5840,12 @@
       "kind": "ku",
       "type": "person",
       "title": "雷克斯·惠斯勒"
+    },
+    {
+      "id": "04-knowledge/units/persons/ricardo-rendon.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "里卡多·伦多"
     },
     {
       "id": "04-knowledge/units/persons/richard-bach.md",
@@ -5728,6 +6070,12 @@
       "title": "安东尼奥·圣埃利亚"
     },
     {
+      "id": "04-knowledge/units/persons/santiago-martinez-delgado.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "圣地亚哥·马丁内斯·德尔加多"
+    },
+    {
       "id": "04-knowledge/units/persons/santos-dumont.md",
       "kind": "ku",
       "type": "person",
@@ -5798,6 +6146,12 @@
       "kind": "ku",
       "type": "person",
       "title": "赛吉亚·格鲁马斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/sergio-trujillo-magnenat.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "塞尔吉奥·特鲁希略·马格纳特"
     },
     {
       "id": "04-knowledge/units/persons/severo-pozzati-ch27.md",
@@ -5986,6 +6340,12 @@
       "title": "塔迪乌斯·格诺夫斯基"
     },
     {
+      "id": "04-knowledge/units/persons/teodoro-braga-ceramics.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "特奥多·罗布拉加"
+    },
+    {
       "id": "04-knowledge/units/persons/teresa-zarnower-ch25.md",
       "kind": "ku",
       "type": "person",
@@ -6094,6 +6454,12 @@
       "title": "托马斯·巴塔"
     },
     {
+      "id": "04-knowledge/units/persons/tomas-santa-rosa-book-design.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "托马斯·圣·罗沙"
+    },
+    {
       "id": "04-knowledge/units/persons/tomislav-krizman-ch25.md",
       "kind": "ku",
       "type": "person",
@@ -6194,6 +6560,12 @@
       "kind": "ku",
       "type": "person",
       "title": "瓦伦汀·谢罗夫"
+    },
+    {
+      "id": "04-knowledge/units/persons/valerio-prieto-book-design.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "瓦莱里奥·普列托"
     },
     {
       "id": "04-knowledge/units/persons/vally-wieselthier.md",
@@ -6610,6 +6982,12 @@
       "title": "谢尔盖·维特与俄罗斯工业化"
     },
     {
+      "id": "04-knowledge/units/persons/wladimiro-acosta-steel-chair.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "瓦拉迪米若·阿科斯塔"
+    },
+    {
       "id": "04-knowledge/units/persons/wolfgang-tumpel-ch21.md",
       "kind": "ku",
       "type": "person",
@@ -6742,6 +7120,12 @@
       "title": "《政府公报》与翻译学校"
     },
     {
+      "id": "04-knowledge/units/institutions/alpargatas.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "阿尔帕戈塔斯股份公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/american-designers-gallery.md",
       "kind": "ku",
       "type": "institution",
@@ -6776,6 +7160,18 @@
       "kind": "ku",
       "type": "institution",
       "title": "阿拉伯公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/argentina-industrial-union-gm.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "通用汽车阿根廷装配线"
+    },
+    {
+      "id": "04-knowledge/units/institutions/ars-publicidad.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "ARS 广告"
     },
     {
       "id": "04-knowledge/units/institutions/art-department.md",
@@ -7036,6 +7432,12 @@
       "title": "布拉迪斯拉发应用艺术学院"
     },
     {
+      "id": "04-knowledge/units/institutions/brazil-arms-aircraft-industry.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "巴西武器与本土飞机工业"
+    },
+    {
       "id": "04-knowledge/units/institutions/british-airways-ltd-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -7162,6 +7564,60 @@
       "title": "新艺术拥护者"
     },
     {
+      "id": "04-knowledge/units/institutions/chile-advertising-agencies.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利早期广告公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/chile-national-fascist-party.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利国家法西斯党"
+    },
+    {
+      "id": "04-knowledge/units/institutions/chile-popular-front.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利人民阵线"
+    },
+    {
+      "id": "04-knowledge/units/institutions/chile-poster-designers-union.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利海报设计师联盟"
+    },
+    {
+      "id": "04-knowledge/units/institutions/chile-printers-union.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利印刷工人联合会"
+    },
+    {
+      "id": "04-knowledge/units/institutions/chile-printing-houses.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利主要印刷厂"
+    },
+    {
+      "id": "04-knowledge/units/institutions/chile-state-companies.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利国家公司与瓦奇巴托钢铁厂"
+    },
+    {
+      "id": "04-knowledge/units/institutions/chile-worker-parties.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利工人政党体系"
+    },
+    {
+      "id": "04-knowledge/units/institutions/cic-bed-industry.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "工业化床具公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/citroen-ch22.md",
       "kind": "ku",
       "type": "institution",
@@ -7192,10 +7648,28 @@
       "title": "殖民地工业委员会"
     },
     {
+      "id": "04-knowledge/units/institutions/coltejer.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "柯特耶尔纺织厂"
+    },
+    {
       "id": "04-knowledge/units/institutions/committee-on-public-information.md",
       "kind": "ku",
       "type": "institution",
       "title": "公共信息委员会"
+    },
+    {
+      "id": "04-knowledge/units/institutions/companhia-grassi-bus.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "格拉西客车公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/companhia-mogiana-tram.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "莫吉亚铁路公司"
     },
     {
       "id": "04-knowledge/units/institutions/conde-nast-ch22.md",
@@ -7214,6 +7688,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "哥本哈根橱柜制造商协会"
+    },
+    {
+      "id": "04-knowledge/units/institutions/corfo.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利经济发展局"
     },
     {
       "id": "04-knowledge/units/institutions/cox-and-co-ch23.md",
@@ -7474,10 +7954,28 @@
       "title": "爱迪生通用电气公司"
     },
     {
+      "id": "04-knowledge/units/institutions/editorial-cultura.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "编辑文化出版社"
+    },
+    {
+      "id": "04-knowledge/units/institutions/editorial-zigzag.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "蜿蜒出版社"
+    },
+    {
       "id": "04-knowledge/units/institutions/egyptian-institute-journals.md",
       "kind": "ku",
       "type": "institution",
       "title": "埃及学院与国家印刷局"
+    },
+    {
+      "id": "04-knowledge/units/institutions/el-encanto-havana.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "埃尔恩坎托百货"
     },
     {
       "id": "04-knowledge/units/institutions/electrolux-ch26.md",
@@ -7502,6 +8000,24 @@
       "kind": "ku",
       "type": "institution",
       "title": "帝国营销管理局"
+    },
+    {
+      "id": "04-knowledge/units/institutions/escuela-artes-caracas.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "加拉加斯造型艺术与应用艺术学院"
+    },
+    {
+      "id": "04-knowledge/units/institutions/escuela-artes-decorativas-colombia.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "哥伦比亚装饰工业艺术专业学校"
+    },
+    {
+      "id": "04-knowledge/units/institutions/escuela-artes-oficios-chile.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利艺术和贸易学院"
     },
     {
       "id": "04-knowledge/units/institutions/essex-house-press.md",
@@ -7534,10 +8050,28 @@
       "title": "装饰艺术推广协会（FAD）"
     },
     {
+      "id": "04-knowledge/units/institutions/famae.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利军工厂和军械库"
+    },
+    {
       "id": "04-knowledge/units/institutions/female-school-of-design.md",
       "kind": "ku",
       "type": "institution",
       "title": "女子设计学校（1843）"
+    },
+    {
+      "id": "04-knowledge/units/institutions/fernando-aguado-trade-school.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "艺术及贸易预科学校"
+    },
+    {
+      "id": "04-knowledge/units/institutions/ferrocarriles-nacionales.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "墨西哥国家铁路"
     },
     {
       "id": "04-knowledge/units/institutions/fiat-ch27.md",
@@ -7750,6 +8284,12 @@
       "title": "格里普有限公司"
     },
     {
+      "id": "04-knowledge/units/institutions/grupo-30-30.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "30-30集团"
+    },
+    {
       "id": "04-knowledge/units/institutions/guild-and-school-of-handicraft.md",
       "kind": "ku",
       "type": "institution",
@@ -7792,6 +8332,12 @@
       "title": "哈珀兄弟公司"
     },
     {
+      "id": "04-knowledge/units/institutions/harrods-buenos-aires.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "哈罗兹百货布宜诺斯艾利斯分公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/hausrat-ch21.md",
       "kind": "ku",
       "type": "institution",
@@ -7820,6 +8366,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "希斯巴诺-苏莎公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/hogar-obrero-cooperativa.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "工人住房合作社"
     },
     {
       "id": "04-knowledge/units/institutions/holmegaard-ch26.md",
@@ -8182,6 +8734,12 @@
       "title": "拉绍德封应用艺术学校"
     },
     {
+      "id": "04-knowledge/units/institutions/la-insular-foundry.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "岛屿公司铸造厂"
+    },
+    {
       "id": "04-knowledge/units/institutions/la-libre-esthetique.md",
       "kind": "ku",
       "type": "institution",
@@ -8278,6 +8836,12 @@
       "title": "利伯提公司（Liberty & Co.）"
     },
     {
+      "id": "04-knowledge/units/institutions/liceu-de-artes-e-oficios-sao-paulo.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "圣保罗艺术与贸易学院"
+    },
+    {
       "id": "04-knowledge/units/institutions/linton-art-school.md",
       "kind": "ku",
       "type": "institution",
@@ -8330,6 +8894,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "伦敦旅客委员会"
+    },
+    {
+      "id": "04-knowledge/units/institutions/los-panidas.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "洛斯·潘尼达斯"
     },
     {
       "id": "04-knowledge/units/institutions/lov-furniture-ch24.md",
@@ -8414,6 +8984,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "梅西-哈里斯公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/maxims-advertising-cav.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "马克西姆斯广告公司"
     },
     {
       "id": "04-knowledge/units/institutions/mayo-school-of-arts.md",
@@ -8680,6 +9256,12 @@
       "title": "奥塔哥艺术学校"
     },
     {
+      "id": "04-knowledge/units/institutions/otis-elevator-latam.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "奥的斯电梯拉美组装"
+    },
+    {
       "id": "04-knowledge/units/institutions/ottoman-military-factories.md",
       "kind": "ku",
       "type": "institution",
@@ -8690,6 +9272,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "泛美航空"
+    },
+    {
+      "id": "04-knowledge/units/institutions/pan-american-union.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "泛美联盟"
     },
     {
       "id": "04-knowledge/units/institutions/pander-ch24.md",
@@ -9010,6 +9598,12 @@
       "title": "艺术与制造特选委员会（1835）"
     },
     {
+      "id": "04-knowledge/units/institutions/sep-education-publishing.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "墨西哥公共教育部出版"
+    },
+    {
       "id": "04-knowledge/units/institutions/serampore-mission-press.md",
       "kind": "ku",
       "type": "institution",
@@ -9020,6 +9614,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "塞佛尔陶瓷工厂"
+    },
+    {
+      "id": "04-knowledge/units/institutions/sff-chile.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "智利工业促进协会"
     },
     {
       "id": "04-knowledge/units/institutions/shakers.md",
@@ -9130,6 +9730,12 @@
       "title": "Solac家用电器公司"
     },
     {
+      "id": "04-knowledge/units/institutions/sotpe-machete.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "技工画家雕塑家联盟与《开山刀》"
+    },
+    {
       "id": "04-knowledge/units/institutions/sr-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -9238,6 +9844,12 @@
       "title": "塔拉什基诺工作室"
     },
     {
+      "id": "04-knowledge/units/institutions/taller-de-grafica-popular.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "大众图形工作室TGP"
+    },
+    {
       "id": "04-knowledge/units/institutions/tatra-ch25.md",
       "kind": "ku",
       "type": "institution",
@@ -9290,6 +9902,18 @@
       "kind": "ku",
       "type": "institution",
       "title": "《泰晤士报》"
+    },
+    {
+      "id": "04-knowledge/units/institutions/tipografia-vargas.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "瓦加斯活版印刷"
+    },
+    {
+      "id": "04-knowledge/units/institutions/tnca.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "国家航空制造工厂TNCA"
     },
     {
       "id": "04-knowledge/units/institutions/tonet-ch21.md",
@@ -9358,6 +9982,30 @@
       "title": "第一单元"
     },
     {
+      "id": "04-knowledge/units/institutions/uruguay-advertising-agencies.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "乌拉圭广告业"
+    },
+    {
+      "id": "04-knowledge/units/institutions/uruguay-circulo-bellas-artes.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "乌拉圭美术圈"
+    },
+    {
+      "id": "04-knowledge/units/institutions/uruguay-industrial-schools.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "乌拉圭工业学校与工作大学"
+    },
+    {
+      "id": "04-knowledge/units/institutions/us-ad-agencies-cuba.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "古巴美国广告公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/van-nelle-ch24.md",
       "kind": "ku",
       "type": "institution",
@@ -9374,6 +10022,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "工艺和工业艺术协会（VANK）"
+    },
+    {
+      "id": "04-knowledge/units/institutions/vargas-publicidad.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "瓦加斯广告"
     },
     {
       "id": "04-knowledge/units/institutions/venesta-ch23.md",
@@ -9742,6 +10396,18 @@
       "title": "阿莫F-15卡车"
     },
     {
+      "id": "04-knowledge/units/works/anahuac-car.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "阿纳瓦克汽车"
+    },
+    {
+      "id": "04-knowledge/units/works/anahuac-propeller.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "阿纳瓦克螺旋桨"
+    },
+    {
       "id": "04-knowledge/units/works/anatolian-carpet-weaving.md",
       "kind": "ku",
       "type": "work",
@@ -9884,6 +10550,12 @@
       "kind": "ku",
       "type": "work",
       "title": "阿兹特克太阳石"
+    },
+    {
+      "id": "04-knowledge/units/works/bacardi-building.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "百加得大厦"
     },
     {
       "id": "04-knowledge/units/works/banjo-typeface-ch22.md",
@@ -10030,6 +10702,12 @@
       "title": "传奇器具"
     },
     {
+      "id": "04-knowledge/units/works/bkf-chair.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "BKF 蝴蝶椅"
+    },
+    {
       "id": "04-knowledge/units/works/black-square.md",
       "kind": "ku",
       "type": "work",
@@ -10084,6 +10762,18 @@
       "title": "保卫尔招贴"
     },
     {
+      "id": "04-knowledge/units/works/brazil-new-york-fair-1939-pavilion.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "1939纽约世博巴西馆"
+    },
+    {
+      "id": "04-knowledge/units/works/brazil-philips-bakelite-radio.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "飞利浦胶木收音机"
+    },
+    {
       "id": "04-knowledge/units/works/breguet-14.md",
       "kind": "ku",
       "type": "work",
@@ -10100,6 +10790,12 @@
       "kind": "ku",
       "type": "work",
       "title": "布尔诺椅"
+    },
+    {
+      "id": "04-knowledge/units/works/broadway-type-chile.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "百老汇字体"
     },
     {
       "id": "04-knowledge/units/works/brodovitch-madrilos-catalog-ch22.md",
@@ -10294,6 +10990,12 @@
       "title": "战车橱柜"
     },
     {
+      "id": "04-knowledge/units/works/chile-locomotive-foundries.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "智利本土机车制造"
+    },
+    {
       "id": "04-knowledge/units/works/china-clipper-interior.md",
       "kind": "ku",
       "type": "work",
@@ -10372,6 +11074,12 @@
       "title": "雪铁龙住宅"
     },
     {
+      "id": "04-knowledge/units/works/clara-porset-guerrero-award-furniture.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "波塞特与格雷罗获奖家具"
+    },
+    {
       "id": "04-knowledge/units/works/coca-cola-trademark.md",
       "kind": "ku",
       "type": "work",
@@ -10388,6 +11096,12 @@
       "kind": "ku",
       "type": "work",
       "title": "科尔日用茶具（1846）"
+    },
+    {
+      "id": "04-knowledge/units/works/colectivo.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "集体巴士"
     },
     {
       "id": "04-knowledge/units/works/collective-farm-women-poster-ch27.md",
@@ -10496,6 +11210,12 @@
       "kind": "ku",
       "type": "work",
       "title": "水晶宫（1851）"
+    },
+    {
+      "id": "04-knowledge/units/works/cuba-fotingo-ford.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "古巴老爷车福特"
     },
     {
       "id": "04-knowledge/units/works/cuban-cigar-labels.md",
@@ -10628,6 +11348,12 @@
       "kind": "ku",
       "type": "work",
       "title": "多姆斯·诺娃家具"
+    },
+    {
+      "id": "04-knowledge/units/works/donas-barbara-cover.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "《芭芭拉夫人》封面"
     },
     {
       "id": "04-knowledge/units/works/double-decker-third-class-carriage.md",
@@ -11116,6 +11842,12 @@
       "title": "官帽椅"
     },
     {
+      "id": "04-knowledge/units/works/guerrero-machete-masthead.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "《开山刀》报头设计"
+    },
+    {
       "id": "04-knowledge/units/works/guinness-posters-ch23.md",
       "kind": "ku",
       "type": "work",
@@ -11398,6 +12130,12 @@
       "title": "爵士时代鸡尾酒系列"
     },
     {
+      "id": "04-knowledge/units/works/jean-michel-frank-elephant-chair.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "大象椅"
+    },
+    {
       "id": "04-knowledge/units/works/jedermann-fussball-cover-ch21.md",
       "kind": "ku",
       "type": "work",
@@ -11566,6 +12304,12 @@
       "title": "科穆丽亚字体"
     },
     {
+      "id": "04-knowledge/units/works/la-gloria-de-don-ramiro-illustrations.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "《唐拉米罗的荣耀》插画"
+    },
+    {
       "id": "04-knowledge/units/works/landi-chair-ch24.md",
       "kind": "ku",
       "type": "work",
@@ -11576,6 +12320,12 @@
       "kind": "ku",
       "type": "work",
       "title": "朗街公寓"
+    },
+    {
+      "id": "04-knowledge/units/works/lecturas-clasicas-para-ninos.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "《儿童经典读物》设计"
     },
     {
       "id": "04-knowledge/units/works/lef-cover.md",
@@ -11600,6 +12350,12 @@
       "kind": "ku",
       "type": "work",
       "title": "李维·斯特劳斯牛仔裤商标"
+    },
+    {
+      "id": "04-knowledge/units/works/leyenda-de-los-volcanes-calendar.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "《火山传说》日历画"
     },
     {
       "id": "04-knowledge/units/works/lhooq.md",
@@ -11764,6 +12520,12 @@
       "title": "毛里塔尼亚号内饰"
     },
     {
+      "id": "04-knowledge/units/works/mauzan-geniol-posters.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "马泽西季里奥海报"
+    },
+    {
       "id": "04-knowledge/units/works/maxim-gorky-plane-ch27.md",
       "kind": "ku",
       "type": "work",
@@ -11834,6 +12596,18 @@
       "kind": "ku",
       "type": "work",
       "title": "伊斯兰镶嵌金属笔盒"
+    },
+    {
+      "id": "04-knowledge/units/works/mexican-single-handle-plow.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "墨西哥单把犁"
+    },
+    {
+      "id": "04-knowledge/units/works/mexico-deco-public-buildings.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "墨西哥装饰艺术公共建筑"
     },
     {
       "id": "04-knowledge/units/works/michelin-baby-ch22.md",
@@ -12124,6 +12898,12 @@
       "title": "轿子（日式轿子）"
     },
     {
+      "id": "04-knowledge/units/works/panama-hat.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "巴拿马帽子"
+    },
+    {
       "id": "04-knowledge/units/works/parade.md",
       "kind": "ku",
       "type": "work",
@@ -12170,6 +12950,12 @@
       "kind": "ku",
       "type": "work",
       "title": "Penkala-Moster商标"
+    },
+    {
+      "id": "04-knowledge/units/works/pepe-mexia-freskola.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "弗里斯克拉广告"
     },
     {
       "id": "04-knowledge/units/works/perpetua-ch23.md",
@@ -12494,6 +13280,12 @@
       "kind": "ku",
       "type": "work",
       "title": "德利玛基花朵系列"
+    },
+    {
+      "id": "04-knowledge/units/works/rivadulla-tarzan-poster.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "里瓦达拉泰山海报"
     },
     {
       "id": "04-knowledge/units/works/rocketport.md",
@@ -12934,6 +13726,12 @@
       "title": "Times New Roman字体"
     },
     {
+      "id": "04-knowledge/units/works/tnca-a-series.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "TNCA A系列飞机"
+    },
+    {
       "id": "04-knowledge/units/works/toperator-washer.md",
       "kind": "ku",
       "type": "work",
@@ -12992,6 +13790,12 @@
       "kind": "ku",
       "type": "work",
       "title": "通用字母表"
+    },
+    {
+      "id": "04-knowledge/units/works/urbe-suppoema-cover.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "《城市》木刻封面"
     },
     {
       "id": "04-knowledge/units/works/urbino-dinnerware-ch21.md",
@@ -13064,6 +13868,12 @@
       "kind": "ku",
       "type": "work",
       "title": "万纳缝纫机与小万纳"
+    },
+    {
+      "id": "04-knowledge/units/works/warchavchik-furniture-series.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "沃彻维奇克家具系列"
     },
     {
       "id": "04-knowledge/units/works/warren-shoe-polish-ad.md",
@@ -13240,6 +14050,12 @@
       "title": "《ABC》杂志"
     },
     {
+      "id": "04-knowledge/units/publications/abel-gutierrez-dibujos.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《智利土著绘画》"
+    },
+    {
       "id": "04-knowledge/units/publications/abou-naddara.md",
       "kind": "ku",
       "type": "publication",
@@ -13280,6 +14096,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《印刷术随笔》"
+    },
+    {
+      "id": "04-knowledge/units/publications/anales-mundanos.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《世界年鉴》"
     },
     {
       "id": "04-knowledge/units/publications/antipyrine.md",
@@ -13462,6 +14284,12 @@
       "title": "《加拿大新闻画报》"
     },
     {
+      "id": "04-knowledge/units/publications/caras-y-caretas-ch30.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《面孔与面具》"
+    },
+    {
       "id": "04-knowledge/units/publications/caras-y-caretas.md",
       "kind": "ku",
       "type": "publication",
@@ -13520,6 +14348,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《水晶高脚杯》"
+    },
+    {
+      "id": "04-knowledge/units/publications/cuban-magazines-bohemia-social-carteles.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "古巴三本画报杂志"
     },
     {
       "id": "04-knowledge/units/publications/cubist-painters.md",
@@ -13696,6 +14530,12 @@
       "title": "《堂·吉诃德》（1836 插图本）"
     },
     {
+      "id": "04-knowledge/units/publications/don-quijote-argentina.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《唐吉诃德》"
+    },
+    {
       "id": "04-knowledge/units/publications/doulat-elliyeh-iran.md",
       "kind": "ku",
       "type": "publication",
@@ -13718,6 +14558,36 @@
       "kind": "ku",
       "type": "publication",
       "title": "《睡梦中的男孩》"
+    },
+    {
+      "id": "04-knowledge/units/publications/el-cojo-ilustrado.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《插图跛子》"
+    },
+    {
+      "id": "04-knowledge/units/publications/el-hijo-de-el-ahuizote-posada.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《阿胡维佐特之子》与波萨达"
+    },
+    {
+      "id": "04-knowledge/units/publications/el-hombre-que-se-comio-un-autobus.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《吃巴士的人》"
+    },
+    {
+      "id": "04-knowledge/units/publications/el-mundo-ilustrado.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《世界画报》"
+    },
+    {
+      "id": "04-knowledge/units/publications/el-payaso-chile.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《小丑》"
     },
     {
       "id": "04-knowledge/units/publications/emporium.md",
@@ -13796,6 +14666,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "法国版《时尚》"
+    },
+    {
+      "id": "04-knowledge/units/publications/frente-a-frente.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《前线对前线》"
     },
     {
       "id": "04-knowledge/units/publications/functionalist-manifesto-ch26.md",
@@ -14026,6 +14902,12 @@
       "title": "《积分》杂志"
     },
     {
+      "id": "04-knowledge/units/publications/irradiador-horizonte-covers.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《照明者》与《地平线》封面"
+    },
+    {
       "id": "04-knowledge/units/publications/jardin-des-modes-ch22.md",
       "kind": "ku",
       "type": "publication",
@@ -14066,6 +14948,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《和谐》"
+    },
+    {
+      "id": "04-knowledge/units/publications/klaxon-journal.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《号角》杂志"
     },
     {
       "id": "04-knowledge/units/publications/kritisk-revy-ch26.md",
@@ -14218,10 +15106,22 @@
       "title": "《未来主义自由之言》"
     },
     {
+      "id": "04-knowledge/units/publications/multicolor-transitional-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《缤纷》过渡刊物"
+    },
+    {
       "id": "04-knowledge/units/publications/munchner-illustrierte-ch21.md",
       "kind": "ku",
       "type": "publication",
       "title": "《慕尼黑画报》"
+    },
+    {
+      "id": "04-knowledge/units/publications/mundo-uruguay.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《乌拉圭世界》"
     },
     {
       "id": "04-knowledge/units/publications/muveszi-ipar.md",
@@ -14428,10 +15328,22 @@
       "title": "《理想国》（Republic）"
     },
     {
+      "id": "04-knowledge/units/publications/revista-de-revistas.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《精品杂志》"
+    },
+    {
       "id": "04-knowledge/units/publications/revista-ilustrada.md",
       "kind": "ku",
       "type": "publication",
       "title": "《图画评论》"
+    },
+    {
+      "id": "04-knowledge/units/publications/revista-moderna-ch29.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《现代评论》"
     },
     {
       "id": "04-knowledge/units/publications/revista-moderna.md",
@@ -14522,6 +15434,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《一个公众品位的耳光》"
+    },
+    {
+      "id": "04-knowledge/units/publications/social-magazine-design.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《社交》杂志设计"
     },
     {
       "id": "04-knowledge/units/publications/spannagel-domestic-furniture-ch27.md",
@@ -14848,6 +15766,12 @@
       "title": "非洲本土家庭用品"
     },
     {
+      "id": "04-knowledge/units/terms/afro-cuban-magazine-covers.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "古巴黑人主题杂志封面"
+    },
+    {
       "id": "04-knowledge/units/terms/agit-porcelain.md",
       "kind": "ku",
       "type": "term",
@@ -14936,6 +15860,18 @@
       "kind": "ku",
       "type": "term",
       "title": "阿拉姆语字母表"
+    },
+    {
+      "id": "04-knowledge/units/terms/argentina-book-publishing-1936.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "阿根廷西班牙语书籍出版"
+    },
+    {
+      "id": "04-knowledge/units/terms/argentina-middle-class.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "阿根廷中产阶级"
     },
     {
       "id": "04-knowledge/units/terms/argentina-new-art-influence.md",
@@ -15346,6 +16282,30 @@
       "title": "「可人儿」与美好年代"
     },
     {
+      "id": "04-knowledge/units/terms/chile-leftist-graphics-publications.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "智利左翼政治图形出版物"
+    },
+    {
+      "id": "04-knowledge/units/terms/chile-nacistas.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "智利国家社会主义运动"
+    },
+    {
+      "id": "04-knowledge/units/terms/chile-nitrate-export-economy.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "智利硝酸盐出口经济"
+    },
+    {
+      "id": "04-knowledge/units/terms/chile-trademarks.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "智利商标与标识"
+    },
+    {
       "id": "04-knowledge/units/terms/china-advertising-demand.md",
       "kind": "ku",
       "type": "term",
@@ -15374,6 +16334,12 @@
       "kind": "ku",
       "type": "term",
       "title": "汉字（Chinese script）"
+    },
+    {
+      "id": "04-knowledge/units/terms/choose-chilean-products.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "选择智利产品运动"
     },
     {
       "id": "04-knowledge/units/terms/cigar-label-imagery.md",
@@ -15410,6 +16376,24 @@
       "kind": "ku",
       "type": "term",
       "title": "拼贴画（collage）"
+    },
+    {
+      "id": "04-knowledge/units/terms/colombia-coffee-economy.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "哥伦比亚咖啡经济"
+    },
+    {
+      "id": "04-knowledge/units/terms/colombia-industrialization-1925-1930.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "哥伦比亚1925—1930年进口替代"
+    },
+    {
+      "id": "04-knowledge/units/terms/colombia-workshops-craft.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "哥伦比亚家庭作坊经济"
     },
     {
       "id": "04-knowledge/units/terms/colonial-newspaper-layout.md",
@@ -15506,6 +16490,24 @@
       "kind": "ku",
       "type": "term",
       "title": "克伦伯格—帕布洛墨西哥印刷企业"
+    },
+    {
+      "id": "04-knowledge/units/terms/cuba-tourism-paradise-image.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "古巴热带天堂旅游形象"
+    },
+    {
+      "id": "04-knowledge/units/terms/cuba-tourism-visual-culture.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "古巴旅游视觉文化潜规则"
+    },
+    {
+      "id": "04-knowledge/units/terms/cuban-furniture-climate-adaptation.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "古巴家具的气候适应与风格取向"
     },
     {
       "id": "04-knowledge/units/terms/cubism-influence.md",
@@ -15652,6 +16654,12 @@
       "title": "才艺人协会（Ehl-i-Hiref）"
     },
     {
+      "id": "04-knowledge/units/terms/ejido-collective-land.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "墨西哥村社集体土地"
+    },
+    {
       "id": "04-knowledge/units/terms/electricity-internal-combustion.md",
       "kind": "ku",
       "type": "term",
@@ -15674,6 +16682,12 @@
       "kind": "ku",
       "type": "term",
       "title": "新国家体制"
+    },
+    {
+      "id": "04-knowledge/units/terms/estridentismo.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "埃斯特里登蒂斯莫先锋运动"
     },
     {
       "id": "04-knowledge/units/terms/exhibitions-beyond-britain.md",
@@ -15944,6 +16958,12 @@
       "kind": "ku",
       "type": "term",
       "title": "果阿印刷厂"
+    },
+    {
+      "id": "04-knowledge/units/terms/good-neighbor-policy.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "睦邻政策"
     },
     {
       "id": "04-knowledge/units/terms/gothic-cathedral.md",
@@ -16276,6 +17296,48 @@
       "title": "大篆（Large seal script）"
     },
     {
+      "id": "04-knowledge/units/terms/latam-art-deco-product-dominance.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "拉美装饰艺术产品主导"
+    },
+    {
+      "id": "04-knowledge/units/terms/latam-commercial-artists.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "拉美商业艺术家"
+    },
+    {
+      "id": "04-knowledge/units/terms/latam-elite-authoritarianism.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "拉美精英与独裁统治"
+    },
+    {
+      "id": "04-knowledge/units/terms/latam-export-crops-minerals.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "拉美出口农矿经济"
+    },
+    {
+      "id": "04-knowledge/units/terms/latam-film-hollywood-influence.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "好莱坞对拉美电影的影响"
+    },
+    {
+      "id": "04-knowledge/units/terms/latam-import-substitution.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "拉美进口替代工业化"
+    },
+    {
+      "id": "04-knowledge/units/terms/latam-national-identity-appropriation.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "拉美文化独立与改造外来潮流"
+    },
+    {
       "id": "04-knowledge/units/terms/latin-america-foreign-investment.md",
       "kind": "ku",
       "type": "term",
@@ -16400,6 +17462,36 @@
       "kind": "ku",
       "type": "term",
       "title": "中世纪手工业行会"
+    },
+    {
+      "id": "04-knowledge/units/terms/mexican-advertising-porfirian.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "波费里奥时代墨西哥广告"
+    },
+    {
+      "id": "04-knowledge/units/terms/mexican-chromo-calendar.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "墨西哥克罗姆日历艺术"
+    },
+    {
+      "id": "04-knowledge/units/terms/mexican-cinema-golden-age.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "墨西哥电影黄金时代"
+    },
+    {
+      "id": "04-knowledge/units/terms/mexican-muralism.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "墨西哥壁画运动"
+    },
+    {
+      "id": "04-knowledge/units/terms/mexico-deco-nationalist-motifs.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "墨西哥装饰艺术民族主义母题"
     },
     {
       "id": "04-knowledge/units/terms/minimum-plane-ch23.md",
@@ -16736,6 +17828,12 @@
       "kind": "ku",
       "type": "term",
       "title": "普兰销售方案"
+    },
+    {
+      "id": "04-knowledge/units/terms/platt-amendment.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "普拉特修正案"
     },
     {
       "id": "04-knowledge/units/terms/pneumatic-tyre-ch17.md",
@@ -17326,6 +18424,18 @@
       "title": "美国美术设计教育的缺失"
     },
     {
+      "id": "04-knowledge/units/terms/us-firms-chile.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "美国公司在智利的本地装配"
+    },
+    {
+      "id": "04-knowledge/units/terms/us-firms-latam-marketing.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "美国公司在拉美的分销优势"
+    },
+    {
       "id": "04-knowledge/units/terms/us-germany-dual-model.md",
       "kind": "ku",
       "type": "term",
@@ -17342,6 +18452,24 @@
       "kind": "ku",
       "type": "term",
       "title": "新艺术在美国的接受"
+    },
+    {
+      "id": "04-knowledge/units/terms/us-six-marketing-types.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "美国公司在拉美营销六型"
+    },
+    {
+      "id": "04-knowledge/units/terms/venezuela-caudillos.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "委内瑞拉军阀统治"
+    },
+    {
+      "id": "04-knowledge/units/terms/venezuela-oil-economy.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "委内瑞拉石油经济"
     },
     {
       "id": "04-knowledge/units/terms/venice-arsenal-line.md",
@@ -17498,6 +18626,12 @@
       "kind": "ku",
       "type": "procedure",
       "title": "比威克与木刻雕版术"
+    },
+    {
+      "id": "04-knowledge/units/procedures/cuban-film-poster-silkscreen.md",
+      "kind": "ku",
+      "type": "procedure",
+      "title": "古巴电影海报丝网印刷"
     },
     {
       "id": "04-knowledge/units/procedures/glassblowing.md",
@@ -17716,6 +18850,12 @@
       "title": "1927年全联盟印刷展览"
     },
     {
+      "id": "04-knowledge/units/events/argentina-1939-fair-pavilion.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1939年纽约世博阿根廷馆"
+    },
+    {
       "id": "04-knowledge/units/events/armory-show-1913.md",
       "kind": "ku",
       "type": "event",
@@ -17794,6 +18934,24 @@
       "title": "血腥周日"
     },
     {
+      "id": "04-knowledge/units/events/bolivarian-games-1938.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1938年第1届玻利瓦尔运动会"
+    },
+    {
+      "id": "04-knowledge/units/events/brazil-builds-moma-1943.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1943年MOMA巴西建筑展"
+    },
+    {
+      "id": "04-knowledge/units/events/brazil-republic-1889.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "巴西1889年共和政变"
+    },
+    {
       "id": "04-knowledge/units/events/british-art-in-industry-1935-ch23.md",
       "kind": "ku",
       "type": "event",
@@ -17842,10 +19000,34 @@
       "title": "1933—1934世纪进程展"
     },
     {
+      "id": "04-knowledge/units/events/chile-1939-fair-pavilion.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1939年纽约世博智利馆"
+    },
+    {
+      "id": "04-knowledge/units/events/chile-ibero-american-exposition.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1929年伊比利亚美洲博览会智利馆"
+    },
+    {
       "id": "04-knowledge/units/events/china-railways-1889.md",
       "kind": "ku",
       "type": "event",
       "title": "中国铁路建设转向"
+    },
+    {
+      "id": "04-knowledge/units/events/colombia-centenary-exhibition.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1910年哥伦比亚百年工业农业博览会"
+    },
+    {
+      "id": "04-knowledge/units/events/colombia-thousand-days-war-panama.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "千日战争与巴拿马独立"
     },
     {
       "id": "04-knowledge/units/events/colonial-exposition-1931-ch22.md",
@@ -18064,6 +19246,12 @@
       "title": "日本参加国际博览会"
     },
     {
+      "id": "04-knowledge/units/events/latam-publishing-boom.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "拉美出版繁荣"
+    },
+    {
       "id": "04-knowledge/units/events/latin-america-independence.md",
       "kind": "ku",
       "type": "event",
@@ -18106,10 +19294,22 @@
       "title": "明治维新与西化"
     },
     {
+      "id": "04-knowledge/units/events/mexican-revolution-1910.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1910年墨西哥革命"
+    },
+    {
       "id": "04-knowledge/units/events/modern-art-exhibition-1928-ch23.md",
       "kind": "ku",
       "type": "event",
       "title": "1928年现代艺术展"
+    },
+    {
+      "id": "04-knowledge/units/events/moma-1940-latin-american-competition.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1940年MOMA拉美工业设计竞赛"
     },
     {
       "id": "04-knowledge/units/events/monumental-propaganda-plan.md",
@@ -18176,6 +19376,12 @@
       "kind": "ku",
       "type": "event",
       "title": "北欧工业、农业和艺术博览会（1888）"
+    },
+    {
+      "id": "04-knowledge/units/events/novo-estado-exhibition.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "新国家展览"
     },
     {
       "id": "04-knowledge/units/events/ny-hjem-1920-ch26.md",
@@ -18322,6 +19528,12 @@
       "title": "家居艺术沙龙"
     },
     {
+      "id": "04-knowledge/units/events/semana-de-arte-moderna-1922.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1922年现代艺术周"
+    },
+    {
       "id": "04-knowledge/units/events/shell-poster-campaign-ch23.md",
       "kind": "ku",
       "type": "event",
@@ -18422,6 +19634,18 @@
       "kind": "ku",
       "type": "event",
       "title": "美国造船业工业化"
+    },
+    {
+      "id": "04-knowledge/units/events/venezuela-1939-fair-pavilion.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1939年纽约世博委内瑞拉馆"
+    },
+    {
+      "id": "04-knowledge/units/events/venustiano-carranza-constitution-1917.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "卡兰萨与1917年宪法"
     },
     {
       "id": "04-knowledge/units/events/vienna-1873-expo.md",
@@ -18707,10 +19931,76 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/argentina-1939-worlds-fair-pavilion.md",
+      "kind": "topic",
+      "title": "阿根廷1939年世博展馆",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-advertising-mauzan.md",
+      "kind": "topic",
+      "title": "阿根廷广告与马泽西",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-bkf-chair-austral-group.md",
+      "kind": "topic",
+      "title": "BKF 蝴蝶椅与南方集团",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-book-design-immigrant-designers.md",
+      "kind": "topic",
+      "title": "阿根廷书籍设计与移民设计师",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-colectivo-urban-transit.md",
+      "kind": "topic",
+      "title": "集体巴士与城市交通",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-illustrated-press-caras-y-caretas.md",
+      "kind": "topic",
+      "title": "阿根廷插图杂志与面孔面具",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-import-substitution-industry.md",
+      "kind": "topic",
+      "title": "阿根廷进口替代工业",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-middle-class-british-investment.md",
+      "kind": "topic",
+      "title": "阿根廷中产与英国资本",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-modern-furniture-bauhaus.md",
+      "kind": "topic",
+      "title": "阿根廷现代家具与建筑师",
+      "dimension": "objects-systems-design"
+    },
+    {
       "id": "04-knowledge/structure/topics/argentina-poster-and-press.md",
       "kind": "topic",
       "title": "阿根廷海报与报刊",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-sirio-commercial-art.md",
+      "kind": "topic",
+      "title": "西里奥与全能商业艺术家",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/argentina-worker-housing-coop.md",
+      "kind": "topic",
+      "title": "工人住房合作社",
+      "dimension": "objects-systems-design"
     },
     {
       "id": "04-knowledge/structure/topics/art-deco-style-and-workshops.md",
@@ -18923,10 +20213,52 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/brazil-1930s-exhibitions-state-image.md",
+      "kind": "topic",
+      "title": "巴西1930年代展览与国家形象",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/brazil-art-deco-native-ceramics.md",
+      "kind": "topic",
+      "title": "巴西装饰艺术与本土陶瓷",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/brazil-industrial-products-transport.md",
+      "kind": "topic",
+      "title": "巴西工业产品与交通",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/brazil-modern-art-week-avant-garde-typography.md",
+      "kind": "topic",
+      "title": "巴西现代艺术周与先锋排版",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/brazil-modern-furniture-interiors.md",
+      "kind": "topic",
+      "title": "巴西现代家具与室内设计",
+      "dimension": "objects-systems-design"
+    },
+    {
       "id": "04-knowledge/structure/topics/brazil-print-illustrated-press.md",
       "kind": "topic",
       "title": "巴西印刷与画报",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/brazil-printing-publishing-magazines-advertising.md",
+      "kind": "topic",
+      "title": "巴西印刷出版与广告",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/brazil-republic-vargas-industrialization.md",
+      "kind": "topic",
+      "title": "巴西共和国与瓦加斯工业化",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/british-advertising-graphic-design.md",
@@ -19037,6 +20369,96 @@
       "dimension": "visual-information-symbols"
     },
     {
+      "id": "04-knowledge/structure/topics/chile-advertising-trademarks.md",
+      "kind": "topic",
+      "title": "智利广告与商标文化",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-applied-arts-native-identity.md",
+      "kind": "topic",
+      "title": "智利应用艺术与本土身份",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-art-industry-education-schools.md",
+      "kind": "topic",
+      "title": "智利工业与应用艺术教育",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-corporfo-state-capitalism.md",
+      "kind": "topic",
+      "title": "智利经济发展局与国家资本主义",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-export-economy-import-substitution.md",
+      "kind": "topic",
+      "title": "智利出口经济与进口替代",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-ibanez-authoritarianism-national-socialism.md",
+      "kind": "topic",
+      "title": "伊瓦涅斯独裁与本土法西斯",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-illustrated-press-magazines.md",
+      "kind": "topic",
+      "title": "智利画报与首批商业艺术家",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-leftist-graphics.md",
+      "kind": "topic",
+      "title": "智利左翼政治图形",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-parliamentary-democracy-popular-front.md",
+      "kind": "topic",
+      "title": "智利议会民主与人民阵线",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-poster-golden-age.md",
+      "kind": "topic",
+      "title": "智利海报黄金时代",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-printing-typography-labor-unions.md",
+      "kind": "topic",
+      "title": "智利印刷排版与工人组织",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-private-enterprise-industrial-association.md",
+      "kind": "topic",
+      "title": "智利私营企业与工业促进协会",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-state-industry-support-exhibitions.md",
+      "kind": "topic",
+      "title": "智利政府工业支持与博览展馆",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-us-corporations-local-assembly.md",
+      "kind": "topic",
+      "title": "美国公司在智利与本地装配",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/chile-zigzag-publishing-empire.md",
+      "kind": "topic",
+      "title": "蜿蜒出版社与出版帝国",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/china-advertising-calendar.md",
       "kind": "topic",
       "title": "中国广告与月份牌",
@@ -19083,6 +20505,42 @@
       "kind": "topic",
       "title": "宋代技术创新",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/clara-porset-interior-design.md",
+      "kind": "topic",
+      "title": "克拉拉·波塞特与室内设计",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/colombia-centenary-industrial-exhibition.md",
+      "kind": "topic",
+      "title": "哥伦比亚百年工业展览",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/colombia-coffee-economy-industrialization.md",
+      "kind": "topic",
+      "title": "哥伦比亚咖啡经济与工业化",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/colombia-graphic-design-advertising.md",
+      "kind": "topic",
+      "title": "哥伦比亚平面设计与广告",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/colombia-panama-hat-craft.md",
+      "kind": "topic",
+      "title": "巴拿马帽子与手工艺",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/colombia-posters-trujillo-magnenat.md",
+      "kind": "topic",
+      "title": "玻利瓦尔运动会海报",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/colonial-exposition-1931.md",
@@ -19151,10 +20609,52 @@
       "dimension": "design-knowledge-concepts"
     },
     {
+      "id": "04-knowledge/structure/topics/cuba-advertising-magazines.md",
+      "kind": "topic",
+      "title": "古巴广告与画报杂志",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/cuba-art-deco-architecture-metalwork.md",
+      "kind": "topic",
+      "title": "古巴装饰艺术建筑与金属工艺",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/cuba-art-deco-craft-schools.md",
+      "kind": "topic",
+      "title": "古巴职业学校与装饰艺术教育",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
       "id": "04-knowledge/structure/topics/cuba-cigar-label.md",
       "kind": "topic",
       "title": "古巴雪茄商标",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/cuba-cinema-posters-silkscreen.md",
+      "kind": "topic",
+      "title": "古巴电影海报与丝网印刷",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/cuba-platt-amendment-politics.md",
+      "kind": "topic",
+      "title": "普拉特修正案与古巴政治",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/cuba-tourism-tropical-image.md",
+      "kind": "topic",
+      "title": "古巴旅游与热带天堂形象",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/cuba-us-consumer-market.md",
+      "kind": "topic",
+      "title": "古巴美国消费市场",
+      "dimension": "objects-systems-design"
     },
     {
       "id": "04-knowledge/structure/topics/cubism-collage-synthesis.md",
@@ -19991,6 +21491,54 @@
       "dimension": "visual-information-symbols"
     },
     {
+      "id": "04-knowledge/structure/topics/latam-art-deco-product-design.md",
+      "kind": "topic",
+      "title": "拉美装饰艺术产品设计",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/latam-commercial-artists-publishing.md",
+      "kind": "topic",
+      "title": "拉美商业艺术家与出版繁荣",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/latam-export-economy.md",
+      "kind": "topic",
+      "title": "拉美出口经济",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/latam-foreign-modernism-national-identity.md",
+      "kind": "topic",
+      "title": "外来现代潮流与民族身份",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/latam-industrialization-import-substitution.md",
+      "kind": "topic",
+      "title": "进口替代与零散工业化",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/latam-moma-1940-design-competition.md",
+      "kind": "topic",
+      "title": "1940年MOMA拉美工业设计竞赛",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/latam-us-good-neighbor-policy.md",
+      "kind": "topic",
+      "title": "睦邻政策与泛美联盟",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/latam-us-products-marketing-types.md",
+      "kind": "topic",
+      "title": "美国产品在拉美的营销六型",
+      "dimension": "objects-systems-design"
+    },
+    {
       "id": "04-knowledge/structure/topics/latin-america-industrialization.md",
       "kind": "topic",
       "title": "拉美工业化与基础设施",
@@ -20057,10 +21605,88 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/mexico-advertising-calendar-art.md",
+      "kind": "topic",
+      "title": "墨西哥广告与日历艺术",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-agricultural-equipment-automobiles.md",
+      "kind": "topic",
+      "title": "墨西哥农业设备与汽车装配",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-book-design-estridentismo.md",
+      "kind": "topic",
+      "title": "墨西哥书籍设计与先锋排版",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-cardenas-reforms.md",
+      "kind": "topic",
+      "title": "卡德纳斯改革",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-deco-nationalism-craft.md",
+      "kind": "topic",
+      "title": "墨西哥装饰艺术与民族主义工艺",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-film-posters-golden-age.md",
+      "kind": "topic",
+      "title": "墨西哥电影海报黄金时代",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-leftist-political-graphics-tgp.md",
+      "kind": "topic",
+      "title": "墨西哥左派政治图形与TGP",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-porfirian-illustrated-press.md",
+      "kind": "topic",
+      "title": "波费里奥时期画报出版",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-porfiriato-revolution.md",
+      "kind": "topic",
+      "title": "波费里奥时代与墨西哥革命",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-postrevolution-magazines-caricature.md",
+      "kind": "topic",
+      "title": "革命后杂志与幽默漫画",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/mexico-print-graphic-design.md",
       "kind": "topic",
       "title": "墨西哥印刷与平面设计",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-sep-government-graphic-design.md",
+      "kind": "topic",
+      "title": "墨西哥公共教育部平面设计",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-tnca-aircraft-industry.md",
+      "kind": "topic",
+      "title": "墨西哥国家航空工业TNCA",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mexico-vasconcelos-education-muralism.md",
+      "kind": "topic",
+      "title": "瓦斯康塞洛斯教育与墨西哥壁画运动",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/modern-design-context-1900.md",
@@ -20897,6 +22523,42 @@
       "dimension": "design-knowledge-concepts"
     },
     {
+      "id": "04-knowledge/structure/topics/uruguay-battle-ordonez-reforms.md",
+      "kind": "topic",
+      "title": "巴特列改革与乌拉圭工业",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/uruguay-circulo-bellas-artes.md",
+      "kind": "topic",
+      "title": "乌拉圭美术圈与装饰艺术",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/uruguay-graphic-design-magazines.md",
+      "kind": "topic",
+      "title": "乌拉圭平面设计与杂志",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/uruguay-industrial-schools-university-work.md",
+      "kind": "topic",
+      "title": "乌拉圭工业学校与工作大学",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/uruguay-regionalism-figari.md",
+      "kind": "topic",
+      "title": "地域主义与菲加里",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/uruguay-torres-garcia-constructivism.md",
+      "kind": "topic",
+      "title": "托雷斯-加西亚与构成主义",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/us-advertising.md",
       "kind": "topic",
       "title": "广告与广告摄影师",
@@ -21143,6 +22805,36 @@
       "dimension": "design-knowledge-concepts"
     },
     {
+      "id": "04-knowledge/structure/topics/venezuela-advertising-agencies.md",
+      "kind": "topic",
+      "title": "委内瑞拉广告公司",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/venezuela-art-schools-reform.md",
+      "kind": "topic",
+      "title": "委内瑞拉艺术学院改革",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/venezuela-caudillos-oil-economy.md",
+      "kind": "topic",
+      "title": "委内瑞拉军阀与石油经济",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/venezuela-illustrated-press-magazines.md",
+      "kind": "topic",
+      "title": "委内瑞拉画报与杂志",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/venezuela-rivero-oramas-graphic-design.md",
+      "kind": "topic",
+      "title": "里奥罗·奥拉马斯与平面设计",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/vienna-secession.md",
       "kind": "topic",
       "title": "维也纳分离派与工作室",
@@ -21338,6 +23030,11 @@
       "object": "../../structure/topics/british-advertising-graphic-design.md"
     },
     {
+      "subject": "04-knowledge/units/persons/achille-mauzan-ch30.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-advertising-mauzan.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/achille-mauzan.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italian-poster-typography.md"
@@ -21431,6 +23128,21 @@
       "subject": "04-knowledge/units/persons/aldo-magnelli-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-olivetti-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/alejandro-bustillo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-modern-furniture-bauhaus.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/alejandro-faure.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-illustrated-press-magazines.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/alejandro-sirio.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-sirio-commercial-art.md"
     },
     {
       "subject": "04-knowledge/units/persons/aleksandra-belcova-ch25.md",
@@ -21581,6 +23293,11 @@
       "subject": "04-knowledge/units/persons/amir-kabir.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/persia-modernization-print.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ana-cortes-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-poster-golden-age.md"
     },
     {
       "subject": "04-knowledge/units/persons/anders-beckman-ch26.md",
@@ -21748,6 +23465,11 @@
       "object": "../../structure/topics/portugal-estado-novo-propaganda.md"
     },
     {
+      "subject": "04-knowledge/units/persons/antonio-monsanto.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-art-schools-reform.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/antonio-salazar-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/portugal-estado-novo-propaganda.md"
@@ -21756,6 +23478,11 @@
       "subject": "04-knowledge/units/persons/antonio-vanegas-arroyo.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/posada-popular-print.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/antonio-zamora-claridad.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-book-design-immigrant-designers.md"
     },
     {
       "subject": "04-knowledge/units/persons/antony-fokker.md",
@@ -21838,6 +23565,11 @@
       "object": "../../structure/topics/finland-craft-ideology-ornamo.md"
     },
     {
+      "subject": "04-knowledge/units/persons/ary-fagundes-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-printing-publishing-magazines-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/ashley-havinden-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-advertising-graphic-design.md"
@@ -21846,6 +23578,11 @@
       "subject": "04-knowledge/units/persons/attilio-calzavera-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-fascist-exhibitions.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/attilio-rossi-losada.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-book-design-immigrant-designers.md"
     },
     {
       "subject": "04-knowledge/units/persons/aubrey-beardsley.md",
@@ -22183,6 +23920,21 @@
       "object": "../../structure/topics/art-nouveau-abroad.md"
     },
     {
+      "subject": "04-knowledge/units/persons/carlos-ibanez.md",
+      "predicate": "participated_in",
+      "object": "../events/chile-ibero-american-exposition.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/carlos-ibanez.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-ibanez-authoritarianism-national-socialism.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/carlos-isamitt.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-applied-arts-native-identity.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/cassandre-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dutch-graphic-design-advertising.md"
@@ -22398,6 +24150,21 @@
       "object": "../../structure/topics/american-home-office.md"
     },
     {
+      "subject": "04-knowledge/units/persons/clara-porset.md",
+      "predicate": "designer_of",
+      "object": "../works/clara-porset-guerrero-award-furniture.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/clara-porset.md",
+      "predicate": "participated_in",
+      "object": "../events/moma-1940-latin-american-competition.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/clara-porset.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/clara-porset-interior-design.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/clarice-cliff-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-ceramics-textiles-carpets.md"
@@ -22408,6 +24175,11 @@
       "object": "../../structure/topics/british-ocean-liners.md"
     },
     {
+      "subject": "04-knowledge/units/persons/colin-lewis-workshops.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-industrialization-import-substitution.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/colwell-handletter.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-typography.md"
@@ -22416,6 +24188,11 @@
       "subject": "04-knowledge/units/persons/compton.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/russian-futurism-group-zaum.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/conrado-massaguer.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-advertising-magazines.md"
     },
     {
       "subject": "04-knowledge/units/persons/constantine.md",
@@ -22808,6 +24585,11 @@
       "object": "../../structure/topics/italy-futurist-graphic.md"
     },
     {
+      "subject": "04-knowledge/units/persons/enrique-garcia-cabrera.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-art-deco-craft-schools.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/eric-gardberg-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/finland-graphic-design.md"
@@ -22876,6 +24658,11 @@
       "subject": "04-knowledge/units/persons/ernst-neumann-neander.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/german-poster-commercial-art.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ernst-zeuner-globo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-printing-publishing-magazines-advertising.md"
     },
     {
       "subject": "04-knowledge/units/persons/erte-ch22.md",
@@ -23023,6 +24810,21 @@
       "object": "../../structure/topics/uam-and-werkbund-1930.md"
     },
     {
+      "subject": "04-knowledge/units/persons/fernando-correia-dias.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-art-deco-native-ceramics.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/fernando-marcos-poster.md",
+      "predicate": "part_of_movement",
+      "object": "../terms/chile-leftist-graphics-publications.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/fernando-marcos-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-leftist-graphics.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/filippo-marinetti-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-futurism-crafts.md"
@@ -23091,6 +24893,26 @@
       "subject": "04-knowledge/units/persons/francisco-de-paula-brito.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/brazil-print-illustrated-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/francisco-diaz-de-leon.md",
+      "predicate": "member_of",
+      "object": "../institutions/editorial-cultura.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/francisco-diaz-de-leon.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-book-design-estridentismo.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/francisco-encina.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-us-corporations-local-assembly.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/francisco-eppens-stamps.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-sep-government-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/persons/franco-albini-ch27.md",
@@ -23226,6 +25048,11 @@
       "subject": "04-knowledge/units/persons/fukuzawa-yukichi.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/japan-meiji-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/fulgencio-batista.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-platt-amendment-politics.md"
     },
     {
       "subject": "04-knowledge/units/persons/gabriel-voisin-ch22.md",
@@ -23428,6 +25255,11 @@
       "object": "../../structure/topics/new-typography-and-ptt.md"
     },
     {
+      "subject": "04-knowledge/units/persons/gerardo-machado.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-platt-amendment-politics.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/gerd-arntz-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/neurath-isotype.md"
@@ -23476,6 +25308,11 @@
       "subject": "04-knowledge/units/persons/gerrit-rietveld-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/de-stijl-and-rietveld.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/getulio-vargas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-republic-vargas-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/persons/giacomo-balla-ch27.md",
@@ -23568,6 +25405,11 @@
       "object": "../../structure/topics/sweden-werkbund-craft-reform.md"
     },
     {
+      "subject": "04-knowledge/units/persons/gregori-warchavchik-furniture.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-modern-furniture-interiors.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/greta-lisa-jaderholm-snellman-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/finland-ceramics-arabia.md"
@@ -23601,6 +25443,11 @@
       "subject": "04-knowledge/units/persons/guillaume-apollinaire-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/esprit-nouveau-purism.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/guillermo-laborde.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-industrial-schools-university-work.md"
     },
     {
       "subject": "04-knowledge/units/persons/gunar-asplund-ch26.md",
@@ -23756,6 +25603,11 @@
       "subject": "04-knowledge/units/persons/hannes-meyer-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bauhaus-meyer-mies.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/hannes-meyer-mexico.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-cardenas-reforms.md"
     },
     {
       "subject": "04-knowledge/units/persons/hans-aall-ch26.md",
@@ -24263,9 +26115,19 @@
       "object": "../../structure/topics/india-railways-deindustrialization.md"
     },
     {
+      "subject": "04-knowledge/units/persons/isaías-cabezón.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-poster-golden-age.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/ivo-spincic-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/yugoslavia-craft-modernism.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/j-carlos-brazilian-caricature.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-printing-publishing-magazines-advertising.md"
     },
     {
       "subject": "04-knowledge/units/persons/jac-jongert-ch24.md",
@@ -24326,6 +26188,11 @@
       "subject": "04-knowledge/units/persons/jacques-ruhlmann-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-luxury-furniture.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jaime-valls.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-advertising-magazines.md"
     },
     {
       "subject": "04-knowledge/units/persons/james-crossen.md",
@@ -24563,6 +26430,11 @@
       "object": "../../structure/topics/brazil-print-illustrated-press.md"
     },
     {
+      "subject": "04-knowledge/units/persons/joaquin-torres-garcia.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-torres-garcia-constructivism.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/johan-bjerknes-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/sweden-industrial-products.md"
@@ -24638,6 +26510,11 @@
       "object": "../../structure/topics/british-design-criticism.md"
     },
     {
+      "subject": "04-knowledge/units/persons/john-graz-brazil-interior.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-modern-furniture-interiors.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/john-grierson-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/empire-marketing-board-posters.md"
@@ -24708,6 +26585,11 @@
       "object": "../../structure/topics/finland-graphic-design.md"
     },
     {
+      "subject": "04-knowledge/units/persons/jose-batlle-ordonez.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-battle-ordonez-reforms.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/jose-guadalupe-posada.md",
       "predicate": "trained_by",
       "object": "../persons/manuel-manilla.md"
@@ -24718,6 +26600,11 @@
       "object": "../../structure/topics/posada-popular-print.md"
     },
     {
+      "subject": "04-knowledge/units/persons/jose-maria-cao-ch30.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-illustrated-press-caras-y-caretas.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/jose-maria-cao.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/argentina-poster-and-press.md"
@@ -24726,6 +26613,31 @@
       "subject": "04-knowledge/units/persons/jose-mariano-lara.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-print-graphic-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jose-perotti.md",
+      "predicate": "member_of",
+      "object": "../institutions/escuela-artes-oficios-chile.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jose-perotti.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-applied-arts-native-identity.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jose-posada-echeverri.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-graphic-design-advertising.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jose-vasconcelos.md",
+      "predicate": "member_of",
+      "object": "../institutions/sep-education-publishing.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jose-vasconcelos.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-vasconcelos-education-muralism.md"
     },
     {
       "subject": "04-knowledge/units/persons/josef-albers-ch21.md",
@@ -24781,6 +26693,11 @@
       "subject": "04-knowledge/units/persons/josep-renau-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/spanish-civil-war-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/josep-renau-film-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-film-posters-golden-age.md"
     },
     {
       "subject": "04-knowledge/units/persons/joseph-augustine-clarke.md",
@@ -24901,6 +26818,11 @@
       "subject": "04-knowledge/units/persons/julia-meech-pekarik.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/japan-prints-books.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/julio-ruelas-ch29.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-porfirian-illustrated-press.md"
     },
     {
       "subject": "04-knowledge/units/persons/julio-ruelas.md",
@@ -25078,6 +27000,11 @@
       "object": "../../structure/topics/wwi-british-recruiting-posters.md"
     },
     {
+      "subject": "04-knowledge/units/persons/kitty-goldmann-francisco-otta.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-poster-golden-age.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/knud-engelhardt-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/denmark-graphic-design.md"
@@ -25163,6 +27090,11 @@
       "object": "../../structure/topics/avant-garde-term-french-context.md"
     },
     {
+      "subject": "04-knowledge/units/persons/lazaro-cardenas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-cardenas-reforms.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/le-corbusier-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/esprit-nouveau-purism.md"
@@ -25221,6 +27153,11 @@
       "subject": "04-knowledge/units/persons/leonardo-engineer.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italian-workshop-and-disegno.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/leoncio-martinez.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-illustrated-press-magazines.md"
     },
     {
       "subject": "04-knowledge/units/persons/leonetto-cappiello-ch22.md",
@@ -25463,6 +27400,26 @@
       "object": "../../structure/topics/german-poster-commercial-art.md"
     },
     {
+      "subject": "04-knowledge/units/persons/luis-fernando-rojas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-illustrated-press-magazines.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/luis-recabarren.md",
+      "predicate": "founder_of",
+      "object": "../institutions/chile-worker-parties.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/luis-recabarren.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-parliamentary-democracy-popular-front.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/luis-seoane.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-book-design-immigrant-designers.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/lyonel-feininger-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bauhaus-weimar-ideas.md"
@@ -25556,6 +27513,16 @@
       "subject": "04-knowledge/units/persons/manuel-manilla.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/posada-popular-print.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/manuel-pastana-designs.md",
+      "predicate": "trained_by",
+      "object": "../persons/teodoro-braga-ceramics.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/manuel-pastana-designs.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-art-deco-native-ceramics.md"
     },
     {
       "subject": "04-knowledge/units/persons/marcel-baugniet-ch24.md",
@@ -25753,6 +27720,11 @@
       "object": "../../structure/topics/department-store-design-studios.md"
     },
     {
+      "subject": "04-knowledge/units/persons/mauricio-amster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-zigzag-publishing-empire.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/max-bill-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/swiss-constructivist-advertising-education.md"
@@ -25878,6 +27850,11 @@
       "object": "../../structure/topics/spain-1929-exhibition-modern-architecture.md"
     },
     {
+      "subject": "04-knowledge/units/persons/miguel-covarrubias.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-postrevolution-magazines-caricature.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/mihaly-biro-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/red-vienna-socialist-housing.md"
@@ -25951,6 +27928,11 @@
       "subject": "04-knowledge/units/persons/moholy-nagy-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/london-transport-design-system.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/monteiro-lobato-publishing.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-printing-publishing-magazines-advertising.md"
     },
     {
       "subject": "04-knowledge/units/persons/morris-fuller-benton-ch28.md",
@@ -26133,6 +28115,11 @@
       "object": "../../structure/topics/american-arts-and-crafts.md"
     },
     {
+      "subject": "04-knowledge/units/persons/oscar-steimberg-advertising-transition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-advertising-mauzan.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/oscar-wilde-ch13.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-furniture-craft.md"
@@ -26161,6 +28148,16 @@
       "subject": "04-knowledge/units/persons/oskar-schlemmer-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bauhaus-weimar-ideas.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/oswald-de-andrade-manifesto.md",
+      "predicate": "participated_in",
+      "object": "../events/semana-de-arte-moderna-1922.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/oswald-de-andrade-manifesto.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-modern-art-week-avant-garde-typography.md"
     },
     {
       "subject": "04-knowledge/units/persons/ottmar-mergenthaler.md",
@@ -26413,6 +28410,21 @@
       "object": "../../structure/topics/denmark-industrial-products.md"
     },
     {
+      "subject": "04-knowledge/units/persons/pedro-aguirre-cerda.md",
+      "predicate": "founder_of",
+      "object": "../institutions/corfo.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/pedro-aguirre-cerda.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-parliamentary-democracy-popular-front.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/pedro-figari.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-regionalism-figari.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/peet-aren-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/baltic-graphic-art.md"
@@ -26548,6 +28560,16 @@
       "object": "../../structure/topics/greek-craft-and-invention.md"
     },
     {
+      "subject": "04-knowledge/units/persons/porfirio-diaz.md",
+      "predicate": "founder_of",
+      "object": "../institutions/ferrocarriles-nacionales.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/porfirio-diaz.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-porfiriato-revolution.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/poul-henningsen-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/denmark-furniture-henningsen.md"
@@ -26581,6 +28603,11 @@
       "subject": "04-knowledge/units/persons/rafael-penagos-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/spanish-commercial-art-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/rafael-rivero-oramas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-rivero-oramas-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/persons/raffaello-bertieri-ch27.md",
@@ -26626,6 +28653,11 @@
       "subject": "04-knowledge/units/persons/raul-de-caldevilla-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/portugal-first-republic-advertising.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/raul-santana-advertising.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-advertising-agencies.md"
     },
     {
       "subject": "04-knowledge/units/persons/ravi-varma.md",
@@ -26696,6 +28728,11 @@
       "subject": "04-knowledge/units/persons/rex-whistler-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/london-transport-design-system.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ricardo-rendon.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-graphic-design-advertising.md"
     },
     {
       "subject": "04-knowledge/units/persons/richard-bach.md",
@@ -26918,6 +28955,11 @@
       "object": "../../structure/topics/futurist-fashion-architecture.md"
     },
     {
+      "subject": "04-knowledge/units/persons/santiago-martinez-delgado.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-posters-trujillo-magnenat.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/santos-dumont.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/aviation-birth.md"
@@ -26981,6 +29023,11 @@
       "subject": "04-knowledge/units/persons/sergije-glumac-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/yugoslavia-commercial-art.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/sergio-trujillo-magnenat.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-posters-trujillo-magnenat.md"
     },
     {
       "subject": "04-knowledge/units/persons/severo-pozzati-ch27.md",
@@ -27163,6 +29210,11 @@
       "object": "../../structure/topics/poland-poster-commercial.md"
     },
     {
+      "subject": "04-knowledge/units/persons/teodoro-braga-ceramics.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-art-deco-native-ceramics.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/teresa-zarnower-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/poland-photomontage-avantgarde.md"
@@ -27253,6 +29305,11 @@
       "object": "../../structure/topics/bata-shoes-zlin.md"
     },
     {
+      "subject": "04-knowledge/units/persons/tomas-santa-rosa-book-design.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-printing-publishing-magazines-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/tomislav-krizman-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/yugoslavia-craft-modernism.md"
@@ -27341,6 +29398,11 @@
       "subject": "04-knowledge/units/persons/valentin-serov.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-1905-revolution-satire.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/valerio-prieto-book-design.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-sep-government-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/persons/vally-wieselthier.md",
@@ -27763,6 +29825,11 @@
       "object": "../../structure/topics/russian-industrialisation.md"
     },
     {
+      "subject": "04-knowledge/units/persons/wladimiro-acosta-steel-chair.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-modern-furniture-bauhaus.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/wolfgang-tumpel-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/other-design-schools.md"
@@ -27873,6 +29940,11 @@
       "object": "../../structure/topics/ottoman-print-calligraphy.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/alpargatas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-import-substitution-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/american-designers-gallery.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-american-designers-gallery-audac.md"
@@ -27906,6 +29978,16 @@
       "subject": "04-knowledge/units/institutions/arabia-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/finland-ceramics-arabia.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/argentina-industrial-union-gm.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-import-substitution-industry.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/ars-publicidad.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-advertising-agencies.md"
     },
     {
       "subject": "04-knowledge/units/institutions/art-department.md",
@@ -28133,6 +30215,11 @@
       "object": "../../structure/topics/czech-functionalism-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/brazil-arms-aircraft-industry.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-industrialization-import-substitution.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/british-airways-ltd-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/imperial-airways-design.md"
@@ -28238,6 +30325,51 @@
       "object": "../../structure/topics/soviet-vitebsk-art-school.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/chile-advertising-agencies.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-advertising-trademarks.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/chile-national-fascist-party.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-ibanez-authoritarianism-national-socialism.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/chile-popular-front.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-parliamentary-democracy-popular-front.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/chile-poster-designers-union.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-poster-golden-age.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/chile-printers-union.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-printing-typography-labor-unions.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/chile-printing-houses.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-printing-typography-labor-unions.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/chile-state-companies.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-corporfo-state-capitalism.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/chile-worker-parties.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-parliamentary-democracy-popular-front.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/cic-bed-industry.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-private-enterprise-industrial-association.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/citroen-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-automobile-design.md"
@@ -28263,9 +30395,24 @@
       "object": "../../structure/topics/nz-agriculture-manufacture.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/coltejer.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-coffee-economy-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/committee-on-public-information.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wwi-american-propaganda.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/companhia-grassi-bus.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-industrial-products-transport.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/companhia-mogiana-tram.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-industrial-products-transport.md"
     },
     {
       "subject": "04-knowledge/units/institutions/conde-nast-ch22.md",
@@ -28281,6 +30428,11 @@
       "subject": "04-knowledge/units/institutions/copenhagen-cabinetmakers-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/denmark-craft-institutions-klint.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/corfo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-corporfo-state-capitalism.md"
     },
     {
       "subject": "04-knowledge/units/institutions/cox-and-co-ch23.md",
@@ -28498,9 +30650,24 @@
       "object": "../../structure/topics/american-machines.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/editorial-cultura.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-book-design-estridentismo.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/editorial-zigzag.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-zigzag-publishing-empire.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/egyptian-institute-journals.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-print-calligraphy.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/el-encanto-havana.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-us-consumer-market.md"
     },
     {
       "subject": "04-knowledge/units/institutions/electrolux-ch26.md",
@@ -28521,6 +30688,26 @@
       "subject": "04-knowledge/units/institutions/empire-marketing-board-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/empire-marketing-board-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/escuela-artes-caracas.md",
+      "predicate": "directed_by",
+      "object": "../persons/antonio-monsanto.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/escuela-artes-caracas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-art-schools-reform.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/escuela-artes-decorativas-colombia.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-centenary-industrial-exhibition.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/escuela-artes-oficios-chile.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-art-industry-education-schools.md"
     },
     {
       "subject": "04-knowledge/units/institutions/essex-house-press.md",
@@ -28553,9 +30740,24 @@
       "object": "../../structure/topics/spain-industrialisation-catalonia.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/famae.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-private-enterprise-industrial-association.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/female-school-of-design.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/design-reform-and-education.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/fernando-aguado-trade-school.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-art-deco-craft-schools.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/ferrocarriles-nacionales.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-porfiriato-revolution.md"
     },
     {
       "subject": "04-knowledge/units/institutions/fiat-ch27.md",
@@ -28738,6 +30940,11 @@
       "object": "../../structure/topics/canada-graphic-design.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/grupo-30-30.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-sep-government-graphic-design.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/guild-and-school-of-handicraft.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/guilds-and-exhibition-societies.md"
@@ -28773,6 +30980,11 @@
       "object": "../../structure/topics/american-mass-communication.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/harrods-buenos-aires.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-middle-class-british-investment.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/hausrat-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/new-frankfurt-housing.md"
@@ -28796,6 +31008,11 @@
       "subject": "04-knowledge/units/institutions/hispano-suiza-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/spanish-industrial-products.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/hogar-obrero-cooperativa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-worker-housing-coop.md"
     },
     {
       "subject": "04-knowledge/units/institutions/holmegaard-ch26.md",
@@ -29103,6 +31320,11 @@
       "object": "../../structure/topics/swiss-applied-art-reform.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/la-insular-foundry.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-art-deco-architecture-metalwork.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/la-libre-esthetique.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/belgium-art-nouveau.md"
@@ -29183,6 +31405,11 @@
       "object": "../../structure/topics/aesthetic-movement.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/liceu-de-artes-e-oficios-sao-paulo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-art-deco-native-ceramics.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/linton-art-school.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-design-education.md"
@@ -29226,6 +31453,11 @@
       "subject": "04-knowledge/units/institutions/london-passenger-transport-board-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/london-transport-design-system.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/los-panidas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-graphic-design-advertising.md"
     },
     {
       "subject": "04-knowledge/units/institutions/lov-furniture-ch24.md",
@@ -29296,6 +31528,11 @@
       "subject": "04-knowledge/units/institutions/massey-harris.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/canada-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/maxims-advertising-cav.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-advertising-calendar-art.md"
     },
     {
       "subject": "04-knowledge/units/institutions/mayo-school-of-arts.md",
@@ -29518,6 +31755,11 @@
       "object": "../../structure/topics/nz-design-education.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/otis-elevator-latam.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-us-good-neighbor-policy.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/ottoman-military-factories.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-industrialization.md"
@@ -29526,6 +31768,11 @@
       "subject": "04-knowledge/units/institutions/pan-american-airways.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-aircraft-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/pan-american-union.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-us-good-neighbor-policy.md"
     },
     {
       "subject": "04-knowledge/units/institutions/pander-ch24.md",
@@ -29798,6 +32045,11 @@
       "object": "../../structure/topics/design-reform-and-education.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/sep-education-publishing.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-sep-government-graphic-design.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/serampore-mission-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/india-print-typefounding.md"
@@ -29806,6 +32058,11 @@
       "subject": "04-knowledge/units/institutions/sevres-porcelain.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/continental-court-craft.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/sff-chile.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-private-enterprise-industrial-association.md"
     },
     {
       "subject": "04-knowledge/units/institutions/shakers.md",
@@ -29896,6 +32153,11 @@
       "subject": "04-knowledge/units/institutions/solac-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/spanish-industrial-products.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/sotpe-machete.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-leftist-political-graphics-tgp.md"
     },
     {
       "subject": "04-knowledge/units/institutions/sr-ch23.md",
@@ -29998,6 +32260,11 @@
       "object": "../../structure/topics/eastern-europe-art-nouveau.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/taller-de-grafica-popular.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-leftist-political-graphics-tgp.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/tatra-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/czech-functionalism-furniture.md"
@@ -30041,6 +32308,16 @@
       "subject": "04-knowledge/units/institutions/times-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/monotype-and-british-typography.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/tipografia-vargas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-illustrated-press-magazines.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/tnca.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-tnca-aircraft-industry.md"
     },
     {
       "subject": "04-knowledge/units/institutions/tonet-ch21.md",
@@ -30098,6 +32375,26 @@
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/uruguay-advertising-agencies.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-graphic-design-magazines.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/uruguay-circulo-bellas-artes.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-circulo-bellas-artes.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/uruguay-industrial-schools.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-industrial-schools-university-work.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/us-ad-agencies-cuba.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-advertising-magazines.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/van-nelle-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dutch-graphic-design-advertising.md"
@@ -30111,6 +32408,11 @@
       "subject": "04-knowledge/units/institutions/vank-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dutch-craft-industry-organisations.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/vargas-publicidad.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-film-posters-golden-age.md"
     },
     {
       "subject": "04-knowledge/units/institutions/venesta-ch23.md",
@@ -30458,6 +32760,16 @@
       "object": "../../structure/topics/soviet-transport-aviation.md"
     },
     {
+      "subject": "04-knowledge/units/works/anahuac-car.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-agricultural-equipment-automobiles.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/anahuac-propeller.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-tnca-aircraft-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/works/anatolian-carpet-weaving.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-carpet-craft.md"
@@ -30601,6 +32913,11 @@
       "subject": "04-knowledge/units/works/aztec-sun-stone.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/americas-indigenous-artifacts.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/bacardi-building.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-art-deco-architecture-metalwork.md"
     },
     {
       "subject": "04-knowledge/units/works/banjo-typeface-ch22.md",
@@ -30778,6 +33095,11 @@
       "object": "../../structure/topics/british-ceramics-textiles-carpets.md"
     },
     {
+      "subject": "04-knowledge/units/works/bkf-chair.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-bkf-chair-austral-group.md"
+    },
+    {
       "subject": "04-knowledge/units/works/black-square.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-vitebsk-art-school.md"
@@ -30848,6 +33170,16 @@
       "object": "../../structure/topics/british-commercial-illustration-humour.md"
     },
     {
+      "subject": "04-knowledge/units/works/brazil-new-york-fair-1939-pavilion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-1930s-exhibitions-state-image.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/brazil-philips-bakelite-radio.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-industrial-products-transport.md"
+    },
+    {
       "subject": "04-knowledge/units/works/breguet-14.md",
       "predicate": "created_by",
       "object": "../persons/louis-breguet.md"
@@ -30871,6 +33203,11 @@
       "subject": "04-knowledge/units/works/brno-chair-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/weissenhof-tubular-furniture.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/broadway-type-chile.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-printing-typography-labor-unions.md"
     },
     {
       "subject": "04-knowledge/units/works/brodovitch-madrilos-catalog-ch22.md",
@@ -31108,6 +33445,11 @@
       "object": "../../structure/topics/french-luxury-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/works/chile-locomotive-foundries.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-private-enterprise-industrial-association.md"
+    },
+    {
       "subject": "04-knowledge/units/works/china-clipper-interior.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-aircraft-design.md"
@@ -31183,6 +33525,11 @@
       "object": "../../structure/topics/esprit-nouveau-purism.md"
     },
     {
+      "subject": "04-knowledge/units/works/clara-porset-guerrero-award-furniture.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-moma-1940-design-competition.md"
+    },
+    {
       "subject": "04-knowledge/units/works/coca-cola-trademark.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-graphic-design.md"
@@ -31201,6 +33548,16 @@
       "subject": "04-knowledge/units/works/cole-tea-service.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/summerly-art-manufactures.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/colectivo.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/argentina-industrial-union-gm.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/colectivo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-colectivo-urban-transit.md"
     },
     {
       "subject": "04-knowledge/units/works/collective-farm-women-poster-ch27.md",
@@ -31316,6 +33673,11 @@
       "subject": "04-knowledge/units/works/crystal-palace.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/great-exhibition-era.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/cuba-fotingo-ford.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-us-consumer-market.md"
     },
     {
       "subject": "04-knowledge/units/works/cuban-cigar-labels.md",
@@ -31471,6 +33833,16 @@
       "subject": "04-knowledge/units/works/domus-nova-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-novecento-craft-debate.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/donas-barbara-cover.md",
+      "predicate": "created_by",
+      "object": "../persons/rafael-rivero-oramas.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/donas-barbara-cover.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-rivero-oramas-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/works/double-decker-third-class-carriage.md",
@@ -32018,6 +34390,11 @@
       "object": "../../structure/topics/china-ming-qing-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/works/guerrero-machete-masthead.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-leftist-political-graphics-tgp.md"
+    },
+    {
       "subject": "04-knowledge/units/works/guinness-posters-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-commercial-illustration-humour.md"
@@ -32343,6 +34720,11 @@
       "object": "../../structure/topics/british-ceramics-textiles-carpets.md"
     },
     {
+      "subject": "04-knowledge/units/works/jean-michel-frank-elephant-chair.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-modern-furniture-bauhaus.md"
+    },
+    {
       "subject": "04-knowledge/units/works/jedermann-fussball-cover-ch21.md",
       "predicate": "created_by",
       "object": "../persons/john-heartfield-ch21.md"
@@ -32583,6 +34965,16 @@
       "object": "../../structure/topics/sweden-graphic-design-kumlien.md"
     },
     {
+      "subject": "04-knowledge/units/works/la-gloria-de-don-ramiro-illustrations.md",
+      "predicate": "created_by",
+      "object": "../persons/alejandro-sirio.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/la-gloria-de-don-ramiro-illustrations.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-sirio-commercial-art.md"
+    },
+    {
       "subject": "04-knowledge/units/works/landi-chair-ch24.md",
       "predicate": "created_by",
       "object": "../persons/hans-coray-ch24.md"
@@ -32596,6 +34988,11 @@
       "subject": "04-knowledge/units/works/lawn-road-flats-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/lecturas-clasicas-para-ninos.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-sep-government-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/works/lef-cover.md",
@@ -32626,6 +35023,11 @@
       "subject": "04-knowledge/units/works/levis-trademark.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-graphic-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/leyenda-de-los-volcanes-calendar.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-advertising-calendar-art.md"
     },
     {
       "subject": "04-knowledge/units/works/lhooq.md",
@@ -32833,6 +35235,16 @@
       "object": "../../structure/topics/cunard-liners.md"
     },
     {
+      "subject": "04-knowledge/units/works/mauzan-geniol-posters.md",
+      "predicate": "created_by",
+      "object": "../persons/achille-mauzan-ch30.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/mauzan-geniol-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-advertising-mauzan.md"
+    },
+    {
       "subject": "04-knowledge/units/works/maxim-gorky-plane-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ussr-consumer-heavy-transport.md"
@@ -32916,6 +35328,16 @@
       "subject": "04-knowledge/units/works/metal-inkstand.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/islamic-craft-and-engineering.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/mexican-single-handle-plow.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-agricultural-equipment-automobiles.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/mexico-deco-public-buildings.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-deco-nationalism-craft.md"
     },
     {
       "subject": "04-knowledge/units/works/michelin-baby-ch22.md",
@@ -33233,6 +35655,11 @@
       "object": "../../structure/topics/jinrikisha-and-transport.md"
     },
     {
+      "subject": "04-knowledge/units/works/panama-hat.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-panama-hat-craft.md"
+    },
+    {
       "subject": "04-knowledge/units/works/parade.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/cubism-collage-synthesis.md"
@@ -33286,6 +35713,11 @@
       "subject": "04-knowledge/units/works/penkala-moster-logo-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/yugoslavia-craft-modernism.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/pepe-mexia-freskola.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-graphic-design-advertising.md"
     },
     {
       "subject": "04-knowledge/units/works/perpetua-ch23.md",
@@ -33651,6 +36083,11 @@
       "subject": "04-knowledge/units/works/riihimaki-flower-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/finland-glass-industry.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/rivadulla-tarzan-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-cinema-posters-silkscreen.md"
     },
     {
       "subject": "04-knowledge/units/works/rocketport.md",
@@ -34118,6 +36555,11 @@
       "object": "../../structure/topics/monotype-and-british-typography.md"
     },
     {
+      "subject": "04-knowledge/units/works/tnca-a-series.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-tnca-aircraft-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/works/toperator-washer.md",
       "predicate": "designed_for",
       "object": "../institutions/sears-design-department.md"
@@ -34181,6 +36623,11 @@
       "subject": "04-knowledge/units/works/universal-alphabet-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bauhaus-dessau-products.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/urbe-suppoema-cover.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-book-design-estridentismo.md"
     },
     {
       "subject": "04-knowledge/units/works/urbino-dinnerware-ch21.md",
@@ -34251,6 +36698,11 @@
       "subject": "04-knowledge/units/works/wanzer-sewing-machine.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/canada-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/warchavchik-furniture-series.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-modern-furniture-interiors.md"
     },
     {
       "subject": "04-knowledge/units/works/warren-shoe-polish-ad.md",
@@ -34443,6 +36895,11 @@
       "object": "../../structure/topics/swiss-avant-garde-new-typography.md"
     },
     {
+      "subject": "04-knowledge/units/publications/abel-gutierrez-dibujos.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-applied-arts-native-identity.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/abou-naddara.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-print-calligraphy.md"
@@ -34506,6 +36963,11 @@
       "subject": "04-knowledge/units/publications/an-essay-on-typography-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/monotype-and-british-typography.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/anales-mundanos.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-graphic-design-magazines.md"
     },
     {
       "subject": "04-knowledge/units/publications/antipyrine.md",
@@ -34688,6 +37150,11 @@
       "object": "../../structure/topics/canada-print-media.md"
     },
     {
+      "subject": "04-knowledge/units/publications/caras-y-caretas-ch30.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-illustrated-press-caras-y-caretas.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/caras-y-caretas.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/argentina-poster-and-press.md"
@@ -34761,6 +37228,11 @@
       "subject": "04-knowledge/units/publications/crystal-goblet-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/monotype-and-british-typography.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/cuban-magazines-bohemia-social-carteles.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-advertising-magazines.md"
     },
     {
       "subject": "04-knowledge/units/publications/cubist-painters.md",
@@ -34968,6 +37440,11 @@
       "object": "../../structure/topics/french-poster-and-press.md"
     },
     {
+      "subject": "04-knowledge/units/publications/don-quijote-argentina.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-illustrated-press-caras-y-caretas.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/doulat-elliyeh-iran.md",
       "predicate": "authored_by",
       "object": "../persons/sani-al-molk.md"
@@ -34991,6 +37468,31 @@
       "subject": "04-knowledge/units/publications/dreaming-boys.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/expressionism-woodcut-bookdesign.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/el-cojo-ilustrado.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-illustrated-press-magazines.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/el-hijo-de-el-ahuizote-posada.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-porfirian-illustrated-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/el-hombre-que-se-comio-un-autobus.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-torres-garcia-constructivism.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/el-mundo-ilustrado.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-porfirian-illustrated-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/el-payaso-chile.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-illustrated-press-magazines.md"
     },
     {
       "subject": "04-knowledge/units/publications/emporium.md",
@@ -35076,6 +37578,11 @@
       "subject": "04-knowledge/units/publications/french-vogue-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/fashion-illustration-vu-photography.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/frente-a-frente.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-leftist-political-graphics-tgp.md"
     },
     {
       "subject": "04-knowledge/units/publications/functionalist-manifesto-ch26.md",
@@ -35348,6 +37855,11 @@
       "object": "../../structure/topics/romanian-avantgarde.md"
     },
     {
+      "subject": "04-knowledge/units/publications/irradiador-horizonte-covers.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-book-design-estridentismo.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/jardin-des-modes-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/fashion-illustration-vu-photography.md"
@@ -35396,6 +37908,11 @@
       "subject": "04-knowledge/units/publications/klange.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/expressionism-woodcut-bookdesign.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/klaxon-journal.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-modern-art-week-avant-garde-typography.md"
     },
     {
       "subject": "04-knowledge/units/publications/kritisk-revy-ch26.md",
@@ -35573,9 +38090,19 @@
       "object": "../../structure/topics/futurist-typography-words-in-freedom.md"
     },
     {
+      "subject": "04-knowledge/units/publications/multicolor-transitional-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-postrevolution-magazines-caricature.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/munchner-illustrierte-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/picture-press-photojournalism.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/mundo-uruguay.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/uruguay-graphic-design-magazines.md"
     },
     {
       "subject": "04-knowledge/units/publications/muveszi-ipar.md",
@@ -35798,9 +38325,24 @@
       "object": "../../structure/topics/greek-craft-and-invention.md"
     },
     {
+      "subject": "04-knowledge/units/publications/revista-de-revistas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-postrevolution-magazines-caricature.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/revista-ilustrada.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/brazil-print-illustrated-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/revista-moderna-ch29.md",
+      "predicate": "authored_by",
+      "object": "../persons/julio-ruelas-ch29.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/revista-moderna-ch29.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-porfirian-illustrated-press.md"
     },
     {
       "subject": "04-knowledge/units/publications/revista-moderna.md",
@@ -35886,6 +38428,16 @@
       "subject": "04-knowledge/units/publications/slap-in-face.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/russian-futurism-group-zaum.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/social-magazine-design.md",
+      "predicate": "authored_by",
+      "object": "../persons/conrado-massaguer.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/social-magazine-design.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-advertising-magazines.md"
     },
     {
       "subject": "04-knowledge/units/publications/spannagel-domestic-furniture-ch27.md",
@@ -36248,6 +38800,11 @@
       "object": "../../structure/topics/africa-material-culture.md"
     },
     {
+      "subject": "04-knowledge/units/terms/afro-cuban-magazine-covers.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-advertising-magazines.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/agit-porcelain.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-rosta-windows-agitporcelain.md"
@@ -36326,6 +38883,16 @@
       "subject": "04-knowledge/units/terms/aramaic-alphabet.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/islamic-calligraphy.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/argentina-book-publishing-1936.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-book-design-immigrant-designers.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/argentina-middle-class.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-middle-class-british-investment.md"
     },
     {
       "subject": "04-knowledge/units/terms/argentina-new-art-influence.md",
@@ -36698,6 +39265,26 @@
       "object": "../../structure/topics/french-poster-and-press.md"
     },
     {
+      "subject": "04-knowledge/units/terms/chile-leftist-graphics-publications.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-leftist-graphics.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/chile-nacistas.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-ibanez-authoritarianism-national-socialism.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/chile-nitrate-export-economy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-export-economy-import-substitution.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/chile-trademarks.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-advertising-trademarks.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/china-advertising-demand.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/china-advertising-calendar.md"
@@ -36721,6 +39308,11 @@
       "subject": "04-knowledge/units/terms/chinese-script.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/writing-systems.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/choose-chilean-products.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-state-industry-support-exhibitions.md"
     },
     {
       "subject": "04-knowledge/units/terms/cigar-label-imagery.md",
@@ -36751,6 +39343,21 @@
       "subject": "04-knowledge/units/terms/collage.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/cubism-collage-synthesis.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colombia-coffee-economy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-coffee-economy-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colombia-industrialization-1925-1930.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-centenary-industrial-exhibition.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colombia-workshops-craft.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-panama-hat-craft.md"
     },
     {
       "subject": "04-knowledge/units/terms/colonial-newspaper-layout.md",
@@ -36831,6 +39438,21 @@
       "subject": "04-knowledge/units/terms/cromberger-pablos-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/americas-manuscripts-and-print.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/cuba-tourism-paradise-image.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-tourism-tropical-image.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/cuba-tourism-visual-culture.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-tourism-tropical-image.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/cuban-furniture-climate-adaptation.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-art-deco-architecture-metalwork.md"
     },
     {
       "subject": "04-knowledge/units/terms/cubism-influence.md",
@@ -36953,6 +39575,16 @@
       "object": "../../structure/topics/ottoman-court-craft.md"
     },
     {
+      "subject": "04-knowledge/units/terms/ejido-collective-land.md",
+      "predicate": "proposed_by",
+      "object": "../persons/lazaro-cardenas.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/ejido-collective-land.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-cardenas-reforms.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/electricity-internal-combustion.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/modern-design-context-1900.md"
@@ -36971,6 +39603,11 @@
       "subject": "04-knowledge/units/terms/estado-novo-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/portugal-estado-novo-propaganda.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/estridentismo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-book-design-estridentismo.md"
     },
     {
       "subject": "04-knowledge/units/terms/exhibitions-beyond-britain.md",
@@ -37201,6 +39838,11 @@
       "subject": "04-knowledge/units/terms/goa-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/americas-manuscripts-and-print.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/good-neighbor-policy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-us-good-neighbor-policy.md"
     },
     {
       "subject": "04-knowledge/units/terms/gothic-cathedral.md",
@@ -37513,6 +40155,41 @@
       "object": "../../structure/topics/writing-systems.md"
     },
     {
+      "subject": "04-knowledge/units/terms/latam-art-deco-product-dominance.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-art-deco-product-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/latam-commercial-artists.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-commercial-artists-publishing.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/latam-elite-authoritarianism.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-export-economy.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/latam-export-crops-minerals.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-export-economy.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/latam-film-hollywood-influence.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-foreign-modernism-national-identity.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/latam-import-substitution.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-industrialization-import-substitution.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/latam-national-identity-appropriation.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-foreign-modernism-national-identity.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/latin-america-foreign-investment.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/latin-america-industrialization.md"
@@ -37626,6 +40303,36 @@
       "subject": "04-knowledge/units/terms/medieval-guild.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/medieval-craft-and-guilds.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/mexican-advertising-porfirian.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-advertising-calendar-art.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/mexican-chromo-calendar.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-advertising-calendar-art.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/mexican-cinema-golden-age.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-film-posters-golden-age.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/mexican-muralism.md",
+      "predicate": "proposed_by",
+      "object": "../persons/jose-vasconcelos.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/mexican-muralism.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-vasconcelos-education-muralism.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/mexico-deco-nationalist-motifs.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-deco-nationalism-craft.md"
     },
     {
       "subject": "04-knowledge/units/terms/minimum-plane-ch23.md",
@@ -37946,6 +40653,11 @@
       "subject": "04-knowledge/units/terms/plan-furniture-system-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/platt-amendment.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-platt-amendment-politics.md"
     },
     {
       "subject": "04-knowledge/units/terms/pneumatic-tyre-ch17.md",
@@ -38508,6 +41220,16 @@
       "object": "../../structure/topics/american-aesthetic-standards.md"
     },
     {
+      "subject": "04-knowledge/units/terms/us-firms-chile.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-us-corporations-local-assembly.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/us-firms-latam-marketing.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-us-good-neighbor-policy.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/us-germany-dual-model.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/modern-design-context-1900.md"
@@ -38521,6 +41243,21 @@
       "subject": "04-knowledge/units/terms/us-reception.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/art-nouveau-abroad.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/us-six-marketing-types.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-us-good-neighbor-policy.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/venezuela-caudillos.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-caudillos-oil-economy.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/venezuela-oil-economy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-caudillos-oil-economy.md"
     },
     {
       "subject": "04-knowledge/units/terms/venice-arsenal-line.md",
@@ -38661,6 +41398,11 @@
       "subject": "04-knowledge/units/procedures/bewick-wood-engraving.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wood-engraving-and-bewick.md"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/cuban-film-poster-silkscreen.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cuba-cinema-posters-silkscreen.md"
     },
     {
       "subject": "04-knowledge/units/procedures/glassblowing.md",
@@ -38878,6 +41620,11 @@
       "object": "../../structure/topics/soviet-film-theater-exhibition.md"
     },
     {
+      "subject": "04-knowledge/units/events/argentina-1939-fair-pavilion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/argentina-1939-worlds-fair-pavilion.md"
+    },
+    {
       "subject": "04-knowledge/units/events/armory-show-1913.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/new-york-duchamp-readymades.md"
@@ -38943,6 +41690,21 @@
       "object": "../../structure/topics/soviet-1905-revolution-satire.md"
     },
     {
+      "subject": "04-knowledge/units/events/bolivarian-games-1938.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-posters-trujillo-magnenat.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/brazil-builds-moma-1943.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-1930s-exhibitions-state-image.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/brazil-republic-1889.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-republic-vargas-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/events/british-art-in-industry-1935-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/gorrell-report-design-promotion.md"
@@ -38988,9 +41750,29 @@
       "object": "../../structure/topics/us-century-of-progress-fair.md"
     },
     {
+      "subject": "04-knowledge/units/events/chile-1939-fair-pavilion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-state-industry-support-exhibitions.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/chile-ibero-american-exposition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/chile-state-industry-support-exhibitions.md"
+    },
+    {
       "subject": "04-knowledge/units/events/china-railways-1889.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/china-early-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/colombia-centenary-exhibition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-centenary-industrial-exhibition.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/colombia-thousand-days-war-panama.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colombia-coffee-economy-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/events/colonial-exposition-1931-ch22.md",
@@ -39203,6 +41985,11 @@
       "object": "../../structure/topics/japan-design-education.md"
     },
     {
+      "subject": "04-knowledge/units/events/latam-publishing-boom.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-commercial-artists-publishing.md"
+    },
+    {
       "subject": "04-knowledge/units/events/latin-america-independence.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/latin-america-industrialization.md"
@@ -39243,6 +42030,11 @@
       "object": "../../structure/topics/japan-meiji-industrialization.md"
     },
     {
+      "subject": "04-knowledge/units/events/mexican-revolution-1910.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-porfiriato-revolution.md"
+    },
+    {
       "subject": "04-knowledge/units/events/modern-art-exhibition-1928-ch23.md",
       "predicate": "organized_by",
       "object": "../persons/serge-chermayeff-ch23.md"
@@ -39251,6 +42043,11 @@
       "subject": "04-knowledge/units/events/modern-art-exhibition-1928-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-modern-furniture-transition.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/moma-1940-latin-american-competition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/latam-moma-1940-design-competition.md"
     },
     {
       "subject": "04-knowledge/units/events/monumental-propaganda-plan.md",
@@ -39316,6 +42113,11 @@
       "subject": "04-knowledge/units/events/nordic-exhibition-1888.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/scandinavian-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/novo-estado-exhibition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-1930s-exhibitions-state-image.md"
     },
     {
       "subject": "04-knowledge/units/events/ny-hjem-1920-ch26.md",
@@ -39453,6 +42255,11 @@
       "object": "../../structure/topics/arts-menagers-salon.md"
     },
     {
+      "subject": "04-knowledge/units/events/semana-de-arte-moderna-1922.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/brazil-modern-art-week-avant-garde-typography.md"
+    },
+    {
       "subject": "04-knowledge/units/events/shell-poster-campaign-ch23.md",
       "predicate": "organized_by",
       "object": "../persons/frank-pick-ch23.md"
@@ -39553,6 +42360,16 @@
       "object": "../../structure/topics/american-machines.md"
     },
     {
+      "subject": "04-knowledge/units/events/venezuela-1939-fair-pavilion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/venezuela-art-schools-reform.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/venustiano-carranza-constitution-1917.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mexico-porfiriato-revolution.md"
+    },
+    {
       "subject": "04-knowledge/units/events/vienna-1873-expo.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/austria-hungary-craft.md"
@@ -39616,6 +42433,56 @@
       "subject": "04-knowledge/structure/themes/artefact-form.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/objects-systems-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/colombia-centenary-industrial-exhibition.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-1939-worlds-fair-pavilion.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-worker-housing-coop.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-bkf-chair-austral-group.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-modern-furniture-bauhaus.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-state-industry-support-exhibitions.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/brazil-1930s-exhibitions-state-image.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/brazil-modern-furniture-interiors.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/cuba-art-deco-architecture-metalwork.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/latam-art-deco-product-design.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
     },
     {
       "subject": "04-knowledge/structure/topics/us-new-york-worlds-fair.md",
@@ -39943,6 +42810,31 @@
       "object": "04-knowledge/structure/dimensions/materials-craft-manufacture.md"
     },
     {
+      "subject": "04-knowledge/structure/topics/uruguay-regionalism-figari.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/colombia-panama-hat-craft.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-applied-arts-native-identity.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/brazil-art-deco-native-ceramics.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-deco-nationalism-craft.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
       "subject": "04-knowledge/structure/topics/us-glassware.md",
       "predicate": "part_of_theme",
       "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
@@ -40141,6 +43033,121 @@
       "subject": "04-knowledge/structure/themes/defining-design.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/design-knowledge-concepts.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/uruguay-industrial-schools-university-work.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/uruguay-circulo-bellas-artes.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/uruguay-battle-ordonez-reforms.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/venezuela-art-schools-reform.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/venezuela-caudillos-oil-economy.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/colombia-coffee-economy-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-middle-class-british-investment.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-art-industry-education-schools.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-export-economy-import-substitution.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-ibanez-authoritarianism-national-socialism.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-parliamentary-democracy-popular-front.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/brazil-republic-vargas-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-cardenas-reforms.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-vasconcelos-education-muralism.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-porfiriato-revolution.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/clara-porset-interior-design.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/cuba-art-deco-craft-schools.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/cuba-platt-amendment-politics.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/latam-foreign-modernism-national-identity.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/latam-moma-1940-design-competition.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/latam-us-good-neighbor-policy.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/latam-industrialization-import-substitution.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/latam-export-economy.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
     },
     {
       "subject": "04-knowledge/structure/topics/us-new-bauhaus-chicago.md",
@@ -40718,6 +43725,56 @@
       "object": "04-knowledge/structure/dimensions/objects-systems-design.md"
     },
     {
+      "subject": "04-knowledge/structure/topics/argentina-colectivo-urban-transit.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-import-substitution-industry.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-us-corporations-local-assembly.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-private-enterprise-industrial-association.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-corporfo-state-capitalism.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/brazil-industrial-products-transport.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-tnca-aircraft-industry.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-agricultural-equipment-automobiles.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/cuba-us-consumer-market.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/latam-us-products-marketing-types.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
       "subject": "04-knowledge/structure/topics/us-aircraft-design.md",
       "predicate": "part_of_theme",
       "object": "04-knowledge/structure/themes/engineering-systems.md"
@@ -41226,6 +44283,156 @@
       "subject": "04-knowledge/structure/themes/writing-and-lettering.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/visual-information-symbols.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/uruguay-torres-garcia-constructivism.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/uruguay-graphic-design-magazines.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/venezuela-advertising-agencies.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/venezuela-rivero-oramas-graphic-design.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/venezuela-illustrated-press-magazines.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/colombia-posters-trujillo-magnenat.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/colombia-graphic-design-advertising.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-book-design-immigrant-designers.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-advertising-mauzan.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-sirio-commercial-art.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/argentina-illustrated-press-caras-y-caretas.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-leftist-graphics.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-poster-golden-age.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-advertising-trademarks.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-zigzag-publishing-empire.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-illustrated-press-magazines.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/chile-printing-typography-labor-unions.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/brazil-printing-publishing-magazines-advertising.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/brazil-modern-art-week-avant-garde-typography.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-leftist-political-graphics-tgp.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-sep-government-graphic-design.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-book-design-estridentismo.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-film-posters-golden-age.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-advertising-calendar-art.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-postrevolution-magazines-caricature.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mexico-porfirian-illustrated-press.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/cuba-cinema-posters-silkscreen.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/cuba-advertising-magazines.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/cuba-tourism-tropical-image.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/latam-commercial-artists-publishing.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
     },
     {
       "subject": "04-knowledge/structure/topics/us-government-poster-projects.md",

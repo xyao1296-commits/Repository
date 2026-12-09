@@ -1,0 +1,50 @@
+# -*- coding: utf-8 -*-
+"""块10：T40 乌拉圭平面设计与杂志；T41 托雷斯-加西亚与构成主义。"""
+
+CARDS += [
+    PK("mundo-uruguay", "publication", "periodical", "《乌拉圭世界》", "Mundo Uruguay", T40,
+       "1919年创刊、模仿《阿根廷的世界》的乌拉圭领军插画杂志，以摄影为特色，聘顶尖摄影师，封面常似《星期六晚邮报》。",
+       "A leading Uruguayan illustrated magazine launched in 1919, modelled on Mundo Argentino, featuring photography, with covers often resembling the Saturday Evening Post.",
+       [("launch", "1919年，《乌拉圭世界》（Mundo Uruguay）紧随着《年鉴》发布"),
+        ("model", "密切模仿布宜诺斯艾利斯的《阿根廷的世界》（Mundo Argentino）"),
+        ("leading", "《乌拉圭世界》在20世纪20年代成为乌拉圭领军插画杂志，以摄影而不是插图为特色"),
+        ("photographers", "聘请了一些蒙得维的亚的顶尖摄影师")],
+       "「领军」与模仿关系按原文照录。", []),
+
+    PK("anales-mundanos", "publication", "periodical", "《世界年鉴》", "Anales Mundanos", T40,
+       "1916年面向乌拉圭富裕阶层的杂志，涵盖社会生活艺术文学体育，图形质量出色，卡斯特拉诺斯用法国风格设计标志。",
+       "A 1916 magazine for Uruguay's wealthy classes covering social life, art, literature and sport, with excellent graphics and French-style logos by Castellanos.",
+       [("launch", "1916年，一本瞄准乌拉圭富裕阶层的杂志《世界年鉴》（Anales Mundanos）创刊"),
+        ("content", "涉及内容涵盖社会生活、艺术、文学和体育运动等各方面"),
+        ("quality", "杂志的图形质量非常出色"),
+        ("designer", "卡斯特拉诺斯是一位现代主义画家，他坚持用法国风格的装饰和字体为杂志设计标志")],
+       "人名避免英文名括号引文。", []),
+
+    PK("uruguay-advertising-agencies", "institution", "company", "乌拉圭广告业", "Uruguayan Advertising Industry", T40,
+       "两次世界大战期间蒙得维的亚广告业蓬勃发展，香烟啤酒化妆品食品为国内产品，海报广泛用于宣传，米洛·贝雷塔等设计海报。",
+       "Montevideo's advertising industry boomed between the wars; domestic tobacco, beer, cosmetics and food products were promoted via press and posters.",
+       [("boom", "蒙得维的亚的广告产业得到了蓬勃发展"),
+        ("products", "国内企业包括香烟、啤酒、化妆品和食品"),
+        ("brands", "其他香烟品牌的名字，如“拉巴斯”（La Paz）和“唐佩佩”（Don Pepe）是取自乌拉圭历史中的情节"),
+        ("poster", "当时的一位海报艺术家，画家米洛·贝雷塔")],
+       "广告内容按原文照录。", []),
+
+    PK("el-hombre-que-se-comio-un-autobus", "publication", "monograph", "《吃巴士的人》", "El hombre que se comió un autobús", T41,
+       "费雷罗1927年诗集，受西班牙极端主义影响，梅尔基奥·梅登德·马格里诺斯设计的封面或为麻胶版画，字体缺乏可读性。",
+       "A 1927 poetry collection by Ferreiro influenced by Spanish ultraísmo, with a possibly linoleum-cut cover by Méndez Magariños whose lettering lacked legibility.",
+       [("poet", "受运动影响的乌拉圭诗人之一是阿尔弗雷多·马里奥·费雷罗"),
+        ("book", "1927年出版了自己的诗集《吃巴士的人：有石脑油气味的诗》"),
+        ("cover", "由艺术家梅尔基奥·梅登德·马格里诺斯（Melchior Méndez Magariños, 1885—1945）设计的封面"),
+        ("critique", "但是这种手法比较笨拙，字体缺乏可读性")],
+       "「有可能」「大概」为原文措辞，照录。", []),
+
+    PK("joaquin-torres-garcia", "person", "graphic_designer", "华金·托雷斯-加西亚", "Joaquín Torres-García", T41,
+       "乌拉圭艺术家，巴黎“圆和方”创始人之一，1934年回国创建筑艺术协会，亲自设计构成主义书籍，1944年创《瑞莫乌多》。",
+       "Uruguayan artist, a founder of Cercle et Carré in Paris, who returned in 1934 to found the Asociación de Arte Constructivo, designing constructivist books and the journal Removedor.",
+       [("status", "艺术家华金·托雷斯-加西亚（Joaquin Torres-Garcia, 1874—1949）是一个例外"),
+        ("circle", "托雷斯-加西亚是巴黎抽象艺术家团体圆和方（Cercle et Carré）的创始人之一"),
+        ("association", "并于1934年回到蒙得维的亚，随后创立了建筑艺术协会"),
+        ("own-type", "在为自己的书中文字进行设计时，他没有应用既有的字体，而是动手设计了自己的字体"),
+        ("journal", "并创办了一本新的构成主义杂志《瑞莫乌多》（Removedor）")],
+       "构成主义与自创字体按原文照录。", []),
+]

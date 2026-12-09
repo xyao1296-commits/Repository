@@ -6,6 +6,29 @@ code: T7
 dimension: design-knowledge-concepts
 status: proposed
 topics:
+  - ../topics/uruguay-industrial-schools-university-work.md
+  - ../topics/uruguay-circulo-bellas-artes.md
+  - ../topics/uruguay-battle-ordonez-reforms.md
+  - ../topics/venezuela-art-schools-reform.md
+  - ../topics/venezuela-caudillos-oil-economy.md
+  - ../topics/colombia-coffee-economy-industrialization.md
+  - ../topics/argentina-middle-class-british-investment.md
+  - ../topics/chile-art-industry-education-schools.md
+  - ../topics/chile-export-economy-import-substitution.md
+  - ../topics/chile-ibanez-authoritarianism-national-socialism.md
+  - ../topics/chile-parliamentary-democracy-popular-front.md
+  - ../topics/brazil-republic-vargas-industrialization.md
+  - ../topics/mexico-cardenas-reforms.md
+  - ../topics/mexico-vasconcelos-education-muralism.md
+  - ../topics/mexico-porfiriato-revolution.md
+  - ../topics/clara-porset-interior-design.md
+  - ../topics/cuba-art-deco-craft-schools.md
+  - ../topics/cuba-platt-amendment-politics.md
+  - ../topics/latam-foreign-modernism-national-identity.md
+  - ../topics/latam-moma-1940-design-competition.md
+  - ../topics/latam-us-good-neighbor-policy.md
+  - ../topics/latam-industrialization-import-substitution.md
+  - ../topics/latam-export-economy.md
   - ../topics/us-new-bauhaus-chicago.md
   - ../topics/us-cranbrook-black-mountain.md
   - ../topics/us-design-education-professional.md
@@ -194,3 +217,7 @@ topics:
 **第 27 章增补**：接入 [italy-fascism-mussolini](../topics/italy-fascism-mussolini.md)、[italy-novecento-craft-debate](../topics/italy-novecento-craft-debate.md)、[italy-industry-autarky](../topics/italy-industry-autarky.md)、[italy-advertising-technique](../topics/italy-advertising-technique.md)、[germany-nazi-propaganda](../topics/germany-nazi-propaganda.md)、[germany-industrial-rearmament](../topics/germany-industrial-rearmament.md)、[ussr-five-year-plan-socialist-realism](../topics/ussr-five-year-plan-socialist-realism.md)、[portugal-estado-novo-propaganda](../topics/portugal-estado-novo-propaganda.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 28 章增补**：接入 [us-postwar-industrial-rise](../topics/us-postwar-industrial-rise.md)、[us-new-deal](../topics/us-new-deal.md)、[us-consumer-engineering-debate](../topics/us-consumer-engineering-debate.md)、[us-design-promotion-museums](../topics/us-design-promotion-museums.md)、[us-american-designers-gallery-audac](../topics/us-american-designers-gallery-audac.md)、[us-moma-modernist-criticism](../topics/us-moma-modernist-criticism.md)、[us-industrial-design-origins](../topics/us-industrial-design-origins.md)、[us-industrial-design-outside-new-york](../topics/us-industrial-design-outside-new-york.md)、[us-women-designers](../topics/us-women-designers.md)、[us-african-american-designers](../topics/us-african-american-designers.md)、[us-design-profession](../topics/us-design-profession.md)、[us-design-education-professional](../topics/us-design-education-professional.md)、[us-cranbrook-black-mountain](../topics/us-cranbrook-black-mountain.md)、[us-new-bauhaus-chicago](../topics/us-new-bauhaus-chicago.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 29 章增补**：接入 [latam-export-economy](../topics/latam-export-economy.md)、[latam-industrialization-import-substitution](../topics/latam-industrialization-import-substitution.md)、[latam-us-good-neighbor-policy](../topics/latam-us-good-neighbor-policy.md)、[latam-moma-1940-design-competition](../topics/latam-moma-1940-design-competition.md)、[latam-foreign-modernism-national-identity](../topics/latam-foreign-modernism-national-identity.md)、[cuba-platt-amendment-politics](../topics/cuba-platt-amendment-politics.md)、[cuba-art-deco-craft-schools](../topics/cuba-art-deco-craft-schools.md)、[clara-porset-interior-design](../topics/clara-porset-interior-design.md)、[mexico-porfiriato-revolution](../topics/mexico-porfiriato-revolution.md)、[mexico-vasconcelos-education-muralism](../topics/mexico-vasconcelos-education-muralism.md)、[mexico-cardenas-reforms](../topics/mexico-cardenas-reforms.md)、[brazil-republic-vargas-industrialization](../topics/brazil-republic-vargas-industrialization.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 30 章增补**：接入 [chile-parliamentary-democracy-popular-front](../topics/chile-parliamentary-democracy-popular-front.md)、[chile-ibanez-authoritarianism-national-socialism](../topics/chile-ibanez-authoritarianism-national-socialism.md)、[chile-export-economy-import-substitution](../topics/chile-export-economy-import-substitution.md)、[chile-art-industry-education-schools](../topics/chile-art-industry-education-schools.md)、[argentina-middle-class-british-investment](../topics/argentina-middle-class-british-investment.md)、[colombia-coffee-economy-industrialization](../topics/colombia-coffee-economy-industrialization.md)、[venezuela-caudillos-oil-economy](../topics/venezuela-caudillos-oil-economy.md)、[venezuela-art-schools-reform](../topics/venezuela-art-schools-reform.md)、[uruguay-battle-ordonez-reforms](../topics/uruguay-battle-ordonez-reforms.md)、[uruguay-circulo-bellas-artes](../topics/uruguay-circulo-bellas-artes.md)、[uruguay-industrial-schools-university-work](../topics/uruguay-industrial-schools-university-work.md)；新话题按来源分卡，不合并既有章节内容。
