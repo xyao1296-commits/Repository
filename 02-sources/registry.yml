@@ -13,10 +13,33 @@ sources:
       - ch03-classical-byzantine.md
       - ch04-medieval-islamic.md
       - ch05-asia-africa-americas.md
+      - ch06-renaissance-ottoman.md
+      - ch07-cultural-exchanges.md
+      - ch08-industrial-revolution.md
+      - ch09-exhibition-era.md
+      - ch10-arts-and-crafts.md
+      - ch11-exhibitions-beyond-britain.md
+      - ch12-art-nouveau.md
+      - ch13-america.md
+      - ch14-canada-australia-new-zealand.md
+      - ch15-other-regions-industrialization.md
+      - ch16-asia-africa-preindustrial.md
+      - ch17-euro-american-modern-design.md
+      - ch18-avant-garde-arts-literature.md
+      - ch19-first-world-war.md
+      - ch20-soviet-union.md
+      - ch21-weimar-germany.md
+      - ch22-france-1918-1939.md
+      - ch23-britain-1918-1939.md
+      - ch24-western-southern-europe-1900-1939.md
+      - ch25-central-eastern-europe-1900-1939.md
+      - ch26-scandinavia-1917-1945.md
+      - ch27-italy-germany-ussr-portugal-1922-1940.md
+      - ch28-united-states-1917-1941.md
     work_id: design-history-textbook
     independence_group: book_design-history-textbook
     status: registered
-    note: "设计史教材，书名与作者待补。已摄入第 1 章「史前时代」、第 2 章「早期文明」、第 3 章「古典时期和早期拜占庭」、第 4 章「中世纪欧洲和伊斯兰世界」、第 5 章「亚洲、非洲和美洲」。定位单位为小节名；第 3 章转写件起带行号（L0001 形式）。"
+    note: "设计史教材，书名与作者待补。已摄入第 1 章「史前时代」、第 2 章「早期文明」、第 3 章「古典时期和早期拜占庭」、第 4 章「中世纪欧洲和伊斯兰世界」、第 5 章「亚洲、非洲和美洲」。定位单位为小节名；第 3 章转写件起带行号（L0001 形式）。续记：第 6—20 章清洗件已落库，第 21 章「魏玛德国（1918—1933）」清洗件 ch21-weimar-germany.md 已落库；第 21 章合并 18 处跨图片/图注/页码断句，外文影印行照录不建卡。第 22 章「法国（1918—1939）」清洗件 ch22-france-1918-1939.md 已落库；合并 10 处跨图注/页码与书目跨页断句，外文影印行照录不建卡。第 23 章「英国（1918—1939）」清洗件 ch23-britain-1918-1939.md 已落库；合并 17 处跨图注/页码与书目跨页断句，原转写件 L0006 句首断落照录不补写，外文影印与字体样本行照录不建卡。第 24 章「西欧与南欧（1900—1939）」清洗件 ch24-western-southern-europe-1900-1939.md 已落库；合并 31 处跨图注/页码断句，图注内嵌版权裁去，外文影印与字体样本行照录不建卡。第 25 章「中欧和东欧（1900—1939）」清洗件 ch25-central-eastern-europe-1900-1939.md 已落库；合并 18 处跨图注/页码断句，开篇缺页断句照录不补写，外文影印与字体样本行照录不建卡。第 26 章「斯堪的纳维亚（1917—1945）」清洗件 ch26-scandinavia-1917-1945.md 已落库；合并 12 处跨图注/页码断句，转写缺页续行缺失（L0211、L0361）与年份/人名转写异常照录不补写、不调和。第 27 章「意大利、德国、苏联和葡萄牙（1922—1940）」清洗件 ch27-italy-germany-ussr-portugal-1922-1940.md 已落库；合并 13 处跨图片/图注/空行断句，转写缺页续行缺失（L0011、L0169、L0173、L0366、L0572、L0620、L0624、L0633、L0670）与转写空格、年份异常照录不补写，德文/英文影印与字体样本行照录不建卡。第 28 章「美国（1917—1941）」清洗件 ch28-united-states-1917-1941.md 已落库（原始 2090 行 → 清洗 2043 行）；合并 11 处跨图片/图注/空行断句（英文断句补半角空格），转写缺页续行缺失（L0012、L0481、L0524、L0650、L0705、L0984）与转写空格照录不补写，英文字体样本行与外文标题照录不建卡，参考文献书目保留不作知识元。"
 
   wikipedia-en:
     kind: web

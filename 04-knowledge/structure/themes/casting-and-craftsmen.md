@@ -6,6 +6,12 @@ code: T4
 dimension: materials-craft-manufacture
 status: proposed
 topics:
+  - ../topics/us-glassware.md
+  - ../topics/us-tableware-ceramics.md
+  - ../topics/british-ceramics-textiles-carpets.md
+  - ../topics/art-deco-style-and-workshops.md
+  - ../topics/glass-ceramics-consumer-goods.md
+  - ../topics/werkbund-craft-industry-debate.md
   - ../topics/soviet-textile-fashion-ceramics.md
   - ../topics/scandinavian-design-ch17.md
   - ../topics/java-craft-batik.md
@@ -95,3 +101,11 @@ topics:
 **第 17 章增补**：接入 [scandinavian-design-ch17](../topics/scandinavian-design-ch17.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 20 章增补**：接入 [soviet-textile-fashion-ceramics](../topics/soviet-textile-fashion-ceramics.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 21 章增补**：接入 [werkbund-craft-industry-debate](../topics/werkbund-craft-industry-debate.md)、[glass-ceramics-consumer-goods](../topics/glass-ceramics-consumer-goods.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 22 章增补**：接入 [art-deco-style-and-workshops](../topics/art-deco-style-and-workshops.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 23 章增补**：接入 [british-ceramics-textiles-carpets](../topics/british-ceramics-textiles-carpets.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 28 章增补**：接入 [us-tableware-ceramics](../topics/us-tableware-ceramics.md)、[us-glassware](../topics/us-glassware.md)；新话题按来源分卡，不合并既有章节内容。

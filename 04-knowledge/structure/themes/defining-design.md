@@ -6,6 +6,62 @@ code: T7
 dimension: design-knowledge-concepts
 status: proposed
 topics:
+  - ../topics/us-new-bauhaus-chicago.md
+  - ../topics/us-cranbrook-black-mountain.md
+  - ../topics/us-design-education-professional.md
+  - ../topics/us-design-profession.md
+  - ../topics/us-african-american-designers.md
+  - ../topics/us-women-designers.md
+  - ../topics/us-industrial-design-outside-new-york.md
+  - ../topics/us-industrial-design-origins.md
+  - ../topics/us-moma-modernist-criticism.md
+  - ../topics/us-american-designers-gallery-audac.md
+  - ../topics/us-design-promotion-museums.md
+  - ../topics/us-consumer-engineering-debate.md
+  - ../topics/us-new-deal.md
+  - ../topics/us-postwar-industrial-rise.md
+  - ../topics/portugal-estado-novo-propaganda.md
+  - ../topics/ussr-five-year-plan-socialist-realism.md
+  - ../topics/germany-industrial-rearmament.md
+  - ../topics/germany-nazi-propaganda.md
+  - ../topics/italy-advertising-technique.md
+  - ../topics/italy-industry-autarky.md
+  - ../topics/italy-novecento-craft-debate.md
+  - ../topics/italy-fascism-mussolini.md
+  - ../topics/finland-craft-ideology-ornamo.md
+  - ../topics/norway-craft-association.md
+  - ../topics/denmark-craft-institutions-klint.md
+  - ../topics/sweden-functionalism-funkis.md
+  - ../topics/sweden-werkbund-craft-reform.md
+  - ../topics/hungary-bauhaus-muhely.md
+  - ../topics/hungary-art-industry-associations.md
+  - ../topics/austrian-werkbund.md
+  - ../topics/red-vienna-socialist-housing.md
+  - ../topics/poland-national-style-zakopane.md
+  - ../topics/teige-devetsil.md
+  - ../topics/czech-applied-arts-mucha.md
+  - ../topics/greece-politics-industrialisation.md
+  - ../topics/spain-industrialisation-catalonia.md
+  - ../topics/swiss-applied-art-reform.md
+  - ../topics/seven-arts-movement.md
+  - ../topics/van-de-velde-and-belgian-institutions.md
+  - ../topics/dutch-craft-industry-organisations.md
+  - ../topics/british-design-criticism.md
+  - ../topics/gorrell-report-design-promotion.md
+  - ../topics/british-industrial-design-survey.md
+  - ../topics/paris-1937-exposition.md
+  - ../topics/colonial-exposition-1931.md
+  - ../topics/uam-and-werkbund-1930.md
+  - ../topics/esprit-nouveau-purism.md
+  - ../topics/de-stijl-and-aubette.md
+  - ../topics/department-store-design-studios.md
+  - ../topics/sad-1925-exposition.md
+  - ../topics/postwar-france-economy-luxury.md
+  - ../topics/new-frankfurt-housing.md
+  - ../topics/other-design-schools.md
+  - ../topics/bauhaus-meyer-mies.md
+  - ../topics/bauhaus-dessau-products.md
+  - ../topics/bauhaus-weimar-ideas.md
   - ../topics/soviet-vkhutemas.md
   - ../topics/soviet-nep-industry.md
   - ../topics/soviet-design-education-legacy.md
@@ -122,3 +178,19 @@ topics:
 **第 19 章增补**：接入 [wwi-mechanized-warfare](../topics/wwi-mechanized-warfare.md)、[wwi-propaganda-concept](../topics/wwi-propaganda-concept.md)、[wwi-british-propaganda](../topics/wwi-british-propaganda.md)、[wwi-american-propaganda](../topics/wwi-american-propaganda.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 20 章增补**：接入 [soviet-october-revolution-propaganda](../topics/soviet-october-revolution-propaganda.md)、[soviet-vitebsk-art-school](../topics/soviet-vitebsk-art-school.md)、[soviet-art-department-inkhuk](../topics/soviet-art-department-inkhuk.md)、[soviet-design-education-legacy](../topics/soviet-design-education-legacy.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 21 章增补**：接入 [bauhaus-weimar-ideas](../topics/bauhaus-weimar-ideas.md)、[bauhaus-dessau-products](../topics/bauhaus-dessau-products.md)、[bauhaus-meyer-mies](../topics/bauhaus-meyer-mies.md)、[other-design-schools](../topics/other-design-schools.md)、[new-frankfurt-housing](../topics/new-frankfurt-housing.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 22 章增补**：接入 [postwar-france-economy-luxury](../topics/postwar-france-economy-luxury.md)、[sad-1925-exposition](../topics/sad-1925-exposition.md)、[department-store-design-studios](../topics/department-store-design-studios.md)、[de-stijl-and-aubette](../topics/de-stijl-and-aubette.md)、[esprit-nouveau-purism](../topics/esprit-nouveau-purism.md)、[uam-and-werkbund-1930](../topics/uam-and-werkbund-1930.md)、[colonial-exposition-1931](../topics/colonial-exposition-1931.md)、[paris-1937-exposition](../topics/paris-1937-exposition.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 23 章增补**：接入 [british-industrial-design-survey](../topics/british-industrial-design-survey.md)、[gorrell-report-design-promotion](../topics/gorrell-report-design-promotion.md)、[british-design-criticism](../topics/british-design-criticism.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 24 章增补**：接入 [dutch-craft-industry-organisations](../topics/dutch-craft-industry-organisations.md)、[van-de-velde-and-belgian-institutions](../topics/van-de-velde-and-belgian-institutions.md)、[seven-arts-movement](../topics/seven-arts-movement.md)、[swiss-applied-art-reform](../topics/swiss-applied-art-reform.md)、[spain-industrialisation-catalonia](../topics/spain-industrialisation-catalonia.md)、[greece-politics-industrialisation](../topics/greece-politics-industrialisation.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 25 章增补**：接入 [czech-applied-arts-mucha](../topics/czech-applied-arts-mucha.md)、[teige-devetsil](../topics/teige-devetsil.md)、[poland-national-style-zakopane](../topics/poland-national-style-zakopane.md)、[red-vienna-socialist-housing](../topics/red-vienna-socialist-housing.md)、[austrian-werkbund](../topics/austrian-werkbund.md)、[hungary-art-industry-associations](../topics/hungary-art-industry-associations.md)、[hungary-bauhaus-muhely](../topics/hungary-bauhaus-muhely.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 26 章增补**：接入 [sweden-werkbund-craft-reform](../topics/sweden-werkbund-craft-reform.md)、[sweden-functionalism-funkis](../topics/sweden-functionalism-funkis.md)、[denmark-craft-institutions-klint](../topics/denmark-craft-institutions-klint.md)、[norway-craft-association](../topics/norway-craft-association.md)、[finland-craft-ideology-ornamo](../topics/finland-craft-ideology-ornamo.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 27 章增补**：接入 [italy-fascism-mussolini](../topics/italy-fascism-mussolini.md)、[italy-novecento-craft-debate](../topics/italy-novecento-craft-debate.md)、[italy-industry-autarky](../topics/italy-industry-autarky.md)、[italy-advertising-technique](../topics/italy-advertising-technique.md)、[germany-nazi-propaganda](../topics/germany-nazi-propaganda.md)、[germany-industrial-rearmament](../topics/germany-industrial-rearmament.md)、[ussr-five-year-plan-socialist-realism](../topics/ussr-five-year-plan-socialist-realism.md)、[portugal-estado-novo-propaganda](../topics/portugal-estado-novo-propaganda.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 28 章增补**：接入 [us-postwar-industrial-rise](../topics/us-postwar-industrial-rise.md)、[us-new-deal](../topics/us-new-deal.md)、[us-consumer-engineering-debate](../topics/us-consumer-engineering-debate.md)、[us-design-promotion-museums](../topics/us-design-promotion-museums.md)、[us-american-designers-gallery-audac](../topics/us-american-designers-gallery-audac.md)、[us-moma-modernist-criticism](../topics/us-moma-modernist-criticism.md)、[us-industrial-design-origins](../topics/us-industrial-design-origins.md)、[us-industrial-design-outside-new-york](../topics/us-industrial-design-outside-new-york.md)、[us-women-designers](../topics/us-women-designers.md)、[us-african-american-designers](../topics/us-african-american-designers.md)、[us-design-profession](../topics/us-design-profession.md)、[us-design-education-professional](../topics/us-design-education-professional.md)、[us-cranbrook-black-mountain](../topics/us-cranbrook-black-mountain.md)、[us-new-bauhaus-chicago](../topics/us-new-bauhaus-chicago.md)；新话题按来源分卡，不合并既有章节内容。

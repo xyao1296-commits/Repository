@@ -1,6 +1,6 @@
 # my-agent — 设计史知识蒸馏系统
 
-> **仓库现状（2026-12-08）**：第 1—20 章已摄入，四层结构为 4 维度 / 7 Theme / 252 Topic，共 1647 张 `source_backed` 卡与 12 张历史草稿卡、5820 条证据、337 条正式关系。当前文件清单、脚本目录与复现入口见 `REPOSITORY.md`。下文进度表保留搭建过程记录，实时数据以 `04-knowledge/` 下文件为准。
+> **仓库现状（2026-12-09）**：第 1—28 章已摄入，四层结构为 4 维度 / 7 Theme / 460 Topic，共 3079 张 `source_backed` 卡与 12 张历史草稿卡、9989 条证据、577 条正式关系。当前文件清单、脚本目录与复现入口见 `REPOSITORY.md`。下文进度表保留搭建过程记录，实时数据以 `04-knowledge/` 下文件为准。
 
 > 基于「知识蒸馏系统」搭建的垂直领域实例。
 > 当前阶段：**第二步完成 —— 可建卡的具体脚手架**（类型契约 + 空白卡模板 + 建卡提示词均已就位；仍未摄入任何来源，未建任何真实知识卡）。
@@ -55,11 +55,11 @@
 
 - **Python**：`C:\Users\Lenvovo\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe`（3.12.14，已装 PyYAML 6.0.4）。
 - **脚本**（对应手册 `05-scripts/`，在 `scripts/` 下）：`validate.py`（格式校验）、`check_relations.py`（关系校验：谓词/domain-range/引文回原文）、`status.py`（状态派生）、`index.py`（索引）、`graph.py`（关系/图谱）、`structure_build.py`（结构索引，含 Theme 反查）、`check_pipeline.py`（统一只读检查，已并入关系/sub_type/材质/判读/主维度/层级链/外部来源闭环）、`semantic_review.py`（语义审阅覆盖 + 断言指纹，`--stamp` 建基线、`--strict` 要求全 supported）、`refill_ledger.py`（未载字段补足台账）、`test_semantic_review.py`（单测）。跑法：`& $py scripts/<name>.py`。
-- **关系层现状**：`relations.json` 50 条（谓词 11/27，状态 evidence_backed=38 / needs_evidence=5 / weak_inference=7）；剩余缺口见 `03-processing/reports/relations-backlog.md`（第 6 条哈尔斯塔特→拉坦诺留档不建，理由见该文件 §6.2）。
-- **图谱范围**：`graph.json` 只含 134 张 `source_backed` 卡（134 + 27 Topic + 7 Theme + 4 Dimension = 172 节点 / 223 边，层级边只走 `dimension → theme → topic` 一层，不设 topic→dimension 捷径）；12 张草稿卡保留在 `units/` 与 `_index.json`，**不进图谱**，文件里 `draft_cards_excluded: 12` 可直接核对。
-- **Theme 层**：7 个 Theme 覆盖 27 个 Topic（`04-knowledge/structure/themes/`），`writing-systems` 同时属 T1、T2（多对多），其余各属一个；D4 只有 1 个 Theme，理由与补建条件见 `dimension-registry.md` §2。
+- **关系层现状**：`relations.json` 445 条（谓词 25/27，状态 evidence_backed=433 / needs_evidence=5 / weak_inference=7）；剩余缺口见 `03-processing/reports/relations-backlog.md`（第 6 条哈尔斯塔特→拉坦诺留档不建，理由见该文件 §6.2）。
+- **图谱范围**：`graph.json` 2383 节点 / 2829 边，只含 2082 张 `source_backed` 卡；12 张草稿卡保留在 `units/` 与 `_index.json`，**不进图谱**，文件里 `draft_cards_excluded: 12` 可直接核对。图谱视图显示 2082 知识元 / 444 可见关系，比 `relations.json` 少 1 条，端点为历史草稿卡 `hermann-muthesius → deutscher-werkbund`，按「留档不升级」保留。
+- **Theme 层**：7 个 Theme 覆盖 290 个 Topic（`04-knowledge/structure/themes/`），多对多挂载见各 Theme 文件；D4 只有 1 个 Theme，理由与补建条件见 `dimension-registry.md` §2。
 - **补足现状**：未载字段 102 处，已按 `03-processing/reports/refill-ledger.md` 分类——**外部可核实的 19 处已全部补入**（12 张卡 / 7 个外部源，均带 `origin: external` 与证据行），剩 29 处属原书范围但原文未写、73 处语义上无此属性。外部引文不逐字核对本地原文，改为校验 `accessed_date` + `origin` 双向闭环。
-- **sub_type 现状**：枚举见 `sub-types.yaml`（8 类 / 21 值）；`check_pipeline` 对真实卡越界报错、草稿卡越界仅提示，并每次打印「单例值」（仅 1 张真实卡支撑的子类型，当前 2 个）；材质类子类型（ceramic / bronze_vessel）另做 medium 一致性检查。
+- **sub_type 现状**：枚举见 `sub-types.yaml`（8 类 / 55 值，2026-12-09 按第 22 章语料补入 16 个已见值）；`check_pipeline` 对真实卡越界报错、草稿卡越界仅提示，并每次打印「单例值」（仅 1 张真实卡支撑的子类型，当前 8 个）；材质类子类型（ceramic / bronze_vessel）另做 medium 一致性检查。
 
 ## 六、下一步（证据层）
 

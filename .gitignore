@@ -4,6 +4,7 @@ __pycache__/
 
 # 浏览器自动化生成的临时配置与缓存（含网络凭据缓存，不入库）
 05-outputs/_prof/
+05-outputs/_chrome*/
 
 # WorkBuddy 本地会话数据
 .workbuddy/

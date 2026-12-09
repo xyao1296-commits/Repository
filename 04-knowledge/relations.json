@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "relations": [
     {
       "subject": "04-knowledge/units/persons/aladar-korosfoi-kriesch.md",
@@ -30,6 +30,20 @@
       "note": "原文用「或许」表推测，按 person→person 记影响，保留不确定。"
     },
     {
+      "subject": "04-knowledge/units/persons/anders-beckman-ch26.md",
+      "predicate": "member_of",
+      "object": "../institutions/swedish-poster-artists-ch26.md",
+      "role": "共同组成",
+      "note": "贝克曼共创海报艺术家协会"
+    },
+    {
+      "subject": "04-knowledge/units/persons/andreas-olufsen-ch26.md",
+      "predicate": "founder_of",
+      "object": "../institutions/bang-olufsen-ch26.md",
+      "role": "创办人",
+      "note": "奥拉夫森创办B&O"
+    },
+    {
       "subject": "04-knowledge/units/persons/ann-lee.md",
       "predicate": "founder_of",
       "object": "../institutions/shakers.md",
@@ -42,6 +56,20 @@
       "object": "../institutions/a-mckim-and-company.md",
       "role": "key_institution",
       "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/anthony-fokker-ch24.md",
+      "predicate": "founder_of",
+      "object": "../institutions/fokker-company-ch24.md",
+      "role": "创办人",
+      "note": "1912 年创立"
+    },
+    {
+      "subject": "04-knowledge/units/persons/anton-stankowski-ch24.md",
+      "predicate": "member_of",
+      "object": "../institutions/dalang-agency-ch24.md",
+      "role": "任职",
+      "note": "1929—1934年任职"
     },
     {
       "subject": "04-knowledge/units/persons/antony-fokker.md",
@@ -184,11 +212,32 @@
       "note": "按 person→institution 记创办，端点为通用电气前身。"
     },
     {
+      "subject": "04-knowledge/units/persons/eduard-penkala-ch25.md",
+      "predicate": "designer_of",
+      "object": "../works/penkala-moster-logo-ch25.md",
+      "role": "设计者",
+      "note": "原文称商标由发明家本人设计"
+    },
+    {
       "subject": "04-knowledge/units/persons/edward-johnston.md",
       "predicate": "trained_by",
       "object": "../persons/william-lethaby.md",
       "role": "key_person",
       "note": "原文直书师承，按 person→person 记师承。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/eileen-gray-ch22.md",
+      "predicate": "designer_of",
+      "object": "../works/talbot-apartment-ch22.md",
+      "role": "设计者",
+      "note": "整个公寓室内"
+    },
+    {
+      "subject": "04-knowledge/units/persons/el-lissitzky-ch21.md",
+      "predicate": "part_of_movement",
+      "object": "../terms/german-constructivism-ch21.md",
+      "role": "构成派成员",
+      "note": "第21章构成派"
     },
     {
       "subject": "04-knowledge/units/persons/el-lissitzky.md",
@@ -212,6 +261,20 @@
       "note": "原文称沃克讲座促成创办，按 person→institution 记促成者，confidence 标 medium。"
     },
     {
+      "subject": "04-knowledge/units/persons/ernst-keller-ch24.md",
+      "predicate": "taught_at",
+      "object": "../institutions/zurich-applied-arts-school-ch24.md",
+      "role": "任教",
+      "note": "1918年起任教"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ettore-bugatti-ch22.md",
+      "predicate": "designer_of",
+      "object": "../works/bugatti-baby-ch22.md",
+      "role": "设计者",
+      "note": "宝贝汽车"
+    },
+    {
       "subject": "04-knowledge/units/persons/eugene-grasset.md",
       "predicate": "influenced_by",
       "object": "../persons/william-morris-source.md",
@@ -224,6 +287,13 @@
       "object": "../institutions/schneider-et-cie.md",
       "role": "key_institution",
       "note": "原文列兄弟二人创办，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/francis-bernard-ch22.md",
+      "predicate": "designer_of",
+      "object": "../works/mechanical-mary-logo-ch22.md",
+      "role": "设计者",
+      "note": "沙龙标志"
     },
     {
       "subject": "04-knowledge/units/persons/francis-jourdain.md",
@@ -296,6 +366,55 @@
       "note": "原文直书引导关系，按 person→person 记影响。"
     },
     {
+      "subject": "04-knowledge/units/persons/gerhard-marcks-ch21.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bauhaus-weimar-ch21.md",
+      "role": "形式导师",
+      "note": "陶器工作室"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gerhard-marcks-ch21.md",
+      "predicate": "member_of",
+      "object": "../institutions/burg-giebichenstein-ch21.md",
+      "role": "校长",
+      "note": "哈雷艺校校长"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gerrit-pelt-ch24.md",
+      "predicate": "founder_of",
+      "object": "../institutions/lov-furniture-ch24.md",
+      "role": "创办人",
+      "note": "1910 年创立"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gerrit-rietveld-ch24.md",
+      "predicate": "part_of_movement",
+      "object": "../terms/de-stijl-ch24.md",
+      "role": "成员",
+      "note": "里特维德加入风格派"
+    },
+    {
+      "subject": "04-knowledge/units/persons/goran-hongell-ch26.md",
+      "predicate": "member_of",
+      "object": "../institutions/karhula-ch26.md",
+      "role": "艺术顾问",
+      "note": "洪格尔任卡尔胡拉艺术顾问"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gordon-russell-ch23.md",
+      "predicate": "founder_of",
+      "object": "../institutions/gordon-russell-ltd-ch23.md",
+      "role": "创办者",
+      "note": "1929年成立"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gunta-stolzl-ch21.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bauhaus-dessau-ch21.md",
+      "role": "纺织工作室管理者",
+      "note": "1927年起"
+    },
+    {
       "subject": "04-knowledge/units/persons/gustav-stickley.md",
       "predicate": "founder_of",
       "object": "../institutions/craftsman-workshops.md",
@@ -308,6 +427,27 @@
       "object": "../institutions/national-art-school-melbourne.md",
       "role": "key_institution",
       "note": "原文记在国家美术馆下属学校授课，按 person→institution 记任教。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gyula-pap-ch21.md",
+      "predicate": "trained_by",
+      "object": "../persons/moholy-nagy-ch21.md",
+      "role": "师承",
+      "note": "金属工作室"
+    },
+    {
+      "subject": "04-knowledge/units/persons/hannes-meyer-ch21.md",
+      "predicate": "member_of",
+      "object": "../institutions/bauhaus-dessau-ch21.md",
+      "role": "校长",
+      "note": "1930年辞职"
+    },
+    {
+      "subject": "04-knowledge/units/persons/harald-aars-ch26.md",
+      "predicate": "member_of",
+      "object": "../institutions/norwegian-craft-association-ch26.md",
+      "role": "主席",
+      "note": "阿尔斯任协会主席"
     },
     {
       "subject": "04-knowledge/units/persons/harry-peach.md",
@@ -324,6 +464,13 @@
       "note": "原文记相识并对鞭条线运用有重要意义，按 person→person 记影响。"
     },
     {
+      "subject": "04-knowledge/units/persons/henk-wouda-ch24.md",
+      "predicate": "member_of",
+      "object": "../institutions/pander-ch24.md",
+      "role": "任职",
+      "note": "1917 年起任职"
+    },
+    {
       "subject": "04-knowledge/units/persons/hennings.md",
       "predicate": "founder_of",
       "object": "../institutions/cabaret-voltaire.md",
@@ -331,11 +478,53 @@
       "note": "person→institution，原文「亨宁……创立」。"
     },
     {
+      "subject": "04-knowledge/units/persons/henri-van-de-velde-ch24.md",
+      "predicate": "founder_of",
+      "object": "../institutions/isad-ch24.md",
+      "role": "创办推动",
+      "note": "原文记其在胡斯曼支持与国王许可下成立ISAD并组建师资"
+    },
+    {
+      "subject": "04-knowledge/units/persons/henry-dreyfuss.md",
+      "predicate": "designer_of",
+      "object": "../works/toperator-washer.md",
+      "role": "designer",
+      "note": "德雷夫斯设计托普瑞特洗衣机"
+    },
+    {
+      "subject": "04-knowledge/units/persons/henry-dreyfuss.md",
+      "predicate": "designer_of",
+      "object": "../works/dreyfuss-20th-century-limited.md",
+      "role": "designer",
+      "note": "德雷夫斯设计20世纪特快列车"
+    },
+    {
+      "subject": "04-knowledge/units/persons/henry-dreyfuss.md",
+      "predicate": "trained_by",
+      "object": "../persons/norman-bel-geddes.md",
+      "role": "teacher",
+      "note": "德雷夫斯曾在盖迪斯手下工作"
+    },
+    {
       "subject": "04-knowledge/units/persons/henry-van-de-velde.md",
       "predicate": "influenced_by",
       "object": "../persons/william-morris-source.md",
       "role": "key_person",
       "note": "原文直书受莫里斯影响，按 person→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/henryk-berlewi-ch25.md",
+      "predicate": "influenced_by",
+      "object": "../persons/el-lissitzky-ch24.md",
+      "role": "受影响于",
+      "note": "受利西茨基影响"
+    },
+    {
+      "subject": "04-knowledge/units/persons/herbert-bayer-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/universal-alphabet-ch21.md",
+      "role": "设计者",
+      "note": "通用字母表"
     },
     {
       "subject": "04-knowledge/units/persons/hermann-muthesius-ch17.md",
@@ -366,11 +555,39 @@
       "note": "person→institution，原文「创立了自己的飞机制造厂」。"
     },
     {
+      "subject": "04-knowledge/units/persons/jac-jongert-ch24.md",
+      "predicate": "member_of",
+      "object": "../institutions/van-nelle-ch24.md",
+      "role": "任职",
+      "note": "1923 年起任广告部负责人"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jack-pritchard-ch23.md",
+      "predicate": "founder_of",
+      "object": "../institutions/isokon-ch23.md",
+      "role": "创办人",
+      "note": "与科茨共同创办"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jacob-erbar-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/erbar-ch21.md",
+      "role": "设计者",
+      "note": "1926年"
+    },
+    {
       "subject": "04-knowledge/units/persons/james-w-r-linton.md",
       "predicate": "founder_of",
       "object": "../institutions/linton-art-school.md",
       "role": "key_institution",
       "note": "按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jan-kotera-ch25.md",
+      "predicate": "influenced_by",
+      "object": "../persons/otto-wagner.md",
+      "role": "师承影响",
+      "note": "瓦格纳弟子"
     },
     {
       "subject": "04-knowledge/units/persons/jan-kotera.md",
@@ -380,11 +597,67 @@
       "note": "原文直书师承，按 person→person 记。"
     },
     {
+      "subject": "04-knowledge/units/persons/jan-tschichold-ch21.md",
+      "predicate": "influenced_by",
+      "object": "../persons/moholy-nagy-ch21.md",
+      "role": "影响来源",
+      "note": "1923年包豪斯展"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jan-tschichold-ch21.md",
+      "predicate": "influenced_by",
+      "object": "../persons/el-lissitzky-ch21.md",
+      "role": "影响来源",
+      "note": "书籍设计影响"
+    },
+    {
       "subject": "04-knowledge/units/persons/janak.md",
       "predicate": "founder_of",
       "object": "../institutions/prague-artistic-workshops.md",
       "role": "创办人",
       "note": "person→institution，原文「建立了」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jean-dunand-ch22.md",
+      "predicate": "trained_by",
+      "object": "../persons/sugawara-seizo-ch22.md",
+      "role": "师承",
+      "note": "杜南师承菅原"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jean-francois-van-royen-ch24.md",
+      "predicate": "member_of",
+      "object": "../institutions/dutch-ptt-ch24.md",
+      "role": "任职",
+      "note": "1920 年起任秘书长"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jean-victor-dummer-ch22.md",
+      "predicate": "designer_of",
+      "object": "../works/colonial-exposition-poster-ch22.md",
+      "role": "设计者",
+      "note": "展览海报"
+    },
+    {
+      "subject": "04-knowledge/units/persons/johannes-itten-ch21.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bauhaus-weimar-ch21.md",
+      "role": "基础课教师",
+      "note": "基础课教学"
+    },
+    {
+      "subject": "04-knowledge/units/persons/johannes-itten-ch21.md",
+      "predicate": "founder_of",
+      "object": "../institutions/itten-school-ch21.md",
+      "role": "创办者",
+      "note": "原文以“他”指伊顿"
+    },
+    {
+      "subject": "04-knowledge/units/persons/john-heartfield-ch21.md",
+      "predicate": "member_of",
+      "object": "../institutions/malik-verlag-ch21.md",
+      "role": "艺术总监",
+      "note": "1922—1933年"
     },
     {
       "subject": "04-knowledge/units/persons/john-ruskin.md",
@@ -401,11 +674,25 @@
       "note": "person→person 师承，原文「学到了」。"
     },
     {
+      "subject": "04-knowledge/units/persons/josef-albers-ch21.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bauhaus-dessau-ch21.md",
+      "role": "基础课教师",
+      "note": "德绍基础课"
+    },
+    {
       "subject": "04-knowledge/units/persons/josef-lobmeyr.md",
       "predicate": "founder_of",
       "object": "../institutions/lobmeyr.md",
       "role": "key_institution",
       "note": "原文直书其成立公司，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/josep-renau-ch24.md",
+      "predicate": "influenced_by",
+      "object": "../persons/john-heartfield-ch21.md",
+      "role": "受影响于",
+      "note": "原文句首断字照录；哈特菲尔德卡沿用第21章已建卡，不重复建卡"
     },
     {
       "subject": "04-knowledge/units/persons/joseph-hofmann.md",
@@ -429,11 +716,32 @@
       "note": "原文直书威治伍德建立伊特鲁里亚工厂，按 person→institution 记创办者。"
     },
     {
+      "subject": "04-knowledge/units/persons/kandinsky-ch21.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bauhaus-weimar-ch21.md",
+      "role": "教员",
+      "note": "工作室理论影响"
+    },
+    {
       "subject": "04-knowledge/units/persons/kandinsky.md",
       "predicate": "member_of",
       "object": "../institutions/blue-rider.md",
       "role": "核心人物",
       "note": "person→institution，按核心人物记。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/karel-teige-ch25.md",
+      "predicate": "founder_of",
+      "object": "../institutions/devetsil-ch25.md",
+      "role": "创始人",
+      "note": "德夫采勒创始"
+    },
+    {
+      "subject": "04-knowledge/units/persons/karl-peter-rohl-ch21.md",
+      "predicate": "studied_at",
+      "object": "../institutions/bauhaus-weimar-ch21.md",
+      "role": "学生",
+      "note": "魏玛/德绍未指明，按来源照录"
     },
     {
       "subject": "04-knowledge/units/persons/karoly-zipernowsky.md",
@@ -450,11 +758,25 @@
       "note": "person→institution，原文列为小组成员。"
     },
     {
+      "subject": "04-knowledge/units/persons/kurt-schwitters-ch21.md",
+      "predicate": "founder_of",
+      "object": "../institutions/ring-neue-werbegestalter-ch21.md",
+      "role": "创立者",
+      "note": "1928年创立"
+    },
+    {
       "subject": "04-knowledge/units/persons/lenin.md",
       "predicate": "founder_of",
       "object": "../institutions/vkhutemas.md",
       "role": "法令建立",
       "note": "person→institution，原文为签署法令允许建立，非直接创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/leo-marfurt-ch24.md",
+      "predicate": "member_of",
+      "object": "../institutions/vander-elst-ch24.md",
+      "role": "长期合作",
+      "note": "1923年起合作逾50年"
     },
     {
       "subject": "04-knowledge/units/persons/leonard-peskett.md",
@@ -471,6 +793,13 @@
       "note": "person→institution，原文「成立」。"
     },
     {
+      "subject": "04-knowledge/units/persons/ljubomir-micic-ch25.md",
+      "predicate": "founder_of",
+      "object": "../institutions/zenith-group-ch25.md",
+      "role": "组建者",
+      "note": "密西奇组建顶点团体"
+    },
+    {
       "subject": "04-knowledge/units/persons/lord-northcliffe.md",
       "predicate": "member_of",
       "object": "../institutions/information-ministry.md",
@@ -485,6 +814,13 @@
       "note": "person→work，原文「他设计和制造」。"
     },
     {
+      "subject": "04-knowledge/units/persons/louis-kalff-ch24.md",
+      "predicate": "member_of",
+      "object": "../institutions/philips-ch24.md",
+      "role": "任职",
+      "note": "1925 年起"
+    },
+    {
       "subject": "04-knowledge/units/persons/louis-prang.md",
       "predicate": "founder_of",
       "object": "../institutions/l-prang-and-company.md",
@@ -497,6 +833,13 @@
       "object": "../institutions/wartime-publicity-department.md",
       "role": "供稿漫画家",
       "note": "person→institution，原文为小册子展示其插图，非明确成员，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/louis-sue-ch22.md",
+      "predicate": "designer_of",
+      "object": "../works/low-cost-sue-mare-furniture-ch22.md",
+      "role": "设计者",
+      "note": "1919沙龙后的低价家具"
     },
     {
       "subject": "04-knowledge/units/persons/lucian-bernhard-ch19.md",
@@ -527,6 +870,48 @@
       "note": "person→institution，原文「马列维奇组建」。"
     },
     {
+      "subject": "04-knowledge/units/persons/marcel-breuer-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/wassily-chair-ch21.md",
+      "role": "设计者",
+      "note": "1925年"
+    },
+    {
+      "subject": "04-knowledge/units/persons/marcel-breuer-ch21.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bauhaus-dessau-ch21.md",
+      "role": "家具工作室负责人",
+      "note": "德绍时期"
+    },
+    {
+      "subject": "04-knowledge/units/persons/marianne-brandt-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/kandem-lamp-ch21.md",
+      "role": "设计者",
+      "note": "康登台灯"
+    },
+    {
+      "subject": "04-knowledge/units/persons/mart-stam-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/mr10-ch21.md",
+      "role": "原始设计者",
+      "note": "悬臂椅"
+    },
+    {
+      "subject": "04-knowledge/units/persons/max-burchartz-ch21.md",
+      "predicate": "founder_of",
+      "object": "../institutions/werbebau-ch21.md",
+      "role": "创办者",
+      "note": "1924年"
+    },
+    {
+      "subject": "04-knowledge/units/persons/max-dalang-ch24.md",
+      "predicate": "founder_of",
+      "object": "../institutions/dalang-agency-ch24.md",
+      "role": "创办人",
+      "note": "1916年创立"
+    },
+    {
       "subject": "04-knowledge/units/persons/mayakovsky-ch20.md",
       "predicate": "founder_of",
       "object": "../institutions/advertising-agency-1923.md",
@@ -539,6 +924,55 @@
       "object": "../institutions/gebruder-thonet.md",
       "role": "key_institution",
       "note": "原文直书其创建公司，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/michel-de-klerk-ch24.md",
+      "predicate": "part_of_movement",
+      "object": "../terms/amsterdam-school-ch24.md",
+      "role": "成员",
+      "note": "德克勒克属阿姆斯特丹学派"
+    },
+    {
+      "subject": "04-knowledge/units/persons/mies-van-der-rohe-ch21.md",
+      "predicate": "member_of",
+      "object": "../institutions/bauhaus-dessau-ch21.md",
+      "role": "校长",
+      "note": "1930年起"
+    },
+    {
+      "subject": "04-knowledge/units/persons/mies-van-der-rohe-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/mr10-ch21.md",
+      "role": "改良设计者",
+      "note": "魏森霍夫椅"
+    },
+    {
+      "subject": "04-knowledge/units/persons/milner-gray-ch23.md",
+      "predicate": "founder_of",
+      "object": "../institutions/bassett-gray-ch23.md",
+      "role": "合伙创立人",
+      "note": "合伙创立工作室"
+    },
+    {
+      "subject": "04-knowledge/units/persons/miroslav-feller-ch25.md",
+      "predicate": "founder_of",
+      "object": "../institutions/imago-advertising-institute-ch25.md",
+      "role": "创立者",
+      "note": "费勒创立Imago研究所"
+    },
+    {
+      "subject": "04-knowledge/units/persons/mischa-black-ch23.md",
+      "predicate": "member_of",
+      "object": "../institutions/industrial-design-partnership-ch23.md",
+      "role": "成员",
+      "note": "约1935年加盟"
+    },
+    {
+      "subject": "04-knowledge/units/persons/moholy-nagy-ch21.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bauhaus-weimar-ch21.md",
+      "role": "基础课/金属工作室",
+      "note": "1923年起"
     },
     {
       "subject": "04-knowledge/units/persons/nathaniel-currier.md",
@@ -562,11 +996,39 @@
       "note": "person→institution，「他」承接苏丁。"
     },
     {
+      "subject": "04-knowledge/units/persons/norman-bel-geddes.md",
+      "predicate": "participated_in",
+      "object": "../events/new-york-worlds-fair-1939.md",
+      "role": "participant",
+      "note": "盖迪斯为纽约世博会通用汽车设计未来世界"
+    },
+    {
       "subject": "04-knowledge/units/persons/oscar-wilde.md",
       "predicate": "influenced_by",
       "object": "../persons/john-ruskin.md",
       "role": "key_person",
       "note": "原文直书师承，按 person→person 记影响。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/oskar-schlemmer-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/bauhaus-logo-1922-ch21.md",
+      "role": "校徽设计者",
+      "note": "1922年校徽"
+    },
+    {
+      "subject": "04-knowledge/units/persons/paul-frankl.md",
+      "predicate": "part_of_movement",
+      "object": "../terms/skyscraper-furniture.md",
+      "role": "movement",
+      "note": "弗兰克尔属摩天大楼家具风格代表"
+    },
+    {
+      "subject": "04-knowledge/units/persons/paul-klee-ch21.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bauhaus-weimar-ch21.md",
+      "role": "教员",
+      "note": "基础设计课程"
     },
     {
       "subject": "04-knowledge/units/persons/paul-poiret.md",
@@ -583,11 +1045,81 @@
       "note": "person→institution；「他」承接上文波烈，按创办人记。"
     },
     {
+      "subject": "04-knowledge/units/persons/paul-renner-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/futura-ch21.md",
+      "role": "设计者",
+      "note": "1927年鲍尔铸字厂使用"
+    },
+    {
+      "subject": "04-knowledge/units/persons/paul-schuitema-ch24.md",
+      "predicate": "taught_at",
+      "object": "../institutions/royal-academy-the-hague-ch24.md",
+      "role": "任教",
+      "note": "1931 年起"
+    },
+    {
+      "subject": "04-knowledge/units/persons/paul-tiersch-ch21.md",
+      "predicate": "founder_of",
+      "object": "../institutions/burg-giebichenstein-ch21.md",
+      "role": "创办者",
+      "note": "1915年创办"
+    },
+    {
+      "subject": "04-knowledge/units/persons/pavel-janak-ch25.md",
+      "predicate": "part_of_movement",
+      "object": "../terms/czech-cubism-ch25.md",
+      "role": "成员",
+      "note": "捷克立体主义创始人"
+    },
+    {
+      "subject": "04-knowledge/units/persons/pavle-bihalji-ch25.md",
+      "predicate": "founder_of",
+      "object": "../institutions/nolit-publishers-ch25.md",
+      "role": "创立者",
+      "note": "比哈耶创立诺力特出版社"
+    },
+    {
       "subject": "04-knowledge/units/persons/peter-behrens-ch17.md",
       "predicate": "member_of",
       "object": "../institutions/aeg.md",
       "role": "艺术总监（1907年起）",
       "note": "person→institution，原文「在1907年雇用贝伦斯」。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/peter-boas-bang-ch26.md",
+      "predicate": "founder_of",
+      "object": "../institutions/bang-olufsen-ch26.md",
+      "role": "创办人",
+      "note": "邦创办B&O"
+    },
+    {
+      "subject": "04-knowledge/units/persons/piet-zwart-ch24.md",
+      "predicate": "part_of_movement",
+      "object": "../terms/new-typography-ch24.md",
+      "role": "代表人物",
+      "note": "荷兰代表人物"
+    },
+    {
+      "subject": "04-knowledge/units/persons/raoul-hausmann-ch21.md",
+      "predicate": "designer_of",
+      "object": "../works/dada-club-logo-ch21.md",
+      "role": "标志设计者",
+      "note": "达达俱乐部标志"
+    },
+    {
+      "subject": "04-knowledge/units/persons/raymond-loewy.md",
+      "predicate": "designer_of",
+      "object": "../works/coldspot-refrigerator.md",
+      "role": "designer",
+      "note": "罗维设计西尔斯冷点冰箱"
+    },
+    {
+      "subject": "04-knowledge/units/persons/raymond-loewy.md",
+      "predicate": "designer_of",
+      "object": "../works/gestetner-duplicator.md",
+      "role": "designer",
+      "note": "罗维重新设计盖斯特纳复印机"
     },
     {
       "subject": "04-knowledge/units/persons/richard-riemerschmid.md",
@@ -632,6 +1164,13 @@
       "note": "person→institution，原文「由……罗杰·弗莱……成立的欧米茄工坊」。"
     },
     {
+      "subject": "04-knowledge/units/persons/romans-suta-ch25.md",
+      "predicate": "founder_of",
+      "object": "../institutions/baltars-ch25.md",
+      "role": "创建者",
+      "note": "苏塔共创Baltars"
+    },
+    {
       "subject": "04-knowledge/units/persons/sergei-chekhonin.md",
       "predicate": "member_of",
       "object": "../institutions/lomonosov-factory.md",
@@ -644,6 +1183,34 @@
       "object": "../institutions/lart-nouveau.md",
       "role": "key_institution",
       "note": "原文直书宾1895年开设该店铺，按 person→institution 记创办。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/sigfried-giedion-ch24.md",
+      "predicate": "founder_of",
+      "object": "../institutions/wohnbedarf-ch24.md",
+      "role": "创办人",
+      "note": "与建筑师莫泽、实业家格雷伯共同开办"
+    },
+    {
+      "subject": "04-knowledge/units/persons/simon-gate-ch26.md",
+      "predicate": "member_of",
+      "object": "../institutions/orrefors-glassworks-ch26.md",
+      "role": "受聘艺术家",
+      "note": "戈特受聘奥列佛"
+    },
+    {
+      "subject": "04-knowledge/units/persons/sjoerd-de-roos-ch24.md",
+      "predicate": "member_of",
+      "object": "../institutions/tfa-ch24.md",
+      "role": "任职",
+      "note": "1907—1942 年"
+    },
+    {
+      "subject": "04-knowledge/units/persons/tadeusz-gronowski-ch25.md",
+      "predicate": "influenced_by",
+      "object": "../persons/am-cassandre-ch22.md",
+      "role": "受影响于",
+      "note": "受卡桑德尔影响"
     },
     {
       "subject": "04-knowledge/units/persons/toulouse-lautrec.md",
@@ -667,11 +1234,60 @@
       "note": "person→institution，原文「成立」。"
     },
     {
+      "subject": "04-knowledge/units/persons/walter-gropius-ch21.md",
+      "predicate": "member_of",
+      "object": "../institutions/bauhaus-weimar-ch21.md",
+      "role": "校长",
+      "note": "1919年4月起任包豪斯校长"
+    },
+    {
+      "subject": "04-knowledge/units/persons/walter-gropius-ch21.md",
+      "predicate": "member_of",
+      "object": "../institutions/deutscher-werkbund-ch21.md",
+      "role": "成员",
+      "note": "第21章原文记其为制造联盟成员"
+    },
+    {
+      "subject": "04-knowledge/units/persons/walter-gropius-ch21.md",
+      "predicate": "trained_by",
+      "object": "../persons/peter-behrens.md",
+      "role": "师承/任职",
+      "note": "战前曾任职贝伦斯工作室"
+    },
+    {
       "subject": "04-knowledge/units/persons/werner-siemens.md",
       "predicate": "founder_of",
       "object": "../institutions/siemens-halske.md",
       "role": "key_institution",
       "note": "原文称「创办人之一」，按 person→institution 记创办关系。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/wh-gispen-ch24.md",
+      "predicate": "founder_of",
+      "object": "../institutions/gispen-company-ch24.md",
+      "role": "创办人",
+      "note": "1916 年创立"
+    },
+    {
+      "subject": "04-knowledge/units/persons/wieland-herzfelde-ch21.md",
+      "predicate": "founder_of",
+      "object": "../institutions/malik-verlag-ch21.md",
+      "role": "创办/主持",
+      "note": "马利克出版社左翼出版"
+    },
+    {
+      "subject": "04-knowledge/units/persons/willem-penaat-ch24.md",
+      "predicate": "founder_of",
+      "object": "../institutions/vank-ch24.md",
+      "role": "创始人",
+      "note": "VANK 创始成员"
+    },
+    {
+      "subject": "04-knowledge/units/persons/willem-sandberg-ch24.md",
+      "predicate": "influenced_by",
+      "object": "../persons/hnd-werkman-ch24.md",
+      "role": "受影响于",
+      "note": "师友影响"
     },
     {
       "subject": "04-knowledge/units/persons/william-berke.md",
@@ -709,11 +1325,32 @@
       "note": "原文直书希普利组织成立艺术协会，按 person→institution 记创办者。"
     },
     {
+      "subject": "04-knowledge/units/institutions/arabia-ch26.md",
+      "predicate": "directed_by",
+      "object": "../persons/kurt-ekholm-ch26.md",
+      "role": "艺术总监",
+      "note": "阿拉伯由耶克霍姆任艺术总监"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/asko-ch26.md",
+      "predicate": "directed_by",
+      "object": "../persons/ilmari-tapiovaara-ch26.md",
+      "role": "艺术总监",
+      "note": "阿斯克由塔皮瓦拉任艺术总监"
+    },
+    {
       "subject": "04-knowledge/units/institutions/austrian-museum-art-industry.md",
       "predicate": "directed_by",
       "object": "../persons/rudolf-eitelberger.md",
       "role": "key_person",
       "note": "原文指埃特尔伯格为博物馆首任负责人，按 institution→person 记执掌。"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/fad-ch24.md",
+      "predicate": "participated_in",
+      "object": "../events/paris-1925-exposition-ch22.md",
+      "role": "组织参展",
+      "note": "促成西班牙参展；博览会卡沿用第22章已建卡，不重复建卡"
     },
     {
       "subject": "04-knowledge/units/institutions/glasgow-school-of-art.md",
@@ -723,11 +1360,32 @@
       "note": "原文直书其任校长，按 institution→person 记执掌。"
     },
     {
+      "subject": "04-knowledge/units/institutions/imago-advertising-institute-ch25.md",
+      "predicate": "directed_by",
+      "object": "../persons/miroslav-feller-ch25.md",
+      "role": "创立者",
+      "note": "研究所由费勒创立"
+    },
+    {
       "subject": "04-knowledge/units/institutions/royal-college-of-art.md",
       "predicate": "directed_by",
       "object": "../persons/william-lethaby.md",
       "role": "key_person",
       "note": "原文直书教授任命，按 institution→person 记主管者。"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/state-school-graphic-art-ch25.md",
+      "predicate": "directed_by",
+      "object": "../persons/ladislav-sutnar-ch25.md",
+      "role": "院长",
+      "note": "institution→person，苏特纳尔任院长"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/taito-oy-ch26.md",
+      "predicate": "directed_by",
+      "object": "../persons/paavo-tynell-ch26.md",
+      "role": "总设计师",
+      "note": "塔伊托由泰内尔任总设计师"
     },
     {
       "subject": "04-knowledge/units/institutions/wiener-werkstatte.md",
@@ -758,11 +1416,39 @@
       "note": "work→person，原文「设计」。"
     },
     {
+      "subject": "04-knowledge/units/works/adler-type-6-8-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/walter-gropius-ch21.md",
+      "role": "设计者",
+      "note": "阿德勒车身"
+    },
+    {
+      "subject": "04-knowledge/units/works/adolf-superman-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/john-heartfield-ch21.md",
+      "role": "蒙太奇作者",
+      "note": "1932年AIZ蒙太奇"
+    },
+    {
       "subject": "04-knowledge/units/works/aeg-turbine-factory.md",
       "predicate": "created_by",
       "object": "../persons/peter-behrens-ch17.md",
       "role": "设计者",
       "note": "work→person，原文「其在1909年所设计的涡轮机工厂」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/aga-stove-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/gustav-dalen-ch26.md",
+      "role": "设计者",
+      "note": "达伦设计AGA炉"
+    },
+    {
+      "subject": "04-knowledge/units/works/anglepoise-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/george-cardwardine-ch23.md",
+      "role": "发明者",
+      "note": "1932年发明"
     },
     {
       "subject": "04-knowledge/units/works/ant-1.md",
@@ -779,11 +1465,32 @@
       "note": "work→person，原文「图波列夫团队设计」。"
     },
     {
+      "subject": "04-knowledge/units/works/aubette-main-hall-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/theo-van-doesburg-paris-1923-ch22.md",
+      "role": "创作者",
+      "note": "大会议室壁画"
+    },
+    {
       "subject": "04-knowledge/units/works/auriol-type.md",
       "predicate": "created_by",
       "object": "../persons/georges-auriol.md",
       "role": "key_person",
       "note": "原文直书其设计铸造，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/barcelona-pavilion-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/mies-van-der-rohe-ch24.md",
+      "role": "设计者",
+      "note": "1929年巴塞罗那德国馆"
+    },
+    {
+      "subject": "04-knowledge/units/works/bauhaus-building-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/walter-gropius-ch21.md",
+      "role": "设计者",
+      "note": "1926年校舍"
     },
     {
       "subject": "04-knowledge/units/works/be2.md",
@@ -793,6 +1500,13 @@
       "note": "work→person，原文「他设计」，他承接德·哈维兰。"
     },
     {
+      "subject": "04-knowledge/units/works/beck-underground-map-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/henry-beck-ch23.md",
+      "role": "设计者",
+      "note": "1931年起设计"
+    },
+    {
       "subject": "04-knowledge/units/works/behrens-schrift.md",
       "predicate": "created_by",
       "object": "../persons/peter-behrens.md",
@@ -800,11 +1514,32 @@
       "note": "原文直书其设计，按 work→person 记创作者。"
     },
     {
+      "subject": "04-knowledge/units/works/belgium-1937-pavilion-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/henri-van-de-velde-ch24.md",
+      "role": "主要设计师",
+      "note": "1937年巴黎展比利时馆"
+    },
+    {
       "subject": "04-knowledge/units/works/benz-patent-motorwagen.md",
       "predicate": "created_by",
       "object": "../persons/karl-benz.md",
       "role": "设计制作者",
       "note": "work→person，原文「本茨设计制作了」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/bestlite-ch23.md",
+      "predicate": "derived_from",
+      "object": "../works/typ-k-lamp-ch23.md",
+      "role": "改良自",
+      "note": "同属灯具的同质承袭"
+    },
+    {
+      "subject": "04-knowledge/units/works/bifur-typeface-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/am-cassandre-ch22.md",
+      "role": "设计者",
+      "note": "字体设计"
     },
     {
       "subject": "04-knowledge/units/works/big-bertha.md",
@@ -828,11 +1563,25 @@
       "note": "原文直书其独自设计，按 work→person 记创作者。"
     },
     {
+      "subject": "04-knowledge/units/works/blue-lily-service-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/wilhelm-kage-ch26.md",
+      "role": "设计者",
+      "note": "科格设计蓝色百合"
+    },
+    {
       "subject": "04-knowledge/units/works/bocklin-type.md",
       "predicate": "created_by",
       "object": "../persons/otto-weisert.md",
       "role": "key_person",
       "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/bolegblick-glass-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/aino-aalto-ch26.md",
+      "role": "设计者",
+      "note": "艾诺设计波纹状容器"
     },
     {
       "subject": "04-knowledge/units/works/boulle-marquetry.md",
@@ -849,6 +1598,20 @@
       "note": "work→person，原文「他设计和制造」，他承接布雷盖。"
     },
     {
+      "subject": "04-knowledge/units/works/brno-chair-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/mies-van-der-rohe-ch21.md",
+      "role": "设计者",
+      "note": "布尔诺椅"
+    },
+    {
+      "subject": "04-knowledge/units/works/brodovitch-madrilos-catalog-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/alexey-brodovitch-ch22.md",
+      "role": "设计者",
+      "note": "目录封面"
+    },
+    {
       "subject": "04-knowledge/units/works/bronze-ding.md",
       "predicate": "produced_via",
       "object": "../procedures/piece-mold-casting.md",
@@ -856,11 +1619,46 @@
       "note": "原文把范铸法系于青铜器整体（二里头工坊现场浇铸→二里岗→商），未单独点明鼎；鼎为其中礼器器型，工艺同一。"
     },
     {
+      "subject": "04-knowledge/units/works/bruynzeel-kitchen-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/piet-zwart-ch24.md",
+      "role": "设计者",
+      "note": "1936—1938 年"
+    },
+    {
+      "subject": "04-knowledge/units/works/canape-bateau-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/eileen-gray-ch22.md",
+      "role": "创作者",
+      "note": "塔尔博特公寓室内"
+    },
+    {
+      "subject": "04-knowledge/units/works/cantilever-chair-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/mart-stam-ch24.md",
+      "role": "设计者",
+      "note": "1926 年设计"
+    },
+    {
       "subject": "04-knowledge/units/works/cash-register-vending-machine.md",
       "predicate": "created_by",
       "object": "../persons/charles-kettering.md",
       "role": "设计者",
       "note": "work→person，原文「由查尔斯·凯特灵设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/cassandre-nord-express-poster-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/am-cassandre-ch22.md",
+      "role": "设计者",
+      "note": "法国铁路海报"
+    },
+    {
+      "subject": "04-knowledge/units/works/cassandre-normandie-poster-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/am-cassandre-ch22.md",
+      "role": "设计者",
+      "note": "宣传海报"
     },
     {
       "subject": "04-knowledge/units/works/castel-beranger.md",
@@ -877,6 +1675,13 @@
       "note": "按 work→person 记设计者。"
     },
     {
+      "subject": "04-knowledge/units/works/cesca-chair-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/marcel-breuer-ch21.md",
+      "role": "设计者",
+      "note": "1928年"
+    },
+    {
       "subject": "04-knowledge/units/works/chair-caning.md",
       "predicate": "created_by",
       "object": "../persons/picasso.md",
@@ -889,6 +1694,13 @@
       "object": "../institutions/schneider-company.md",
       "role": "生产方",
       "note": "work→institution，原文「施耐德公司…生产了」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/chariot-commode-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/jacques-ruhlmann-ch22.md",
+      "role": "创作者",
+      "note": "秋季沙龙展出"
     },
     {
       "subject": "04-knowledge/units/works/christie-girl.md",
@@ -912,6 +1724,27 @@
       "note": "原文直书明顿以科尔为名生产，按 work→institution 记制造商；年代为1846年。"
     },
     {
+      "subject": "04-knowledge/units/works/collective-farm-women-poster-ch27.md",
+      "predicate": "created_by",
+      "object": "../persons/natalia-pinus-ch27.md",
+      "role": "设计者",
+      "note": "皮纽斯设计三联张海报"
+    },
+    {
+      "subject": "04-knowledge/units/works/collectors-house-ch22.md",
+      "predicate": "exhibited_at",
+      "object": "../events/paris-1925-exposition-ch22.md",
+      "role": "展出场合",
+      "note": "1925年博览会"
+    },
+    {
+      "subject": "04-knowledge/units/works/compass-camera-ch24.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/jaeger-le-coultre-ch24.md",
+      "role": "制造商",
+      "note": "1937年生产"
+    },
+    {
       "subject": "04-knowledge/units/works/corliss-steam-engine.md",
       "predicate": "created_by",
       "object": "../persons/george-corliss.md",
@@ -926,6 +1759,13 @@
       "note": "原文直书水晶宫为展会指定举办场所，按 work→event 记其在博览会出现。"
     },
     {
+      "subject": "04-knowledge/units/works/czech-pavilion-1925-ch25.md",
+      "predicate": "exhibited_at",
+      "object": "../events/paris-1925-exposition-ch22.md",
+      "role": "展出",
+      "note": "1925巴黎展"
+    },
+    {
       "subject": "04-knowledge/units/works/daddy-what-did-you-do.md",
       "predicate": "created_by",
       "object": "../persons/savile-lumley.md",
@@ -938,6 +1778,13 @@
       "object": "../persons/varvara-stepanova.md",
       "role": "舞台设计者",
       "note": "work→person，原文「做了一套类似的舞台设计」。"
+    },
+    {
+      "subject": "04-knowledge/units/works/delaunay-car-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/sonia-delaunay-ch22.md",
+      "role": "设计者",
+      "note": "汽车彩绘"
     },
     {
       "subject": "04-knowledge/units/works/delftsche-slaolie-poster.md",
@@ -996,6 +1843,13 @@
       "note": "爱迪生光之塔以爱迪生命名并展示其发明，此边为弱归属，按 medium 记。"
     },
     {
+      "subject": "04-knowledge/units/works/eggshell-lacquer-vase-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/jean-dunand-ch22.md",
+      "role": "创作者",
+      "note": "蛋壳嵌漆工艺"
+    },
+    {
       "subject": "04-knowledge/units/works/eiffel-tower.md",
       "predicate": "created_by",
       "object": "../persons/gustave-eiffel.md",
@@ -1010,11 +1864,46 @@
       "note": "原文直书「模仿自意大利原型」；work → work 按 derived_from 记，不推定具体箱件。"
     },
     {
+      "subject": "04-knowledge/units/works/eno-poster-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/ashley-havinden-ch23.md",
+      "role": "设计者",
+      "note": "克劳福德时期作品"
+    },
+    {
+      "subject": "04-knowledge/units/works/ericsson-telephone-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/jean-heiberg-ch26.md",
+      "role": "设计者",
+      "note": "海博格参与设计DHB 1001"
+    },
+    {
       "subject": "04-knowledge/units/works/ericsson-telephone.md",
       "predicate": "created_by",
       "object": "../persons/lars-magnus-ericsson.md",
       "role": "key_person",
       "note": "原文直书其改进并产出样机，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/esprit-nouveau-pavilion-1925-ch22.md",
+      "predicate": "exhibited_at",
+      "object": "../events/paris-1925-exposition-ch22.md",
+      "role": "展出场合",
+      "note": "1925年博览会"
+    },
+    {
+      "subject": "04-knowledge/units/works/eva-chair-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/bruno-mathsson-ch26.md",
+      "role": "设计者",
+      "note": "马森设计Eva椅"
+    },
+    {
+      "subject": "04-knowledge/units/works/f17-chair-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/herman-munthe-kaas-ch26.md",
+      "role": "设计者",
+      "note": "蒙西-卡斯设计F-17"
     },
     {
       "subject": "04-knowledge/units/works/flaxman-reliefs.md",
@@ -1024,11 +1913,32 @@
       "note": "原文直书浮雕品基于弗拉克斯曼的临摹创作，按 work→person 记创作者。"
     },
     {
+      "subject": "04-knowledge/units/works/flyg-med-aero-poster-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/anders-beckman-ch26.md",
+      "role": "设计者",
+      "note": "贝克曼为AB Aero设计海报"
+    },
+    {
       "subject": "04-knowledge/units/works/fokker-e1.md",
       "predicate": "created_by",
       "object": "../persons/antony-fokker.md",
       "role": "设计制造关联",
       "note": "work→person，原文记福克公司工程团队设计系统并装于E1，非直接设计E1，confidence medium。"
+    },
+    {
+      "subject": "04-knowledge/units/works/fokker-f7-ch24.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/fokker-company-ch24.md",
+      "role": "制造商",
+      "note": "美国生产"
+    },
+    {
+      "subject": "04-knowledge/units/works/frankfurt-kitchen-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/grete-schutte-lihotzky-ch21.md",
+      "role": "设计师",
+      "note": "1926年"
     },
     {
       "subject": "04-knowledge/units/works/franklin-gothic.md",
@@ -1066,11 +1976,32 @@
       "note": "work→person 发明，按 created_by 记。"
     },
     {
+      "subject": "04-knowledge/units/works/giso-lamp-ch24.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/gispen-company-ch24.md",
+      "role": "制造商",
+      "note": "大规模生产"
+    },
+    {
       "subject": "04-knowledge/units/works/godwin-sideboard-1867.md",
       "predicate": "manufactured_by",
       "object": "../institutions/william-watt.md",
       "role": "key_institution",
       "note": "原文直书瓦特批量生产，按 work→institution 记制造商；目标卡本章新建。"
+    },
+    {
+      "subject": "04-knowledge/units/works/gray-first-screen-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/eileen-gray-ch22.md",
+      "role": "创作者",
+      "note": "首项委托"
+    },
+    {
+      "subject": "04-knowledge/units/works/gray-tubular-furniture-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/eileen-gray-ch22.md",
+      "role": "创作者",
+      "note": "别墅家具"
     },
     {
       "subject": "04-knowledge/units/works/great-western-steamship.md",
@@ -1101,11 +2032,32 @@
       "note": "原文直书火药配方最早记录于该书；work → publication 合法，documented_in 第 5 例。"
     },
     {
+      "subject": "04-knowledge/units/works/halle-tea-set-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/marguerite-friedlander-ch21.md",
+      "role": "造型设计",
+      "note": "哈雷系列"
+    },
+    {
+      "subject": "04-knowledge/units/works/halle-tea-set-ch21.md",
+      "predicate": "designed_for",
+      "object": "../institutions/kpm-ch21.md",
+      "role": "委托方",
+      "note": "KPM"
+    },
+    {
       "subject": "04-knowledge/units/works/han-lacquerware.md",
       "predicate": "part_of",
       "object": "../terms/modular-production-chinese.md",
       "role": "生产制度归属",
       "note": "原文直书秦代工厂式制度在汉代漆器生产中发挥显著作用；work → term 按 part_of 记制度归属，不记器物形制承袭。"
+    },
+    {
+      "subject": "04-knowledge/units/works/hassenpfug-folding-set-ch21.md",
+      "predicate": "derived_from",
+      "object": "../works/combination-writing-ch21.md",
+      "role": "模块单元承袭",
+      "note": "work→work 同质承袭，模块来源为亚伯斯设计"
     },
     {
       "subject": "04-knowledge/units/works/have-you-enrolled-as-a-volunteer.md",
@@ -1127,6 +2079,20 @@
       "object": "../institutions/thames-ironworks.md",
       "role": "key_institution",
       "note": "原文直书海军部向造船厂下达任务，按 work→institution 记制造商；年代1860年。"
+    },
+    {
+      "subject": "04-knowledge/units/works/hogla-glass-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/jens-bang-ch26.md",
+      "role": "设计者",
+      "note": "邦设计霍格拉啤酒杯"
+    },
+    {
+      "subject": "04-knowledge/units/works/hollandsche-mediaeval-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/sjoerd-de-roos-ch24.md",
+      "role": "设计者",
+      "note": "1912 年发布"
     },
     {
       "subject": "04-knowledge/units/works/hotel-tassel.md",
@@ -1164,6 +2130,41 @@
       "note": "work→work，原文「概念来自于…早期的英国海报」，英国海报即利特点指海报。"
     },
     {
+      "subject": "04-knowledge/units/works/intransigeant-poster-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/am-cassandre-ch22.md",
+      "role": "设计者",
+      "note": "1925年海报"
+    },
+    {
+      "subject": "04-knowledge/units/works/isokon-lounge-chair-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/marcel-breuer-ch23.md",
+      "role": "设计者",
+      "note": "1930年代为Isokon设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/jedermann-fussball-cover-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/john-heartfield-ch21.md",
+      "role": "封面设计者",
+      "note": "1919年封面"
+    },
+    {
+      "subject": "04-knowledge/units/works/jongert-van-nelle-poster-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/jac-jongert-ch24.md",
+      "role": "设计者",
+      "note": "图注署名"
+    },
+    {
+      "subject": "04-knowledge/units/works/jucker-wagenfeld-lamp-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/wilhelm-wagenfeld-ch21.md",
+      "role": "共同设计者",
+      "note": "1924年台灯"
+    },
+    {
       "subject": "04-knowledge/units/works/junkers-j1.md",
       "predicate": "created_by",
       "object": "../persons/hugo-junkers.md",
@@ -1171,11 +2172,46 @@
       "note": "work→person，原文承接容克斯厂创新，未直书「容克斯设计J1」，confidence medium。"
     },
     {
+      "subject": "04-knowledge/units/works/kabel-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/rudolf-koch-ch21.md",
+      "role": "设计者",
+      "note": "卡贝尔字体"
+    },
+    {
       "subject": "04-knowledge/units/works/kaiser-wilhelm-der-grosse.md",
       "predicate": "created_by",
       "object": "../persons/johann-poppe.md",
       "role": "key_person",
       "note": "原文仅明确室内设计归属，按 work→person 记创作者，note 限定范围。"
+    },
+    {
+      "subject": "04-knowledge/units/works/kandem-lamp-ch21.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/korting-matthiesen-ch21.md",
+      "role": "生产商",
+      "note": "德绍时期"
+    },
+    {
+      "subject": "04-knowledge/units/works/kauffer-daily-herald-poster-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/e-mcknight-kauffer-ch23.md",
+      "role": "设计者",
+      "note": "考福尔为Daily Herald所作"
+    },
+    {
+      "subject": "04-knowledge/units/works/kauffer-dynamics-poster-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/e-mcknight-kauffer-ch23.md",
+      "role": "设计者",
+      "note": "正文记为1931年设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/kdf-car-ch27.md",
+      "predicate": "created_by",
+      "object": "../persons/ferdinand-porsche-ch27.md",
+      "role": "设计者",
+      "note": "保时捷设计KdF原型"
     },
     {
       "subject": "04-knowledge/units/works/keep-these-off-the-usa.md",
@@ -1213,11 +2249,32 @@
       "note": "原文直书其设计，按 work→person 记创作者。"
     },
     {
+      "subject": "04-knowledge/units/works/klint-deck-chair-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/kaare-klint-ch26.md",
+      "role": "设计者",
+      "note": "克林特设计折叠躺椅"
+    },
+    {
       "subject": "04-knowledge/units/works/kodak-brownie.md",
       "predicate": "created_by",
       "object": "../persons/george-eastman.md",
       "role": "key_person",
       "note": "按 work→person 记创造者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/krat-furniture-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/gerrit-rietveld-ch24.md",
+      "role": "设计者",
+      "note": "1934 年设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/landi-chair-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/hans-coray-ch24.md",
+      "role": "设计者",
+      "note": "1939年瑞士国家展览会户外家具"
     },
     {
       "subject": "04-knowledge/units/works/lef-cover.md",
@@ -1227,11 +2284,32 @@
       "note": "work→person，原文「罗德琴科用…封面图案」。"
     },
     {
+      "subject": "04-knowledge/units/works/leica-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/oskar-barnack-ch21.md",
+      "role": "发明者",
+      "note": "1913年发明"
+    },
+    {
+      "subject": "04-knowledge/units/works/litterature-cover-1922-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/francis-picabia-ch22.md",
+      "role": "设计者",
+      "note": "封面设计"
+    },
+    {
       "subject": "04-knowledge/units/works/little-boy-from-manly.md",
       "predicate": "created_by",
       "object": "../persons/hop-hopkins.md",
       "role": "key_person",
       "note": "按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/ljubljana-university-library-ch25.md",
+      "predicate": "created_by",
+      "object": "../persons/joze-plesnik-ch25.md",
+      "role": "设计者",
+      "note": "大学图书馆为普尔克尼克作品"
     },
     {
       "subject": "04-knowledge/units/works/long-max.md",
@@ -1241,11 +2319,32 @@
       "note": "work→institution，原文「克虏伯还生产了」。"
     },
     {
+      "subject": "04-knowledge/units/works/low-cost-sue-mare-furniture-ch22.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/borel-et-savary-ch22.md",
+      "role": "制造方",
+      "note": "大批量制造"
+    },
+    {
       "subject": "04-knowledge/units/works/luddendorf-fund-poster.md",
       "predicate": "created_by",
       "object": "../persons/ludwig-hohlwein-ch19.md",
       "role": "绘制者",
       "note": "work→person，原文「霍尔维恩描绘了」承接基金海报。"
+    },
+    {
+      "subject": "04-knowledge/units/works/lutetia-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/jan-van-krimpen-ch24.md",
+      "role": "设计者",
+      "note": "1925 年前后"
+    },
+    {
+      "subject": "04-knowledge/units/works/luxo-lamp-ch26.md",
+      "predicate": "derived_from",
+      "object": "../works/anglepoise-ch23.md",
+      "role": "改造自",
+      "note": "Luxo改造自Anglepoise"
     },
     {
       "subject": "04-knowledge/units/works/lydian-coin.md",
@@ -1318,11 +2417,32 @@
       "note": "原文直书中世纪工程师开发罗马水磨的潜力并加入凸轮、曲柄与杵锤；同质承袭（work → work），只记技术承袭，不记同一器物。"
     },
     {
+      "subject": "04-knowledge/units/works/merz-theater-poster-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/el-lissitzky-ch21.md",
+      "role": "海报设计者",
+      "note": "1923年演出海报"
+    },
+    {
       "subject": "04-knowledge/units/works/ming-blue-white-porcelain.md",
       "predicate": "produced_via",
       "object": "../procedures/jingdezhen-modular-production.md",
       "role": "procedure",
       "note": "原文明记瓷器受益于模块化生产工艺；work → procedure 按 produced_via 记。"
+    },
+    {
+      "subject": "04-knowledge/units/works/miss-belga-poster-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/leo-marfurt-ch24.md",
+      "role": "设计者",
+      "note": "贝尔加香烟广告"
+    },
+    {
+      "subject": "04-knowledge/units/works/moka-express-ch27.md",
+      "predicate": "created_by",
+      "object": "../persons/alfonso-bialetti-ch27.md",
+      "role": "设计者",
+      "note": "比亚乐堤创制摩卡壶"
     },
     {
       "subject": "04-knowledge/units/works/montessori-classroom-redesign.md",
@@ -1353,6 +2473,62 @@
       "note": "原文直书其为海报作者，按 work→person 记创作者。"
     },
     {
+      "subject": "04-knowledge/units/works/nejmensi-dum-cover-ch25.md",
+      "predicate": "created_by",
+      "object": "../persons/ladislav-sutnar-ch25.md",
+      "role": "设计者",
+      "note": "苏特纳尔合作设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/night-mail-poster-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/pat-keely-ch23.md",
+      "role": "设计者",
+      "note": "邮政总局招贴"
+    },
+    {
+      "subject": "04-knowledge/units/works/nimbus-motorcycle-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/peder-fisker-ch26.md",
+      "role": "设计者",
+      "note": "菲斯克设计尼巴斯"
+    },
+    {
+      "subject": "04-knowledge/units/works/oil-cover-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/john-heartfield-ch21.md",
+      "role": "封面设计师",
+      "note": "1927年封面"
+    },
+    {
+      "subject": "04-knowledge/units/works/olivetti-mpi-ch27.md",
+      "predicate": "created_by",
+      "object": "../persons/aldo-magnelli-ch27.md",
+      "role": "设计者",
+      "note": "马涅利设计MPI"
+    },
+    {
+      "subject": "04-knowledge/units/works/opel-kadett-ch21.md",
+      "predicate": "derived_from",
+      "object": "../works/plymouth-ch21.md",
+      "role": "形制承袭",
+      "note": "work→work 同质承袭"
+    },
+    {
+      "subject": "04-knowledge/units/works/opel-tree-frog-ch21.md",
+      "predicate": "manufactured_by",
+      "object": "../institutions/opel-ch21.md",
+      "role": "制造商",
+      "note": "1924年起"
+    },
+    {
+      "subject": "04-knowledge/units/works/paimio-41-chair-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/alvar-aalto-ch26.md",
+      "role": "设计者",
+      "note": "阿尔托设计拜米欧椅"
+    },
+    {
       "subject": "04-knowledge/units/works/parc-guell.md",
       "predicate": "created_by",
       "object": "../persons/antoni-gaudi.md",
@@ -1365,6 +2541,48 @@
       "object": "../persons/hector-guimard.md",
       "role": "key_person",
       "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/penkala-moster-logo-ch25.md",
+      "predicate": "created_by",
+      "object": "../persons/eduard-penkala-ch25.md",
+      "role": "设计者",
+      "note": "商标由潘卡拉本人设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/perriand-chaise-longue-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/charlotte-perriand-ch22.md",
+      "role": "设计者",
+      "note": "躺椅"
+    },
+    {
+      "subject": "04-knowledge/units/works/peugeot-401-eclipse-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/marcel-pourtout-ch22.md",
+      "role": "车身设计",
+      "note": "车身设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/ph-lamp-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/poul-henningsen-ch26.md",
+      "role": "设计者",
+      "note": "亨明森设计PH灯"
+    },
+    {
+      "subject": "04-knowledge/units/works/philishave-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/alexandre-horowitz-ch24.md",
+      "role": "设计者",
+      "note": "1939 年设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/pierced-heart-cover-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/tristan-tzara-ch22.md",
+      "role": "设计者",
+      "note": "封面"
     },
     {
       "subject": "04-knowledge/units/works/playfair-bar-chart.md",
@@ -1381,6 +2599,13 @@
       "note": "花瓶为玻璃切削浮雕的实例，原文把它列为玻璃工艺复兴的例子；吹制成型与切削浮雕是两道工序，此处只记「玻璃工艺」这一层，未断言瓶体为吹制。"
     },
     {
+      "subject": "04-knowledge/units/works/preissig-antikva-ch25.md",
+      "predicate": "created_by",
+      "object": "../persons/vojtech-preissig-ch25.md",
+      "role": "设计者",
+      "note": "派西设计"
+    },
+    {
       "subject": "04-knowledge/units/works/pro-eto-cover.md",
       "predicate": "created_by",
       "object": "../persons/rodchenko-ch20.md",
@@ -1388,11 +2613,25 @@
       "note": "work→person，原文「设计封面」。"
     },
     {
+      "subject": "04-knowledge/units/works/puiforcat-silver-tea-set-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/jean-puiforcat-ch22.md",
+      "role": "创作者",
+      "note": "银器设计"
+    },
+    {
       "subject": "04-knowledge/units/works/purkersdorf-sanatorium.md",
       "predicate": "created_by",
       "object": "../persons/joseph-hofmann.md",
       "role": "key_person",
       "note": "原文记霍夫曼建筑设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/pyramid-flatware-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/harald-nielsen-ch26.md",
+      "role": "设计者",
+      "note": "尼尔森设计金字塔餐具"
     },
     {
       "subject": "04-knowledge/units/works/quipu.md",
@@ -1416,6 +2655,20 @@
       "note": "work→person，原文「沃利斯和普拉特…设计出」。"
     },
     {
+      "subject": "04-knowledge/units/works/rasch-wallpaper-ch21.md",
+      "predicate": "designed_for",
+      "object": "../institutions/emil-rasch-ch21.md",
+      "role": "委托方",
+      "note": "墙纸委托"
+    },
+    {
+      "subject": "04-knowledge/units/works/red-blue-chair-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/gerrit-rietveld-ch24.md",
+      "role": "设计者",
+      "note": "1918 年设计"
+    },
+    {
       "subject": "04-knowledge/units/works/red-house.md",
       "predicate": "created_by",
       "object": "../persons/philip-webb.md",
@@ -1430,11 +2683,60 @@
       "note": "work→person，据图注。"
     },
     {
+      "subject": "04-knowledge/units/works/savoy-vase-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/alvar-aalto-ch26.md",
+      "role": "设计者",
+      "note": "阿尔瓦设计萨沃伊花瓶"
+    },
+    {
+      "subject": "04-knowledge/units/works/scheepvarthuis-ch24.md",
+      "predicate": "created_by",
+      "object": "../persons/michel-de-klerk-ch24.md",
+      "role": "设计者",
+      "note": "德克勒克等合作设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/schroder-house-ch24.md",
+      "predicate": "designed_for",
+      "object": "../persons/gerrit-rietveld-ch24.md",
+      "role": "共同设计",
+      "note": "与客户共同设计"
+    },
+    {
       "subject": "04-knowledge/units/works/secession-building.md",
       "predicate": "created_by",
       "object": "../persons/joseph-maria-olbrich.md",
       "role": "key_person",
       "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/senna-chair-ch26.md",
+      "predicate": "created_by",
+      "object": "../persons/gunar-asplund-ch26.md",
+      "role": "设计者",
+      "note": "阿斯普朗德设计赛纳椅"
+    },
+    {
+      "subject": "04-knowledge/units/works/sharkskin-commode-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/andre-groult-ch22.md",
+      "role": "设计者",
+      "note": "五斗橱设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/sintrax-coffee-pot-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/wilhelm-wagenfeld-ch21.md",
+      "role": "共同设计者",
+      "note": "1925—1930年哈雷时期"
+    },
+    {
+      "subject": "04-knowledge/units/works/sintrax-coffee-pot-ch21.md",
+      "predicate": "designed_for",
+      "object": "../institutions/jena-glass-ch21.md",
+      "role": "委托方",
+      "note": "耶钠玻璃厂"
     },
     {
       "subject": "04-knowledge/units/works/skrivekugle.md",
@@ -1444,6 +2746,13 @@
       "note": "原文直书其开发该产品，按 work→person 记创作者。"
     },
     {
+      "subject": "04-knowledge/units/works/smiling-cow-trademark-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/benjamin-rabier-ch22.md",
+      "role": "设计者",
+      "note": "奶酪商标"
+    },
+    {
       "subject": "04-knowledge/units/works/snail-room.md",
       "predicate": "created_by",
       "object": "../persons/carlo-bugatti.md",
@@ -1451,11 +2760,39 @@
       "note": "原文直书其设计，按 work→person 记创作者。"
     },
     {
+      "subject": "04-knowledge/units/works/soviet-pavilion-1925-ch22.md",
+      "predicate": "exhibited_at",
+      "object": "../events/paris-1925-exposition-ch22.md",
+      "role": "展出场合",
+      "note": "1925年博览会"
+    },
+    {
+      "subject": "04-knowledge/units/works/sphinx-typeface-ch22.md",
+      "predicate": "created_by",
+      "object": "../persons/charles-peignot-ch22.md",
+      "role": "设计者",
+      "note": "字体设计"
+    },
+    {
       "subject": "04-knowledge/units/works/stoclet-palace.md",
       "predicate": "created_by",
       "object": "../persons/joseph-hofmann.md",
       "role": "key_person",
       "note": "原文直书其设计，按 work→person 记创作者。"
+    },
+    {
+      "subject": "04-knowledge/units/works/suspended-microphone-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/wells-coates-ch23.md",
+      "role": "设计者",
+      "note": "广播大厦室内设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/tatra-77-ch25.md",
+      "predicate": "created_by",
+      "object": "../persons/hans-ledwinka-ch25.md",
+      "role": "设计者",
+      "note": "莱德温卡设计"
     },
     {
       "subject": "04-knowledge/units/works/tenora.md",
@@ -1472,6 +2809,34 @@
       "note": "work→person，原文「塔特林创作的」。"
     },
     {
+      "subject": "04-knowledge/units/works/times-new-roman-ch23.md",
+      "predicate": "created_by",
+      "object": "../persons/stanley-morison-ch23.md",
+      "role": "设计者",
+      "note": "为《泰晤士报》设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/toperator-washer.md",
+      "predicate": "designed_for",
+      "object": "../institutions/sears-design-department.md",
+      "role": "client",
+      "note": "托普瑞特为西尔斯设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/tropfen-auto-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/edmund-rumpler-ch21.md",
+      "role": "设计者",
+      "note": "流线型设计概念"
+    },
+    {
+      "subject": "04-knowledge/units/works/tugendhat-chair-ch25.md",
+      "predicate": "created_by",
+      "object": "../persons/mies-van-der-rohe-ch24.md",
+      "role": "设计者",
+      "note": "密斯设计"
+    },
+    {
       "subject": "04-knowledge/units/works/vickers-machine-gun.md",
       "predicate": "derived_from",
       "object": "../works/maxim-gun-ch19.md",
@@ -1484,6 +2849,13 @@
       "object": "../procedures/movable-type.md",
       "role": "所用工艺",
       "note": "原文直书「替代毕昇使用胶泥制字的方法」；work → procedure 记其沿用活字法并改以木字，不记形制承袭。"
+    },
+    {
+      "subject": "04-knowledge/units/works/wassily-chair-ch21.md",
+      "predicate": "created_by",
+      "object": "../persons/marcel-breuer-ch21.md",
+      "role": "设计者",
+      "note": "1925年"
     },
     {
       "subject": "04-knowledge/units/works/water-mill.md",
@@ -1535,11 +2907,25 @@
       "note": "publication→person，原文记盖拉德出版该书。"
     },
     {
+      "subject": "04-knowledge/units/publications/abc-magazine-ch24.md",
+      "predicate": "published_by",
+      "object": "../institutions/abc-group-ch24.md",
+      "role": "出版团体",
+      "note": "ABC小组出版"
+    },
+    {
       "subject": "04-knowledge/units/publications/agitation-advertising-manifesto.md",
       "predicate": "authored_by",
       "object": "../persons/mayakovsky-ch20.md",
       "role": "作者",
       "note": "publication→person，「他」承接马雅科夫斯基。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/aiz-ch21.md",
+      "predicate": "published_by",
+      "object": "../institutions/neue-deutsche-verlag-ch21.md",
+      "role": "出版社",
+      "note": "项目起点"
     },
     {
       "subject": "04-knowledge/units/publications/album-mexicano.md",
@@ -1563,11 +2949,39 @@
       "note": "按 publication→person 记合著者之一。"
     },
     {
+      "subject": "04-knowledge/units/publications/an-essay-on-typography-ch23.md",
+      "predicate": "authored_by",
+      "object": "../persons/eric-gill-ch23.md",
+      "role": "作者",
+      "note": "1946年出版"
+    },
+    {
       "subject": "04-knowledge/units/publications/art-and-handicraft-in-womens-building.md",
       "predicate": "authored_by",
       "object": "../persons/maud-howe-elliott.md",
       "role": "key_person",
       "note": "按 publication→person 记编辑，端点卡另建。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/art-and-industry-ch23.md",
+      "predicate": "authored_by",
+      "object": "../persons/herbert-read-ch23.md",
+      "role": "作者",
+      "note": "1934年出版"
+    },
+    {
+      "subject": "04-knowledge/units/publications/asymmetric-typography-ch24.md",
+      "predicate": "authored_by",
+      "object": "../persons/jan-tschichold-ch24.md",
+      "role": "作者",
+      "note": "1935年出版"
+    },
+    {
+      "subject": "04-knowledge/units/publications/bauhaus-manifesto-ch21.md",
+      "predicate": "authored_by",
+      "object": "../persons/walter-gropius-ch21.md",
+      "role": "作者",
+      "note": "原文以“他”指格罗皮乌斯"
     },
     {
       "subject": "04-knowledge/units/publications/book-of-ingenious-devices.md",
@@ -1612,6 +3026,13 @@
       "note": "原文记其印刷出版，按 publication→person 记作者。"
     },
     {
+      "subject": "04-knowledge/units/publications/crystal-goblet-ch23.md",
+      "predicate": "authored_by",
+      "object": "../persons/beatrice-warde-ch23.md",
+      "role": "作者",
+      "note": "1932年文章"
+    },
+    {
       "subject": "04-knowledge/units/publications/cubist-painters.md",
       "predicate": "authored_by",
       "object": "../persons/apollinaire.md",
@@ -1647,6 +3068,27 @@
       "note": "原文直书其开办，按 publication→person 记。"
     },
     {
+      "subject": "04-knowledge/units/publications/depero-futurista-ch27.md",
+      "predicate": "authored_by",
+      "object": "../persons/fortunato-depero-ch27.md",
+      "role": "著者",
+      "note": "德佩罗著《德佩罗未来主义》"
+    },
+    {
+      "subject": "04-knowledge/units/publications/design-in-civilisation-ch23.md",
+      "predicate": "authored_by",
+      "object": "../persons/noel-carrington-ch23.md",
+      "role": "作者",
+      "note": "1934年出版"
+    },
+    {
+      "subject": "04-knowledge/units/publications/design-in-everyday-life-ch23.md",
+      "predicate": "authored_by",
+      "object": "../persons/anthony-bertram-ch23.md",
+      "role": "作者",
+      "note": "1937年前后出版"
+    },
+    {
       "subject": "04-knowledge/units/publications/deutsche-gewerbekunst.md",
       "predicate": "authored_by",
       "object": "../persons/friedrich-naumann.md",
@@ -1659,6 +3101,20 @@
       "object": "../persons/mallarme.md",
       "role": "作者",
       "note": "publication→person，原文以马拉美为该诗作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/die-kunstismen-ch24.md",
+      "predicate": "authored_by",
+      "object": "../persons/el-lissitzky-ch24.md",
+      "role": "合著者",
+      "note": "与汉斯·阿尔普合著"
+    },
+    {
+      "subject": "04-knowledge/units/publications/die-neue-typographie-ch21.md",
+      "predicate": "authored_by",
+      "object": "../persons/jan-tschichold-ch21.md",
+      "role": "作者",
+      "note": "1928年"
     },
     {
       "subject": "04-knowledge/units/publications/doulat-elliyeh-iran.md",
@@ -1689,11 +3145,32 @@
       "note": "publication→person 记创办者，端点卡另建。"
     },
     {
+      "subject": "04-knowledge/units/publications/frankfurter-register-ch21.md",
+      "predicate": "published_by",
+      "object": "../institutions/new-frankfurt-city-ch21.md",
+      "role": "出版方",
+      "note": "法兰克福市政府"
+    },
+    {
       "subject": "04-knowledge/units/publications/futurist-manifesto-1909.md",
       "predicate": "authored_by",
       "object": "../persons/marinetti.md",
       "role": "作者",
       "note": "publication→person，原文记马里内蒂发表宣言。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/gebrauchsgraphik-ch21.md",
+      "predicate": "authored_by",
+      "object": "../persons/hk-frenzel-ch21.md",
+      "role": "编辑",
+      "note": "magazine editor"
+    },
+    {
+      "subject": "04-knowledge/units/publications/gefesselter-blick-ch21.md",
+      "predicate": "published_by",
+      "object": "../institutions/ring-neue-werbegestalter-ch21.md",
+      "role": "出版团体",
+      "note": "1928—1931年"
     },
     {
       "subject": "04-knowledge/units/publications/grammar-of-ornament-book.md",
@@ -1750,6 +3227,20 @@
       "object": "../persons/thomas-bewick.md",
       "role": "key_person",
       "note": "原文以「他出版发行」记比威克著书，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/home-engineering-ch23.md",
+      "predicate": "authored_by",
+      "object": "../persons/christine-frederick-ch23.md",
+      "role": "作者",
+      "note": "1920年出版"
+    },
+    {
+      "subject": "04-knowledge/units/publications/horizons-streamlining.md",
+      "predicate": "authored_by",
+      "object": "../persons/norman-bel-geddes.md",
+      "role": "author",
+      "note": "《地平线》作者为贝尔·盖迪斯"
     },
     {
       "subject": "04-knowledge/units/publications/household-taste.md",
@@ -1822,11 +3313,39 @@
       "note": "原文记其创办并任首席编辑，按 publication→person 记来源归属。"
     },
     {
+      "subject": "04-knowledge/units/publications/mecano-ch21.md",
+      "predicate": "authored_by",
+      "object": "../persons/theo-van-doesburg-ch21.md",
+      "role": "编辑/作者",
+      "note": "第21章原文"
+    },
+    {
+      "subject": "04-knowledge/units/publications/mein-kampf-ch27.md",
+      "predicate": "authored_by",
+      "object": "../persons/adolf-hitler-ch27.md",
+      "role": "著者",
+      "note": "希特勒著《我的奋斗》"
+    },
+    {
+      "subject": "04-knowledge/units/publications/merz-magazine-ch21.md",
+      "predicate": "authored_by",
+      "object": "../persons/kurt-schwitters-ch21.md",
+      "role": "编辑/出版者",
+      "note": "原文“他和 朋友”空格照录"
+    },
+    {
       "subject": "04-knowledge/units/publications/mir-iskusstva.md",
       "predicate": "published_by",
       "object": "../institutions/mir-iskusstva-group.md",
       "role": "key_institution",
       "note": "原文记同名团体发行，按 publication→institution 记出版机构。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/modern-american-design-book.md",
+      "predicate": "published_by",
+      "object": "../institutions/audac.md",
+      "role": "publisher",
+      "note": "《现代美国设计》由AUDAC组织者出版"
     },
     {
       "subject": "04-knowledge/units/publications/modern-ornamentation.md",
@@ -1836,6 +3355,27 @@
       "note": "原文直书德雷瑟写于该书，按 publication→person 记作者。"
     },
     {
+      "subject": "04-knowledge/units/publications/nejmensi-byt-ch25.md",
+      "predicate": "authored_by",
+      "object": "../persons/karel-teige-ch25.md",
+      "role": "作者",
+      "note": "泰格著"
+    },
+    {
+      "subject": "04-knowledge/units/publications/neue-jugend-ch21.md",
+      "predicate": "published_by",
+      "object": "../institutions/malik-verlag-ch21.md",
+      "role": "出版机构",
+      "note": "马利克出版"
+    },
+    {
+      "subject": "04-knowledge/units/publications/new-typography-essay-ch21.md",
+      "predicate": "authored_by",
+      "object": "../persons/moholy-nagy-ch21.md",
+      "role": "作者",
+      "note": "原文“他”指莫霍利·纳吉"
+    },
+    {
       "subject": "04-knowledge/units/publications/noa-noa.md",
       "predicate": "authored_by",
       "object": "../persons/gauguin-symbolism.md",
@@ -1843,11 +3383,25 @@
       "note": "publication→person，原文记高更刻插画。"
     },
     {
+      "subject": "04-knowledge/units/publications/nova-literatura-ch25.md",
+      "predicate": "published_by",
+      "object": "../institutions/nolit-publishers-ch25.md",
+      "role": "出版者",
+      "note": "《新文学》由诺力特出版"
+    },
+    {
       "subject": "04-knowledge/units/publications/old-fashioned-love.md",
       "predicate": "authored_by",
       "object": "../persons/kruchenykh.md",
       "role": "合著者",
       "note": "publication→person，按合著者记。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/pevsner-pioneers-ch23.md",
+      "predicate": "authored_by",
+      "object": "../persons/nikolaus-pevsner-ch23.md",
+      "role": "作者",
+      "note": "佩夫斯纳早期专著"
     },
     {
       "subject": "04-knowledge/units/publications/popular-industrial-art-education.md",
@@ -1885,6 +3439,13 @@
       "note": "publication→person，原文「福泽的第一本书」。"
     },
     {
+      "subject": "04-knowledge/units/publications/spannagel-domestic-furniture-ch27.md",
+      "predicate": "authored_by",
+      "object": "../persons/fritz-spannagel-ch27.md",
+      "role": "著者",
+      "note": "斯派耐格尔著《我们的国产家具》"
+    },
+    {
       "subject": "04-knowledge/units/publications/tango-with-cows.md",
       "predicate": "authored_by",
       "object": "../persons/kamensky.md",
@@ -1897,6 +3458,20 @@
       "object": "../persons/gustav-stickley.md",
       "role": "key_person",
       "note": "按 publication→person 记创办/作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/topography-of-typography-ch21.md",
+      "predicate": "authored_by",
+      "object": "../persons/el-lissitzky-ch21.md",
+      "role": "作者",
+      "note": "第21章原文"
+    },
+    {
+      "subject": "04-knowledge/units/publications/towards-a-new-architecture-ch22.md",
+      "predicate": "authored_by",
+      "object": "../persons/le-corbusier-ch22.md",
+      "role": "作者",
+      "note": "专著作者"
     },
     {
       "subject": "04-knowledge/units/publications/true-principles-pointed-architecture.md",
@@ -1925,6 +3500,13 @@
       "object": "../persons/john-ruskin.md",
       "role": "key_person",
       "note": "原文直书拉斯金出版该书，按 publication→person 记作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/veshch-ch21.md",
+      "predicate": "authored_by",
+      "object": "../persons/el-lissitzky-ch21.md",
+      "role": "编辑",
+      "note": "合编"
     },
     {
       "subject": "04-knowledge/units/publications/villard-sketchbook.md",
@@ -1960,6 +3542,13 @@
       "object": "../persons/marinetti.md",
       "role": "作者",
       "note": "publication→person，原文记马里内蒂著作。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/zenit-magazine-ch25.md",
+      "predicate": "authored_by",
+      "object": "../persons/ljubomir-micic-ch25.md",
+      "role": "编辑",
+      "note": "密西奇编辑《顶点》并设计封面"
     },
     {
       "subject": "04-knowledge/units/terms/acheulean.md",
@@ -2312,6 +3901,13 @@
       "note": "event→person，「他」承接特林格特。"
     },
     {
+      "subject": "04-knowledge/units/events/buy-british-ch23.md",
+      "predicate": "organized_by",
+      "object": "../persons/william-crawford-ch23.md",
+      "role": "主持",
+      "note": "1931年活动"
+    },
+    {
       "subject": "04-knowledge/units/events/congo-exhibition-1897.md",
       "predicate": "organized_by",
       "object": "../persons/henry-van-de-velde.md",
@@ -2326,11 +3922,25 @@
       "note": "原文直书其推出，按 event→person 记组织者。"
     },
     {
+      "subject": "04-knowledge/units/events/form-ohne-ornament-ch21.md",
+      "predicate": "organized_by",
+      "object": "../institutions/deutscher-werkbund-ch21.md",
+      "role": "组织者",
+      "note": "1924年展览"
+    },
+    {
       "subject": "04-knowledge/units/events/german-art-industry-exhibition-1876.md",
       "predicate": "organized_by",
       "object": "../institutions/bavarian-applied-arts-association.md",
       "role": "key_institution",
       "note": "原文直书协会组织博览会。"
+    },
+    {
+      "subject": "04-knowledge/units/events/german-werkbund-1930-paris-ch22.md",
+      "predicate": "organized_by",
+      "object": "../persons/walter-gropius-1930-ch22.md",
+      "role": "总监",
+      "note": "展览总监"
     },
     {
       "subject": "04-knowledge/units/events/great-exhibition-1851-source.md",
@@ -2347,6 +3957,27 @@
       "note": "原文直书其为组织者，按 event→person 记。"
     },
     {
+      "subject": "04-knowledge/units/events/modern-art-exhibition-1928-ch23.md",
+      "predicate": "organized_by",
+      "object": "../persons/serge-chermayeff-ch23.md",
+      "role": "组织者",
+      "note": "与福洛共同组织"
+    },
+    {
+      "subject": "04-knowledge/units/events/new-spirit-lecture-1917-ch22.md",
+      "predicate": "organized_by",
+      "object": "../persons/guillaume-apollinaire-ch22.md",
+      "role": "主讲",
+      "note": "讲座"
+    },
+    {
+      "subject": "04-knowledge/units/events/night-of-the-pierced-heart-ch22.md",
+      "predicate": "organized_by",
+      "object": "../persons/tristan-tzara-ch22.md",
+      "role": "组织者",
+      "note": "活动组织"
+    },
+    {
       "subject": "04-knowledge/units/events/paris-1855-expo.md",
       "predicate": "organized_by",
       "object": "../persons/napoleon-iii.md",
@@ -2354,11 +3985,60 @@
       "note": "原文直书拿破仑三世指导举办，按 event→person 记组织者。"
     },
     {
+      "subject": "04-knowledge/units/events/paris-1925-exposition-ch22.md",
+      "predicate": "organized_by",
+      "object": "../institutions/societe-des-artistes-decorateurs-ch22.md",
+      "role": "主要组织者",
+      "note": "协会重拾展览项目"
+    },
+    {
+      "subject": "04-knowledge/units/events/salon-des-arts-menagers-ch22.md",
+      "predicate": "organized_by",
+      "object": "../persons/jules-louis-breton-ch22.md",
+      "role": "创办者",
+      "note": "沙龙创立"
+    },
+    {
+      "subject": "04-knowledge/units/events/shell-poster-campaign-ch23.md",
+      "predicate": "organized_by",
+      "object": "../persons/frank-pick-ch23.md",
+      "role": "领导",
+      "note": "皮克领导发起"
+    },
+    {
+      "subject": "04-knowledge/units/events/stockholm-exhibition-1930-ch26.md",
+      "predicate": "organized_by",
+      "object": "../persons/gregor-paulsson-ch26.md",
+      "role": "组织者",
+      "note": "波尔森组织1930展"
+    },
+    {
+      "subject": "04-knowledge/units/events/swedish-1917-exhibition-ch26.md",
+      "predicate": "organized_by",
+      "object": "../institutions/swedish-craft-association-ch26.md",
+      "role": "主办",
+      "note": "协会主办1917展"
+    },
+    {
       "subject": "04-knowledge/units/events/vienna-secession.md",
       "predicate": "organized_by",
       "object": "../persons/gustav-klimt.md",
       "role": "key_person",
       "note": "原文直书其领导，按 event→person 记组织者。"
+    },
+    {
+      "subject": "04-knowledge/units/events/weissenhof-ch21.md",
+      "predicate": "organized_by",
+      "object": "../institutions/deutscher-werkbund-ch21.md",
+      "role": "组织者",
+      "note": "1927年展览"
+    },
+    {
+      "subject": "04-knowledge/units/events/weissenhof-ch21.md",
+      "predicate": "organized_by",
+      "object": "../persons/mies-van-der-rohe-ch21.md",
+      "role": "主持",
+      "note": "展览主持"
     }
   ]
 }
