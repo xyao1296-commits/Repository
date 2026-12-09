@@ -274,6 +274,12 @@
       "title": "艾伦·莱恩"
     },
     {
+      "id": "04-knowledge/units/persons/allidina-visram.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "阿里迪纳·卫斯兰"
+    },
+    {
       "id": "04-knowledge/units/persons/almada-negreiros-ch27.md",
       "kind": "ku",
       "type": "person",
@@ -478,6 +484,12 @@
       "title": "安东尼·福克"
     },
     {
+      "id": "04-knowledge/units/persons/anthony-hopkins-craft-survival.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "安东尼·霍普金斯"
+    },
+    {
       "id": "04-knowledge/units/persons/anton-stankowski-ch24.md",
       "kind": "ku",
       "type": "person",
@@ -584,6 +596,12 @@
       "kind": "ku",
       "type": "person",
       "title": "汉斯·（简）·爱坡"
+    },
+    {
+      "id": "04-knowledge/units/persons/arsene-alexandre-native-art-survey.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "亚森·亚历山大"
     },
     {
       "id": "04-knowledge/units/persons/arthur-conan-doyle.md",
@@ -1018,6 +1036,12 @@
       "title": "卡罗·布加迪"
     },
     {
+      "id": "04-knowledge/units/persons/carlo-enrico-rava.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "卡洛·恩里科·拉瓦"
+    },
+    {
       "id": "04-knowledge/units/persons/carlos-ibanez.md",
       "kind": "ku",
       "type": "person",
@@ -1136,6 +1160,12 @@
       "kind": "ku",
       "type": "person",
       "title": "查尔斯·霍斯金斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/charles-jonnart-algeria.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "查尔斯-塞勒斯汀·杰拉德"
     },
     {
       "id": "04-knowledge/units/persons/charles-kettering.md",
@@ -1358,6 +1388,12 @@
       "kind": "ku",
       "type": "person",
       "title": "约翰·科顿·达纳与1912纽瓦克展览"
+    },
+    {
+      "id": "04-knowledge/units/persons/dana-hale-african-images-advertising.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "丹纳·希尔"
     },
     {
       "id": "04-knowledge/units/persons/daniel-berkeley-updike.md",
@@ -1882,6 +1918,12 @@
       "title": "埃托雷·布加蒂"
     },
     {
+      "id": "04-knowledge/units/persons/eugene-delacroix-orientalism.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "欧仁·德拉克罗瓦"
+    },
+    {
       "id": "04-knowledge/units/persons/eugene-gaillard-ch17.md",
       "kind": "ku",
       "type": "person",
@@ -1960,10 +2002,22 @@
       "title": "费德里克·塞涅卡"
     },
     {
+      "id": "04-knowledge/units/persons/felice-nori-roman-pavilion.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "菲利斯·诺里"
+    },
+    {
       "id": "04-knowledge/units/persons/felix-summerly.md",
       "kind": "ku",
       "type": "person",
       "title": "费列克斯·萨默利（科尔笔名）"
+    },
+    {
+      "id": "04-knowledge/units/persons/female-poster-artists-north-africa.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "北非女性海报艺术家"
     },
     {
       "id": "04-knowledge/units/persons/feng-guifen.md",
@@ -2218,6 +2272,12 @@
       "title": "佛德瑞克·柯本"
     },
     {
+      "id": "04-knowledge/units/persons/frederick-pedlar-trade-marks.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "弗里德里克·潘德拉"
+    },
+    {
       "id": "04-knowledge/units/persons/frederick-taylor-ch21.md",
       "kind": "ku",
       "type": "person",
@@ -2464,6 +2524,12 @@
       "title": "乔治·佩格诺"
     },
     {
+      "id": "04-knowledge/units/persons/georges-taboureau-sandy-hook.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "乔治斯·塔博瑞安"
+    },
+    {
       "id": "04-knowledge/units/persons/georges-tremblay-rugs.md",
       "kind": "ku",
       "type": "person",
@@ -2558,6 +2624,12 @@
       "kind": "ku",
       "type": "person",
       "title": "吉诺·布卡赛尔"
+    },
+    {
+      "id": "04-knowledge/units/persons/gino-boccasile-moretto.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "基诺·博卡赛尔"
     },
     {
       "id": "04-knowledge/units/persons/gio-ponti-ch27.md",
@@ -2836,6 +2908,12 @@
       "title": "哈利·R.霍普斯"
     },
     {
+      "id": "04-knowledge/units/persons/h-v-mayerowitz.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "H. V. 迈耶罗维茨"
+    },
+    {
       "id": "04-knowledge/units/persons/hal-woolf-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -2954,6 +3032,12 @@
       "kind": "ku",
       "type": "person",
       "title": "哈罗德·克拉普"
+    },
+    {
+      "id": "04-knowledge/units/persons/harry-davis-ceramics-gold-coast.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "哈里·戴维斯"
     },
     {
       "id": "04-knowledge/units/persons/harry-peach.md",
@@ -3322,6 +3406,12 @@
       "title": "休·帕顿"
     },
     {
+      "id": "04-knowledge/units/persons/hugo-d-alesi-cgt-poster.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "雨果·阿莱西"
+    },
+    {
       "id": "04-knowledge/units/persons/hugo-junkers.md",
       "kind": "ku",
       "type": "person",
@@ -3338,6 +3428,12 @@
       "kind": "ku",
       "type": "person",
       "title": "伊本·穆格莱（Ibn Muqlah）"
+    },
+    {
+      "id": "04-knowledge/units/persons/ibrahim-njoya.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "易卜拉欣·恩乔亚国王"
     },
     {
       "id": "04-knowledge/units/persons/ignacio-cumplido.md",
@@ -3412,6 +3508,12 @@
       "title": "伊沃·斯宾切奇"
     },
     {
+      "id": "04-knowledge/units/persons/j-b-danquah-self-help.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "J. B. 丹卡"
+    },
+    {
       "id": "04-knowledge/units/persons/j-carlos-brazilian-caricature.md",
       "kind": "ku",
       "type": "person",
@@ -3464,6 +3566,12 @@
       "kind": "ku",
       "type": "person",
       "title": "雅克·杜塞"
+    },
+    {
+      "id": "04-knowledge/units/persons/jacques-majorelle-poster-artist.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "雅屈埃·马若雷勒"
     },
     {
       "id": "04-knowledge/units/persons/jacques-nathan-garamond-ch22.md",
@@ -3718,10 +3826,22 @@
       "title": "让娜·朗文"
     },
     {
+      "id": "04-knowledge/units/persons/jennifer-robinson-exhibition-critique.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "詹尼弗·罗宾逊"
+    },
+    {
       "id": "04-knowledge/units/persons/jens-bang-ch26.md",
       "kind": "ku",
       "type": "person",
       "title": "詹森·邦"
+    },
+    {
+      "id": "04-knowledge/units/persons/joao-dos-santos-albasani.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "桑托斯·阿尔帕萨尼"
     },
     {
       "id": "04-knowledge/units/persons/joao-vi-brazil-press.md",
@@ -3788,6 +3908,12 @@
       "kind": "ku",
       "type": "person",
       "title": "约翰·达尔·皮亚斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/john-dube-ohlange.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "约翰·杜比"
     },
     {
       "id": "04-knowledge/units/persons/john-flaxman.md",
@@ -3872,6 +3998,12 @@
       "kind": "ku",
       "type": "person",
       "title": "约翰·拉斯金"
+    },
+    {
+      "id": "04-knowledge/units/persons/john-tengo-jabavu-imvo.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "约翰·坦恩格·伽巴乌"
     },
     {
       "id": "04-knowledge/units/persons/john-warren-norton.md",
@@ -4282,6 +4414,12 @@
       "title": "凯末尔·阿塔图尔克"
     },
     {
+      "id": "04-knowledge/units/persons/kenneth-king-indian-artisans.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "肯尼思·金"
+    },
+    {
       "id": "04-knowledge/units/persons/kenneth-noxon.md",
       "kind": "ku",
       "type": "person",
@@ -4624,6 +4762,12 @@
       "title": "路易斯·科罗莱"
     },
     {
+      "id": "04-knowledge/units/persons/louis-hubert-lyautey.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "路易斯-赫伯特·利奥泰"
+    },
+    {
       "id": "04-knowledge/units/persons/louis-kalff-ch24.md",
       "kind": "ku",
       "type": "person",
@@ -4930,6 +5074,12 @@
       "title": "马赛罗·尼佐里"
     },
     {
+      "id": "04-knowledge/units/persons/marcus-garvey.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "马库斯·加维"
+    },
+    {
       "id": "04-knowledge/units/persons/margaret-calkin-james-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -4946,6 +5096,12 @@
       "kind": "ku",
       "type": "person",
       "title": "玛格丽特·普雷斯顿"
+    },
+    {
+      "id": "04-knowledge/units/persons/margaret-trowell.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "玛格丽特·特罗韦尔"
     },
     {
       "id": "04-knowledge/units/persons/marguerite-friedlander-ch21.md",
@@ -5018,6 +5174,12 @@
       "kind": "ku",
       "type": "person",
       "title": "马里恩·多恩"
+    },
+    {
+      "id": "04-knowledge/units/persons/marius-vachon-art-industries.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "马里乌斯·瓦尚"
     },
     {
       "id": "04-knowledge/units/persons/mart-stam-ch21.md",
@@ -5164,10 +5326,22 @@
       "title": "迈黑姆·费米·阿加博士"
     },
     {
+      "id": "04-knowledge/units/persons/michael-cardew-pottery.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "迈克尔·卡迪尤"
+    },
+    {
       "id": "04-knowledge/units/persons/michael-thonet.md",
       "kind": "ku",
       "type": "person",
       "title": "迈克尔·索耐特"
+    },
+    {
+      "id": "04-knowledge/units/persons/michel-bouchaud-west-africa-poster.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "米歇尔·波查德"
     },
     {
       "id": "04-knowledge/units/persons/michel-de-klerk-ch24.md",
@@ -5336,6 +5510,12 @@
       "kind": "ku",
       "type": "person",
       "title": "纳德日达·拉玛诺娃"
+    },
+    {
+      "id": "04-knowledge/units/persons/nelson-graburn-tourist-art.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "纳尔逊·格拉伯恩"
     },
     {
       "id": "04-knowledge/units/persons/nevinson.md",
@@ -5932,6 +6112,12 @@
       "title": "皮特·兹瓦特"
     },
     {
+      "id": "04-knowledge/units/persons/plaatje-editorship-activism.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "普拉特耶的编辑与社会活动"
+    },
+    {
       "id": "04-knowledge/units/persons/polykleitos.md",
       "kind": "ku",
       "type": "person",
@@ -5966,6 +6152,12 @@
       "kind": "ku",
       "type": "person",
       "title": "普瑞沃特·利弗曼特"
+    },
+    {
+      "id": "04-knowledge/units/persons/prosper-ricard.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "普洛斯珀·里卡德"
     },
     {
       "id": "04-knowledge/units/persons/r-d-russell-ch23.md",
@@ -6262,6 +6454,12 @@
       "title": "亚历山大·罗德琴科"
     },
     {
+      "id": "04-knowledge/units/persons/roger-benjamin-hamid-irbouh.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "本杰明与伊尔布"
+    },
+    {
       "id": "04-knowledge/units/persons/roger-fry.md",
       "kind": "ku",
       "type": "person",
@@ -6356,6 +6554,12 @@
       "kind": "ku",
       "type": "person",
       "title": "露丝·李维斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/samir-amin-peripheral-capitalism.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "萨米尔·阿明"
     },
     {
       "id": "04-knowledge/units/persons/samuel-thomas-gill.md",
@@ -6524,6 +6728,12 @@
       "kind": "ku",
       "type": "person",
       "title": "阿尔登格·索菲奇"
+    },
+    {
+      "id": "04-knowledge/units/persons/solomon-plaatje.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "所罗门·普拉特耶"
     },
     {
       "id": "04-knowledge/units/persons/solomon-telingater.md",
@@ -7054,6 +7264,12 @@
       "title": "W.E.B.杜波依斯"
     },
     {
+      "id": "04-knowledge/units/persons/w-essuman-gwira-palm-oil-machine.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "W. 安苏明·维拉"
+    },
+    {
       "id": "04-knowledge/units/persons/w-o-bentley-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -7282,6 +7498,12 @@
       "title": "威廉·理查德·莱斯比"
     },
     {
+      "id": "04-knowledge/units/persons/william-lever-store-nigeria.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "威廉姆·利华"
+    },
+    {
       "id": "04-knowledge/units/persons/william-morris-motors-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -7322,6 +7544,12 @@
       "kind": "ku",
       "type": "person",
       "title": "威廉·蒂斯代尔"
+    },
+    {
+      "id": "04-knowledge/units/persons/winifried-tete-ansa.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "温弗里德·特特-恩萨"
     },
     {
       "id": "04-knowledge/units/persons/witte-industrialisation.md",
@@ -7430,6 +7658,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "阿布拉姆采沃木工工作室"
+    },
+    {
+      "id": "04-knowledge/units/institutions/achimota-college-founding.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "阿奇莫塔学院"
     },
     {
       "id": "04-knowledge/units/institutions/adler-ch21.md",
@@ -7726,6 +7960,12 @@
       "title": "伊朗国家银行"
     },
     {
+      "id": "04-knowledge/units/institutions/basel-mission-gold-coast.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "崇真会黄金海岸机构"
+    },
+    {
       "id": "04-knowledge/units/institutions/bassett-gray-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -7780,6 +8020,12 @@
       "title": "宾利"
     },
     {
+      "id": "04-knowledge/units/institutions/berhanena-salam-press.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "光与和平出版社"
+    },
+    {
       "id": "04-knowledge/units/institutions/bezalel-school-founding.md",
       "kind": "ku",
       "type": "institution",
@@ -7802,6 +8048,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "黑山学院"
+    },
+    {
+      "id": "04-knowledge/units/institutions/black-star-line.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "黑人之星航线"
     },
     {
       "id": "04-knowledge/units/institutions/blue-rider.md",
@@ -8000,6 +8252,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "德佩罗艺术之家"
+    },
+    {
+      "id": "04-knowledge/units/institutions/casablanca-school-fine-arts.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "卡萨布兰卡美术学院"
     },
     {
       "id": "04-knowledge/units/institutions/catholic-press-jesuits.md",
@@ -8392,6 +8650,12 @@
       "title": "杜邦公司合成材料"
     },
     {
+      "id": "04-knowledge/units/institutions/duros-furniture-ospop VAT.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "杜洛斯公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/dutch-ptt-ch24.md",
       "kind": "ku",
       "type": "institution",
@@ -8548,6 +8812,18 @@
       "title": "艺术和工艺品学校"
     },
     {
+      "id": "04-knowledge/units/institutions/etal-libya-tourism-1935.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "利比亚旅游业与酒店协会"
+    },
+    {
+      "id": "04-knowledge/units/institutions/ethiopian-government-press-menelik.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "孟尼利克二世政府出版社"
+    },
+    {
       "id": "04-knowledge/units/institutions/etp-ch27.md",
       "kind": "ku",
       "type": "institution",
@@ -8660,6 +8936,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "法国艺术品公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/french-colonial-tourism-poster-institutions.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "法属殖民旅游海报机构"
     },
     {
       "id": "04-knowledge/units/institutions/french-line-company-ch22.md",
@@ -9406,6 +9688,12 @@
       "title": "二十人"
     },
     {
+      "id": "04-knowledge/units/institutions/lethuli-morija-mission-presses.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "勒弗戴尔与莫里亚传教出版社"
+    },
+    {
       "id": "04-knowledge/units/institutions/lewitt-him-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -9422,6 +9710,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "利伯提公司（Liberty & Co.）"
+    },
+    {
+      "id": "04-knowledge/units/institutions/libyan-tourism-hotel-association.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "利比亚旅游和酒店协会"
     },
     {
       "id": "04-knowledge/units/institutions/liceu-de-artes-e-oficios-sao-paulo.md",
@@ -9514,6 +9808,12 @@
       "title": "AM路德机械木工公司"
     },
     {
+      "id": "04-knowledge/units/institutions/lyautey-native-crafts-office-1918.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "摩洛哥本土工艺工业办事处"
+    },
+    {
       "id": "04-knowledge/units/institutions/madras-school-of-art.md",
       "kind": "ku",
       "type": "institution",
@@ -9524,6 +9824,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "马丁之家"
+    },
+    {
+      "id": "04-knowledge/units/institutions/makerere-college.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "马凯雷雷学院"
     },
     {
       "id": "04-knowledge/units/institutions/makers-of-simple-furniture-ch23.md",
@@ -9670,6 +9976,12 @@
       "title": "埃及纺纱织造公司"
     },
     {
+      "id": "04-knowledge/units/institutions/mission-presses-africa.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "传教出版社"
+    },
+    {
       "id": "04-knowledge/units/institutions/monotype-corporation-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -9680,6 +9992,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "蒙特利尔铸字厂"
+    },
+    {
+      "id": "04-knowledge/units/institutions/morocco-vocational-schools-1930.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "摩洛哥职业学校"
     },
     {
       "id": "04-knowledge/units/institutions/morris-and-co.md",
@@ -9712,6 +10030,12 @@
       "title": "现代艺术博物馆"
     },
     {
+      "id": "04-knowledge/units/institutions/muslim-school-indigenous-arts-crafts.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "穆斯林本土艺术和手工艺学校"
+    },
+    {
       "id": "04-knowledge/units/institutions/n-w-ayer.md",
       "kind": "ku",
       "type": "institution",
@@ -9728,6 +10052,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "墨尔本国家美术馆实用艺术学校"
+    },
+    {
+      "id": "04-knowledge/units/institutions/native-art-office-algeria.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "阿尔及利亚本土艺术办公室"
     },
     {
       "id": "04-knowledge/units/institutions/nebiolo-foundry-ch27.md",
@@ -9794,6 +10124,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "德国国家社会主义工人党（NSDAP）"
+    },
+    {
+      "id": "04-knowledge/units/institutions/nupe-guild-crafts.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "努佩行会"
     },
     {
       "id": "04-knowledge/units/institutions/nz-dairy-factories.md",
@@ -10178,6 +10514,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "S.H.班森"
+    },
+    {
+      "id": "04-knowledge/units/institutions/san-nc-anc.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "南非原住民国民大会"
     },
     {
       "id": "04-knowledge/units/institutions/saxbo-ch26.md",
@@ -10654,6 +10996,12 @@
       "title": "现代艺术联盟"
     },
     {
+      "id": "04-knowledge/units/institutions/ufficio-governativo-arti-applicate-indigene.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "本土应用艺术政府办公室"
+    },
+    {
       "id": "04-knowledge/units/institutions/unicorn-press.md",
       "kind": "ku",
       "type": "institution",
@@ -10664,6 +11012,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "第一单元"
+    },
+    {
+      "id": "04-knowledge/units/institutions/united-africa-company.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "非洲联合公司"
     },
     {
       "id": "04-knowledge/units/institutions/uruguay-advertising-agencies.md",
@@ -10810,6 +11164,12 @@
       "title": "手工艺术工作室联合会"
     },
     {
+      "id": "04-knowledge/units/institutions/west-african-craft-research-institute.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "西非艺术工业与社会科学研究所"
+    },
+    {
       "id": "04-knowledge/units/institutions/westinghouse-company.md",
       "kind": "ku",
       "type": "institution",
@@ -10906,6 +11266,12 @@
       "title": "乔纳伊陶瓷公司"
     },
     {
+      "id": "04-knowledge/units/institutions/zulu-christian-industrial-school.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "祖鲁基督教工业学校"
+    },
+    {
       "id": "04-knowledge/units/institutions/zurich-applied-arts-school-ch24.md",
       "kind": "ku",
       "type": "institution",
@@ -10940,6 +11306,12 @@
       "kind": "ku",
       "type": "place",
       "title": "君士坦丁堡（Constantinople）"
+    },
+    {
+      "id": "04-knowledge/units/places/dakar-lagos-accra-urban-centers.md",
+      "kind": "ku",
+      "type": "place",
+      "title": "达喀尔与西非城市中心"
     },
     {
       "id": "04-knowledge/units/places/mohenjo-daro.md",
@@ -11278,6 +11650,12 @@
       "title": "巴格达铁路"
     },
     {
+      "id": "04-knowledge/units/works/banania-poster.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "巴纳尼阿海报"
+    },
+    {
       "id": "04-knowledge/units/works/banjo-typeface-ch22.md",
       "kind": "ku",
       "type": "work",
@@ -11434,6 +11812,12 @@
       "title": "1929年黑手党告示"
     },
     {
+      "id": "04-knowledge/units/works/black-head-trademark-1886-1913.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "黑人头像商标"
+    },
+    {
       "id": "04-knowledge/units/works/black-square.md",
       "kind": "ku",
       "type": "work",
@@ -11474,6 +11858,12 @@
       "kind": "ku",
       "type": "work",
       "title": "庞巴迪雪地车"
+    },
+    {
+      "id": "04-knowledge/units/works/bon-ami-cleaner-ad.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "Bon Ami 清洁剂广告"
     },
     {
       "id": "04-knowledge/units/works/boomerang.md",
@@ -11590,6 +11980,12 @@
       "title": "澳大利亚咖啡厅"
     },
     {
+      "id": "04-knowledge/units/works/calabash-craft-nigeria.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "尼日利亚葫芦器皿"
+    },
+    {
       "id": "04-knowledge/units/works/calico-textile.md",
       "kind": "ku",
       "type": "work",
@@ -11624,6 +12020,12 @@
       "kind": "ku",
       "type": "work",
       "title": "悬臂椅"
+    },
+    {
+      "id": "04-knowledge/units/works/cape-dutch-furniture.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "开普荷兰式家具"
     },
     {
       "id": "04-knowledge/units/works/caravel.md",
@@ -11726,6 +12128,12 @@
       "kind": "ku",
       "type": "work",
       "title": "《有藤椅的静物》"
+    },
+    {
+      "id": "04-knowledge/units/works/chaka-print-label.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "查卡印刷标签"
     },
     {
       "id": "04-knowledge/units/works/char-schneider.md",
@@ -12154,6 +12562,12 @@
       "title": "“20世纪特快列车”"
     },
     {
+      "id": "04-knowledge/units/works/duchscher-press-palm-oil.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "duchscher 压油机"
+    },
+    {
       "id": "04-knowledge/units/works/east-coast-joys-ch23.md",
       "kind": "ku",
       "type": "work",
@@ -12326,6 +12740,12 @@
       "kind": "ku",
       "type": "work",
       "title": "F-17悬臂扶手椅"
+    },
+    {
+      "id": "04-knowledge/units/works/fabric-labels-africa.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "非洲面料标签"
     },
     {
       "id": "04-knowledge/units/works/fiatur-lingotto-ch27.md",
@@ -12928,6 +13348,12 @@
       "title": "Isokon斜躺长椅"
     },
     {
+      "id": "04-knowledge/units/works/italian-colonial-architecture-asmarra.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "阿斯马拉殖民建筑"
+    },
+    {
       "id": "04-knowledge/units/works/italian-railway-3701.md",
       "kind": "ku",
       "type": "work",
@@ -13042,6 +13468,12 @@
       "title": "康登台灯"
     },
     {
+      "id": "04-knowledge/units/works/kano-cloth-nigeria.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "卡诺布"
+    },
+    {
       "id": "04-knowledge/units/works/karl-arnold-caricature.md",
       "kind": "ku",
       "type": "work",
@@ -13076,6 +13508,12 @@
       "kind": "ku",
       "type": "work",
       "title": "《远离美国》"
+    },
+    {
+      "id": "04-knowledge/units/works/kenya-blacksmiths-vehicle-parts.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "肯尼亚铁匠车辆部件"
     },
     {
       "id": "04-knowledge/units/works/kino-fot-cover.md",
@@ -13480,6 +13918,12 @@
       "title": "米其林人"
     },
     {
+      "id": "04-knowledge/units/works/miller-hand-press-pioneer-oil-mill.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "米勒手动压油机与先锋油磨"
+    },
+    {
       "id": "04-knowledge/units/works/ming-blue-white-porcelain.md",
       "kind": "ku",
       "type": "work",
@@ -13610,6 +14054,12 @@
       "kind": "ku",
       "type": "work",
       "title": "纽波特11型飞机"
+    },
+    {
+      "id": "04-knowledge/units/works/nigeria-sawmill-furniture-factory.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "拉各斯锯木厂家具"
     },
     {
       "id": "04-knowledge/units/works/night-mail-poster-ch23.md",
@@ -14080,6 +14530,12 @@
       "title": "拉施墙纸"
     },
     {
+      "id": "04-knowledge/units/works/rava-nomad-furniture.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "拉瓦游牧家具"
+    },
+    {
       "id": "04-knowledge/units/works/rea-rural-posters.md",
       "kind": "ku",
       "type": "work",
@@ -14326,6 +14782,12 @@
       "title": "濑户陶器"
     },
     {
+      "id": "04-knowledge/units/works/sewing-machine-nupe.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "努佩缝纫机"
+    },
+    {
       "id": "04-knowledge/units/works/sewing-machine.md",
       "kind": "ku",
       "type": "work",
@@ -14378,6 +14840,12 @@
       "kind": "ku",
       "type": "work",
       "title": "蜗牛屋"
+    },
+    {
+      "id": "04-knowledge/units/works/somali-syllabary-1921.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "索马里语音节表"
     },
     {
       "id": "04-knowledge/units/works/sommerfeld-house-ch21.md",
@@ -14518,6 +14986,12 @@
       "title": "萨莫斯沙发椅"
     },
     {
+      "id": "04-knowledge/units/works/sunlight-soap-ad-1906.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "1906年阳光肥皂广告"
+    },
+    {
       "id": "04-knowledge/units/works/sunshine-units-kitchen.md",
       "kind": "ku",
       "type": "work",
@@ -14608,6 +15082,12 @@
       "title": "秦始皇兵马俑"
     },
     {
+      "id": "04-knowledge/units/works/tetzer-ink-black-child-ad.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "Tetzer墨水黑人儿童商标"
+    },
+    {
       "id": "04-knowledge/units/works/the-restless-woman-set-ch22.md",
       "kind": "ku",
       "type": "work",
@@ -14618,6 +15098,12 @@
       "kind": "ku",
       "type": "work",
       "title": "《第三国际纪念塔》"
+    },
+    {
+      "id": "04-knowledge/units/works/thomas-christopher-falck-coffee-pot.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "法尔克咖啡壶"
     },
     {
       "id": "04-knowledge/units/works/thonet-chair-no14.md",
@@ -14660,6 +15146,12 @@
       "kind": "ku",
       "type": "work",
       "title": "托腾住宅"
+    },
+    {
+      "id": "04-knowledge/units/works/tower-of-light-johannesburg.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "灯塔"
     },
     {
       "id": "04-knowledge/units/works/trans-iranian-railway.md",
@@ -15004,6 +15496,12 @@
       "title": "Abou Naddara（讽刺杂志）"
     },
     {
+      "id": "04-knowledge/units/publications/african-newspapers-french-moroccan.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "法属北非阿拉伯语报纸"
+    },
+    {
       "id": "04-knowledge/units/publications/agitation-advertising-manifesto.md",
       "kind": "ku",
       "type": "publication",
@@ -15122,6 +15620,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《曼谷记录者》"
+    },
+    {
+      "id": "04-knowledge/units/publications/bantu-world-founding.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《班图世界》"
     },
     {
       "id": "04-knowledge/units/publications/basantak.md",
@@ -15578,6 +16082,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "吕斯《论新式排版》"
+    },
+    {
+      "id": "04-knowledge/units/publications/ethiopian-multilingual-press.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "埃塞俄比亚多种语言报纸"
     },
     {
       "id": "04-knowledge/units/publications/ettelaat-newspaper.md",
@@ -16108,6 +16618,18 @@
       "title": "《蒙纳纪事》"
     },
     {
+      "id": "04-knowledge/units/publications/moravian-mission-umshumayeli.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《新闻发布者》"
+    },
+    {
+      "id": "04-knowledge/units/publications/moroccan-carpet-catalogue-1923-1934.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "摩洛哥地毯产品目录"
+    },
+    {
       "id": "04-knowledge/units/publications/mots-en-liberte-futuristes.md",
       "kind": "ku",
       "type": "publication",
@@ -16136,6 +16658,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《工业中的艺术》"
+    },
+    {
+      "id": "04-knowledge/units/publications/negro-world-newspaper-africa.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《黑人世界》"
     },
     {
       "id": "04-knowledge/units/publications/nejmensi-byt-ch25.md",
@@ -16402,6 +16930,12 @@
       "title": "《罗斯·阿尔-约瑟夫》"
     },
     {
+      "id": "04-knowledge/units/publications/s-f-nadel-black-byzantium.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《黑色拜占庭》"
+    },
+    {
       "id": "04-knowledge/units/publications/saga-books.md",
       "kind": "ku",
       "type": "publication",
@@ -16612,6 +17146,12 @@
       "title": "《跨西伯利亚和法国小珍妮的散文》"
     },
     {
+      "id": "04-knowledge/units/publications/trowell-african-art-book-1937.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《非洲艺术与手工艺》"
+    },
+    {
       "id": "04-knowledge/units/publications/true-principles-pointed-architecture.md",
       "kind": "ku",
       "type": "publication",
@@ -16714,6 +17254,12 @@
       "title": "《曲折》"
     },
     {
+      "id": "04-knowledge/units/publications/workers-herald-1923.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《工人先驱》"
+    },
+    {
       "id": "04-knowledge/units/publications/world-futurist-reconstruction-ch27.md",
       "kind": "ku",
       "type": "publication",
@@ -16768,6 +17314,12 @@
       "title": "阿舍利（Acheulean）"
     },
     {
+      "id": "04-knowledge/units/terms/achimota-african-artifacts-as-symbols.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "阿奇莫塔非洲器物符号化"
+    },
+    {
       "id": "04-knowledge/units/terms/ad-photo-rise.md",
       "kind": "ku",
       "type": "term",
@@ -16810,10 +17362,28 @@
       "title": "非洲铁路与机车出口"
     },
     {
+      "id": "04-knowledge/units/terms/african-agriculture-resistance-plough.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "非洲农业耕作抵制"
+    },
+    {
       "id": "04-knowledge/units/terms/african-apprenticeship.md",
       "kind": "ku",
       "type": "term",
       "title": "非洲学徒制与性别分工"
+    },
+    {
+      "id": "04-knowledge/units/terms/african-craft-international-market.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "非洲手工业与国际市场"
+    },
+    {
+      "id": "04-knowledge/units/terms/african-economic-independence-limits.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "非洲经济独立的局限"
     },
     {
       "id": "04-knowledge/units/terms/african-gendered-craft.md",
@@ -16826,6 +17396,18 @@
       "kind": "ku",
       "type": "term",
       "title": "非洲本土家庭用品"
+    },
+    {
+      "id": "04-knowledge/units/terms/african-oral-literacy-arabic.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "非洲口头传统与阿拉伯文读写"
+    },
+    {
+      "id": "04-knowledge/units/terms/african-syllabary-inventions.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "非洲音节文字"
     },
     {
       "id": "04-knowledge/units/terms/afro-cuban-magazine-covers.md",
@@ -16852,6 +17434,12 @@
       "title": "鼓动宣传"
     },
     {
+      "id": "04-knowledge/units/terms/airline-posters-africa-1919.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "非洲航空旅游海报"
+    },
+    {
       "id": "04-knowledge/units/terms/aldine-press.md",
       "kind": "ku",
       "type": "term",
@@ -16862,6 +17450,12 @@
       "kind": "ku",
       "type": "term",
       "title": "寓言与讽刺"
+    },
+    {
+      "id": "04-knowledge/units/terms/amasumpa-zulu-decoration.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "阿姆萨姆帕"
     },
     {
       "id": "04-knowledge/units/terms/american-aesthetic-lack.md",
@@ -17104,10 +17698,28 @@
       "title": "人造树胶"
     },
     {
+      "id": "04-knowledge/units/terms/bamum-kingdom-script.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "巴姆穆文字"
+    },
+    {
       "id": "04-knowledge/units/terms/banausoi.md",
       "kind": "ku",
       "type": "term",
       "title": "banausoi（希腊手工匠人）"
+    },
+    {
+      "id": "04-knowledge/units/terms/bantu-world-professional-training.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "《班图世界》专业编辑部"
+    },
+    {
+      "id": "04-knowledge/units/terms/bantu-world-women-photo-contest.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "《班图世界》妇女版面与选美"
     },
     {
       "id": "04-knowledge/units/terms/bauhaus-brigade-ch21.md",
@@ -17180,6 +17792,18 @@
       "kind": "ku",
       "type": "term",
       "title": "双排桨快艇（Bireme）"
+    },
+    {
+      "id": "04-knowledge/units/terms/black-press-south-africa-pioneer.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "南非黑人报纸先驱"
+    },
+    {
+      "id": "04-knowledge/units/terms/blackened-white-soap-ad.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "「洗白」黑人广告"
     },
     {
       "id": "04-knowledge/units/terms/blast-manifesto-typography.md",
@@ -17500,6 +18124,12 @@
       "title": "文明开化使命话语"
     },
     {
+      "id": "04-knowledge/units/terms/cocoa-advertising-african-youth.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "可可广告中的非洲青年"
+    },
+    {
       "id": "04-knowledge/units/terms/colbert-system.md",
       "kind": "ku",
       "type": "term",
@@ -17530,16 +18160,52 @@
       "title": "哥伦比亚家庭作坊经济"
     },
     {
+      "id": "04-knowledge/units/terms/colonial-boundaries-legacy.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "殖民边界遗产"
+    },
+    {
+      "id": "04-knowledge/units/terms/colonial-craft-education-policy.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "殖民手工艺教育政策"
+    },
+    {
+      "id": "04-knowledge/units/terms/colonial-labor-tax-regime.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "殖民劳工与赋税制度"
+    },
+    {
       "id": "04-knowledge/units/terms/colonial-newspaper-layout.md",
       "kind": "ku",
       "type": "term",
       "title": "殖民地报纸版面"
     },
     {
+      "id": "04-knowledge/units/terms/colonial-official-publications-portuguese.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "葡萄牙官方出版物"
+    },
+    {
+      "id": "04-knowledge/units/terms/colonial-railway-extractive.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "殖民掠夺性铁路"
+    },
+    {
       "id": "04-knowledge/units/terms/colonial-raw-material-demand.md",
       "kind": "ku",
       "type": "term",
       "title": "殖民地原材料渴求"
+    },
+    {
+      "id": "04-knowledge/units/terms/colonial-rule-system-africa.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "非洲殖民统治体系"
     },
     {
       "id": "04-knowledge/units/terms/colonial-stereotype-ch23.md",
@@ -17552,6 +18218,18 @@
       "kind": "ku",
       "type": "term",
       "title": "殖民地刻板印象商标"
+    },
+    {
+      "id": "04-knowledge/units/terms/colonial-tourism-purposes.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "殖民旅游目的"
+    },
+    {
+      "id": "04-knowledge/units/terms/colonial-urbanization-africa.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "殖民城市化"
     },
     {
       "id": "04-knowledge/units/terms/colour-lithography.md",
@@ -17618,6 +18296,12 @@
       "kind": "ku",
       "type": "term",
       "title": "CPR旅游系统"
+    },
+    {
+      "id": "04-knowledge/units/terms/craft-quality-social-relations.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "手工业质量的社会维系"
     },
     {
       "id": "04-knowledge/units/terms/cromberger-pablos-press.md",
@@ -17776,6 +18460,12 @@
       "title": "荷兰功能主义"
     },
     {
+      "id": "04-knowledge/units/terms/east-west-handicraft-production.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "东非西非手工业体系"
+    },
+    {
       "id": "04-knowledge/units/terms/ecole-du-meuble-curriculum.md",
       "kind": "ku",
       "type": "term",
@@ -17858,6 +18548,18 @@
       "kind": "ku",
       "type": "term",
       "title": "埃斯特里登蒂斯莫先锋运动"
+    },
+    {
+      "id": "04-knowledge/units/terms/etal-photo-montage-brochures.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "ETAL摄影蒙太奇宣传"
+    },
+    {
+      "id": "04-knowledge/units/terms/european-trade-company-emblem.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "欧洲贸易公司徽章"
     },
     {
       "id": "04-knowledge/units/terms/exhibitions-beyond-britain.md",
@@ -17978,6 +18680,18 @@
       "kind": "ku",
       "type": "term",
       "title": "法国家具工匠分工"
+    },
+    {
+      "id": "04-knowledge/units/terms/french-language-colonial-education.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "法语殖民教育"
+    },
+    {
+      "id": "04-knowledge/units/terms/french-north-africa-craft-policy.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "法属北非工艺政策"
     },
     {
       "id": "04-knowledge/units/terms/french-rail-design-program-ch22.md",
@@ -18130,6 +18844,12 @@
       "title": "果阿印刷厂"
     },
     {
+      "id": "04-knowledge/units/terms/gold-diamond-white-consumer-class.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "黄金钻石与白人消费阶层"
+    },
+    {
       "id": "04-knowledge/units/terms/good-neighbor-policy.md",
       "kind": "ku",
       "type": "term",
@@ -18274,6 +18994,12 @@
       "title": "印度铁路扩张"
     },
     {
+      "id": "04-knowledge/units/terms/indian-artisan-apprenticeship.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "印度工匠学徒制"
+    },
+    {
       "id": "04-knowledge/units/terms/indo-european-furniture.md",
       "kind": "ku",
       "type": "term",
@@ -18356,6 +19082,12 @@
       "kind": "ku",
       "type": "term",
       "title": "意大利现代主义平面设计"
+    },
+    {
+      "id": "04-knowledge/units/terms/italian-native-craft-policy-France-model.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "意大利土著手工艺政策"
     },
     {
       "id": "04-knowledge/units/terms/italy-industrial-growth-1900.md",
@@ -18724,6 +19456,12 @@
       "title": "最低限度平面"
     },
     {
+      "id": "04-knowledge/units/terms/missionary-craft-training.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "传教士手工艺培训"
+    },
+    {
       "id": "04-knowledge/units/terms/modern-visual-language-transition.md",
       "kind": "ku",
       "type": "term",
@@ -18760,6 +19498,12 @@
       "title": "蒙台梭利与前人"
     },
     {
+      "id": "04-knowledge/units/terms/moroccan-carpet-craft-restructuring.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "摩洛哥地毯工艺重组"
+    },
+    {
       "id": "04-knowledge/units/terms/mosselprom.md",
       "kind": "ku",
       "type": "term",
@@ -18782,6 +19526,12 @@
       "kind": "ku",
       "type": "term",
       "title": "穆特菲卡出版社"
+    },
+    {
+      "id": "04-knowledge/units/terms/native-training-schools-hybrid-products.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "本土培训学校混合产品"
     },
     {
       "id": "04-knowledge/units/terms/nature-of-gothic.md",
@@ -18826,6 +19576,12 @@
       "title": "新法兰克福"
     },
     {
+      "id": "04-knowledge/units/terms/new-generation-french-poster-artists-1920s.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "20年代法国新一代旅游海报"
+    },
+    {
       "id": "04-knowledge/units/terms/new-typography-ch24.md",
       "kind": "ku",
       "type": "term",
@@ -18866,6 +19622,12 @@
       "kind": "ku",
       "type": "term",
       "title": "北欧平面设计背景"
+    },
+    {
+      "id": "04-knowledge/units/terms/north-african-arab-ad-images.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "北非阿拉伯人广告形象"
     },
     {
       "id": "04-knowledge/units/terms/novecento-art-movement-ch27.md",
@@ -18920,6 +19682,12 @@
       "kind": "ku",
       "type": "term",
       "title": "造字师（Ordinator）"
+    },
+    {
+      "id": "04-knowledge/units/terms/orientalism-north-africa-posters.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "北非东方主义海报"
     },
     {
       "id": "04-knowledge/units/terms/orion-air-conditioning-ch23.md",
@@ -19004,6 +19772,12 @@
       "kind": "ku",
       "type": "term",
       "title": "巴勒斯坦阿拉伯报刊"
+    },
+    {
+      "id": "04-knowledge/units/terms/palm-oil-mill-social-impact.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "榨油坊社会影响"
     },
     {
       "id": "04-knowledge/units/terms/papier-colle.md",
@@ -19228,6 +20002,12 @@
       "title": "快速启动系列"
     },
     {
+      "id": "04-knowledge/units/terms/rava-craft-revival-against-folklore.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "拉瓦反对民俗主题"
+    },
+    {
       "id": "04-knowledge/units/terms/readymade.md",
       "kind": "ku",
       "type": "term",
@@ -19430,6 +20210,18 @@
       "kind": "ku",
       "type": "term",
       "title": "南非钻石黄金与矿业经济"
+    },
+    {
+      "id": "04-knowledge/units/terms/south-africa-graphic-advertising.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "南非图形广告"
+    },
+    {
+      "id": "04-knowledge/units/terms/south-africa-manufacturing-culture.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "南非制造业文化"
     },
     {
       "id": "04-knowledge/units/terms/south-kensington-model.md",
@@ -19646,6 +20438,12 @@
       "kind": "ku",
       "type": "term",
       "title": "三排桨座战船（Trireme）"
+    },
+    {
+      "id": "04-knowledge/units/terms/trowell-policy-conflict.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "特罗韦尔与英国政策冲突"
     },
     {
       "id": "04-knowledge/units/terms/tughra.md",
@@ -19906,10 +20704,28 @@
       "title": "犹太复国主义图形与圣经风格"
     },
     {
+      "id": "04-knowledge/units/terms/zulu-traditional-handicrafts.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "祖鲁传统手工艺"
+    },
+    {
       "id": "04-knowledge/units/terms/zurich-dada-kandinsky-influence.md",
       "kind": "ku",
       "type": "term",
       "title": "苏黎世达达与表现主义影响"
+    },
+    {
+      "id": "04-knowledge/units/procedures/african-blacksmithing-imported-iron.md",
+      "kind": "ku",
+      "type": "procedure",
+      "title": "非洲锻造业与进口铁"
+    },
+    {
+      "id": "04-knowledge/units/procedures/african-boatbuilding-canoes.md",
+      "kind": "ku",
+      "type": "procedure",
+      "title": "非洲独木舟与制船工艺"
     },
     {
       "id": "04-knowledge/units/procedures/african-metal-iron-craft.md",
@@ -20036,6 +20852,12 @@
       "kind": "ku",
       "type": "procedure",
       "title": "新英格兰斧镰改良"
+    },
+    {
+      "id": "04-knowledge/units/procedures/nupe-pottery-women.md",
+      "kind": "ku",
+      "type": "procedure",
+      "title": "努佩女性制陶"
     },
     {
       "id": "04-knowledge/units/procedures/ormolu-gilding.md",
@@ -20230,6 +21052,12 @@
       "title": "贝尔福宣言"
     },
     {
+      "id": "04-knowledge/units/events/bamum-script-destruction.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "巴姆穆印刷系统被毁"
+    },
+    {
       "id": "04-knowledge/units/events/barcelona-1929-exhibition-ch24.md",
       "kind": "ku",
       "type": "event",
@@ -20258,6 +21086,12 @@
       "kind": "ku",
       "type": "event",
       "title": "1935年布鲁塞尔世界博览会"
+    },
+    {
+      "id": "04-knowledge/units/events/berlin-conference-1884.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "柏林会议"
     },
     {
       "id": "04-knowledge/units/events/blast-issue-two-war.md",
@@ -20368,6 +21202,12 @@
       "title": "加拿大国家展览"
     },
     {
+      "id": "04-knowledge/units/events/casablanca-franco-moroccan-fair-1915.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "卡萨布兰卡法国-摩洛哥展览会"
+    },
+    {
       "id": "04-knowledge/units/events/centennial-exposition-1876.md",
       "kind": "ku",
       "type": "event",
@@ -20414,6 +21254,12 @@
       "kind": "ku",
       "type": "event",
       "title": "千日战争与巴拿马独立"
+    },
+    {
+      "id": "04-knowledge/units/events/colonial-development-act-1929.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1929年殖民地发展法案"
     },
     {
       "id": "04-knowledge/units/events/colonial-exposition-1931-ch22.md",
@@ -20662,6 +21508,12 @@
       "title": "伊拉克君主政体与独立"
     },
     {
+      "id": "04-knowledge/units/events/italian-colonial-expansion-africa.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "意大利北非殖民扩张"
+    },
+    {
       "id": "04-knowledge/units/events/izmir-international-fair.md",
       "kind": "ku",
       "type": "event",
@@ -20678,6 +21530,12 @@
       "kind": "ku",
       "type": "event",
       "title": "日本参加国际博览会"
+    },
+    {
+      "id": "04-knowledge/units/events/johannesburg-empire-exhibition-1936.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1936年约翰内斯堡帝国展览"
     },
     {
       "id": "04-knowledge/units/events/latam-publishing-boom.md",
@@ -20738,6 +21596,12 @@
       "kind": "ku",
       "type": "event",
       "title": "1910年墨西哥革命"
+    },
+    {
+      "id": "04-knowledge/units/events/milan-triennale-1940-colonial.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1940年米兰三年展殖民地设备展"
     },
     {
       "id": "04-knowledge/units/events/modern-art-exhibition-1928-ch23.md",
@@ -21100,6 +21964,12 @@
       "title": "拜耶展览三部曲"
     },
     {
+      "id": "04-knowledge/units/events/tripoli-trade-fair.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "的黎波里贸易展览会"
+    },
+    {
       "id": "04-knowledge/units/events/turkey-1927-industry-incentive-law.md",
       "kind": "ku",
       "type": "event",
@@ -21182,6 +22052,12 @@
       "kind": "ku",
       "type": "event",
       "title": "1914年标准化之争"
+    },
+    {
+      "id": "04-knowledge/units/events/west-african-national-council-1920.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "英属西非国民议会首次会议"
     },
     {
       "id": "04-knowledge/units/events/worlds-fair-national-pavilions.md",
@@ -21293,9 +22169,21 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/achimota-college.md",
+      "kind": "topic",
+      "title": "阿奇莫塔学院",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
       "id": "04-knowledge/structure/topics/aesthetic-movement.md",
       "kind": "topic",
       "title": "艺术运动与手工艺商业化",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/africa-colonial-industrialization.md",
+      "kind": "topic",
+      "title": "非洲殖民工业化争议",
       "dimension": "objects-systems-design"
     },
     {
@@ -21311,9 +22199,33 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/african-blacksmithing-boatbuilding.md",
+      "kind": "topic",
+      "title": "非洲锻造与制船工艺",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/african-court-craft.md",
       "kind": "topic",
       "title": "非洲宫廷工艺与贸易",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/african-economic-nationalism.md",
+      "kind": "topic",
+      "title": "非洲经济独立倡导者",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/african-entrepreneurs-east-africa.md",
+      "kind": "topic",
+      "title": "东非印度商人企业家",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/african-handcraft-schools.md",
+      "kind": "topic",
+      "title": "传教士与殖民手工艺教育",
       "dimension": "materials-craft-manufacture"
     },
     {
@@ -21321,6 +22233,24 @@
       "kind": "topic",
       "title": "非洲冶金与文字",
       "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/african-printing-mission-press.md",
+      "kind": "topic",
+      "title": "传教出版社与非洲印刷",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/african-syllabaries.md",
+      "kind": "topic",
+      "title": "非洲音节文字",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/african-trademarks-labels.md",
+      "kind": "topic",
+      "title": "非洲商标与面料标签",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/american-advertising-illustration.md",
@@ -21713,6 +22643,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/balbo-muslim-art-school.md",
+      "kind": "topic",
+      "title": "巴尔博穆斯林艺术学校",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/baltars-luther-furniture.md",
       "kind": "topic",
       "title": "波罗的海陶瓷与家具",
@@ -21722,6 +22658,18 @@
       "id": "04-knowledge/structure/topics/baltic-graphic-art.md",
       "kind": "topic",
       "title": "波罗的海平面艺术",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/bamum-script-njoya.md",
+      "kind": "topic",
+      "title": "巴姆穆文字与恩乔亚",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/bantu-world-newspaper.md",
+      "kind": "topic",
+      "title": "《班图世界》周报",
       "dimension": "visual-information-symbols"
     },
     {
@@ -21807,6 +22755,12 @@
       "kind": "topic",
       "title": "德国与比德迈厄",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/black-press-south-africa.md",
+      "kind": "topic",
+      "title": "南非黑人报纸",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/bombardier-snowmobile-quebec-exception.md",
@@ -22085,6 +23039,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/cape-furniture-silverware.md",
+      "kind": "topic",
+      "title": "开普家具与金属器皿",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/chile-advertising-trademarks.md",
       "kind": "topic",
       "title": "智利广告与商标文化",
@@ -22259,6 +23219,12 @@
       "dimension": "visual-information-symbols"
     },
     {
+      "id": "04-knowledge/structure/topics/colonial-africa-overview.md",
+      "kind": "topic",
+      "title": "非洲殖民统治与经济结构",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
       "id": "04-knowledge/structure/topics/colonial-exposition-1931.md",
       "kind": "topic",
       "title": "1931年国际殖民地展",
@@ -22287,6 +23253,12 @@
       "kind": "topic",
       "title": "北美殖民地造物与家具",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/colonial-tourism-posters.md",
+      "kind": "topic",
+      "title": "殖民旅游海报",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/columbian-exposition.md",
@@ -22511,6 +23483,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/dube-ohange-institute.md",
+      "kind": "topic",
+      "title": "杜比与欧兰芝研究所",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/dutch-craft-industry-organisations.md",
       "kind": "topic",
       "title": "荷兰工艺与工业组织",
@@ -22545,6 +23523,12 @@
       "kind": "topic",
       "title": "荷兰字体与书籍设计",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/east-west-africa-handicrafts.md",
+      "kind": "topic",
+      "title": "东非西非传统手工业",
+      "dimension": "materials-craft-manufacture"
     },
     {
       "id": "04-knowledge/structure/topics/eastern-europe-art-nouveau.md",
@@ -22623,6 +23607,18 @@
       "kind": "topic",
       "title": "新精神与纯粹主义",
       "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/ethiopian-printing-menelik.md",
+      "kind": "topic",
+      "title": "埃塞俄比亚印刷出版",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/european-ads-african-images.md",
+      "kind": "topic",
+      "title": "欧洲广告中的非洲人形象",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/european-automobile-origins.md",
@@ -22745,6 +23741,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/french-north-africa-craft-policy.md",
+      "kind": "topic",
+      "title": "法属北非工艺政策",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
       "id": "04-knowledge/structure/topics/french-poster-and-press.md",
       "kind": "topic",
       "title": "法国画报与海报",
@@ -22785,6 +23787,12 @@
       "kind": "topic",
       "title": "未来主义排版与自由词",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/garveyism-african-business.md",
+      "kind": "topic",
+      "title": "加维主义与非洲商业",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/gauvreau-ecole-du-meuble.md",
@@ -23039,6 +24047,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/indian-artisans-east-africa.md",
+      "kind": "topic",
+      "title": "印度工匠与中间技术",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/indian-craft-and-scripts.md",
       "kind": "topic",
       "title": "印度工艺与文字",
@@ -23121,6 +24135,12 @@
       "kind": "topic",
       "title": "意大利工业化与画报",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/italian-north-africa-colonialism.md",
+      "kind": "topic",
+      "title": "意大利北非殖民扩张",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/italian-poster-typography.md",
@@ -23279,6 +24299,18 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/johannesburg-empire-exhibition.md",
+      "kind": "topic",
+      "title": "约翰内斯堡帝国展览",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/jonnart-algeria-crafts.md",
+      "kind": "topic",
+      "title": "杰拉德与阿尔及利亚艺术产业",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/kamensky-ferroconcrete-poetry.md",
       "kind": "topic",
       "title": "卡门斯基的钢筋混凝土诗",
@@ -23381,6 +24413,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/libyan-indigenous-art-office.md",
+      "kind": "topic",
+      "title": "利比亚本土应用艺术政府办公室",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/london-transport-design-system.md",
       "kind": "topic",
       "title": "伦敦交通设计体系",
@@ -23391,6 +24429,12 @@
       "kind": "topic",
       "title": "伦敦地铁的视觉系统",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/lyabti-morocco-protectorate.md",
+      "kind": "topic",
+      "title": "利奥泰与摩洛哥保护政策",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/manuscripts-and-emblem.md",
@@ -23415,6 +24459,12 @@
       "kind": "topic",
       "title": "大众传媒与印刷",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/mayerowitz-ibadan-craft.md",
+      "kind": "topic",
+      "title": "迈耶罗维茨与西非工艺研究所",
+      "dimension": "objects-systems-design"
     },
     {
       "id": "04-knowledge/structure/topics/medieval-craft-and-guilds.md",
@@ -23543,6 +24593,12 @@
       "dimension": "visual-information-symbols"
     },
     {
+      "id": "04-knowledge/structure/topics/moroccan-vocational-schools.md",
+      "kind": "topic",
+      "title": "摩洛哥职业学校",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/morris-and-firm.md",
       "kind": "topic",
       "title": "莫里斯与商行",
@@ -23645,6 +24701,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/nupe-handicraft-bida.md",
+      "kind": "topic",
+      "title": "努佩手工业与比达行会",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/nz-agriculture-manufacture.md",
       "kind": "topic",
       "title": "新西兰农业与制造",
@@ -23685,6 +24747,12 @@
       "kind": "topic",
       "title": "欧米茄工坊",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/orientalism-north-africa-poster.md",
+      "kind": "topic",
+      "title": "东方主义北非海报",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/orphism-calligramme.md",
@@ -23783,6 +24851,12 @@
       "dimension": "visual-information-symbols"
     },
     {
+      "id": "04-knowledge/structure/topics/palm-oil-processing-machines.md",
+      "kind": "topic",
+      "title": "棕榈油加工机与本土发明",
+      "dimension": "objects-systems-design"
+    },
+    {
       "id": "04-knowledge/structure/topics/paris-1937-exposition.md",
       "kind": "topic",
       "title": "1937年巴黎展",
@@ -23799,6 +24873,12 @@
       "kind": "topic",
       "title": "巴黎达达",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/peripheral-capitalism-amin.md",
+      "kind": "topic",
+      "title": "外围资本主义与殖民城市化",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/persia-modernization-print.md",
@@ -23987,6 +25067,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/rava-colonial-design.md",
+      "kind": "topic",
+      "title": "拉瓦与殖民地现代设计",
+      "dimension": "objects-systems-design"
+    },
+    {
       "id": "04-knowledge/structure/topics/red-vienna-socialist-housing.md",
       "kind": "topic",
       "title": "红色维也纳与社会主义住房",
@@ -24003,6 +25089,12 @@
       "kind": "topic",
       "title": "文艺复兴字体设计",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/ricard-moroccan-carpets.md",
+      "kind": "topic",
+      "title": "里卡德与摩洛哥地毯",
+      "dimension": "materials-craft-manufacture"
     },
     {
       "id": "04-knowledge/structure/topics/roman-engineering-and-craft.md",
@@ -24128,6 +25220,12 @@
       "id": "04-knowledge/structure/topics/south-africa-colonial-mining.md",
       "kind": "topic",
       "title": "南非殖民与矿业",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/south-africa-industrialization.md",
+      "kind": "topic",
+      "title": "南非工业化",
       "dimension": "objects-systems-design"
     },
     {
@@ -24455,6 +25553,12 @@
       "dimension": "visual-information-symbols"
     },
     {
+      "id": "04-knowledge/structure/topics/tourism-art-graburn.md",
+      "kind": "topic",
+      "title": "旅游艺术与手工制品贸易",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
       "id": "04-knowledge/structure/topics/trademarks-logos.md",
       "kind": "topic",
       "title": "商标与标志",
@@ -24465,6 +25569,18 @@
       "kind": "topic",
       "title": "外约旦工艺美术学校",
       "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/tripoli-trade-fair.md",
+      "kind": "topic",
+      "title": "的黎波里贸易展览会",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/trowell-african-art-education.md",
+      "kind": "topic",
+      "title": "特罗韦尔的非洲艺术教育",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/turkey-graphic-design-national-image.md",
@@ -24989,6 +26105,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/zulu-handicrafts.md",
+      "kind": "topic",
+      "title": "祖鲁传统手工艺",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/zurich-dada-cabaret.md",
       "kind": "topic",
       "title": "苏黎世达达与伏尔泰酒馆",
@@ -25237,6 +26359,11 @@
       "object": "../../structure/topics/british-advertising-graphic-design.md"
     },
     {
+      "subject": "04-knowledge/units/persons/allidina-visram.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-entrepreneurs-east-africa.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/almada-negreiros-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/portugal-first-republic-advertising.md"
@@ -25437,6 +26564,11 @@
       "object": "../../structure/topics/philips-and-fokker.md"
     },
     {
+      "subject": "04-knowledge/units/persons/anthony-hopkins-craft-survival.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-blacksmithing-boatbuilding.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/anton-stankowski-ch24.md",
       "predicate": "member_of",
       "object": "../institutions/dalang-agency-ch24.md"
@@ -25535,6 +26667,11 @@
       "subject": "04-knowledge/units/persons/arp.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dada-publications-visuals.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/arsene-alexandre-native-art-survey.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/jonnart-algeria-crafts.md"
     },
     {
       "subject": "04-knowledge/units/persons/arthur-conan-doyle.md",
@@ -25947,6 +27084,11 @@
       "object": "../../structure/topics/art-nouveau-abroad.md"
     },
     {
+      "subject": "04-knowledge/units/persons/carlo-enrico-rava.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/rava-colonial-design.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/carlos-ibanez.md",
       "predicate": "participated_in",
       "object": "../events/chile-ibero-american-exposition.md"
@@ -26070,6 +27212,16 @@
       "subject": "04-knowledge/units/persons/charles-hoskins.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-jonnart-algeria.md",
+      "predicate": "founder_of",
+      "object": "../institutions/native-art-office-algeria.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-jonnart-algeria.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/jonnart-algeria-crafts.md"
     },
     {
       "subject": "04-knowledge/units/persons/charles-kettering.md",
@@ -26285,6 +27437,11 @@
       "subject": "04-knowledge/units/persons/dana-german-applied-arts-1912.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-aesthetic-standards.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/dana-hale-african-images-advertising.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
     },
     {
       "subject": "04-knowledge/units/persons/daniel-berkeley-updike.md",
@@ -26782,6 +27939,11 @@
       "object": "../../structure/topics/french-automobile-design.md"
     },
     {
+      "subject": "04-knowledge/units/persons/eugene-delacroix-orientalism.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/orientalism-north-africa-poster.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/eugene-gaillard-ch17.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-furniture-modernism.md"
@@ -26857,9 +28019,19 @@
       "object": "../../structure/topics/italy-commercial-graphic.md"
     },
     {
+      "subject": "04-knowledge/units/persons/felice-nori-roman-pavilion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tripoli-trade-fair.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/felix-summerly.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/summerly-art-manufactures.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/female-poster-artists-north-africa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/orientalism-north-africa-poster.md"
     },
     {
       "subject": "04-knowledge/units/persons/feng-guifen.md",
@@ -27095,6 +28267,11 @@
       "subject": "04-knowledge/units/persons/frederick-corbyn.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/india-design-education.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/frederick-pedlar-trade-marks.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-trademarks-labels.md"
     },
     {
       "subject": "04-knowledge/units/persons/frederick-taylor-ch21.md",
@@ -27342,6 +28519,11 @@
       "object": "../../structure/topics/french-graphic-arts.md"
     },
     {
+      "subject": "04-knowledge/units/persons/georges-taboureau-sandy-hook.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/orientalism-north-africa-poster.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/georges-tremblay-rugs.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/quebec-handicraft-paysana-tremblay.md"
@@ -27440,6 +28622,11 @@
       "subject": "04-knowledge/units/persons/gino-boccasile-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-commercial-graphic.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gino-boccasile-moretto.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
     },
     {
       "subject": "04-knowledge/units/persons/gio-ponti-ch27.md",
@@ -27702,6 +28889,11 @@
       "object": "../../structure/topics/wwi-american-posters.md"
     },
     {
+      "subject": "04-knowledge/units/persons/h-v-mayerowitz.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mayerowitz-ibadan-craft.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/hal-woolf-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/imperial-airways-design.md"
@@ -27810,6 +29002,11 @@
       "subject": "04-knowledge/units/persons/harold-clapp-tourism.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-tourism-imagery-walkabout.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/harry-davis-ceramics-gold-coast.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mayerowitz-ibadan-craft.md"
     },
     {
       "subject": "04-knowledge/units/persons/harry-peach.md",
@@ -28187,6 +29384,11 @@
       "object": "../../structure/topics/australia-graphic-design-commercial-art.md"
     },
     {
+      "subject": "04-knowledge/units/persons/hugo-d-alesi-cgt-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/orientalism-north-africa-poster.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/hugo-junkers.md",
       "predicate": "founder_of",
       "object": "../institutions/junkers-factory.md"
@@ -28205,6 +29407,11 @@
       "subject": "04-knowledge/units/persons/ibn-muqlah.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/islamic-calligraphy.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ibrahim-njoya.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bamum-script-njoya.md"
     },
     {
       "subject": "04-knowledge/units/persons/ignacio-cumplido.md",
@@ -28265,6 +29472,11 @@
       "subject": "04-knowledge/units/persons/ivo-spincic-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/yugoslavia-craft-modernism.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/j-b-danquah-self-help.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-economic-nationalism.md"
     },
     {
       "subject": "04-knowledge/units/persons/j-carlos-brazilian-caricature.md",
@@ -28330,6 +29542,11 @@
       "subject": "04-knowledge/units/persons/jacques-doucet-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/fashion-and-eileen-gray.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jacques-majorelle-poster-artist.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/orientalism-north-africa-poster.md"
     },
     {
       "subject": "04-knowledge/units/persons/jacques-nathan-garamond-ch22.md",
@@ -28592,9 +29809,19 @@
       "object": "../../structure/topics/fashion-and-eileen-gray.md"
     },
     {
+      "subject": "04-knowledge/units/persons/jennifer-robinson-exhibition-critique.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/johannesburg-empire-exhibition.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/jens-bang-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/denmark-silver-ceramics-glass.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/joao-dos-santos-albasani.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bantu-world-newspaper.md"
     },
     {
       "subject": "04-knowledge/units/persons/joao-vi-brazil-press.md",
@@ -28660,6 +29887,16 @@
       "subject": "04-knowledge/units/persons/john-dal-pias-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ocean-liners.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/john-dube-ohlange.md",
+      "predicate": "founder_of",
+      "object": "../institutions/zulu-christian-industrial-school.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/john-dube-ohlange.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/dube-ohange-institute.md"
     },
     {
       "subject": "04-knowledge/units/persons/john-flaxman.md",
@@ -28740,6 +29977,11 @@
       "subject": "04-knowledge/units/persons/john-ruskin.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/arts-and-crafts-ideas.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/john-tengo-jabavu-imvo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/black-press-south-africa.md"
     },
     {
       "subject": "04-knowledge/units/persons/john-warren-norton.md",
@@ -29157,6 +30399,11 @@
       "object": "../../structure/topics/kemal-ataturk-secular-reforms.md"
     },
     {
+      "subject": "04-knowledge/units/persons/kenneth-king-indian-artisans.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/indian-artisans-east-africa.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/kenneth-noxon.md",
       "predicate": "member_of",
       "object": "../institutions/metalsmiths-co.md"
@@ -29492,6 +30739,16 @@
       "object": "../../structure/topics/french-aviation-design.md"
     },
     {
+      "subject": "04-knowledge/units/persons/louis-hubert-lyautey.md",
+      "predicate": "founder_of",
+      "object": "../institutions/lyautey-native-crafts-office-1918.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/louis-hubert-lyautey.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/lyabti-morocco-protectorate.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/louis-kalff-ch24.md",
       "predicate": "member_of",
       "object": "../institutions/philips-ch24.md"
@@ -29807,6 +31064,11 @@
       "object": "../../structure/topics/italy-commercial-graphic.md"
     },
     {
+      "subject": "04-knowledge/units/persons/marcus-garvey.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/garveyism-african-business.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/margaret-calkin-james-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/london-transport-design-system.md"
@@ -29820,6 +31082,16 @@
       "subject": "04-knowledge/units/persons/margaret-preston-indigenous-art.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-arts-crafts-textiles.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/margaret-trowell.md",
+      "predicate": "taught_at",
+      "object": "../institutions/makerere-college.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/margaret-trowell.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/trowell-african-art-education.md"
     },
     {
       "subject": "04-knowledge/units/persons/marguerite-friedlander-ch21.md",
@@ -29885,6 +31157,11 @@
       "subject": "04-knowledge/units/persons/marion-dorn-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-ceramics-textiles-carpets.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/marius-vachon-art-industries.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/jonnart-algeria-crafts.md"
     },
     {
       "subject": "04-knowledge/units/persons/mart-stam-ch21.md",
@@ -30027,6 +31304,11 @@
       "object": "../../structure/topics/us-magazines.md"
     },
     {
+      "subject": "04-knowledge/units/persons/michael-cardew-pottery.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mayerowitz-ibadan-craft.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/michael-thonet.md",
       "predicate": "founder_of",
       "object": "../institutions/gebruder-thonet.md"
@@ -30035,6 +31317,11 @@
       "subject": "04-knowledge/units/persons/michael-thonet.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/austrian-bentwood.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/michel-bouchaud-west-africa-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/orientalism-north-africa-poster.md"
     },
     {
       "subject": "04-knowledge/units/persons/michel-de-klerk-ch24.md",
@@ -30220,6 +31507,11 @@
       "subject": "04-knowledge/units/persons/nedezda-lamanova.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-textile-fashion-ceramics.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/nelson-graburn-tourist-art.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tourism-art-graburn.md"
     },
     {
       "subject": "04-knowledge/units/persons/nevinson.md",
@@ -30807,6 +32099,11 @@
       "object": "../../structure/topics/new-typography-and-ptt.md"
     },
     {
+      "subject": "04-knowledge/units/persons/plaatje-editorship-activism.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/black-press-south-africa.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/polykleitos.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/greek-craft-and-invention.md"
@@ -30840,6 +32137,11 @@
       "subject": "04-knowledge/units/persons/privat-livemont.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/belgium-art-nouveau.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/prosper-ricard.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ricard-moroccan-carpets.md"
     },
     {
       "subject": "04-knowledge/units/persons/r-d-russell-ch23.md",
@@ -31132,6 +32434,11 @@
       "object": "../../structure/topics/soviet-vkhutemas.md"
     },
     {
+      "subject": "04-knowledge/units/persons/roger-benjamin-hamid-irbouh.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ricard-moroccan-carpets.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/roger-fry.md",
       "predicate": "founder_of",
       "object": "../institutions/omega-workshops.md"
@@ -31220,6 +32527,11 @@
       "subject": "04-knowledge/units/persons/ruth-reeves.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-textiles.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/samir-amin-peripheral-capitalism.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/peripheral-capitalism-amin.md"
     },
     {
       "subject": "04-knowledge/units/persons/samuel-thomas-gill.md",
@@ -31385,6 +32697,11 @@
       "subject": "04-knowledge/units/persons/sofici.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/lacerba-sofici-cangiullo.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/solomon-plaatje.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/black-press-south-africa.md"
     },
     {
       "subject": "04-knowledge/units/persons/solomon-telingater.md",
@@ -31852,6 +33169,11 @@
       "object": "../../structure/topics/american-design-education.md"
     },
     {
+      "subject": "04-knowledge/units/persons/w-essuman-gwira-palm-oil-machine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palm-oil-processing-machines.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/w-o-bentley-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-automobile-design.md"
@@ -32097,6 +33419,11 @@
       "object": "../../structure/topics/craft-design-education.md"
     },
     {
+      "subject": "04-knowledge/units/persons/william-lever-store-nigeria.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-blacksmithing-boatbuilding.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/william-morris-motors-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-automobile-design.md"
@@ -32140,6 +33467,11 @@
       "subject": "04-knowledge/units/persons/william-teasdale-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-railway-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/winifried-tete-ansa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-economic-nationalism.md"
     },
     {
       "subject": "04-knowledge/units/persons/witte-industrialisation.md",
@@ -32235,6 +33567,11 @@
       "subject": "04-knowledge/units/institutions/abramtsevo.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/eastern-europe-art-nouveau.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/achimota-college-founding.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/achimota-college.md"
     },
     {
       "subject": "04-knowledge/units/institutions/adler-ch21.md",
@@ -32497,6 +33834,11 @@
       "object": "../../structure/topics/iran-reza-shah-industrialization.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/basel-mission-gold-coast.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-handcraft-schools.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/bassett-gray-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-industrial-design-survey.md"
@@ -32542,6 +33884,11 @@
       "object": "../../structure/topics/british-automobile-design.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/berhanena-salam-press.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ethiopian-printing-menelik.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/bezalel-school-founding.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bezalel-school-origin.md"
@@ -32560,6 +33907,11 @@
       "subject": "04-knowledge/units/institutions/black-mountain-college.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-cranbrook-black-mountain.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/black-star-line.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/garveyism-african-business.md"
     },
     {
       "subject": "04-knowledge/units/institutions/blue-rider.md",
@@ -32725,6 +34077,11 @@
       "subject": "04-knowledge/units/institutions/casa-darte-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-futurism-crafts.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/casablanca-school-fine-arts.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/moroccan-vocational-schools.md"
     },
     {
       "subject": "04-knowledge/units/institutions/catholic-press-jesuits.md",
@@ -33052,6 +34409,11 @@
       "object": "../../structure/topics/us-postwar-industrial-rise.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/duros-furniture-ospop VAT.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/johannesburg-empire-exhibition.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/dutch-ptt-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/new-typography-and-ptt.md"
@@ -33187,6 +34549,16 @@
       "object": "../../structure/topics/finland-craft-ideology-ornamo.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/etal-libya-tourism-1935.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/ethiopian-government-press-menelik.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ethiopian-printing-menelik.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/etp-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/portugal-first-republic-advertising.md"
@@ -33285,6 +34657,11 @@
       "subject": "04-knowledge/units/institutions/french-art-workshop-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/art-deco-style-and-workshops.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/french-colonial-tourism-poster-institutions.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colonial-tourism-posters.md"
     },
     {
       "subject": "04-knowledge/units/institutions/french-line-company-ch22.md",
@@ -33917,6 +35294,11 @@
       "object": "../../structure/topics/belgium-art-nouveau.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/lethuli-morija-mission-presses.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-printing-mission-press.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/lewitt-him-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-advertising-graphic-design.md"
@@ -33930,6 +35312,11 @@
       "subject": "04-knowledge/units/institutions/liberty-and-co.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/aesthetic-movement.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/libyan-tourism-hotel-association.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/balbo-muslim-art-school.md"
     },
     {
       "subject": "04-knowledge/units/institutions/liceu-de-artes-e-oficios-sao-paulo.md",
@@ -34007,6 +35394,11 @@
       "object": "../../structure/topics/baltars-luther-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/lyautey-native-crafts-office-1918.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/lyabti-morocco-protectorate.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/madras-school-of-art.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/india-design-education.md"
@@ -34015,6 +35407,11 @@
       "subject": "04-knowledge/units/institutions/maison-martine.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/poiret-atelier-martine.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/makerere-college.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-handcraft-schools.md"
     },
     {
       "subject": "04-knowledge/units/institutions/makers-of-simple-furniture-ch23.md",
@@ -34137,6 +35534,11 @@
       "object": "../../structure/topics/egypt-colonial-industrialization.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/mission-presses-africa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-printing-mission-press.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/monotype-corporation-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/monotype-and-british-typography.md"
@@ -34145,6 +35547,11 @@
       "subject": "04-knowledge/units/institutions/montreal-type-foundry.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/canada-print-media.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/morocco-vocational-schools-1930.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/moroccan-vocational-schools.md"
     },
     {
       "subject": "04-knowledge/units/institutions/morris-and-co.md",
@@ -34172,6 +35579,11 @@
       "object": "../../structure/topics/us-moma-modernist-criticism.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/muslim-school-indigenous-arts-crafts.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/balbo-muslim-art-school.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/n-w-ayer.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-graphic-design.md"
@@ -34185,6 +35597,16 @@
       "subject": "04-knowledge/units/institutions/national-art-school-melbourne.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-arts-and-crafts.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/native-art-office-algeria.md",
+      "predicate": "directed_by",
+      "object": "../persons/prosper-ricard.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/native-art-office-algeria.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/jonnart-algeria-crafts.md"
     },
     {
       "subject": "04-knowledge/units/institutions/nebiolo-foundry-ch27.md",
@@ -34240,6 +35662,11 @@
       "subject": "04-knowledge/units/institutions/nsdap-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/germany-nazi-propaganda.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/nupe-guild-crafts.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/nupe-handicraft-bida.md"
     },
     {
       "subject": "04-knowledge/units/institutions/nz-dairy-factories.md",
@@ -34565,6 +35992,11 @@
       "subject": "04-knowledge/units/institutions/s-h-benson-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-commercial-illustration-humour.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/san-nc-anc.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/south-africa-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/institutions/saxbo-ch26.md",
@@ -34977,6 +36409,11 @@
       "object": "../../structure/topics/uam-and-werkbund-1930.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/ufficio-governativo-arti-applicate-indigene.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/libyan-indigenous-art-office.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/unicorn-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/new-zealand-graphic-design-magazines.md"
@@ -34985,6 +36422,11 @@
       "subject": "04-knowledge/units/institutions/unit-one-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/united-africa-company.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-blacksmithing-boatbuilding.md"
     },
     {
       "subject": "04-knowledge/units/institutions/uruguay-advertising-agencies.md",
@@ -35107,6 +36549,11 @@
       "object": "../../structure/topics/german-jugendstil.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/west-african-craft-research-institute.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/mayerowitz-ibadan-craft.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/westinghouse-company.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-machines.md"
@@ -35192,6 +36639,11 @@
       "object": "../../structure/topics/eastern-europe-art-nouveau.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/zulu-christian-industrial-school.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/dube-ohange-institute.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/zurich-applied-arts-school-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/swiss-commercial-posters.md"
@@ -35230,6 +36682,11 @@
       "subject": "04-knowledge/units/places/constantinople.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/iron-age-and-byzantium.md"
+    },
+    {
+      "subject": "04-knowledge/units/places/dakar-lagos-accra-urban-centers.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/peripheral-capitalism-amin.md"
     },
     {
       "subject": "04-knowledge/units/places/mohenjo-daro.md",
@@ -35562,6 +37019,11 @@
       "object": "../../structure/topics/ottoman-late-industrialization.md"
     },
     {
+      "subject": "04-knowledge/units/works/banania-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
+    },
+    {
       "subject": "04-knowledge/units/works/banjo-typeface-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/typography-peignot.md"
@@ -35747,6 +37209,11 @@
       "object": "../../structure/topics/palestine-arabic-printing-culture.md"
     },
     {
+      "subject": "04-knowledge/units/works/black-head-trademark-1886-1913.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
+    },
+    {
       "subject": "04-knowledge/units/works/black-square.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-vitebsk-art-school.md"
@@ -35800,6 +37267,11 @@
       "subject": "04-knowledge/units/works/bombardier-snowmobile.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bombardier-snowmobile-quebec-exception.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/bon-ami-cleaner-ad.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-trademarks-labels.md"
     },
     {
       "subject": "04-knowledge/units/works/boomerang.md",
@@ -35932,6 +37404,11 @@
       "object": "../../structure/topics/australia-home-design-womens-work.md"
     },
     {
+      "subject": "04-knowledge/units/works/calabash-craft-nigeria.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-blacksmithing-boatbuilding.md"
+    },
+    {
       "subject": "04-knowledge/units/works/calico-textile.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mughal-india-craft.md"
@@ -35970,6 +37447,11 @@
       "subject": "04-knowledge/units/works/cantilever-chair-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dutch-functionalism.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/cape-dutch-furniture.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cape-furniture-silverware.md"
     },
     {
       "subject": "04-knowledge/units/works/caravel.md",
@@ -36090,6 +37572,11 @@
       "subject": "04-knowledge/units/works/chair-caning.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/cubism-collage-synthesis.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/chaka-print-label.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-trademarks-labels.md"
     },
     {
       "subject": "04-knowledge/units/works/char-schneider.md",
@@ -36557,6 +38044,11 @@
       "object": "../../structure/topics/us-streamlined-trains.md"
     },
     {
+      "subject": "04-knowledge/units/works/duchscher-press-palm-oil.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palm-oil-processing-machines.md"
+    },
+    {
       "subject": "04-knowledge/units/works/east-coast-joys-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-railway-design.md"
@@ -36755,6 +38247,11 @@
       "subject": "04-knowledge/units/works/f17-chair-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/norway-industrial-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/fabric-labels-africa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-trademarks-labels.md"
     },
     {
       "subject": "04-knowledge/units/works/fiatur-lingotto-ch27.md",
@@ -37427,6 +38924,11 @@
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/works/italian-colonial-architecture-asmarra.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/italian-north-africa-colonialism.md"
+    },
+    {
       "subject": "04-knowledge/units/works/italian-railway-3701.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italian-transport-design.md"
@@ -37562,6 +39064,11 @@
       "object": "../../structure/topics/bauhaus-dessau-products.md"
     },
     {
+      "subject": "04-knowledge/units/works/kano-cloth-nigeria.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-entrepreneurs-east-africa.md"
+    },
+    {
       "subject": "04-knowledge/units/works/karl-arnold-caricature.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/standardisation-debate.md"
@@ -37610,6 +39117,11 @@
       "subject": "04-knowledge/units/works/keep-these-off-the-usa.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wwi-american-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/kenya-blacksmiths-vehicle-parts.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-blacksmithing-boatbuilding.md"
     },
     {
       "subject": "04-knowledge/units/works/kino-fot-cover.md",
@@ -38112,6 +39624,11 @@
       "object": "../../structure/topics/trademarks-logos.md"
     },
     {
+      "subject": "04-knowledge/units/works/miller-hand-press-pioneer-oil-mill.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palm-oil-processing-machines.md"
+    },
+    {
       "subject": "04-knowledge/units/works/ming-blue-white-porcelain.md",
       "predicate": "produced_via",
       "object": "../procedures/jingdezhen-modular-production.md"
@@ -38260,6 +39777,11 @@
       "subject": "04-knowledge/units/works/nieuport-11.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wwi-aviation-pioneers.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/nigeria-sawmill-furniture-factory.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-entrepreneurs-east-africa.md"
     },
     {
       "subject": "04-knowledge/units/works/night-mail-poster-ch23.md",
@@ -38787,6 +40309,11 @@
       "object": "../../structure/topics/bauhaus-meyer-mies.md"
     },
     {
+      "subject": "04-knowledge/units/works/rava-nomad-furniture.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/rava-colonial-design.md"
+    },
+    {
       "subject": "04-knowledge/units/works/rea-rural-posters.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-government-poster-projects.md"
@@ -39037,6 +40564,11 @@
       "object": "../../structure/topics/japanese-craft-and-arms.md"
     },
     {
+      "subject": "04-knowledge/units/works/sewing-machine-nupe.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tourism-art-graburn.md"
+    },
+    {
       "subject": "04-knowledge/units/works/sewing-machine.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-home-office.md"
@@ -39110,6 +40642,11 @@
       "subject": "04-knowledge/units/works/snail-room.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/art-nouveau-abroad.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/somali-syllabary-1921.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-syllabaries.md"
     },
     {
       "subject": "04-knowledge/units/works/sommerfeld-house-ch21.md",
@@ -39242,6 +40779,11 @@
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/works/sunlight-soap-ad-1906.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
+    },
+    {
       "subject": "04-knowledge/units/works/sunshine-units-kitchen.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-design-museums-schools.md"
@@ -39332,6 +40874,11 @@
       "object": "../../structure/topics/chinese-modular-production.md"
     },
     {
+      "subject": "04-knowledge/units/works/tetzer-ink-black-child-ad.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
+    },
+    {
       "subject": "04-knowledge/units/works/the-restless-woman-set-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/uam-and-werkbund-1930.md"
@@ -39345,6 +40892,11 @@
       "subject": "04-knowledge/units/works/third-international-monument.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-constructivism-monument.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/thomas-christopher-falck-coffee-pot.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cape-furniture-silverware.md"
     },
     {
       "subject": "04-knowledge/units/works/thonet-chair-no14.md",
@@ -39390,6 +40942,11 @@
       "subject": "04-knowledge/units/works/torten-housing-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bauhaus-meyer-mies.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/tower-of-light-johannesburg.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/johannesburg-empire-exhibition.md"
     },
     {
       "subject": "04-knowledge/units/works/trans-iranian-railway.md",
@@ -39752,6 +41309,11 @@
       "object": "../../structure/topics/ottoman-print-calligraphy.md"
     },
     {
+      "subject": "04-knowledge/units/publications/african-newspapers-french-moroccan.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bantu-world-newspaper.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/agitation-advertising-manifesto.md",
       "predicate": "authored_by",
       "object": "../persons/mayakovsky-ch20.md"
@@ -39895,6 +41457,11 @@
       "subject": "04-knowledge/units/publications/bangkok-recorder.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/siam-printing-publishing.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/bantu-world-founding.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bantu-world-newspaper.md"
     },
     {
       "subject": "04-knowledge/units/publications/basantak.md",
@@ -40385,6 +41952,11 @@
       "subject": "04-knowledge/units/publications/essai-nouvelle-typographie.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-typography.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/ethiopian-multilingual-press.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bantu-world-newspaper.md"
     },
     {
       "subject": "04-knowledge/units/publications/ettelaat-newspaper.md",
@@ -40992,6 +42564,16 @@
       "object": "../../structure/topics/monotype-and-british-typography.md"
     },
     {
+      "subject": "04-knowledge/units/publications/moravian-mission-umshumayeli.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-printing-mission-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/moroccan-carpet-catalogue-1923-1934.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ricard-moroccan-carpets.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/mots-en-liberte-futuristes.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/futurist-typography-words-in-freedom.md"
@@ -41015,6 +42597,11 @@
       "subject": "04-knowledge/units/publications/muveszi-ipar.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/austria-hungary-craft.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/negro-world-newspaper-africa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/garveyism-african-business.md"
     },
     {
       "subject": "04-knowledge/units/publications/nejmensi-byt-ch25.md",
@@ -41297,6 +42884,11 @@
       "object": "../../structure/topics/egypt-press-magazines-books.md"
     },
     {
+      "subject": "04-knowledge/units/publications/s-f-nadel-black-byzantium.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/nupe-handicraft-bida.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/saga-books.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/japanese-print-and-script.md"
@@ -41507,6 +43099,16 @@
       "object": "../../structure/topics/orphism-calligramme.md"
     },
     {
+      "subject": "04-knowledge/units/publications/trowell-african-art-book-1937.md",
+      "predicate": "authored_by",
+      "object": "../persons/margaret-trowell.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/trowell-african-art-book-1937.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/trowell-african-art-education.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/true-principles-pointed-architecture.md",
       "predicate": "authored_by",
       "object": "../persons/augustus-pugin.md"
@@ -41632,6 +43234,11 @@
       "object": "../../structure/topics/amsterdam-school-and-wendingen.md"
     },
     {
+      "subject": "04-knowledge/units/publications/workers-herald-1923.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bantu-world-newspaper.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/world-futurist-reconstruction-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-futurism-crafts.md"
@@ -41702,6 +43309,11 @@
       "object": "../../structure/topics/stone-tool-making.md"
     },
     {
+      "subject": "04-knowledge/units/terms/achimota-african-artifacts-as-symbols.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/achimota-college.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/ad-photo-rise.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-advertising.md"
@@ -41737,9 +43349,24 @@
       "object": "../../structure/topics/africa-colonialism-weapons.md"
     },
     {
+      "subject": "04-knowledge/units/terms/african-agriculture-resistance-plough.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-blacksmithing-boatbuilding.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/african-apprenticeship.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/africa-material-culture.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/african-craft-international-market.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/east-west-africa-handicrafts.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/african-economic-independence-limits.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-economic-nationalism.md"
     },
     {
       "subject": "04-knowledge/units/terms/african-gendered-craft.md",
@@ -41750,6 +43377,16 @@
       "subject": "04-knowledge/units/terms/african-household-objects.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/africa-material-culture.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/african-oral-literacy-arabic.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-printing-mission-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/african-syllabary-inventions.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-syllabaries.md"
     },
     {
       "subject": "04-knowledge/units/terms/afro-cuban-magazine-covers.md",
@@ -41772,6 +43409,11 @@
       "object": "../../structure/topics/soviet-october-revolution-propaganda.md"
     },
     {
+      "subject": "04-knowledge/units/terms/airline-posters-africa-1919.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colonial-tourism-posters.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/aldine-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/renaissance-type-design.md"
@@ -41780,6 +43422,11 @@
       "subject": "04-knowledge/units/terms/allegory-and-satire.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-1905-revolution-satire.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/amasumpa-zulu-decoration.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/zulu-handicrafts.md"
     },
     {
       "subject": "04-knowledge/units/terms/american-aesthetic-lack.md",
@@ -41987,9 +43634,24 @@
       "object": "../../structure/topics/british-appliances-and-lighting.md"
     },
     {
+      "subject": "04-knowledge/units/terms/bamum-kingdom-script.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bamum-script-njoya.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/banausoi.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/greek-craft-and-invention.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/bantu-world-professional-training.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bantu-world-newspaper.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/bantu-world-women-photo-contest.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bantu-world-newspaper.md"
     },
     {
       "subject": "04-knowledge/units/terms/bauhaus-brigade-ch21.md",
@@ -42055,6 +43717,16 @@
       "subject": "04-knowledge/units/terms/bireme.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ships-and-cities.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/black-press-south-africa-pioneer.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/black-press-south-africa.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/blackened-white-soap-ad.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
     },
     {
       "subject": "04-knowledge/units/terms/blast-manifesto-typography.md",
@@ -42347,6 +44019,11 @@
       "object": "../../structure/topics/colonial-imperialism-exhibitions.md"
     },
     {
+      "subject": "04-knowledge/units/terms/cocoa-advertising-african-youth.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/colbert-system.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-royal-manufacture.md"
@@ -42372,14 +44049,44 @@
       "object": "../../structure/topics/colombia-panama-hat-craft.md"
     },
     {
+      "subject": "04-knowledge/units/terms/colonial-boundaries-legacy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colonial-africa-overview.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colonial-craft-education-policy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-handcraft-schools.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colonial-labor-tax-regime.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/africa-colonial-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/colonial-newspaper-layout.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/colonial-press-and-newspapers.md"
     },
     {
+      "subject": "04-knowledge/units/terms/colonial-official-publications-portuguese.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-printing-mission-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colonial-railway-extractive.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/africa-colonial-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/colonial-raw-material-demand.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/colonial-imperialism-exhibitions.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colonial-rule-system-africa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colonial-africa-overview.md"
     },
     {
       "subject": "04-knowledge/units/terms/colonial-stereotype-ch23.md",
@@ -42390,6 +44097,16 @@
       "subject": "04-knowledge/units/terms/colonial-stereotype-trademarks-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/trademarks-logos.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colonial-tourism-purposes.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colonial-tourism-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/colonial-urbanization-africa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/peripheral-capitalism-amin.md"
     },
     {
       "subject": "04-knowledge/units/terms/colour-lithography.md",
@@ -42445,6 +44162,11 @@
       "subject": "04-knowledge/units/terms/cpr-tourism-system.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/cpr-promotion.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/craft-quality-social-relations.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tourism-art-graburn.md"
     },
     {
       "subject": "04-knowledge/units/terms/cromberger-pablos-press.md",
@@ -42577,6 +44299,11 @@
       "object": "../../structure/topics/dutch-functionalism.md"
     },
     {
+      "subject": "04-knowledge/units/terms/east-west-handicraft-production.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/east-west-africa-handicrafts.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/ecole-du-meuble-curriculum.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ecole-du-meuble-curriculum-quebec.md"
@@ -42650,6 +44377,16 @@
       "subject": "04-knowledge/units/terms/estridentismo.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-book-design-estridentismo.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/etal-photo-montage-brochures.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/european-trade-company-emblem.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-trademarks-labels.md"
     },
     {
       "subject": "04-knowledge/units/terms/exhibitions-beyond-britain.md",
@@ -42755,6 +44492,16 @@
       "subject": "04-knowledge/units/terms/french-craft-division.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/continental-court-craft.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/french-language-colonial-education.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-printing-mission-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/french-north-africa-craft-policy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/french-north-africa-craft-policy.md"
     },
     {
       "subject": "04-knowledge/units/terms/french-rail-design-program-ch22.md",
@@ -42880,6 +44627,11 @@
       "subject": "04-knowledge/units/terms/goa-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/americas-manuscripts-and-print.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/gold-diamond-white-consumer-class.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/cape-furniture-silverware.md"
     },
     {
       "subject": "04-knowledge/units/terms/good-neighbor-policy.md",
@@ -43012,6 +44764,11 @@
       "object": "../../structure/topics/india-railways-deindustrialization.md"
     },
     {
+      "subject": "04-knowledge/units/terms/indian-artisan-apprenticeship.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/indian-artisans-east-africa.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/indo-european-furniture.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mughal-india-craft.md"
@@ -43085,6 +44842,11 @@
       "subject": "04-knowledge/units/terms/italian-modernist-graphic-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-modernist-graphic.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/italian-native-craft-policy-France-model.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/libyan-indigenous-art-office.md"
     },
     {
       "subject": "04-knowledge/units/terms/italy-industrial-growth-1900.md",
@@ -43427,6 +45189,11 @@
       "object": "../../structure/topics/gorrell-report-design-promotion.md"
     },
     {
+      "subject": "04-knowledge/units/terms/missionary-craft-training.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-handcraft-schools.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/modern-visual-language-transition.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/modern-design-context-1900.md"
@@ -43462,6 +45229,11 @@
       "object": "../../structure/topics/italian-industrialisation-montessori.md"
     },
     {
+      "subject": "04-knowledge/units/terms/moroccan-carpet-craft-restructuring.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ricard-moroccan-carpets.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/mosselprom.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-advertising-packaging.md"
@@ -43485,6 +45257,11 @@
       "subject": "04-knowledge/units/terms/muteferrika-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-calligraphy-and-print.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/native-training-schools-hybrid-products.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/zulu-handicrafts.md"
     },
     {
       "subject": "04-knowledge/units/terms/nature-of-gothic.md",
@@ -43522,6 +45299,11 @@
       "object": "../../structure/topics/new-frankfurt-housing.md"
     },
     {
+      "subject": "04-knowledge/units/terms/new-generation-french-poster-artists-1920s.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/orientalism-north-africa-poster.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/new-typography-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/new-typography-and-ptt.md"
@@ -43555,6 +45337,11 @@
       "subject": "04-knowledge/units/terms/nordic-graphic-context-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/nordic-graphic-design-overview.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/north-african-arab-ad-images.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/european-ads-african-images.md"
     },
     {
       "subject": "04-knowledge/units/terms/novecento-art-movement-ch27.md",
@@ -43620,6 +45407,11 @@
       "subject": "04-knowledge/units/terms/ordinator.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/signs-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/orientalism-north-africa-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/orientalism-north-africa-poster.md"
     },
     {
       "subject": "04-knowledge/units/terms/orion-air-conditioning-ch23.md",
@@ -43695,6 +45487,11 @@
       "subject": "04-knowledge/units/terms/palestine-arabic-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/palestine-arabic-printing-culture.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/palm-oil-mill-social-impact.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palm-oil-processing-machines.md"
     },
     {
       "subject": "04-knowledge/units/terms/papier-colle.md",
@@ -43890,6 +45687,11 @@
       "subject": "04-knowledge/units/terms/quick-start-campaign-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-automobile-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/rava-craft-revival-against-folklore.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/rava-colonial-design.md"
     },
     {
       "subject": "04-knowledge/units/terms/readymade.md",
@@ -44107,6 +45909,16 @@
       "object": "../../structure/topics/south-africa-colonial-mining.md"
     },
     {
+      "subject": "04-knowledge/units/terms/south-africa-graphic-advertising.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-trademarks-labels.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/south-africa-manufacturing-culture.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/south-africa-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/south-kensington-model.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/nz-design-education.md"
@@ -44300,6 +46112,11 @@
       "subject": "04-knowledge/units/terms/trireme.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ships-and-cities.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/trowell-policy-conflict.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/trowell-african-art-education.md"
     },
     {
       "subject": "04-knowledge/units/terms/tughra.md",
@@ -44532,9 +46349,24 @@
       "object": "../../structure/topics/palestine-zionist-graphic-biblical-style.md"
     },
     {
+      "subject": "04-knowledge/units/terms/zulu-traditional-handicrafts.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/zulu-handicrafts.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/zurich-dada-kandinsky-influence.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dada-decline-legacy.md"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/african-blacksmithing-imported-iron.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-blacksmithing-boatbuilding.md"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/african-boatbuilding-canoes.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-blacksmithing-boatbuilding.md"
     },
     {
       "subject": "04-knowledge/units/procedures/african-metal-iron-craft.md",
@@ -44660,6 +46492,11 @@
       "subject": "04-knowledge/units/procedures/newengland-axe-scythe.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/colonial-tools-and-furniture.md"
+    },
+    {
+      "subject": "04-knowledge/units/procedures/nupe-pottery-women.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/nupe-handicraft-bida.md"
     },
     {
       "subject": "04-knowledge/units/procedures/ormolu-gilding.md",
@@ -44842,6 +46679,11 @@
       "object": "../../structure/topics/palestine-british-mandate-balfour.md"
     },
     {
+      "subject": "04-knowledge/units/events/bamum-script-destruction.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bamum-script-njoya.md"
+    },
+    {
       "subject": "04-knowledge/units/events/barcelona-1929-exhibition-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/spain-1929-exhibition-modern-architecture.md"
@@ -44865,6 +46707,11 @@
       "subject": "04-knowledge/units/events/belgium-1935-expo-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/belgium-1930s-design-exhibitions.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/berlin-conference-1884.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/colonial-africa-overview.md"
     },
     {
       "subject": "04-knowledge/units/events/blast-issue-two-war.md",
@@ -44962,6 +46809,11 @@
       "object": "../../structure/topics/canada-display-design-exhibitions.md"
     },
     {
+      "subject": "04-knowledge/units/events/casablanca-franco-moroccan-fair-1915.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/lyabti-morocco-protectorate.md"
+    },
+    {
       "subject": "04-knowledge/units/events/centennial-exposition-1876.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-exhibitions.md"
@@ -45000,6 +46852,11 @@
       "subject": "04-knowledge/units/events/colombia-thousand-days-war-panama.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/colombia-coffee-economy-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/colonial-development-act-1929.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/africa-colonial-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/events/colonial-exposition-1931-ch22.md",
@@ -45237,6 +47094,11 @@
       "object": "../../structure/topics/iraq-midhat-pasha-modernization.md"
     },
     {
+      "subject": "04-knowledge/units/events/italian-colonial-expansion-africa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/italian-north-africa-colonialism.md"
+    },
+    {
       "subject": "04-knowledge/units/events/izmir-international-fair.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/turkey-state-exhibitions-consumption.md"
@@ -45250,6 +47112,11 @@
       "subject": "04-knowledge/units/events/japan-world-exhibitions.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/japan-design-education.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/johannesburg-empire-exhibition-1936.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/johannesburg-empire-exhibition.md"
     },
     {
       "subject": "04-knowledge/units/events/latam-publishing-boom.md",
@@ -45305,6 +47172,11 @@
       "subject": "04-knowledge/units/events/mexican-revolution-1910.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-porfiriato-revolution.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/milan-triennale-1940-colonial.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/rava-colonial-design.md"
     },
     {
       "subject": "04-knowledge/units/events/modern-art-exhibition-1928-ch23.md",
@@ -45652,6 +47524,11 @@
       "object": "../../structure/topics/germany-nazi-graphic-exhibitions.md"
     },
     {
+      "subject": "04-knowledge/units/events/tripoli-trade-fair.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tripoli-trade-fair.md"
+    },
+    {
       "subject": "04-knowledge/units/events/turkey-1927-industry-incentive-law.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/kemal-ataturk-secular-reforms.md"
@@ -45737,6 +47614,11 @@
       "object": "../../structure/topics/werkbund-craft-industry-debate.md"
     },
     {
+      "subject": "04-knowledge/units/events/west-african-national-council-1920.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/african-economic-nationalism.md"
+    },
+    {
       "subject": "04-knowledge/units/events/worlds-fair-national-pavilions.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-new-york-worlds-fair.md"
@@ -45760,6 +47642,21 @@
       "subject": "04-knowledge/structure/themes/artefact-form.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/objects-systems-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/johannesburg-empire-exhibition.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/rava-colonial-design.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/tripoli-trade-fair.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
     },
     {
       "subject": "04-knowledge/structure/topics/levant-fair-zionist-exhibitions.md",
@@ -46177,6 +48074,71 @@
       "object": "04-knowledge/structure/dimensions/materials-craft-manufacture.md"
     },
     {
+      "subject": "04-knowledge/structure/topics/cape-furniture-silverware.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/zulu-handicrafts.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/dube-ohange-institute.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/balbo-muslim-art-school.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/libyan-indigenous-art-office.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/moroccan-vocational-schools.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/ricard-moroccan-carpets.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/jonnart-algeria-crafts.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/african-handcraft-schools.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/african-blacksmithing-boatbuilding.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/indian-artisans-east-africa.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/nupe-handicraft-bida.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/east-west-africa-handicrafts.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
       "subject": "04-knowledge/structure/topics/arabia-yemen-shipbuilding-crafts.md",
       "predicate": "part_of_theme",
       "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
@@ -46470,6 +48432,56 @@
       "subject": "04-knowledge/structure/themes/defining-design.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/design-knowledge-concepts.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/italian-north-africa-colonialism.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/lyabti-morocco-protectorate.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/french-north-africa-craft-policy.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/african-economic-nationalism.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/garveyism-african-business.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/trowell-african-art-education.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/achimota-college.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/tourism-art-graburn.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/peripheral-capitalism-amin.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/colonial-africa-overview.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
     },
     {
       "subject": "04-knowledge/structure/topics/palestine-british-mandate-balfour.md",
@@ -47227,6 +49239,31 @@
       "object": "04-knowledge/structure/dimensions/objects-systems-design.md"
     },
     {
+      "subject": "04-knowledge/structure/topics/south-africa-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/palm-oil-processing-machines.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/african-entrepreneurs-east-africa.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/mayerowitz-ibadan-craft.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/africa-colonial-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
       "subject": "04-knowledge/structure/topics/iran-reza-shah-industrialization.md",
       "predicate": "part_of_theme",
       "object": "04-knowledge/structure/themes/engineering-systems.md"
@@ -47855,6 +49892,56 @@
       "subject": "04-knowledge/structure/themes/writing-and-lettering.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/visual-information-symbols.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/european-ads-african-images.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/orientalism-north-africa-poster.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/colonial-tourism-posters.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/african-trademarks-labels.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/bantu-world-newspaper.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/black-press-south-africa.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/bamum-script-njoya.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/african-syllabaries.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/ethiopian-printing-menelik.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/african-printing-mission-press.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
     },
     {
       "subject": "04-knowledge/structure/topics/iran-printing-publishing.md",

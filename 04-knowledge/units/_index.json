@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-09",
-  "count": 3546,
-  "source_backed": 3534,
+  "count": 3692,
+  "source_backed": 3680,
   "draft": 12,
   "cards": [
     {
@@ -545,6 +545,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/allidina-visram.md",
+      "type": "person",
+      "title": "阿里迪纳·卫斯兰",
+      "name_en": "Allidina Visram",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "african-entrepreneurs-east-africa"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/almada-negreiros-ch27.md",
       "type": "person",
       "title": "阿尔马达·尼格瑞若斯",
@@ -953,6 +965,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/anthony-hopkins-craft-survival.md",
+      "type": "person",
+      "title": "安东尼·霍普金斯",
+      "name_en": "Anthony Hopkins",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-blacksmithing-boatbuilding"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/anton-stankowski-ch24.md",
       "type": "person",
       "title": "安东·斯坦科夫斯基",
@@ -1166,6 +1190,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "dada-publications-visuals"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/arsene-alexandre-native-art-survey.md",
+      "type": "person",
+      "title": "亚森·亚历山大",
+      "name_en": "Arsène Alexandre",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "jonnart-algeria-crafts"
       ]
     },
     {
@@ -2033,6 +2069,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/carlo-enrico-rava.md",
+      "type": "person",
+      "title": "卡洛·恩里科·拉瓦",
+      "name_en": "Carlo Enrico Rava",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "rava-colonial-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/carlos-ibanez.md",
       "type": "person",
       "title": "卡洛斯·伊瓦涅斯",
@@ -2270,6 +2318,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "australia-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/charles-jonnart-algeria.md",
+      "type": "person",
+      "title": "查尔斯-塞勒斯汀·杰拉德",
+      "name_en": "Charles-Celéstin Jonnart",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "jonnart-algeria-crafts"
       ]
     },
     {
@@ -2714,6 +2774,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "american-aesthetic-standards"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/dana-hale-african-images-advertising.md",
+      "type": "person",
+      "title": "丹纳·希尔",
+      "name_en": "Dana S. Hale",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
       ]
     },
     {
@@ -3761,6 +3833,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/eugene-delacroix-orientalism.md",
+      "type": "person",
+      "title": "欧仁·德拉克罗瓦",
+      "name_en": "Eugène Delacroix",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "orientalism-north-africa-poster"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/eugene-gaillard-ch17.md",
       "type": "person",
       "title": "尤金·盖拉德",
@@ -3917,6 +4001,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/felice-nori-roman-pavilion.md",
+      "type": "person",
+      "title": "菲利斯·诺里",
+      "name_en": "Felice Nori",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "tripoli-trade-fair"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/felix-summerly.md",
       "type": "person",
       "title": "费列克斯·萨默利（科尔笔名）",
@@ -3926,6 +4022,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "summerly-art-manufactures"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/female-poster-artists-north-africa.md",
+      "type": "person",
+      "title": "北非女性海报艺术家",
+      "name_en": "Women Poster Artists in North Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "orientalism-north-africa-poster"
       ]
     },
     {
@@ -4433,6 +4541,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/frederick-pedlar-trade-marks.md",
+      "type": "person",
+      "title": "弗里德里克·潘德拉",
+      "name_en": "Frederick Pedlar",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-trademarks-labels"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/frederick-taylor-ch21.md",
       "type": "person",
       "title": "弗雷德里克·温斯洛·泰勒",
@@ -4925,6 +5045,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/georges-taboureau-sandy-hook.md",
+      "type": "person",
+      "title": "乔治斯·塔博瑞安",
+      "name_en": "Georges Taboureau (Sandy Hook)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "orientalism-north-africa-poster"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/georges-tremblay-rugs.md",
       "type": "person",
       "title": "乔治·爱德华·特伦布莱",
@@ -5114,6 +5246,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "italy-commercial-graphic"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/gino-boccasile-moretto.md",
+      "type": "person",
+      "title": "基诺·博卡赛尔",
+      "name_en": "Gino Boccasile",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
       ]
     },
     {
@@ -5669,6 +5813,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/h-v-mayerowitz.md",
+      "type": "person",
+      "title": "H. V. 迈耶罗维茨",
+      "name_en": "H. V. Meyerowitz",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "mayerowitz-ibadan-craft"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/hal-woolf-ch23.md",
       "type": "person",
       "title": "哈尔·伍尔夫",
@@ -5906,6 +6062,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "australia-tourism-imagery-walkabout"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/harry-davis-ceramics-gold-coast.md",
+      "type": "person",
+      "title": "哈里·戴维斯",
+      "name_en": "Harry Davis",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "mayerowitz-ibadan-craft"
       ]
     },
     {
@@ -6641,6 +6809,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/hugo-d-alesi-cgt-poster.md",
+      "type": "person",
+      "title": "雨果·阿莱西",
+      "name_en": "Hugo d'Alesi",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "orientalism-north-africa-poster"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/hugo-junkers.md",
       "type": "person",
       "title": "雨果·容克斯",
@@ -6674,6 +6854,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "islamic-calligraphy"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/ibrahim-njoya.md",
+      "type": "person",
+      "title": "易卜拉欣·恩乔亚国王",
+      "name_en": "King Ibrahim Njoya",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bamum-script-njoya"
       ]
     },
     {
@@ -6821,6 +7013,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/j-b-danquah-self-help.md",
+      "type": "person",
+      "title": "J. B. 丹卡",
+      "name_en": "J. B. Danquah",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "african-economic-nationalism"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/j-carlos-brazilian-caricature.md",
       "type": "person",
       "title": "J.卡洛斯",
@@ -6926,6 +7130,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "fashion-and-eileen-gray"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/jacques-majorelle-poster-artist.md",
+      "type": "person",
+      "title": "雅屈埃·马若雷勒",
+      "name_en": "Jacques Majorelle",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "orientalism-north-africa-poster"
       ]
     },
     {
@@ -7433,6 +7649,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/jennifer-robinson-exhibition-critique.md",
+      "type": "person",
+      "title": "詹尼弗·罗宾逊",
+      "name_en": "Jennifer Robinson",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "johannesburg-empire-exhibition"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/jens-bang-ch26.md",
       "type": "person",
       "title": "詹森·邦",
@@ -7442,6 +7670,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "denmark-silver-ceramics-glass"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/joao-dos-santos-albasani.md",
+      "type": "person",
+      "title": "桑托斯·阿尔帕萨尼",
+      "name_en": "João dos Santos Albasani",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bantu-world-newspaper"
       ]
     },
     {
@@ -7574,6 +7814,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "ocean-liners"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/john-dube-ohlange.md",
+      "type": "person",
+      "title": "约翰·杜比",
+      "name_en": "John Langalibalele Dube",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "dube-ohange-institute"
       ]
     },
     {
@@ -7742,6 +7994,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "arts-and-crafts-ideas"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/john-tengo-jabavu-imvo.md",
+      "type": "person",
+      "title": "约翰·坦恩格·伽巴乌",
+      "name_en": "John Tengo Jabavu",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "black-press-south-africa"
       ]
     },
     {
@@ -8561,6 +8825,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/kenneth-king-indian-artisans.md",
+      "type": "person",
+      "title": "肯尼思·金",
+      "name_en": "Kenneth King",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "indian-artisans-east-africa"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/kenneth-noxon.md",
       "type": "person",
       "title": "肯尼思·诺克森",
@@ -9245,6 +9521,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/louis-hubert-lyautey.md",
+      "type": "person",
+      "title": "路易斯-赫伯特·利奥泰",
+      "name_en": "Louis-Hubert Lyautey",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "lyabti-morocco-protectorate"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/louis-kalff-ch24.md",
       "type": "person",
       "title": "路易斯·卡尔夫",
@@ -9857,6 +10145,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/marcus-garvey.md",
+      "type": "person",
+      "title": "马库斯·加维",
+      "name_en": "Marcus Garvey",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "garveyism-african-business"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/margaret-calkin-james-ch23.md",
       "type": "person",
       "title": "玛格丽特·詹姆斯",
@@ -9890,6 +10190,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "australia-arts-crafts-textiles"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/margaret-trowell.md",
+      "type": "person",
+      "title": "玛格丽特·特罗韦尔",
+      "name_en": "Margaret Trowell",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "trowell-african-art-education"
       ]
     },
     {
@@ -10034,6 +10346,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "british-ceramics-textiles-carpets"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/marius-vachon-art-industries.md",
+      "type": "person",
+      "title": "马里乌斯·瓦尚",
+      "name_en": "Marius Vachon",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "jonnart-algeria-crafts"
       ]
     },
     {
@@ -10325,6 +10649,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/michael-cardew-pottery.md",
+      "type": "person",
+      "title": "迈克尔·卡迪尤",
+      "name_en": "Michael Cardew",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "mayerowitz-ibadan-craft"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/michael-thonet.md",
       "type": "person",
       "title": "迈克尔·索耐特",
@@ -10334,6 +10670,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "austrian-bentwood"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/michel-bouchaud-west-africa-poster.md",
+      "type": "person",
+      "title": "米歇尔·波查德",
+      "name_en": "Michel Bouchaud",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "orientalism-north-africa-poster"
       ]
     },
     {
@@ -10670,6 +11018,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "soviet-textile-fashion-ceramics"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/nelson-graburn-tourist-art.md",
+      "type": "person",
+      "title": "纳尔逊·格拉伯恩",
+      "name_en": "Nelson Graburn",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "tourism-art-graburn"
       ]
     },
     {
@@ -11861,6 +12221,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/plaatje-editorship-activism.md",
+      "type": "person",
+      "title": "普拉特耶的编辑与社会活动",
+      "name_en": "Plaatje's Editorship and Activism",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "black-press-south-africa"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/polykleitos.md",
       "type": "person",
       "title": "波留克列特斯（Polykleitos）",
@@ -11930,6 +12302,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "belgium-art-nouveau"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/prosper-ricard.md",
+      "type": "person",
+      "title": "普洛斯珀·里卡德",
+      "name_en": "Prosper Ricard",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ricard-moroccan-carpets"
       ]
     },
     {
@@ -12521,6 +12905,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/roger-benjamin-hamid-irbouh.md",
+      "type": "person",
+      "title": "本杰明与伊尔布",
+      "name_en": "Roger Benjamin and Hamid Irbouh",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ricard-moroccan-carpets"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/roger-fry.md",
       "type": "person",
       "title": "罗杰·弗莱",
@@ -12710,6 +13106,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "us-textiles"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/samir-amin-peripheral-capitalism.md",
+      "type": "person",
+      "title": "萨米尔·阿明",
+      "name_en": "Samir Amin",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "peripheral-capitalism-amin"
       ]
     },
     {
@@ -13046,6 +13454,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "lacerba-sofici-cangiullo"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/solomon-plaatje.md",
+      "type": "person",
+      "title": "所罗门·普拉特耶",
+      "name_en": "Solomon Tshekisho Plaatje",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "black-press-south-africa"
       ]
     },
     {
@@ -14105,6 +14525,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/w-essuman-gwira-palm-oil-machine.md",
+      "type": "person",
+      "title": "W. 安苏明·维拉",
+      "name_en": "W. Essuman Gwira",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "palm-oil-processing-machines"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/w-o-bentley-ch23.md",
       "type": "person",
       "title": "W.O.宾利",
@@ -14571,6 +15003,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/william-lever-store-nigeria.md",
+      "type": "person",
+      "title": "威廉姆·利华",
+      "name_en": "William Lever",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-blacksmithing-boatbuilding"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/william-morris-motors-ch23.md",
       "type": "person",
       "title": "威廉·莫里斯（汽车）",
@@ -14662,6 +15106,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "british-railway-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/winifried-tete-ansa.md",
+      "type": "person",
+      "title": "温弗里德·特特-恩萨",
+      "name_en": "Winifried Tete-Ansa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "african-economic-nationalism"
       ]
     },
     {
@@ -14878,6 +15334,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "eastern-europe-art-nouveau"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/achimota-college-founding.md",
+      "type": "institution",
+      "title": "阿奇莫塔学院",
+      "name_en": "Achimota College",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "achimota-college"
       ]
     },
     {
@@ -15469,6 +15937,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/basel-mission-gold-coast.md",
+      "type": "institution",
+      "title": "崇真会黄金海岸机构",
+      "name_en": "Basel Mission on the Gold Coast",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-handcraft-schools"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/bassett-gray-ch23.md",
       "type": "institution",
       "title": "巴西特-格雷",
@@ -15587,6 +16067,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/berhanena-salam-press.md",
+      "type": "institution",
+      "title": "光与和平出版社",
+      "name_en": "Berhanena Salam Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "ethiopian-printing-menelik"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/bezalel-school-founding.md",
       "type": "institution",
       "title": "贝扎雷工艺美术学校",
@@ -15632,6 +16124,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "us-cranbrook-black-mountain"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/black-star-line.md",
+      "type": "institution",
+      "title": "黑人之星航线",
+      "name_en": "Black Star Line",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "garveyism-african-business"
       ]
     },
     {
@@ -16028,6 +16532,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "italy-futurism-crafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/casablanca-school-fine-arts.md",
+      "type": "institution",
+      "title": "卡萨布兰卡美术学院",
+      "name_en": "Casablanca School of Fine Arts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "moroccan-vocational-schools"
       ]
     },
     {
@@ -16821,6 +17337,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/duros-furniture-ospop VAT.md",
+      "type": "institution",
+      "title": "杜洛斯公司",
+      "name_en": "Duros Company",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "johannesburg-empire-exhibition"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/dutch-ptt-ch24.md",
       "type": "institution",
       "title": "荷兰邮局（PTT）",
@@ -17133,6 +17661,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/etal-libya-tourism-1935.md",
+      "type": "institution",
+      "title": "利比亚旅游业与酒店协会",
+      "name_en": "Ente Turistico Alberghiero della Libia (ETAL)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/ethiopian-government-press-menelik.md",
+      "type": "institution",
+      "title": "孟尼利克二世政府出版社",
+      "name_en": "Menelik II's Government Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "ethiopian-printing-menelik"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/etp-ch27.md",
       "type": "institution",
       "title": "ETP（技术广告代理公司）",
@@ -17358,6 +17910,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "art-deco-style-and-workshops"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/french-colonial-tourism-poster-institutions.md",
+      "type": "institution",
+      "title": "法属殖民旅游海报机构",
+      "name_en": "French Colonial Tourism Poster Institutions",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "colonial-tourism-posters"
       ]
     },
     {
@@ -18849,6 +19413,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/lethuli-morija-mission-presses.md",
+      "type": "institution",
+      "title": "勒弗戴尔与莫里亚传教出版社",
+      "name_en": "Lovedale and Morija Mission Presses",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-printing-mission-press"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/lewitt-him-ch23.md",
       "type": "institution",
       "title": "莱维特-黑姆",
@@ -18882,6 +19458,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "aesthetic-movement"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/libyan-tourism-hotel-association.md",
+      "type": "institution",
+      "title": "利比亚旅游和酒店协会",
+      "name_en": "Libyan Tourism and Hotel Association",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "balbo-muslim-art-school"
       ]
     },
     {
@@ -19065,6 +19653,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/lyautey-native-crafts-office-1918.md",
+      "type": "institution",
+      "title": "摩洛哥本土工艺工业办事处",
+      "name_en": "Native Crafts Industry Office in Morocco",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "lyabti-morocco-protectorate"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/madras-school-of-art.md",
       "type": "institution",
       "title": "马德拉斯艺术学校",
@@ -19086,6 +19686,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "poiret-atelier-martine"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/makerere-college.md",
+      "type": "institution",
+      "title": "马凯雷雷学院",
+      "name_en": "Makerere College",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-handcraft-schools"
       ]
     },
     {
@@ -19377,6 +19989,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/mission-presses-africa.md",
+      "type": "institution",
+      "title": "传教出版社",
+      "name_en": "Mission Presses in Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-printing-mission-press"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/monotype-corporation-ch23.md",
       "type": "institution",
       "title": "蒙纳公司",
@@ -19398,6 +20022,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "canada-print-media"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/morocco-vocational-schools-1930.md",
+      "type": "institution",
+      "title": "摩洛哥职业学校",
+      "name_en": "Vocational Schools in Morocco",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "moroccan-vocational-schools"
       ]
     },
     {
@@ -19461,6 +20097,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/muslim-school-indigenous-arts-crafts.md",
+      "type": "institution",
+      "title": "穆斯林本土艺术和手工艺学校",
+      "name_en": "Muslim School of Indigenous Arts and Crafts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "balbo-muslim-art-school"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/n-w-ayer.md",
       "type": "institution",
       "title": "N.W.艾尔父子广告公司",
@@ -19494,6 +20142,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "australia-arts-and-crafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/native-art-office-algeria.md",
+      "type": "institution",
+      "title": "阿尔及利亚本土艺术办公室",
+      "name_en": "Native Art Office in Algeria",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "jonnart-algeria-crafts"
       ]
     },
     {
@@ -19626,6 +20286,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "germany-nazi-propaganda"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/nupe-guild-crafts.md",
+      "type": "institution",
+      "title": "努佩行会",
+      "name_en": "Nupe Craft Guilds",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "nupe-handicraft-bida"
       ]
     },
     {
@@ -20394,6 +21066,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "british-commercial-illustration-humour"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/san-nc-anc.md",
+      "type": "institution",
+      "title": "南非原住民国民大会",
+      "name_en": "South African Native National Congress",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "south-africa-industrialization"
       ]
     },
     {
@@ -21345,6 +22029,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/ufficio-governativo-arti-applicate-indigene.md",
+      "type": "institution",
+      "title": "本土应用艺术政府办公室",
+      "name_en": "Ufficio Governativo delle Arti Applicate Indigene",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "libyan-indigenous-art-office"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/unicorn-press.md",
       "type": "institution",
       "title": "独角兽出版社",
@@ -21366,6 +22062,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "isokon-and-british-modern-furniture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/united-africa-company.md",
+      "type": "institution",
+      "title": "非洲联合公司",
+      "name_en": "United Africa Company",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-blacksmithing-boatbuilding"
       ]
     },
     {
@@ -21657,6 +22365,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/west-african-craft-research-institute.md",
+      "type": "institution",
+      "title": "西非艺术工业与社会科学研究所",
+      "name_en": "West African Institute of Art, Industry and Social Science",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "mayerowitz-ibadan-craft"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/westinghouse-company.md",
       "type": "institution",
       "title": "威斯汀豪斯电气公司",
@@ -21849,6 +22569,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/zulu-christian-industrial-school.md",
+      "type": "institution",
+      "title": "祖鲁基督教工业学校",
+      "name_en": "Zulu Christian Industrial School",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "dube-ohange-institute"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/zurich-applied-arts-school-ch24.md",
       "type": "institution",
       "title": "苏黎世应用艺术学校",
@@ -21918,6 +22650,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "iron-age-and-byzantium"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/places/dakar-lagos-accra-urban-centers.md",
+      "type": "place",
+      "title": "达喀尔与西非城市中心",
+      "name_en": "Dakar and West African Urban Centers",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "peripheral-capitalism-amin"
       ]
     },
     {
@@ -22603,6 +23347,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/banania-poster.md",
+      "type": "work",
+      "title": "巴纳尼阿海报",
+      "name_en": "Banania Poster",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/banjo-typeface-ch22.md",
       "type": "work",
       "title": "班卓琴体",
@@ -22925,6 +23681,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/black-head-trademark-1886-1913.md",
+      "type": "work",
+      "title": "黑人头像商标",
+      "name_en": "Black Head Trademarks (1886-1913)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/black-square.md",
       "type": "work",
       "title": "《黑方块》",
@@ -23006,6 +23774,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "bombardier-snowmobile-quebec-exception"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/bon-ami-cleaner-ad.md",
+      "type": "work",
+      "title": "Bon Ami 清洁剂广告",
+      "name_en": "Bon Ami Cleaner Advertisement",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-trademarks-labels"
       ]
     },
     {
@@ -23238,6 +24018,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/calabash-craft-nigeria.md",
+      "type": "work",
+      "title": "尼日利亚葫芦器皿",
+      "name_en": "Nigerian Calabash Vessels",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-blacksmithing-boatbuilding"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/calico-textile.md",
       "type": "work",
       "title": "卡利科白棉布",
@@ -23307,6 +24099,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "dutch-functionalism"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/cape-dutch-furniture.md",
+      "type": "work",
+      "title": "开普荷兰式家具",
+      "name_en": "Cape Dutch Furniture",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "cape-furniture-silverware"
       ]
     },
     {
@@ -23511,6 +24315,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "cubism-collage-synthesis"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/chaka-print-label.md",
+      "type": "work",
+      "title": "查卡印刷标签",
+      "name_en": "Chaka Print Label",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-trademarks-labels"
       ]
     },
     {
@@ -24366,6 +25182,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/duchscher-press-palm-oil.md",
+      "type": "work",
+      "title": "duchscher 压油机",
+      "name_en": "Duchscher Oil Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "palm-oil-processing-machines"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/east-coast-joys-ch23.md",
       "type": "work",
       "title": "东海岸愉悦系列",
@@ -24711,6 +25539,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "norway-industrial-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/fabric-labels-africa.md",
+      "type": "work",
+      "title": "非洲面料标签",
+      "name_en": "African Fabric Labels",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-trademarks-labels"
       ]
     },
     {
@@ -25914,6 +26754,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/italian-colonial-architecture-asmarra.md",
+      "type": "work",
+      "title": "阿斯马拉殖民建筑",
+      "name_en": "Asmara Colonial Architecture",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "italian-north-africa-colonialism"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/italian-railway-3701.md",
       "type": "work",
       "title": "3701号机车与「牛」机车",
@@ -26143,6 +26995,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/kano-cloth-nigeria.md",
+      "type": "work",
+      "title": "卡诺布",
+      "name_en": "Kano Cloth",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "african-entrepreneurs-east-africa"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/karl-arnold-caricature.md",
       "type": "work",
       "title": "卡尔·阿诺德 standardization 漫画",
@@ -26212,6 +27076,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "wwi-american-posters"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/kenya-blacksmiths-vehicle-parts.md",
+      "type": "work",
+      "title": "肯尼亚铁匠车辆部件",
+      "name_en": "Kenyan Blacksmiths' Vehicle Parts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-blacksmithing-boatbuilding"
       ]
     },
     {
@@ -27020,6 +27896,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/miller-hand-press-pioneer-oil-mill.md",
+      "type": "work",
+      "title": "米勒手动压油机与先锋油磨",
+      "name_en": "Miller Hand Press and Pioneer Oil Mill",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "palm-oil-processing-machines"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/ming-blue-white-porcelain.md",
       "type": "work",
       "title": "明代青花瓷",
@@ -27281,6 +28169,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "wwi-aviation-pioneers"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/nigeria-sawmill-furniture-factory.md",
+      "type": "work",
+      "title": "拉各斯锯木厂家具",
+      "name_en": "Lagos Sawmill Furniture",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "african-entrepreneurs-east-africa"
       ]
     },
     {
@@ -28220,6 +29120,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/rava-nomad-furniture.md",
+      "type": "work",
+      "title": "拉瓦游牧家具",
+      "name_en": "Rava's Nomadic Furniture",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "rava-colonial-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/rea-rural-posters.md",
       "type": "work",
       "title": "农村电气化管理局招贴",
@@ -28713,6 +29625,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/sewing-machine-nupe.md",
+      "type": "work",
+      "title": "努佩缝纫机",
+      "name_en": "Sewing Machines among the Nupe",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "tourism-art-graburn"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/sewing-machine.md",
       "type": "work",
       "title": "缝纫机",
@@ -28818,6 +29742,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "art-nouveau-abroad"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/somali-syllabary-1921.md",
+      "type": "work",
+      "title": "索马里语音节表",
+      "name_en": "Somali Syllabary (1921)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-syllabaries"
       ]
     },
     {
@@ -29097,6 +30033,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/sunlight-soap-ad-1906.md",
+      "type": "work",
+      "title": "1906年阳光肥皂广告",
+      "name_en": "Sunlight Soap Advertisement (1906)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/sunshine-units-kitchen.md",
       "type": "work",
       "title": "阳光单位厨房设备",
@@ -29277,6 +30225,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/tetzer-ink-black-child-ad.md",
+      "type": "work",
+      "title": "Tetzer墨水黑人儿童商标",
+      "name_en": "Tetzer Ink Black Child Trademark",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/the-restless-woman-set-ch22.md",
       "type": "work",
       "title": "《无情的女人》电影道具",
@@ -29298,6 +30258,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "soviet-constructivism-monument"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/thomas-christopher-falck-coffee-pot.md",
+      "type": "work",
+      "title": "法尔克咖啡壶",
+      "name_en": "Thomas Christopher Falck Coffee Pot",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "cape-furniture-silverware"
       ]
     },
     {
@@ -29382,6 +30354,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "bauhaus-meyer-mies"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/tower-of-light-johannesburg.md",
+      "type": "work",
+      "title": "灯塔",
+      "name_en": "The Tower of Light",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "johannesburg-empire-exhibition"
       ]
     },
     {
@@ -30079,6 +31063,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/african-newspapers-french-moroccan.md",
+      "type": "publication",
+      "title": "法属北非阿拉伯语报纸",
+      "name_en": "Arabic Newspapers in French North Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bantu-world-newspaper"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/agitation-advertising-manifesto.md",
       "type": "publication",
       "title": "《鼓动与广告》",
@@ -30316,6 +31312,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "siam-printing-publishing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/bantu-world-founding.md",
+      "type": "publication",
+      "title": "《班图世界》",
+      "name_en": "Bantu World",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bantu-world-newspaper"
       ]
     },
     {
@@ -31238,6 +32246,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "french-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/ethiopian-multilingual-press.md",
+      "type": "publication",
+      "title": "埃塞俄比亚多种语言报纸",
+      "name_en": "Multilingual Ethiopian Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bantu-world-newspaper"
       ]
     },
     {
@@ -32297,6 +33317,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/moravian-mission-umshumayeli.md",
+      "type": "publication",
+      "title": "《新闻发布者》",
+      "name_en": "Umshumayeli Wendaba",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-printing-mission-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/moroccan-carpet-catalogue-1923-1934.md",
+      "type": "publication",
+      "title": "摩洛哥地毯产品目录",
+      "name_en": "Moroccan Carpet Product Catalogue",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ricard-moroccan-carpets"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/mots-en-liberte-futuristes.md",
       "type": "publication",
       "title": "《未来主义自由之言》",
@@ -32354,6 +33398,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "austria-hungary-craft"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/negro-world-newspaper-africa.md",
+      "type": "publication",
+      "title": "《黑人世界》",
+      "name_en": "Negro World",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "garveyism-african-business"
       ]
     },
     {
@@ -32885,6 +33941,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/s-f-nadel-black-byzantium.md",
+      "type": "publication",
+      "title": "《黑色拜占庭》",
+      "name_en": "Black Byzantium",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "nupe-handicraft-bida"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/saga-books.md",
       "type": "publication",
       "title": "左贺版《伊势物语》",
@@ -33305,6 +34373,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/trowell-african-art-book-1937.md",
+      "type": "publication",
+      "title": "《非洲艺术与手工艺》",
+      "name_en": "African Art and Craft in the School",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "trowell-african-art-education"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/true-principles-pointed-architecture.md",
       "type": "publication",
       "title": "《尖顶或基督教建筑的真正原理》（1841）",
@@ -33509,6 +34589,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/workers-herald-1923.md",
+      "type": "publication",
+      "title": "《工人先驱》",
+      "name_en": "Workers' Herald",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bantu-world-newspaper"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/world-futurist-reconstruction-ch27.md",
       "type": "publication",
       "title": "《世界的未来主义重建》",
@@ -33617,6 +34709,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/achimota-african-artifacts-as-symbols.md",
+      "type": "term",
+      "title": "阿奇莫塔非洲器物符号化",
+      "name_en": "African Artifacts as Symbols at Achimota",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "achimota-college"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/ad-photo-rise.md",
       "type": "term",
       "title": "广告摄影的兴起",
@@ -33701,6 +34805,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/african-agriculture-resistance-plough.md",
+      "type": "term",
+      "title": "非洲农业耕作抵制",
+      "name_en": "African Agricultural Resistance to the Plough",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-blacksmithing-boatbuilding"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/african-apprenticeship.md",
       "type": "term",
       "title": "非洲学徒制与性别分工",
@@ -33710,6 +34826,30 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "africa-material-culture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/african-craft-international-market.md",
+      "type": "term",
+      "title": "非洲手工业与国际市场",
+      "name_en": "African Crafts and the International Market",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "east-west-africa-handicrafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/african-economic-independence-limits.md",
+      "type": "term",
+      "title": "非洲经济独立的局限",
+      "name_en": "Limits of African Economic Independence",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "african-economic-nationalism"
       ]
     },
     {
@@ -33734,6 +34874,30 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "africa-material-culture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/african-oral-literacy-arabic.md",
+      "type": "term",
+      "title": "非洲口头传统与阿拉伯文读写",
+      "name_en": "Oral Tradition and Arabic Literacy in Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-printing-mission-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/african-syllabary-inventions.md",
+      "type": "term",
+      "title": "非洲音节文字",
+      "name_en": "African Syllabaries",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-syllabaries"
       ]
     },
     {
@@ -33785,6 +34949,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/airline-posters-africa-1919.md",
+      "type": "term",
+      "title": "非洲航空旅游海报",
+      "name_en": "Airline Tourism Posters in Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "colonial-tourism-posters"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/aldine-press.md",
       "type": "term",
       "title": "阿尔丁出版社",
@@ -33806,6 +34982,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "soviet-1905-revolution-satire"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/amasumpa-zulu-decoration.md",
+      "type": "term",
+      "title": "阿姆萨姆帕",
+      "name_en": "Amasumpa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "zulu-handicrafts"
       ]
     },
     {
@@ -34289,6 +35477,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/bamum-kingdom-script.md",
+      "type": "term",
+      "title": "巴姆穆文字",
+      "name_en": "Bamum Script",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bamum-script-njoya"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/banausoi.md",
       "type": "term",
       "title": "banausoi（希腊手工匠人）",
@@ -34298,6 +35498,30 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "greek-craft-and-invention"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/bantu-world-professional-training.md",
+      "type": "term",
+      "title": "《班图世界》专业编辑部",
+      "name_en": "Bantu World's Professional Newsroom",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bantu-world-newspaper"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/bantu-world-women-photo-contest.md",
+      "type": "term",
+      "title": "《班图世界》妇女版面与选美",
+      "name_en": "Bantu World's Women's Page and Beauty Contest",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bantu-world-newspaper"
       ]
     },
     {
@@ -34442,6 +35666,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "ships-and-cities"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/black-press-south-africa-pioneer.md",
+      "type": "term",
+      "title": "南非黑人报纸先驱",
+      "name_en": "Pioneer Black Press in South Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "black-press-south-africa"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/blackened-white-soap-ad.md",
+      "type": "term",
+      "title": "「洗白」黑人广告",
+      "name_en": "Black-to-White Soap Advertising",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
       ]
     },
     {
@@ -35081,6 +36329,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/cocoa-advertising-african-youth.md",
+      "type": "term",
+      "title": "可可广告中的非洲青年",
+      "name_en": "African Youth in Cocoa Advertising",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/colbert-system.md",
       "type": "term",
       "title": "科博特国家制造体系",
@@ -35141,6 +36401,42 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/colonial-boundaries-legacy.md",
+      "type": "term",
+      "title": "殖民边界遗产",
+      "name_en": "Colonial Boundary Legacy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "colonial-africa-overview"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/colonial-craft-education-policy.md",
+      "type": "term",
+      "title": "殖民手工艺教育政策",
+      "name_en": "Colonial Craft Education Policy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-handcraft-schools"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/colonial-labor-tax-regime.md",
+      "type": "term",
+      "title": "殖民劳工与赋税制度",
+      "name_en": "Colonial Labor and Tax Regime",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "africa-colonial-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/colonial-newspaper-layout.md",
       "type": "term",
       "title": "殖民地报纸版面",
@@ -35153,6 +36449,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/colonial-official-publications-portuguese.md",
+      "type": "term",
+      "title": "葡萄牙官方出版物",
+      "name_en": "Portuguese Official Publications",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-printing-mission-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/colonial-railway-extractive.md",
+      "type": "term",
+      "title": "殖民掠夺性铁路",
+      "name_en": "Extractive Colonial Railways",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "africa-colonial-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/colonial-raw-material-demand.md",
       "type": "term",
       "title": "殖民地原材料渴求",
@@ -35162,6 +36482,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "colonial-imperialism-exhibitions"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/colonial-rule-system-africa.md",
+      "type": "term",
+      "title": "非洲殖民统治体系",
+      "name_en": "Colonial Rule System in Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "colonial-africa-overview"
       ]
     },
     {
@@ -35186,6 +36518,30 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "trademarks-logos"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/colonial-tourism-purposes.md",
+      "type": "term",
+      "title": "殖民旅游目的",
+      "name_en": "Purposes of Colonial Tourism",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "colonial-tourism-posters"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/colonial-urbanization-africa.md",
+      "type": "term",
+      "title": "殖民城市化",
+      "name_en": "Colonial Urbanization in Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "peripheral-capitalism-amin"
       ]
     },
     {
@@ -35318,6 +36674,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "cpr-promotion"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/craft-quality-social-relations.md",
+      "type": "term",
+      "title": "手工业质量的社会维系",
+      "name_en": "Social Maintenance of Craft Quality",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "tourism-art-graburn"
       ]
     },
     {
@@ -35633,6 +37001,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/east-west-handicraft-production.md",
+      "type": "term",
+      "title": "东非西非手工业体系",
+      "name_en": "Handicraft Systems in East and West Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "east-west-africa-handicrafts"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/ecole-du-meuble-curriculum.md",
       "type": "term",
       "title": "家具学院课程",
@@ -35798,6 +37178,30 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "mexico-book-design-estridentismo"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/etal-photo-montage-brochures.md",
+      "type": "term",
+      "title": "ETAL摄影蒙太奇宣传",
+      "name_en": "ETAL Photomontage Publicity",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/european-trade-company-emblem.md",
+      "type": "term",
+      "title": "欧洲贸易公司徽章",
+      "name_en": "European Trading Company Emblems",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-trademarks-labels"
       ]
     },
     {
@@ -36038,6 +37442,30 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "continental-court-craft"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/french-language-colonial-education.md",
+      "type": "term",
+      "title": "法语殖民教育",
+      "name_en": "French-Language Colonial Education",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-printing-mission-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/french-north-africa-craft-policy.md",
+      "type": "term",
+      "title": "法属北非工艺政策",
+      "name_en": "French Craft Policy in North Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "french-north-africa-craft-policy"
       ]
     },
     {
@@ -36351,6 +37779,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/gold-diamond-white-consumer-class.md",
+      "type": "term",
+      "title": "黄金钻石与白人消费阶层",
+      "name_en": "Gold, Diamonds and a White Consumer Class",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "cape-furniture-silverware"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/good-neighbor-policy.md",
       "type": "term",
       "title": "睦邻政策",
@@ -36639,6 +38079,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/indian-artisan-apprenticeship.md",
+      "type": "term",
+      "title": "印度工匠学徒制",
+      "name_en": "Indian Artisan Apprenticeship",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "indian-artisans-east-africa"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/indo-european-furniture.md",
       "type": "term",
       "title": "印欧风格家具",
@@ -36804,6 +38256,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "italy-modernist-graphic"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/italian-native-craft-policy-France-model.md",
+      "type": "term",
+      "title": "意大利土著手工艺政策",
+      "name_en": "Italian Native Craft Policy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "libyan-indigenous-art-office"
       ]
     },
     {
@@ -37539,6 +39003,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/missionary-craft-training.md",
+      "type": "term",
+      "title": "传教士手工艺培训",
+      "name_en": "Missionary Craft Training",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-handcraft-schools"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/modern-visual-language-transition.md",
       "type": "term",
       "title": "新现代视觉语言",
@@ -37611,6 +39087,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/moroccan-carpet-craft-restructuring.md",
+      "type": "term",
+      "title": "摩洛哥地毯工艺重组",
+      "name_en": "Moroccan Carpet Craft Restructuring",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ricard-moroccan-carpets"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/mosselprom.md",
       "type": "term",
       "title": "莫塞普罗姆",
@@ -37656,6 +39144,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "ottoman-calligraphy-and-print"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/native-training-schools-hybrid-products.md",
+      "type": "term",
+      "title": "本土培训学校混合产品",
+      "name_en": "Hybrid Products of Native Training Schools",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "zulu-handicrafts"
       ]
     },
     {
@@ -37743,6 +39243,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/new-generation-french-poster-artists-1920s.md",
+      "type": "term",
+      "title": "20年代法国新一代旅游海报",
+      "name_en": "New Generation of French Tourism Poster Artists (1920s)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "orientalism-north-africa-poster"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/new-typography-ch24.md",
       "type": "term",
       "title": "“新版面”运动",
@@ -37824,6 +39336,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "nordic-graphic-design-overview"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/north-african-arab-ad-images.md",
+      "type": "term",
+      "title": "北非阿拉伯人广告形象",
+      "name_en": "Images of North African Arabs in Advertising",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "european-ads-african-images"
       ]
     },
     {
@@ -37932,6 +39456,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "signs-and-lettering"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/orientalism-north-africa-posters.md",
+      "type": "term",
+      "title": "北非东方主义海报",
+      "name_en": "Orientalist Posters of North Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "orientalism-north-africa-poster"
       ]
     },
     {
@@ -38100,6 +39636,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "palestine-arabic-printing-culture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/palm-oil-mill-social-impact.md",
+      "type": "term",
+      "title": "榨油坊社会影响",
+      "name_en": "Social Impact of Oil Mills",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "palm-oil-processing-machines"
       ]
     },
     {
@@ -38547,6 +40095,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/rava-craft-revival-against-folklore.md",
+      "type": "term",
+      "title": "拉瓦反对民俗主题",
+      "name_en": "Rava's Rejection of Folklore Themes",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "rava-colonial-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/readymade.md",
       "type": "term",
       "title": "现成品（readymades）",
@@ -38952,6 +40512,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "south-africa-colonial-mining"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/south-africa-graphic-advertising.md",
+      "type": "term",
+      "title": "南非图形广告",
+      "name_en": "Graphic Advertising in South Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "african-trademarks-labels"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/south-africa-manufacturing-culture.md",
+      "type": "term",
+      "title": "南非制造业文化",
+      "name_en": "Manufacturing Culture in South Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "south-africa-industrialization"
       ]
     },
     {
@@ -39384,6 +40968,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "ships-and-cities"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/trowell-policy-conflict.md",
+      "type": "term",
+      "title": "特罗韦尔与英国政策冲突",
+      "name_en": "Trowell's Conflict with British Policy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "trowell-african-art-education"
       ]
     },
     {
@@ -39903,6 +41499,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/zulu-traditional-handicrafts.md",
+      "type": "term",
+      "title": "祖鲁传统手工艺",
+      "name_en": "Zulu Traditional Handicrafts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "zulu-handicrafts"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/zurich-dada-kandinsky-influence.md",
       "type": "term",
       "title": "苏黎世达达与表现主义影响",
@@ -39912,6 +41520,30 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "dada-decline-legacy"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/procedures/african-blacksmithing-imported-iron.md",
+      "type": "procedure",
+      "title": "非洲锻造业与进口铁",
+      "name_en": "African Blacksmithing and Imported Iron",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-blacksmithing-boatbuilding"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/procedures/african-boatbuilding-canoes.md",
+      "type": "procedure",
+      "title": "非洲独木舟与制船工艺",
+      "name_en": "African Canoe and Boatbuilding",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "african-blacksmithing-boatbuilding"
       ]
     },
     {
@@ -40174,6 +41806,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "colonial-tools-and-furniture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/procedures/nupe-pottery-women.md",
+      "type": "procedure",
+      "title": "努佩女性制陶",
+      "name_en": "Nupe Women's Pottery",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "nupe-handicraft-bida"
       ]
     },
     {
@@ -40561,6 +42205,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/bamum-script-destruction.md",
+      "type": "event",
+      "title": "巴姆穆印刷系统被毁",
+      "name_en": "Destruction of the Bamum Printing System",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bamum-script-njoya"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/barcelona-1929-exhibition-ch24.md",
       "type": "event",
       "title": "1929年巴塞罗那国际展览",
@@ -40628,6 +42284,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "belgium-1930s-design-exhibitions"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/berlin-conference-1884.md",
+      "type": "event",
+      "title": "柏林会议",
+      "name_en": "Berlin Conference (1884)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "colonial-africa-overview"
       ]
     },
     {
@@ -40847,6 +42515,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/casablanca-franco-moroccan-fair-1915.md",
+      "type": "event",
+      "title": "卡萨布兰卡法国-摩洛哥展览会",
+      "name_en": "Casablanca Franco-Moroccan Fair (1915)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "lyabti-morocco-protectorate"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/centennial-exposition-1876.md",
       "type": "event",
       "title": "1876年费城百年博览会",
@@ -40940,6 +42620,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "colombia-coffee-economy-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/colonial-development-act-1929.md",
+      "type": "event",
+      "title": "1929年殖民地发展法案",
+      "name_en": "Colonial Development Act (1929)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "africa-colonial-industrialization"
       ]
     },
     {
@@ -41445,6 +43137,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/italian-colonial-expansion-africa.md",
+      "type": "event",
+      "title": "意大利北非殖民扩张",
+      "name_en": "Italian Colonial Expansion in North Africa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "italian-north-africa-colonialism"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/izmir-international-fair.md",
       "type": "event",
       "title": "伊兹密尔国际博览会",
@@ -41478,6 +43182,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "japan-design-education"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/johannesburg-empire-exhibition-1936.md",
+      "type": "event",
+      "title": "1936年约翰内斯堡帝国展览",
+      "name_en": "Johannesburg Empire Exhibition (1936)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "johannesburg-empire-exhibition"
       ]
     },
     {
@@ -41598,6 +43314,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "mexico-porfiriato-revolution"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/milan-triennale-1940-colonial.md",
+      "type": "event",
+      "title": "1940年米兰三年展殖民地设备展",
+      "name_en": "Colonial Equipment Exhibition at the 1940 Milan Triennale",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "rava-colonial-design"
       ]
     },
     {
@@ -42321,6 +44049,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/tripoli-trade-fair.md",
+      "type": "event",
+      "title": "的黎波里贸易展览会",
+      "name_en": "Tripoli Trade Fair",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "tripoli-trade-fair"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/turkey-1927-industry-incentive-law.md",
       "type": "event",
       "title": "1927年工业鼓励法",
@@ -42486,6 +44226,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "werkbund-craft-industry-debate"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/west-african-national-council-1920.md",
+      "type": "event",
+      "title": "英属西非国民议会首次会议",
+      "name_en": "First Meeting of the British West African National Congress (1920)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "african-economic-nationalism"
       ]
     },
     {

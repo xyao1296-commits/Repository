@@ -6,6 +6,9 @@ code: T5
 dimension: objects-systems-design
 status: proposed
 topics:
+  - ../topics/johannesburg-empire-exhibition.md
+  - ../topics/rava-colonial-design.md
+  - ../topics/tripoli-trade-fair.md
   - ../topics/levant-fair-zionist-exhibitions.md
   - ../topics/turkey-state-exhibitions-consumption.md
   - ../topics/australia-exhibition-pavilions-1939.md
@@ -162,3 +165,5 @@ topics:
 **第 31 章增补**：接入 [canada-furniture-centre-ontario-quebec](../topics/canada-furniture-centre-ontario-quebec.md)、[canada-institutional-metal-furniture](../topics/canada-institutional-metal-furniture.md)、[canada-licensed-modern-furniture-rohde-wright](../topics/canada-licensed-modern-furniture-rohde-wright.md)、[canada-metalsmiths-noxon](../topics/canada-metalsmiths-noxon.md)、[canada-industrial-arts-exhibition-1938](../topics/canada-industrial-arts-exhibition-1938.md)、[australia-exhibition-pavilions-1939](../topics/australia-exhibition-pavilions-1939.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 32 章增补**：接入 [turkey-state-exhibitions-consumption](../topics/turkey-state-exhibitions-consumption.md)、[levant-fair-zionist-exhibitions](../topics/levant-fair-zionist-exhibitions.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 33 章增补**：接入 [tripoli-trade-fair](../topics/tripoli-trade-fair.md)、[rava-colonial-design](../topics/rava-colonial-design.md)、[johannesburg-empire-exhibition](../topics/johannesburg-empire-exhibition.md)；新话题按来源分卡，不合并既有章节内容。

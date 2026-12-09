@@ -7,7 +7,7 @@
 | 路径 | 内容 |
 |---|---|
 | `01-domain/` | Domain / Dimension / Type / 命名与工作流契约 |
-| `02-sources/design-history-textbook/` | 第 1—32 章清洗后的逐字来源文本；`registry.yml` 为来源登记表 |
+| `02-sources/design-history-textbook/` | 第 1—33 章清洗后的逐字来源文本；`registry.yml` 为来源登记表 |
 | `03-processing/catalog/` | 各章准入分类账（admit / pending / reject） |
 | `03-processing/reports/` | 各章发现报告、补足台账、关系留白记录 |
 | `04-knowledge/units/` | 知识卡（8 类）与 `_index.json` |
@@ -16,15 +16,15 @@
 | `04-knowledge/relations.json`、`graph.json` | 正式关系与图谱数据 |
 | `05-outputs/` | 树图、力导图及预览截图（可由数据重建） |
 | `scripts/` | 门禁、索引、图谱、判读与状态派生脚本 |
-| `scripts/chapters/` | 第 3—32 章清洗脚本、建卡脚本、tail 输出模块及分块校验脚本 |
+| `scripts/chapters/` | 第 3—33 章清洗脚本、建卡脚本、tail 输出模块及分块校验脚本 |
 | `scripts/maintenance/` | 搭建过程中的一次性修补与复查脚本（历史留档） |
 | `docs/` | 系统复查报告 |
 
 ## 数据现状（2026-12-09）
 
-- 真实卡 3534 张（`source_backed`），历史草稿卡 12 张（保留，不升级为事实）。
-- 证据行 11475 条，判读 11473 条（supported 9853 / partial 1620）。
-- 正式关系 614 条；4 维度 / 7 Theme / 619 Topic；`graph.json` 4164 节点 / 4779 边。
+- 真实卡 3680 张（`source_backed`），历史草稿卡 12 张（保留，不升级为事实）。
+- 证据行 12005 条，判读 12003 条（supported 10306 / partial 1697）。
+- 正式关系 620 条；4 维度 / 7 Theme / 660 Topic；`graph.json` 4351 节点 / 4972 边。
 - 全部门禁通过；17 条 WARN 为早期章节字段命名漂移，按「留档不降级」原则保留。
 - 图谱视图比 `relations.json` 少 1 条，端点为历史草稿卡 `hermann-muthesius → deutscher-werkbund`，保留不删。
 - 第 21 章「魏玛德国（1918—1933）」：清洗件 503 行，修复 18 处跨图片/图注/页码断句；新增 171 张卡、449 条证据/判读、17 个 Topic、72 条正式关系。引文行号按最终清洗件整体重映射；3 条方向不合规关系已按谓词域改为 person→institution 或 event→person，2 条无合规谓词的刊载/封面关系只留证据不建边。

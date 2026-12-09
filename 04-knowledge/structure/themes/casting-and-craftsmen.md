@@ -6,6 +6,19 @@ code: T4
 dimension: materials-craft-manufacture
 status: proposed
 topics:
+  - ../topics/cape-furniture-silverware.md
+  - ../topics/zulu-handicrafts.md
+  - ../topics/dube-ohange-institute.md
+  - ../topics/balbo-muslim-art-school.md
+  - ../topics/libyan-indigenous-art-office.md
+  - ../topics/moroccan-vocational-schools.md
+  - ../topics/ricard-moroccan-carpets.md
+  - ../topics/jonnart-algeria-crafts.md
+  - ../topics/african-handcraft-schools.md
+  - ../topics/african-blacksmithing-boatbuilding.md
+  - ../topics/indian-artisans-east-africa.md
+  - ../topics/nupe-handicraft-bida.md
+  - ../topics/east-west-africa-handicrafts.md
   - ../topics/arabia-yemen-shipbuilding-crafts.md
   - ../topics/palestine-arab-craftsmen-badran.md
   - ../topics/ashbee-arab-crafts-jerusalem.md
@@ -136,3 +149,5 @@ topics:
 **第 31 章增补**：接入 [quebec-craft-revival-small-production](../topics/quebec-craft-revival-small-production.md)、[ecole-du-meuble-curriculum-quebec](../topics/ecole-du-meuble-curriculum-quebec.md)、[quebec-crafts-revival-school](../topics/quebec-crafts-revival-school.md)、[australia-home-design-womens-work](../topics/australia-home-design-womens-work.md)、[australia-arts-crafts-textiles](../topics/australia-arts-crafts-textiles.md)、[new-zealand-arts-crafts-primary-industry](../topics/new-zealand-arts-crafts-primary-industry.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 32 章增补**：接入 [ottoman-carpet-export-industry](../topics/ottoman-carpet-export-industry.md)、[turkey-modern-furniture-kitchen](../topics/turkey-modern-furniture-kitchen.md)、[iraq-crafts-shipbuilding-oil](../topics/iraq-crafts-shipbuilding-oil.md)、[transjordan-crafts-school](../topics/transjordan-crafts-school.md)、[bezalel-jewish-style-crafts](../topics/bezalel-jewish-style-crafts.md)、[ashbee-arab-crafts-jerusalem](../topics/ashbee-arab-crafts-jerusalem.md)、[palestine-arab-craftsmen-badran](../topics/palestine-arab-craftsmen-badran.md)、[arabia-yemen-shipbuilding-crafts](../topics/arabia-yemen-shipbuilding-crafts.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 33 章增补**：接入 [east-west-africa-handicrafts](../topics/east-west-africa-handicrafts.md)、[nupe-handicraft-bida](../topics/nupe-handicraft-bida.md)、[indian-artisans-east-africa](../topics/indian-artisans-east-africa.md)、[african-blacksmithing-boatbuilding](../topics/african-blacksmithing-boatbuilding.md)、[african-handcraft-schools](../topics/african-handcraft-schools.md)、[jonnart-algeria-crafts](../topics/jonnart-algeria-crafts.md)、[ricard-moroccan-carpets](../topics/ricard-moroccan-carpets.md)、[moroccan-vocational-schools](../topics/moroccan-vocational-schools.md)、[libyan-indigenous-art-office](../topics/libyan-indigenous-art-office.md)、[balbo-muslim-art-school](../topics/balbo-muslim-art-school.md)、[dube-ohange-institute](../topics/dube-ohange-institute.md)、[zulu-handicrafts](../topics/zulu-handicrafts.md)、[cape-furniture-silverware](../topics/cape-furniture-silverware.md)；新话题按来源分卡，不合并既有章节内容。

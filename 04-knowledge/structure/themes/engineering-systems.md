@@ -6,6 +6,11 @@ code: T6
 dimension: objects-systems-design
 status: proposed
 topics:
+  - ../topics/south-africa-industrialization.md
+  - ../topics/palm-oil-processing-machines.md
+  - ../topics/african-entrepreneurs-east-africa.md
+  - ../topics/mayerowitz-ibadan-craft.md
+  - ../topics/africa-colonial-industrialization.md
   - ../topics/iran-reza-shah-industrialization.md
   - ../topics/persia-qajar-early-industrialization.md
   - ../topics/syria-lebanon-french-mandate-industry.md
@@ -213,3 +218,5 @@ topics:
 **第 31 章增补**：接入 [canada-wartime-production licensing](../topics/canada-wartime-production licensing.md)、[canada-radio-batteryless-rogers](../topics/canada-radio-batteryless-rogers.md)、[bombardier-snowmobile-quebec-exception](../topics/bombardier-snowmobile-quebec-exception.md)、[canada-agricultural-machinery](../topics/canada-agricultural-machinery.md)、[canada-automobile-early-inventors](../topics/canada-automobile-early-inventors.md)、[canada-transport-rail-air](../topics/canada-transport-rail-air.md)、[australia-government-industry-promotion](../topics/australia-government-industry-promotion.md)、[australia-transport-automotive](../topics/australia-transport-automotive.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 32 章增补**：接入 [ottoman-late-industrialization](../topics/ottoman-late-industrialization.md)、[egypt-colonial-industrialization](../topics/egypt-colonial-industrialization.md)、[palestine-industrialization](../topics/palestine-industrialization.md)、[syria-lebanon-french-mandate-industry](../topics/syria-lebanon-french-mandate-industry.md)、[persia-qajar-early-industrialization](../topics/persia-qajar-early-industrialization.md)、[iran-reza-shah-industrialization](../topics/iran-reza-shah-industrialization.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 33 章增补**：接入 [africa-colonial-industrialization](../topics/africa-colonial-industrialization.md)、[mayerowitz-ibadan-craft](../topics/mayerowitz-ibadan-craft.md)、[african-entrepreneurs-east-africa](../topics/african-entrepreneurs-east-africa.md)、[palm-oil-processing-machines](../topics/palm-oil-processing-machines.md)、[south-africa-industrialization](../topics/south-africa-industrialization.md)；新话题按来源分卡，不合并既有章节内容。

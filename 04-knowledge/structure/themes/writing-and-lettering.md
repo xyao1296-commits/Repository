@@ -6,6 +6,16 @@ code: T1
 dimension: visual-information-symbols
 status: proposed
 topics:
+  - ../topics/european-ads-african-images.md
+  - ../topics/orientalism-north-africa-poster.md
+  - ../topics/colonial-tourism-posters.md
+  - ../topics/african-trademarks-labels.md
+  - ../topics/bantu-world-newspaper.md
+  - ../topics/black-press-south-africa.md
+  - ../topics/bamum-script-njoya.md
+  - ../topics/african-syllabaries.md
+  - ../topics/ethiopian-printing-menelik.md
+  - ../topics/african-printing-mission-press.md
   - ../topics/iran-printing-publishing.md
   - ../topics/syria-lebanon-tourism-posters.md
   - ../topics/syria-lebanon-magazines-advertising.md
@@ -307,3 +317,5 @@ topics:
 **第 31 章增补**：接入 [canada-department-stores-art-moderne](../topics/canada-department-stores-art-moderne.md)、[quebec-handicraft-paysana-tremblay](../topics/quebec-handicraft-paysana-tremblay.md)、[canada-display-design-exhibitions](../topics/canada-display-design-exhibitions.md)、[canada-graphic-design-poster](../topics/canada-graphic-design-poster.md)、[canada-commercial-art-book-design](../topics/canada-commercial-art-book-design.md)、[canada-quebec-poster-cartier](../topics/canada-quebec-poster-cartier.md)、[australia-graphic-design-commercial-art](../topics/australia-graphic-design-commercial-art.md)、[australia-trademarks-packaging](../topics/australia-trademarks-packaging.md)、[australia-tourism-imagery-walkabout](../topics/australia-tourism-imagery-walkabout.md)、[australia-magazines-books](../topics/australia-magazines-books.md)、[australia-emergence-graphic-design](../topics/australia-emergence-graphic-design.md)、[new-zealand-graphic-design-magazines](../topics/new-zealand-graphic-design-magazines.md)、[new-zealand-posters-advertising](../topics/new-zealand-posters-advertising.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 32 章增补**：接入 [turkish-language-latin-alphabet](../topics/turkish-language-latin-alphabet.md)、[turkey-graphic-design-national-image](../topics/turkey-graphic-design-national-image.md)、[ihap-hulusi-gorey-commercial-art](../topics/ihap-hulusi-gorey-commercial-art.md)、[turkey-magazines-publishing](../topics/turkey-magazines-publishing.md)、[egypt-department-stores-consumer-culture](../topics/egypt-department-stores-consumer-culture.md)、[egypt-arabic-printing-calligraphy](../topics/egypt-arabic-printing-calligraphy.md)、[egypt-press-magazines-books](../topics/egypt-press-magazines-books.md)、[egypt-advertising-agencies](../topics/egypt-advertising-agencies.md)、[egypt-film-posters](../topics/egypt-film-posters.md)、[egypt-tourism-posters](../topics/egypt-tourism-posters.md)、[palestine-arabic-printing-culture](../topics/palestine-arabic-printing-culture.md)、[palestine-zionist-graphic-biblical-style](../topics/palestine-zionist-graphic-biblical-style.md)、[tel-aviv-commercial-graphic-design](../topics/tel-aviv-commercial-graphic-design.md)、[tel-aviv-film-posters](../topics/tel-aviv-film-posters.md)、[hebrew-typography-modernization](../topics/hebrew-typography-modernization.md)、[lebanon-printing-publishing](../topics/lebanon-printing-publishing.md)、[syria-lebanon-magazines-advertising](../topics/syria-lebanon-magazines-advertising.md)、[syria-lebanon-tourism-posters](../topics/syria-lebanon-tourism-posters.md)、[iran-printing-publishing](../topics/iran-printing-publishing.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 33 章增补**：接入 [african-printing-mission-press](../topics/african-printing-mission-press.md)、[ethiopian-printing-menelik](../topics/ethiopian-printing-menelik.md)、[african-syllabaries](../topics/african-syllabaries.md)、[bamum-script-njoya](../topics/bamum-script-njoya.md)、[black-press-south-africa](../topics/black-press-south-africa.md)、[bantu-world-newspaper](../topics/bantu-world-newspaper.md)、[african-trademarks-labels](../topics/african-trademarks-labels.md)、[colonial-tourism-posters](../topics/colonial-tourism-posters.md)、[orientalism-north-africa-poster](../topics/orientalism-north-africa-poster.md)、[european-ads-african-images](../topics/european-ads-african-images.md)；新话题按来源分卡，不合并既有章节内容。

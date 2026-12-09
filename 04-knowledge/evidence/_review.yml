@@ -49702,3 +49702,2280 @@ units/publications/iran-e-emruz-magazine:
     claim: 《今日伊朗》和《土耳其基马尔主义》（la Turquie Kamaliste）一样，希望表现伊朗现代化的强大形象
     outcome: partial
     reason: 原文含不确定或评价表述，按来源照录
+units/events/berlin-conference-1884:
+  claim-berlinconference1884-001:
+    claim: 1884年，由德国总理奥托·冯·俾斯麦（Otto Von Bismarck）主持召开的柏林会议（Berlin Conference），确定了欧洲强国瓜分非洲大陆的基本规则
+    outcome: supported
+    reason: 原文逐字支持
+  claim-berlinconference1884-002:
+    claim: 会议之后，英国获得了非洲南部部分地区、东部大部分地区以及西部部分地区的控制权
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-berlinconference1884-003:
+    claim: 法国控制了撒哈拉附属地区的西非以及马格里布地区（Maghreb），这包括阿尔及利亚（Algeria）、突尼斯（Tunisia）、摩洛哥（Morocco）
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colonial-rule-system-africa:
+  claim-colonialrulesystemafrica-004:
+    claim: 通过军事征服以及其他手段，他们建立了一个包括殖民地、保护国、委任国在内的统治体系，这使得列强获得了新非洲财富的决定权
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialrulesystemafrica-005:
+    claim: 葡萄牙是率先在非洲建立殖民地的欧洲国家，16世纪时于安哥拉（Angola）建立
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colonialrulesystemafrica-006:
+    claim: 1885年，比利时的利奥波德国王将非洲中部的刚果自由邦（Congo Free State）纳入其私人领地，1908年，刚果成为比利时的殖民地
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialrulesystemafrica-007:
+    claim: 最初，利比里亚（Liberia）是除埃塞俄比亚（Ethiopia）之外唯一保持领土独立的国家
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colonial-boundaries-legacy:
+  claim-colonialboundarieslegacy-008:
+    claim: 殖民地的领地划分边界，成为了之后非洲新独立国家的疆域依据
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialboundarieslegacy-009:
+    claim: 受殖民地经济政策的影响，越来越多的非洲人逐步参与到国际市场经济之中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialboundarieslegacy-010:
+    claim: 大多数人只是提供原材料或者在国外企业（如采矿业）担任劳工
+    outcome: supported
+    reason: 原文逐字支持
+units/events/colonial-development-act-1929:
+  claim-colonialdevelopmentact1929-011:
+    claim: 在英国，1929年通过了《殖民地发展法案》（the Colonial Development Act），但几乎没有一项资金用于本地工业
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colonialdevelopmentact1929-012:
+    claim: 直到1935年，若干东非殖民地的地方长官在一次伦敦会上，认为在殖民地推进工业化是不明智的行为，因为它会对英国依赖的农产品再加工产业造成危害
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colonialdevelopmentact1929-013:
+    claim: 直到1939年，殖民地发展基金只有百分之二用于殖民地制造业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialdevelopmentact1929-014:
+    claim: 由于担心殖民地制造商与其产生商业竞争，许多法国公司也反对非洲的工业化进程
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colonial-railway-extractive:
+  claim-colonialrailwayextractive-015:
+    claim: 在1870年至20世纪30年代期间，非洲铺设了数千英里的铁轨，其主要目的是确保任何偏远的地方或港口的原材料可以顺利运往欧洲
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialrailwayextractive-016:
+    claim: 运输路线建设多有利于出口市场的发展，而不是以促进殖民地内部贸易为目的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialrailwayextractive-017:
+    claim: 一些非洲人经过培训成为机修车间的技工，但欧洲人拥有并经营铁路
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colonial-labor-tax-regime:
+  claim-coloniallabortaxregime-018:
+    claim: 殖民主义的一个较为积极的影响体现在劳动力领域，即殖民国对殖民地奴隶制度的抵制
+    outcome: supported
+    reason: 原文逐字支持
+  claim-coloniallabortaxregime-019:
+    claim: 殖民者采用高压的劳工制度，以满足大规模的采矿、农业生产与铁路建设的需要，还对殖民地的项目征收沉重的赋税
+    outcome: supported
+    reason: 原文逐字支持
+  claim-coloniallabortaxregime-020:
+    claim: 将非洲的殖民主义与欧洲的工业革命所产生的影响进行对比，具有一定的意义，由此可以察觉到两个大陆之间存在的显著差异
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/samir-amin-peripheral-capitalism:
+  claim-samiraminperipheralcapitalism-021:
+    claim: 经济学家萨米尔·阿明（Samir Amin）引入了“外围资本主义”（peripheral capitalism）这一术语，来描述非洲的殖民经济体系
+    outcome: supported
+    reason: 原文逐字支持
+  claim-samiraminperipheralcapitalism-022:
+    claim: 他认为非洲高度融入世界资本主义市场，而内部发展程度却依然处于低级阶段
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-samiraminperipheralcapitalism-023:
+    claim: 与欧洲工业革命的主要区别在于，农业仍居于主导地位，农产品构成了非洲的主要出口商品
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colonial-urbanization-africa:
+  claim-colonialurbanizationafrica-024:
+    claim: 殖民主义导致了较大规模的城市化。19世纪末，大多数非洲人居住在小村庄或城镇
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialurbanizationafrica-025:
+    claim: 这种情况一致贯穿了整个20世纪二三十年代，这也正是非洲经济活动极速发展的时期
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colonialurbanizationafrica-026:
+    claim: 居住社区安置了数量可观的短期居住的欧洲管理人员，同时还为来自农村的在殖民地企业谋生的大批劳工提供租屋
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialurbanizationafrica-027:
+    claim: 在比利时刚果（Belgian Congo）和北罗得西亚（Northern Rhodesia）， 新城镇多位于矿场的周围，这更类似于欧洲的工业城镇
+    outcome: supported
+    reason: 原文逐字支持
+units/places/dakar-lagos-accra-urban-centers:
+  claim-dakarlagosaccraurbancenters-028:
+    claim: 塞内加尔首府达喀尔（Dakar）已经成为众多企业和商业活动的中心
+    outcome: supported
+    reason: 原文逐字支持
+  claim-dakarlagosaccraurbancenters-029:
+    claim: 这里在1939年以前约有半数以上工业属于法属西非企业
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-dakarlagosaccraurbancenters-030:
+    claim: 其他地区如拉各斯（Lagos）、阿克拉（Accra）、阿比让（Abidjan）、蒙巴萨（Mombasa）和内罗毕（Nairobi）等住居中心则发展成为了小型城市
+    outcome: supported
+    reason: 原文逐字支持
+  claim-dakarlagosaccraurbancenters-031:
+    claim: 至20世纪30年代时，除埃及的开罗之外，南非的约翰内斯堡（Maghreb）已经成为非洲最大、最国际化的城市
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/east-west-handicraft-production:
+  claim-eastwesthandicraftproduction-032:
+    claim: 沦为殖民地之前的东非和西非，手工业是以众多部落文化为特征的多元经济的核心
+    outcome: supported
+    reason: 原文逐字支持
+  claim-eastwesthandicraftproduction-033:
+    claim: 手工生产活动在紧密的亲属网络中进行，他们为家庭成员生产生活必需品，也与其他家庭相互交换
+    outcome: supported
+    reason: 原文逐字支持
+  claim-eastwesthandicraftproduction-034:
+    claim: 在部落中心，主顾可能是某位部落首领，手工业者需要制作更为精益求精的实用品或者仪式性的物品
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-eastwesthandicraftproduction-035:
+    claim: 这些物品通常使用该部落或者地区独特的图案进行装饰
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/african-craft-international-market:
+  claim-africancraftinternationalmarket-036:
+    claim: 一些手工业人员也参与 到更大的商业活动中，沿着各种交易线路，将多余的产品销售到遥远的市场
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africancraftinternationalmarket-037:
+    claim: 欧洲贸易商对富有殖民地土著原始生活色彩的手工制品产生兴趣；因此，非洲的面具、盾和矛等其他礼仪用品的贸易较为活跃
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africancraftinternationalmarket-038:
+    claim: 欧洲人对诸如农具、容器或编织草席等产品缺乏兴趣，而这些实用品则是许多非洲手工业者的主要产品
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/s-f-nadel-black-byzantium:
+  claim-sfnadelblackbyzantium-039:
+    claim: 在人类学家 S. F. 纳德尔（S. F. Nadel）的《黑色拜占庭》一书中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sfnadelblackbyzantium-040:
+    claim: 作者描述了至迟在 20 世纪 40 年代，尼日利亚的努佩人（Nupe）如何在当地进行手工生产的场景
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sfnadelblackbyzantium-041:
+    claim: 手工制品区别为行会组织生产和个体手工艺人制作两种
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sfnadelblackbyzantium-042:
+    claim: 大多数工匠都居住在努佩人最主要的市镇——比达（Bida）
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/nupe-guild-crafts:
+  claim-nupeguildcrafts-043:
+    claim: 行会协调多种工艺，如锻造、银器制作、编织、玻璃制作、珠饰、木制品以及木匠活
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nupeguildcrafts-044:
+    claim: 个体手工业包括裁缝、刺绣、皮革制品、草帽、染色、编席和编织篮子
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nupeguildcrafts-045:
+    claim: 纳德尔对行会内的合作做了两种模式的区分：一种是协同合作，另一种是共同在专用作坊里相对独立的工作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nupeguildcrafts-046:
+    claim: 家庭成员在作为作坊首领的年长亲属的教导下工作，并通过漫长的学徒制度进行训练
+    outcome: supported
+    reason: 原文逐字支持
+units/procedures/nupe-pottery-women:
+  claim-nupepotterywomen-047:
+    claim: 陶器主要由女性制作，在比达（Bida），陶工制作用于烹饪和存储的陶罐
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nupepotterywomen-048:
+    claim: 还有陶灯具和穆斯林沐浴用的小水罐
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nupepotterywomen-049:
+    claim: 努佩（Nupe）陶工的制陶技术秘不外宣，仅由母亲传授给女儿
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nupepotterywomen-050:
+    claim: 其他由女性从事的手工技艺，还有染织业与编织业
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/nelson-graburn-tourist-art:
+  claim-nelsongraburntouristart-051:
+    claim: 产品质量的标准由生产者和消费者共同维护
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nelsongraburntouristart-052:
+    claim: 当手工业者被要求面向国际市场经济时，更低标准的可能性随之增加，这是由于中间商在要求批量生产时，并不热衷对产品质量的相应关注
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-nelsongraburntouristart-053:
+    claim: 当与既有的产品与消费网络分离，手工业者开始制作的产品，被人类学家纳尔逊·格拉伯恩（Nelson Graburn）称为“旅游艺术”
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/craft-quality-social-relations:
+  claim-craftqualitysocialrelations-054:
+    claim: 手工业者与本地消费者之间拥有密切的家庭或社会关系，与那些把产品运到更遥远的市场进行销售的商人也存在私人关系
+    outcome: supported
+    reason: 原文逐字支持
+  claim-craftqualitysocialrelations-055:
+    claim: 这种关联使得产品质量得到了保障，同时也将产品纳入到强大的社会交换体系中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-craftqualitysocialrelations-056:
+    claim: 制造业的传统方式地位稳固，并抵制新的变化
+    outcome: supported
+    reason: 原文逐字支持
+  claim-craftqualitysocialrelations-057:
+    claim: 手工业者并不情愿进行可以提升效率并增加产量的现代化改进，因为手工制作本身就是他们的整体社会身份的一部分
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/sewing-machine-nupe:
+  claim-sewingmachinenupe-058:
+    claim: 此处有一个特例，即对缝纫机的热衷，尤其是努佩（Nupe）的年轻人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sewingmachinenupe-059:
+    claim: 这种缝纫业的机械化正是纳德尔（Nadel）著作中所叙述的现代工业化体系的早期佐证
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sewingmachinenupe-060:
+    claim: 在这个系统中，缝纫设备的购置与维护费用不得不被加入到产品的成本中
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/kenneth-king-indian-artisans:
+  claim-kennethkingindianartisans-061:
+    claim: 非洲手工业者的竞争对手来自拥有熟练技能的印度人，他们在殖民时期开始前移民至了东非，尤其是肯尼亚（Kenya）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kennethkingindianartisans-062:
+    claim: 这些印度人在锡、玻璃、木材、铁以及其他材料领域，拥有历史悠久的家族传统技艺
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kennethkingindianartisans-063:
+    claim: 这些印度家庭引入了一种中间水平的技术，即介于非洲传统手工业和大型国外企业的机械化之间的技术
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kennethkingindianartisans-064:
+    claim: 这些印度人更倾向于利用工具而非对传统方式墨守成规
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/indian-artisan-apprenticeship:
+  claim-indianartisanapprenticeship-065:
+    claim: 印度手工业者雇佣非洲人为学徒，并对其进行长时间的印度工艺技术的训练
+    outcome: supported
+    reason: 原文逐字支持
+  claim-indianartisanapprenticeship-066:
+    claim: 随后，非洲人开始独立经营，他们有时定居在内罗毕（Nairobi）、蒙巴萨（Mombasa）等城市
+    outcome: supported
+    reason: 原文逐字支持
+  claim-indianartisanapprenticeship-067:
+    claim: 这其中较为普遍流行的行 业是锡和铁的锻造
+    outcome: supported
+    reason: 原文逐字支持
+  claim-indianartisanapprenticeship-068:
+    claim: 最初，印度人制作了大量锡制品，其中大部分是为满足自己社区的需要，如锡灯和烛台
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/united-africa-company:
+  claim-unitedafricacompany-069:
+    claim: 至1930年，非洲联合公司（the United Africa Company）、法国西非公司（the Compagnie Française
+      de l'Afrique Occidentale）和西非贸易公司（the Société Commerciale de l'Ouest Africain）等三大公司垄断了西非与欧洲的贸易
+    outcome: supported
+    reason: 原文逐字支持
+  claim-unitedafricacompany-070:
+    claim: 它们的主要角色是向非洲市场推销欧洲商品，并确保将非洲的出口商品销往各工业国
+    outcome: supported
+    reason: 原文逐字支持
+  claim-unitedafricacompany-071:
+    claim: 它们与非洲贸易商形成竞争关系，并对培训非洲人现代商业经营理念缺乏兴趣
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/william-lever-store-nigeria:
+  claim-williamleverstorenigeria-072:
+    claim: 肥皂制造商威廉姆·利华（William Lever）试图在非洲建立类似英国伍尔沃思商店（British Woolworth stores）的尝试
+    outcome: supported
+    reason: 原文逐字支持
+  claim-williamleverstorenigeria-073:
+    claim: 1922年左右，该公司在尼日利亚的拉各斯开了一家店，明码标价的商品陈列在柜台上的开敞式托盘里，出纳员坐在出口处收款
+    outcome: supported
+    reason: 原文逐字支持
+  claim-williamleverstorenigeria-074:
+    claim: 非洲消费者并没有顺利接受这种销售模式，此类商店无法与传统的市场摊位竞争，最终被迫关闭
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/anthony-hopkins-craft-survival:
+  claim-anthonyhopkinscraftsurvival-075:
+    claim: 安东尼·霍普金斯（Anthony Hopkins）不赞同手工制品是被流行商品所淘汰的观点
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anthonyhopkinscraftsurvival-076:
+    claim: 他承认当地手工业供货比例确实有所下降，并提出非洲手工业活动可以继续存在的几个原因
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anthonyhopkinscraftsurvival-077:
+    claim: 以家具制造为例，事实上，新的情况已经出现，殖民地管理者、企业家、技术专家等众多外国人已经在为家具寻找新市场
+    outcome: supported
+    reason: 原文逐字支持
+  claim-anthonyhopkinscraftsurvival-078:
+    claim: 例如铁锅，当地产品比进口的低价产品更加耐用
+    outcome: supported
+    reason: 原文逐字支持
+units/procedures/african-blacksmithing-imported-iron:
+  claim-africanblacksmithingimportediron-079:
+    claim: 按照传统工艺做法，锅和工具类的铁器生产包含铁矿石的冶炼工艺，两者都是锻铁贸易的一部分
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-africanblacksmithingimportediron-080:
+    claim: 铁匠们需要建造各种不同设计的鼓风炉。鼓风炉的尺寸取决于矿石的熔炼量
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanblacksmithingimportediron-081:
+    claim: 加热炉受不 同类型的风箱控制，这些风箱用木棍或木框和山羊皮制成
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanblacksmithingimportediron-082:
+    claim: 随着铁条和铁器械的进口量的增加，铁匠开始使用进口铁条或熔炼废弃的铁轨等其他类型的废旧金属，如旧汽车等，所以冶炼的需要明显减少了
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/kenya-blacksmiths-vehicle-parts:
+  claim-kenyablacksmithsvehicleparts-083:
+    claim: 铁匠也需要面对与国外进口锄头的激烈竞争
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kenyablacksmithsvehicleparts-084:
+    claim: 一些人开始转向新的途径以增加收入，即为汽车和织布机加工零部件
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kenyablacksmithsvehicleparts-085:
+    claim: 他引用了一个生产车间的转型案例，该车间的生产范围由锄头与犁转向了货车与卡车的车身
+    outcome: supported
+    reason: 原文逐字支持
+units/works/calabash-craft-nigeria:
+  claim-calabashcraftnigeria-086:
+    claim: 生产制作种类丰富的容器的葫芦业，因其价格低廉以及小型化生产，这些器皿比铁匠的铁制品更成功地经受住了来自欧洲的陶瓷和搪瓷的冲击
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-calabashcraftnigeria-087:
+    claim: 由于其重量较轻，备受游牧部落青睐
+    outcome: supported
+    reason: 原文逐字支持
+  claim-calabashcraftnigeria-088:
+    claim: 图 33.01：富拉尼族妇女用于盛放奶制品的精美葫芦器皿，尼日利亚
+    outcome: supported
+    reason: 原文逐字支持
+units/procedures/african-boatbuilding-canoes:
+  claim-africanboatbuildingcanoes-089:
+    claim: 和其他手工业一样，东非和西非的制船工艺有着悠久的历史，并在20世纪二三十年代得到广泛应用
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanboatbuildingcanoes-090:
+    claim: 罗伯特·福布斯（Robert Forbes）在1933年的文章中，对内陆地区河流、湖泊中土著人的独木舟和木筏进行了考察
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanboatbuildingcanoes-091:
+    claim: 在靠近森林的水运线路上，船工使用单根原木挖成独木舟，作为从森林运到水岸的运输工具
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanboatbuildingcanoes-092:
+    claim: 在其他地方，船体由木板拼合或者由小块木料制成
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/african-agriculture-resistance-plough:
+  claim-africanagricultureresistanceplough-093:
+    claim: 农业领域的变化要缓慢得多，这与农民对变革的抵制有关。他们继续以锄头进行劳作，排斥需要畜力来拉动的犁的引进
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanagricultureresistanceplough-094:
+    claim: 事实上犁并不适合非洲的西部、中西部和东部的大多数地形
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanagricultureresistanceplough-095:
+    claim: 对于普通农民来说，拖拉机的成本过于高昂，也将面临在管理维护方面的特殊困难
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanagricultureresistanceplough-096:
+    claim: 因为与之相适应的汽油供应、修理或零部件之类的基础设施并没有发展起来
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/missionary-craft-training:
+  claim-missionarycrafttraining-097:
+    claim: 乡村经济模式中手工业者所遵循的传统学徒制，以及城市移民开设的临时企业，这两者与19世纪开始的基督教传教士对手工艺的专业培训存在差异
+    outcome: supported
+    reason: 原文逐字支持
+  claim-missionarycrafttraining-098:
+    claim: 19世纪50年代，天主教教父在达喀尔（Dakar）对一小群学生传授手工技艺
+    outcome: supported
+    reason: 原文逐字支持
+  claim-missionarycrafttraining-099:
+    claim: 20世纪早期的法国政府将其作为教化使命的一部分，在该市设立了技工学校——皮内特-拉普拉特学校（the École Pinet-Laprade）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-missionarycrafttraining-100:
+    claim: 和塞内加尔（Senegal）一样，加蓬（Gabon）最初依赖天主教传教士来培养木工、木匠、铁匠、石匠
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/basel-mission-gold-coast:
+  claim-baselmissiongoldcoast-101:
+    claim: 崇真会（The Basel Mission）在黄金海岸的对许多分支机构对非洲儿童进行培训
+    outcome: supported
+    reason: 原文逐字支持
+  claim-baselmissiongoldcoast-102:
+    claim: 还开放了若干处为加入者提供工作机会的工业企业，包括轮匠、木匠、铁匠和受过其他机械技艺训练的工人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-baselmissiongoldcoast-103:
+    claim: 所有这些早期传教活动的重点并不是要培育产业的发展，而是进一步达到传教本身的目的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-baselmissiongoldcoast-104:
+    claim: 通过为不再参与部落生活或为生计而学习技术的年轻教徒提供工作，以维持和发展传道事业
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colonial-craft-education-policy:
+  claim-colonialcrafteducationpolicy-105:
+    claim: 法国和英国在手工艺教育方面的相关政策，与基督教学校的宗旨一样，前者是为了满足殖民需求，后者的服务对象是赞助他们的诸多教派
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialcrafteducationpolicy-106:
+    claim: 由于法国和英国对发展其殖民地工业的兴趣不大，所以不会培养非洲青年在先进科技领域（如工程或工业管理）的发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialcrafteducationpolicy-107:
+    claim: 而更愿意他们从事低层次事务，如在殖民地行政机关的职员
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialcrafteducationpolicy-108:
+    claim: 能够在建筑业工作的木匠、建筑工以及家具工匠和金属制造工人
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/makerere-college:
+  claim-makererecollege-109:
+    claim: 其一是1921年在乌干达（Uganda）成立的马凯雷雷学院（Makerere College），最初培训木匠和机械技工
+    outcome: supported
+    reason: 原文逐字支持
+  claim-makererecollege-110:
+    claim: 政府的教育规划遵循传统惯例，但在很大程度上并没有为非洲人在手工艺和机械工艺方面提供新的环境。这其中有两个例外
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/achimota-college-founding:
+  claim-achimotacollegefounding-111:
+    claim: 1927 年，阿奇莫塔学院（Achimota College）开始教学活动，成立 3 年后，这所学院成为黄金海岸的非洲人精英学校
+    outcome: supported
+    reason: 原文逐字支持
+  claim-achimotacollegefounding-112:
+    claim: 它的目的是向学生灌输西方价值观，同时也敦促他们保护自己的传统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-achimotacollegefounding-113:
+    claim: 该学校由殖民地政府提供发展资金，任职人员以英国的教师为主
+    outcome: supported
+    reason: 原文逐字支持
+  claim-achimotacollegefounding-114:
+    claim: 阿奇莫塔学院结合了传统教会学校的特点，不仅在课程中教授非洲文化，还通过课外活动进行介绍
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/achimota-african-artifacts-as-symbols:
+  claim-achimotaafricanartifactsassymbols-115:
+    claim: 非洲手工艺人教授学生雕刻刀具、礼仪凳子、汤勺以及其他传统的日常用物
+    outcome: supported
+    reason: 原文逐字支持
+  claim-achimotaafricanartifactsassymbols-116:
+    claim: 但在阿奇莫塔学院，传统语境与实际应用的现状相分离，这些物品单纯地被当作非洲文化的符号对待
+    outcome: supported
+    reason: 原文逐字支持
+  claim-achimotaafricanartifactsassymbols-117:
+    claim: 其他课程还包括编织、装订、金工和银器制作
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/margaret-trowell:
+  claim-margarettrowell-118:
+    claim: 其主要教师是玛格丽特·特罗韦尔（Margaret Trowell，？—1984），一位在伦敦完成学业的英国人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-margarettrowell-119:
+    claim: 1929年跟随她的医生丈夫来到肯尼亚，并于1935年到了乌干达
+    outcome: supported
+    reason: 原文逐字支持
+  claim-margarettrowell-120:
+    claim: 受 艺术家、手工艺建筑师威廉·莱瑟比（William Lethaby）思想的影响
+    outcome: supported
+    reason: 原文逐字支持
+  claim-margarettrowell-121:
+    claim: 她的艺术理论强调艺术在日常生活方方面面的连续性，她坚信艺术来源于个人内心而不是来自对外部的模仿
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/trowell-african-art-book-1937:
+  claim-trowellafricanartbook1937-122:
+    claim: 1937年，特罗韦尔（Trowell）出版了一本重要著作——《非洲艺术与手工艺：在学校的发展》
+    outcome: supported
+    reason: 原文逐字支持
+  claim-trowellafricanartbook1937-123:
+    claim: 她在书中提出了非洲学生的艺术教学的指导原则
+    outcome: supported
+    reason: 原文逐字支持
+  claim-trowellafricanartbook1937-124:
+    claim: 除了对绘画和印刷的研究外，她着重关注手工艺，并认为手工艺具有强烈的设计意识
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-trowellafricanartbook1937-125:
+    claim: 当地专业人士应该遵循传统的学徒制进行教学，使得乡村精神得以延续
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/trowell-policy-conflict:
+  claim-trowellpolicyconflict-126:
+    claim: 这个激进的主张与英国的政策背道而驰，政府主张从利物浦委派艺术专家对当地人进行欧洲技术的培训
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-trowellpolicyconflict-127:
+    claim: 1937年左右，特罗韦尔（Trowell）开始在马凯雷雷学院（Makerere College）教授一个艺术实验班，并把她的观念付诸教学实践
+    outcome: supported
+    reason: 原文逐字支持
+  claim-trowellpolicyconflict-128:
+    claim: 特罗韦尔在1939年以新的教学方式创立艺术学校，进一步发展了她的教学理论
+    outcome: supported
+    reason: 原文逐字支持
+  claim-trowellpolicyconflict-129:
+    claim: 第二次世界大战后，特罗韦尔的影响逐渐扩大，她继续拓展了马凯雷雷学院的艺术教学规划
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/h-v-mayerowitz:
+  claim-hvmayerowitz-130:
+    claim: 当H.V.迈耶罗维茨（H.V.Meyerowitz,1900—1945）被聘为艺术与手工艺的主管后，这一切在1937年发生了改变
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hvmayerowitz-131:
+    claim: 迈耶罗维茨（Meyerowitz）是一位在柏林应用艺术学校研究木雕的德国人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hvmayerowitz-132:
+    claim: 他创建了新的艺术与手工艺系，以基于当地技能和传统技艺的课程替代西方式的艺术教学
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/west-african-craft-research-institute:
+  claim-westafricancraftresearchinstitute-133:
+    claim: 任职后不久，他就开始计划筹办西非的艺术、工业与社会科学的研究所
+    outcome: supported
+    reason: 原文逐字支持
+  claim-westafricancraftresearchinstitute-134:
+    claim: 这个机构将传统手工业与现代技术相结合来孵化小规模企业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-westafricancraftresearchinstitute-135:
+    claim: 研究所的具体研究内容有印刷、木工、金工、玻璃手工与森林产品的使用
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/harry-davis-ceramics-gold-coast:
+  claim-harrydavisceramicsgoldcoast-136:
+    claim: 他聘请了英国陶艺家哈里·戴维斯（Harry Davis, 1910—1986），这位陶艺家在英国曾与伯纳德·利奇（Bernard Leach）一起工作过
+    outcome: supported
+    reason: 原文逐字支持
+  claim-harrydavisceramicsgoldcoast-137:
+    claim: 戴维斯受聘该校的任务之一是研究各种陶瓷品制造的可能性
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-harrydavisceramicsgoldcoast-138:
+    claim: 戴维斯创办了制造瓷砖、瓦片、釉面陶器、水冷却器等的陶瓷企业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-harrydavisceramicsgoldcoast-139:
+    claim: 瓦片取代临时瓦楞铁片成为屋面材料，而陶瓷的水冷却器成功地抵制了来自德国的进口产品
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/michael-cardew-pottery:
+  claim-michaelcardewpottery-140:
+    claim: (Michael Cardew, 1901—1983)扩大了陶器生产，包括尼日利亚橡胶工业订购的用来收集乳胶的釉面陶瓷碗
+    outcome: supported
+    reason: 原文逐字支持
+  claim-michaelcardewpottery-141:
+    claim: 还有绝缘设备和黄金海岸的一个可可粉研究所使用的赤陶土盆
+    outcome: supported
+    reason: 原文逐字支持
+  claim-michaelcardewpottery-142:
+    claim: 由于最忠实的捍卫者迈耶罗维茨（Meyerowitz）的自杀，研究所在1945年彻底关闭
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/allidina-visram:
+  claim-allidinavisram-143:
+    claim: 一些在东非的印度商人成为非常成功的企业家，如阿里迪纳·卫斯兰（Allidina Visram, 1863—1916）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-allidinavisram-144:
+    claim: 1901年，卫斯兰创办了多家为乌干达铁路建设者提供食物和其他必需品的商店
+    outcome: supported
+    reason: 原文逐字支持
+  claim-allidinavisram-145:
+    claim: 从肯尼亚开始，卫斯兰把自己的创业范围扩展到了乌干达的众多城镇，创办了许多商店和其他企业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-allidinavisram-146:
+    claim: 如制革厂、锯木厂、轧棉厂、肥皂厂、家具
+    outcome: supported
+    reason: 原文逐字支持
+units/works/nigeria-sawmill-furniture-factory:
+  claim-nigeriasawmillfurniturefactory-147:
+    claim: 在尼日利亚，由于第一次世界大战造成的经济困难，促使英国创办了一些工厂来生产某些难以进口的商品
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-nigeriasawmillfurniturefactory-148:
+    claim: 其中的一个例子是锯木厂，这些锯木厂可以将原木变成用于家具生产的廉价木材
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nigeriasawmillfurniturefactory-149:
+    claim: 在拉各斯建立了一个为所有政府办公楼以及其他一些木工车间制造家具的工厂
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nigeriasawmillfurniturefactory-150:
+    claim: 利用当地木材生产木桶、门、窗框和家具。在此之前，所有这些都由英国进口至尼日利亚
+    outcome: supported
+    reason: 原文逐字支持
+units/works/kano-cloth-nigeria:
+  claim-kanoclothnigeria-151:
+    claim: 尼日利亚纺织业也获得了蓬勃发展，它们生产耐用的手工棉卡诺布（Kano cloth），这是用白色或彩色纺线纺织的布料
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kanoclothnigeria-152:
+    claim: 由于产品质量精良，许多欧洲侨民喜欢用来制作热带服、马裤和女装
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kanoclothnigeria-153:
+    claim: 作为出口产品，尼日利亚布料在英国的受欢迎程度超过了英国本土产品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kanoclothnigeria-154:
+    claim: 这也是殖民地政府不支持其发展的原因之一
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/w-essuman-gwira-palm-oil-machine:
+  claim-wessumangwirapalmoilmachine-155:
+    claim: 1912年，W.安苏明·维拉（W.EssumanGwira,生卒不详）发明了一种小型棕榈油加工机
+    outcome: supported
+    reason: 原文逐字支持
+  claim-wessumangwirapalmoilmachine-156:
+    claim: 这种机械具有价格低廉、易于生产和操作简单的特点，这使得更多非洲人能够参与到企业生产中来
+    outcome: supported
+    reason: 原文逐字支持
+  claim-wessumangwirapalmoilmachine-157:
+    claim: W.安苏明·维拉（W.EssumanGwira）原本是黄金海岸的政府农业管理部门的一名雇员
+    outcome: supported
+    reason: 原文逐字支持
+  claim-wessumangwirapalmoilmachine-158:
+    claim: 作为本地设计和生产的设备，它体现了非洲人发明新机器的能力
+    outcome: supported
+    reason: 原文逐字支持
+units/works/duchscher-press-palm-oil:
+  claim-duchscherpresspalmoil-159:
+    claim: 在比利时刚果和东南亚的更高效棕榈油的冲击下，英国政府开始尝试机械化作业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-duchscherpresspalmoil-160:
+    claim: 1922年以后，各类手动压油机被发明出来，政府最终选定了卢森堡的公司生产的duchscher压力机
+    outcome: supported
+    reason: 原文逐字支持
+  claim-duchscherpresspalmoil-161:
+    claim: 由于其成本低、容量大，被认为优于参与竞争的英国品牌
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-duchscherpresspalmoil-162:
+    claim: 起到的作用并不明显。因此，duchscher压油机对棕榈油行业的产量提高上影响有限
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/miller-hand-press-pioneer-oil-mill:
+  claim-millerhandpresspioneeroilmill-163:
+    claim: 1929年后，非洲联合公司（the United Africa Company）在尼日利亚控制着超过 $40\%$ 的殖民地进出口贸易，该公司要求其工程部设计更经济的手动压油机
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-millerhandpresspioneeroilmill-164:
+    claim: 1939年，根据旧气缸压油机的原理，该部门生产出米勒手动压油机（Miller Hand Press）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-millerhandpresspioneeroilmill-165:
+    claim: 由于担心即将爆发的战争可能会切断duchscher压油机的供应，政府采用了米勒手动压油机
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-millerhandpresspioneeroilmill-166:
+    claim: 更大型的先锋油磨（Pioneer Oil Mill）被发明出来，它是介于手动加工与机械化作业之间的折中方案
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/palm-oil-mill-social-impact:
+  claim-palmoilmillsocialimpact-167:
+    claim: 至少在尼日利亚的棕榈油加工技术领域，包括手工作业在内，其从业者主要是女性。因此，这使得她们失去了工作的机会
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palmoilmillsocialimpact-168:
+    claim: 榨油坊需要临近棕榈树林设置，也要与许多小生产者保持较近的距离
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palmoilmillsocialimpact-169:
+    claim: 汽车运输在这里并不普及，而大多数生产者也买不起自行车，因此，徒步和头部搬运仍然是他们的唯一选择
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palmoilmillsocialimpact-170:
+    claim: 榨油坊运营还需要较高的技术技能，而许多从业者并不具有这些能力
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/marcus-garvey:
+  claim-marcusgarvey-171:
+    claim: 马库斯·加维（Marcus Garvey）是牙买加人，1917年来到纽约，建立了全球黑人进步协会的美国支部
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-marcusgarvey-172:
+    claim: 马库斯·加维（Marcus Garvey）思想言论的核心在于，他认为民族的伟大在于创建企业、培养贸易
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-marcusgarvey-173:
+    claim: 许多非洲领导人，尤其是英属东非和西非的领导人，被马库斯·加维（Marcus Garvey）的观点所吸引
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/black-star-line:
+  claim-blackstarline-174:
+    claim: 马库斯·加维（Marcus Garvey）创办了航运企业——黑人之星航线，在美国和非洲两地之间运送人和货物
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackstarline-175:
+    claim: 他设法购买了几条船，但是由于业务实践不佳，企业失败
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackstarline-176:
+    claim: 他还创办了通用印刷厂（the Universal Printing House）、黑人制造公司（the Negro Factories Corporation）
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/negro-world-newspaper-africa:
+  claim-negroworldnewspaperafrica-177:
+    claim: 以及获得成功的报纸期刊《黑人世界》（Negro World）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-negroworldnewspaperafrica-178:
+    claim: 黑人制造公司的主旨是在美国主要城市建立工厂，为非裔美国人提供工作，为黑人专属消费市场制造商品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-negroworldnewspaperafrica-179:
+    claim: 特别是加维的报纸《黑人世界》
+    outcome: supported
+    reason: 原文逐字支持
+units/events/west-african-national-council-1920:
+  claim-westafricannationalcouncil1920-180:
+    claim: 1920年，在黄金海岸举行的英属西非国民议会第一次会议上，经济自制的呼吁被发起
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-westafricannationalcouncil1920-181:
+    claim: 会议提出设立英国西非联合协会，并提议推动银行和航运设施的建设，以及建立合作商店和购买中心
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/winifried-tete-ansa:
+  claim-winifriedteteansa-182:
+    claim: 对推动大会项目发展最具贡献的是温弗里德·特特-恩萨（Winifried Tete-Ansa, 1889—1941）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-winifriedteteansa-183:
+    claim: 这位商人在创建如下企业方面发挥了重要作用，即银行、西非联合制造以及美国的一家公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-winifriedteteansa-184:
+    claim: 美国的这家公司可以购买可可，并以便宜的价格向非洲出售制成品
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/j-b-danquah-self-help:
+  claim-jbdanquahselfhelp-185:
+    claim: 其他呼吁经济解放的非洲领导人包括J.B.丹卡（J.B.Danquah,1895—1965）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jbdanquahselfhelp-186:
+    claim: 丹卡是黄金海岸的一位律师和报纸编辑
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jbdanquahselfhelp-187:
+    claim: 1943年出版了名为《自助和扩张》（Self-Help and Expansion）的小册子
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jbdanquahselfhelp-188:
+    claim: 丹卡声称“我们必须使我们的国家工业化”，他同时主张掌握外国产品的进口和销售
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/african-economic-independence-limits:
+  claim-africaneconomicindependencelimits-189:
+    claim: 丹卡（Danquah）、特特-恩萨（Tete-Ansa）、阿德尼依-琼斯（Adeniyi-Jones）和其他有关非洲经济独立的强烈倡导者都雄心壮志
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africaneconomicindependencelimits-190:
+    claim: 但缺乏足够的资本和专业知识来实现这些目标
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africaneconomicindependencelimits-191:
+    claim: 他们组织合作社的战略是有意义的，因为共享资源一方面可以为小生产者提供更多的杠杆作用，另一方面为新企业提供资本
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africaneconomicindependencelimits-192:
+    claim: 因为投资资本的短缺，如同两次世界大战期间的其他发展中地区一样，进口替代品发展缓慢，在非洲更加缓慢
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/french-north-africa-craft-policy:
+  claim-frenchnorthafricacraftpolicy-193:
+    claim: 1830年，法国占领阿尔及利亚，随后占领突尼斯。突尼斯于1881年成为法国保护国，摩洛哥1912年成为法国保护国
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenchnorthafricacraftpolicy-194:
+    claim: 与英国不同，英国促成了其殖民地相当自主的政策，法国试图使其殖民地与法国的价值观相一致
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenchnorthafricacraftpolicy-195:
+    claim: 英国没有给予东非和西非殖民地手工业发展以较高的优先权，但是法国殖民地管理者重视手工业生产
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenchnorthafricacraftpolicy-196:
+    claim: 尽管他们致力于从当地自主的行会系统中进行争夺，进而将其整合到明确由法国利益指导的经营和生产项目中
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/charles-jonnart-algeria:
+  claim-charlesjonnartalgeria-197:
+    claim: 1900年，查尔斯-塞勒斯汀·杰拉德（Charles-Celéstin Jonnart）在阿尔及利亚担任总督
+    outcome: supported
+    reason: 原文逐字支持
+  claim-charlesjonnartalgeria-198:
+    claim: 他制定了一个工艺工业计划，以此说明他关注保护阿尔及利亚的本土传统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-charlesjonnartalgeria-199:
+    claim: 杰拉德到任后不久，委托装饰艺术改革专家马里乌斯·瓦尚（Marius Vachon, 1850—1928）对阿尔及利亚的艺术产业进行调查
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/marius-vachon-art-industries:
+  claim-mariusvachonartindustries-200:
+    claim: 委托装饰艺术改革专家马里乌斯·瓦尚（Marius Vachon, 1850—1928）对阿尔及利亚的艺术产业进行调查
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mariusvachonartindustries-201:
+    claim: 瓦尚给出了一个积极的评估，以此反击那些认为当地手工业即
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/arsene-alexandre-native-art-survey:
+  claim-arsenealexandrenativeartsurvey-202:
+    claim: 亚森·亚历山大（Arsène Alexandre, 1859—1937）是一位杰出的巴黎艺术评论家，他强调加强当地手工艺品的重要性
+    outcome: supported
+    reason: 原文逐字支持
+  claim-arsenealexandrenativeartsurvey-203:
+    claim: 杰拉德（Jonnart）委托亚历山大（Arsène Alexandre）对本土艺术进行了第二次调查
+    outcome: supported
+    reason: 原文逐字支持
+  claim-arsenealexandrenativeartsurvey-204:
+    claim: 但是亚历山大（Arsène Alexandre）认为传统学徒制比学院绘画教学的效率低
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-arsenealexandrenativeartsurvey-205:
+    claim: 他对此进行了尝试，将设置在阿拉伯麦地那市进行本土学徒制培训的作坊，重新安置到使用法国教学方法进行教学的学校里
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/native-art-office-algeria:
+  claim-nativeartofficealgeria-206:
+    claim: 1908年，杰拉德（Jonnart）成立了本土艺术办公室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nativeartofficealgeria-207:
+    claim: 聘请普洛斯珀·里卡德（Prosper Ricard, 1874—1952）经营本土艺术办公室的陈列室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nativeartofficealgeria-208:
+    claim: 陈列室的任务是用照片或者绘画形式如实展示阿尔及利亚的传统工艺，尤其是建筑的细部与高品质的手工制品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nativeartofficealgeria-209:
+    claim: 这些资料随后会分发给各工作坊，那里的学生被指导根据展示的模型来创作装
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/prosper-ricard:
+  claim-prosperricard-210:
+    claim: 里卡德是北非建筑和装饰艺术方面的专家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-prosperricard-211:
+    claim: 正如阿尔及利亚以及之后的摩洛哥，普洛斯珀·里卡德（Prosper Ricard）担任政府的顾问
+    outcome: supported
+    reason: 原文逐字支持
+  claim-prosperricard-212:
+    claim: 普洛斯珀·里卡德（Prosper Ricard）指导摩洛哥地毯的大型产品目录的编撰，并在1923年和1934年之间以一套四卷本的形式出版
+    outcome: supported
+    reason: 原文逐字支持
+  claim-prosperricard-213:
+    claim: 在普洛斯珀·里卡德（Prosper Ricard）的指导下，在几个城市建立了博物馆，展示传统物品的复制品
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/moroccan-carpet-catalogue-1923-1934:
+  claim-moroccancarpetcatalogue19231934-214:
+    claim: 并在1923年和1934年之间以一套四卷本的形式出版
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moroccancarpetcatalogue19231934-215:
+    claim: 罗杰·本杰明（Roger Benjamin）指出，这些图书 旨在在法国殖民地工业政策限制范围内，促进高品质地毯的生产
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moroccancarpetcatalogue19231934-216:
+    claim: 地毯行业的重组促进了销售，但边缘化了大量非常规的古怪的设计，此类产品因无法获得官方许可而失去出口资格
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/roger-benjamin-hamid-irbouh:
+  claim-rogerbenjaminhamidirbouh-217:
+    claim: 正如罗杰·本杰明（Roger Benjamin）和哈米德·伊尔布（Hamid Irbouh）所表明的，在阿尔及利亚和摩洛哥，早期手工业政策在殖民统治的整体政策中占有显著地位
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rogerbenjaminhamidirbouh-218:
+    claim: 罗杰·本杰明（Roger Benjamin）指出，这些图书 旨在在法国殖民地工业政策限制范围内，促进高品质地毯的生产
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rogerbenjaminhamidirbouh-219:
+    claim: 1918年，正如哈米德·伊尔布（Hamid Irbouh）所写到的，利奥泰（Lyautey）建立了一个本土工艺工业办事处
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/moroccan-carpet-craft-restructuring:
+  claim-moroccancarpetcraftrestructuring-220:
+    claim: 为了开发针对国外市场的产品，法国政府在拉巴特（Rabat）和菲斯（Fez）设立了办事处，以提升种类丰富的本地手工制品的质量
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moroccancarpetcraftrestructuring-221:
+    claim: 政府巡视员委托最优秀的手工艺人来工作，并成立了为专家级手工艺人提供薪水和材料的国家工作坊
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-moroccancarpetcraftrestructuring-222:
+    claim: 巡视员还搜集可以作为未来生产范本（模本）的最精良的旧地毯
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moroccancarpetcraftrestructuring-223:
+    claim: 这一策略的效果显著，使得地毯在巴黎的几个展览中深受喜爱
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/louis-hubert-lyautey:
+  claim-louishubertlyautey-224:
+    claim: 1912年到1925年在职的摩洛哥总督路易斯-赫伯特·利奥泰（Louis-Hubert Lyautey）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-louishubertlyautey-225:
+    claim: 将杰拉德（Jonnart）在阿尔及利亚保护装饰艺术的尝试（编纂整理图集或模型，供学生临摹）作为一个范本进行模仿
+    outcome: supported
+    reason: 原文逐字支持
+  claim-louishubertlyautey-226:
+    claim: 利奥 泰（Lyautey）支持保护摩洛哥手工技艺，但试图将它们融入法国的生产系统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-louishubertlyautey-227:
+    claim: 这将确保有稳定的货源在国外销售
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/lyautey-native-crafts-office-1918:
+  claim-lyauteynativecraftsoffice1918-228:
+    claim: 利奥泰（Lyautey）建立了一个本土工艺工业办事处
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lyauteynativecraftsoffice1918-229:
+    claim: 其目的是集中管理所有与生产摩洛哥工艺品在国外销售的相关活动
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lyauteynativecraftsoffice1918-230:
+    claim: 里卡德（Ricard）和助手团队前往整个摩洛哥，鼓励工匠们参与产业革新
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lyauteynativecraftsoffice1918-231:
+    claim: 敦促他们复制被认为最适合商业化的范本
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/casablanca-franco-moroccan-fair-1915:
+  claim-casablancafrancomoroccanfair1915-232:
+    claim: 为了为法国产品开放摩洛哥市场，并将摩洛哥工业吸收到法国经济体系中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-casablancafrancomoroccanfair1915-233:
+    claim: 利奥泰（Lyautey）于1915年举办了卡萨布兰卡法国-摩洛哥展览会（the Casablanca Franco-Moroccan Fair）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-casablancafrancomoroccanfair1915-234:
+    claim: 展览会在不同地区的独立展馆中展示了当地出产的产品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-casablancafrancomoroccanfair1915-235:
+    claim: 展示的手工艺品包括地毯与毯子、镶嵌木头、雕刻和绘有
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/casablanca-school-fine-arts:
+  claim-casablancaschoolfinearts-236:
+    claim: 在20世纪20年代初，法国政府创建了卡萨布兰卡美术学院（Casablanca School of Fine Arts），培训摩洛哥高中毕业生成为应用艺术方面的职业人才
+    outcome: supported
+    reason: 原文逐字支持
+  claim-casablancaschoolfinearts-237:
+    claim: 当时正在为法国等欧洲移民建造新城镇的建筑需求，决定了卡萨布兰卡美术学院所开设的课程
+    outcome: supported
+    reason: 原文逐字支持
+  claim-casablancaschoolfinearts-238:
+    claim: 当欧洲学生学习美术准备参加在巴黎的艺术学院的考试时，摩洛哥人被引导学习工艺课程
+    outcome: supported
+    reason: 原文逐字支持
+  claim-casablancaschoolfinearts-239:
+    claim: 训练木工、金属冶金和石工技艺。他们被培训成为法国建筑师的绘图助手以及建筑模型师
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/morocco-vocational-schools-1930:
+  claim-moroccovocationalschools1930-240:
+    claim: 到 1930 年，法国在摩洛哥建立了 14 所职业学校
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moroccovocationalschools1930-241:
+    claim: 其中有 10 所学校强调金属加工和木工，这两者都与欧洲工业有直接关系
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moroccovocationalschools1930-242:
+    claim: 另外 4 所学校坐落在主要的工艺中心地区，注重橱柜制造、皮制品（为游客制造皮革制品）和陶瓷领域
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moroccovocationalschools1930-243:
+    claim: 其办学目的是让学生获得体面的生活，这将确保他们不会成为不满分子或反叛者
+    outcome: supported
+    reason: 原文逐字支持
+units/events/italian-colonial-expansion-africa:
+  claim-italiancolonialexpansionafrica-244:
+    claim: 19世纪末期，为了与其他欧洲国家竞争非洲殖民地，意大利入侵厄立特里亚（Eritrea），其于1890年成为意大利殖民地
+    outcome: supported
+    reason: 原文逐字支持
+  claim-italiancolonialexpansionafrica-245:
+    claim: 占领厄立特里亚是意大利一系列侵略北非行动中的第一步。随后，1905年入侵索马里（Somalia），1911年占领特里波利塔尼亚（Tripolitania）和塞伦尼亚（Cyrenaica）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-italiancolonialexpansionafrica-246:
+    claim: 1922年法西斯上台后，于1935年入侵埃塞俄比亚（Ethiopia）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-italiancolonialexpansionafrica-247:
+    claim: 一年后，墨索里尼将这些殖民地联合成一个短暂的帝国——意大利东非（Italian East Africa），这个帝国只持续到1941年
+    outcome: supported
+    reason: 原文逐字支持
+units/works/italian-colonial-architecture-asmarra:
+  claim-italiancolonialarchitectureasmarra-248:
+    claim: 从19世纪90年代开始，意大利建筑师设计标志性的建筑以容纳殖民地办事处、酒店、市场、 银行以及剧院
+    outcome: supported
+    reason: 原文逐字支持
+  claim-italiancolonialarchitectureasmarra-249:
+    claim: 20世纪30年代，在厄立特里亚（Eritrean）的阿斯马拉镇（Asmara）和特里波利塔尼亚（Tripolitania），大量的装饰艺术建筑（Art
+      Deco）和其他现代主义建筑（modernist）出现，
+    outcome: supported
+    reason: 原文逐字支持
+  claim-italiancolonialarchitectureasmarra-250:
+    claim: 这些建筑旨在把殖民者的欧洲美学建筑风格与摩尔人或者本土的建筑风格相区分
+    outcome: supported
+    reason: 原文逐字支持
+  claim-italiancolonialarchitectureasmarra-251:
+    claim: 墨索里尼选择把埃塞俄比亚的亚的斯亚贝巴（Addis Ababa）作为新的意大利殖民帝国的首都
+    outcome: supported
+    reason: 原文逐字支持
+units/events/tripoli-trade-fair:
+  claim-tripolitradefair-252:
+    claim: 殖民者与被殖民者的显著差异，在一年一度（1927—1939）的黎波里（Tripoli）贸易展览会（Tripoli Trade Fair）设计中体现得十分明显
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-tripolitradefair-253:
+    claim: 的黎波里贸易展览会源于的黎波里塔尼亚（Tripolitania）和昔兰尼加（Cyrenaica）经济发展的宏伟计划
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tripolitradefair-254:
+    claim: 该计划由朱塞佩·沃尔皮（Giuseppe Volpi）在1921年至1925年担任州长期间发起
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tripolitradefair-255:
+    claim: 展览会具有重要的宣传功能，这体现在它的布局、展馆的设计以及其附带的图像系统中
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/felice-nori-roman-pavilion:
+  claim-felicenoriromanpavilion-256:
+    claim: 第1届展会的布局遵循米兰年度展会的先例
+    outcome: supported
+    reason: 原文逐字支持
+  claim-felicenoriromanpavilion-257:
+    claim: 其中最杰出的展馆展现了罗马城市（图33.02），由建筑师菲利斯·诺里（Felice Nori，生卒不详）设计，是整个展览的象征性入口
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-felicenoriromanpavilion-258:
+    claim: 位于入口处两侧的巨大斜倚雕像代表了罗马或者罗马人的人世 界
+    outcome: supported
+    reason: 原文逐字支持
+  claim-felicenoriromanpavilion-259:
+    claim: 回归昔日罗马的荣光是墨索里尼法西斯主义宣传的中心，并延伸至殖民地
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/ufficio-governativo-arti-applicate-indigene:
+  claim-ufficiogovernativoartiapplicateindigene-260:
+    claim: 朱塞佩·沃尔皮（Giuseppe Volpi）发展地方产业（主要包括农业）的举措之一，是成立了“本土应用艺术政府办公室”（the Ufficio
+      Governativo delle Arte Applicate Indigene）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ufficiogovernativoartiapplicateindigene-261:
+    claim: 以增强地方应用艺术的发展，特别是珠宝制作、金属加工和织毯
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ufficiogovernativoartiapplicateindigene-262:
+    claim: 在1927年举办的首次的黎波里贸易博览会上，本土手工艺在一个殖民村庄得以展示
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ufficiogovernativoartiapplicateindigene-263:
+    claim: 作为的黎波里塔尼亚“真实”生活的象征，本土手工艺成为了20世纪20年代末至30年代旅游业扩张发展中的主旨
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/italian-native-craft-policy-France-model:
+  claim-italiannativecraftpolicyFrancemodel-264:
+    claim: 在制定针对土著手工艺的政策时，意大利人效仿了法国在北非的做法
+    outcome: supported
+    reason: 原文逐字支持
+  claim-italiannativecraftpolicyFrancemodel-265:
+    claim: 他们认识到保持当地人口积极参与劳动密集型低水平工作的价值
+    outcome: supported
+    reason: 原文逐字支持
+  claim-italiannativecraftpolicyFrancemodel-266:
+    claim: 不仅是为了经济，也是为了避免有可能因高等教育而产生的反叛派别
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-italiannativecraftpolicyFrancemodel-267:
+    claim: “本土应用艺术政府办公室”组织博览会和展览，特别是一年一度的黎波里贸易博览会
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/muslim-school-indigenous-arts-crafts:
+  claim-muslimschoolindigenousartscrafts-268:
+    claim: 1935 年，巴尔博创立了 “穆斯林本土艺术和手工艺学校” （Muslim School of Indigenous Arts and Crafts）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-muslimschoolindigenousartscrafts-269:
+    claim: 其中这有一个独立的妇女专区，年轻女孩在那里接受各种装饰艺术的培训
+    outcome: supported
+    reason: 原文逐字支持
+  claim-muslimschoolindigenousartscrafts-270:
+    claim: 该学校为的黎波里苏克穆西尔(Suq al-Mushir)的手工区生产瓷砖
+    outcome: supported
+    reason: 原文逐字支持
+  claim-muslimschoolindigenousartscrafts-271:
+    claim: 巴尔博设立该区的目的，是为了给利比亚旅游和酒店协会(Libyan Tourism and Hotel Association)从意大利争取来的大批游客创造一种“真实的”体验
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/libyan-tourism-hotel-association:
+  claim-libyantourismhotelassociation-272:
+    claim: 并在诸如苏格穆希尔（Suq al-Mushir）这样的旅游场馆以及利比亚旅游和酒店协会（(Tourism and Hotel Association)）在整个殖民地建立的酒店网络中创建商店
+    outcome: supported
+    reason: 原文逐字支持
+  claim-libyantourismhotelassociation-273:
+    claim: 旅游和酒店协会也在意大利的商店里出售利比亚本土手工制品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-libyantourismhotelassociation-274:
+    claim: 这些手工制品对利比亚的潜在游客而言，是异国文化的物证
+    outcome: supported
+    reason: 原文逐字支持
+  claim-libyantourismhotelassociation-275:
+    claim: 比本土工匠在满足当地居民日常需求方面的作用更重要的是，他们是“真正”本土文化的典范
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/carlo-enrico-rava:
+  claim-carloenricorava-276:
+    claim: 卡洛·恩里科·拉瓦（Carlo Enrico Rava, 1903—1986）是殖民现代性话语的主要支持者
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carloenricorava-277:
+    claim: 1927年成立的青年理性主义建筑师团体（the group of young Rationalist architects, Gruppo Sette）的创始成员
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carloenricorava-278:
+    claim: 在卡洛·恩里科·拉瓦早期的关于殖民地建筑的著作中，他信奉一种地中海建筑美学
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carloenricorava-279:
+    claim: 如果法西斯分子的北非帝国没有在1941年崩溃，拉瓦展馆中展出的一些物品可能已经投入生产
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/milan-triennale-1940-colonial:
+  claim-milantriennale1940colonial-280:
+    claim: 在1940年米兰第七届建筑与设计三年展上，拉瓦展出了自己的殖民地设计方案
+    outcome: supported
+    reason: 原文逐字支持
+  claim-milantriennale1940colonial-281:
+    claim: 设计师包括路易吉（Luigi Piccinato, 1899—1983）和乔凡尼（Giovanni Pellegrini，生卒不详）在内——1936年“殖民地建筑宣言”的作者
+    outcome: supported
+    reason: 原文逐字支持
+  claim-milantriennale1940colonial-282:
+    claim: 尽管有一部分是由利比亚手艺人在意大利建筑设计师的指导下制作的，但主要是由意大利公司生产
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-milantriennale1940colonial-283:
+    claim: 这些物品的潜在使用者不是那些被鼓励去殖民地务农的贫穷的意大利人，而是上层社会的行政人员和商人
+    outcome: supported
+    reason: 原文逐字支持
+units/works/rava-nomad-furniture:
+  claim-ravanomadfurniture-284:
+    claim: 首先是为殖民条件设计的新的用物系统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ravanomadfurniture-285:
+    claim: 其中包括一张带蚊帐的露营床、带有轻型金属框架的吊床，以及小的皮革折叠座椅
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ravanomadfurniture-286:
+    claim: 所有这些均围绕“游牧”生活（nomadism）而展开设计，拉瓦认为这是殖民体验的特色所在
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ravanomadfurniture-287:
+    claim: 它由刨花板制成，无需使用钉子、螺钉或工具即可组装
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/rava-craft-revival-against-folklore:
+  claim-ravacraftrevivalagainstfolklore-288:
+    claim: 拉瓦支持手工艺复兴，但反对延续利比亚民俗主题，他认为这些是利比亚传统文化的典范
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ravacraftrevivalagainstfolklore-289:
+    claim: 相反，他展出了织物面料、陶瓷餐具和许多地毯，这些都是他的同事设计，由利比亚工匠制作完成
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ravacraftrevivalagainstfolklore-290:
+    claim: 在他的殖民建筑项目中，拉瓦信奉地中海式的建 筑风格
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ravacraftrevivalagainstfolklore-291:
+    claim: 这种风格融合了地中海文化的痕迹，尤其是早期征服的罗马人用强烈的现代情感塑造了这种风格
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/south-africa-manufacturing-culture:
+  claim-southafricamanufacturingculture-292:
+    claim: 1900年到第二次世界大战期间，南非（South Africa）和南罗得西亚（Southern Rhodesia）都曾创造过成熟的制造业文化
+    outcome: supported
+    reason: 原文逐字支持
+  claim-southafricamanufacturingculture-293:
+    claim: 南非在1910年争取到国家独立，与此同时，南罗德西亚在1923年也成为英国的自治殖民地
+    outcome: supported
+    reason: 原文逐字支持
+  claim-southafricamanufacturingculture-294:
+    claim: 二者选择的自主发展以及拥有大量熟练技能的欧洲移民，是其得到发展的主要因素
+    outcome: supported
+    reason: 原文逐字支持
+  claim-southafricamanufacturingculture-295:
+    claim: 南部非洲被严格隔离，黑人受到创业活动的严重限制
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/san-nc-anc:
+  claim-sanncanc-296:
+    claim: 1912年南非原住民国民大会（SANNC）成立——1923年更名为非洲国民大会（the African National Congress）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sanncanc-297:
+    claim: 以抵抗种族歧视以及为黑人争取权益
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/john-dube-ohlange:
+  claim-johndubeohlange-298:
+    claim: 第一届南非原住民国民大会（SANNC）主席约翰·杜比（John Langalibalele Dube, 1871—1946，祖鲁人，基督徒）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-johndubeohlange-299:
+    claim: 也是祖鲁基督教工业学校（Zulu Christian Industrial School）的创始人，这所学校在1901年更名为欧兰芝研究所（Ohlange
+      Institute）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-johndubeohlange-300:
+    claim: 在此10年前，杜比出版了短篇著作《谈论我的祖国》，在书中提倡为了非洲原住民同胞进行农业和工业的改革
+    outcome: supported
+    reason: 原文逐字支持
+  claim-johndubeohlange-301:
+    claim: 随后他数次到美国游历，并接触到了布克·华盛顿（Booker T.
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/zulu-christian-industrial-school:
+  claim-zuluchristianindustrialschool-302:
+    claim: 祖鲁基督教工业学校（Zulu Christian Industrial School）即是模仿华盛顿塔斯克基学院（Washington's Tuskegee
+      Institute）而建的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zuluchristianindustrialschool-303:
+    claim: 学校开设制鞋、制衣、木工、汽车机械、农业和新闻专业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zuluchristianindustrialschool-304:
+    claim: 通过实践技能训练与理论课程的结合，使学校突破了白人政府抵制黑人接受高等教育的界限
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/zulu-traditional-handicrafts:
+  claim-zulutraditionalhandicrafts-305:
+    claim: 虽然大多数南非部落的生活被白人殖民者破坏，其中也包括他们所创造的工业文化，但他们仍然可以谋生
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zulutraditionalhandicrafts-306:
+    claim: 特别是在祖鲁，其传统手工业完全可以提供人们的日常生活所需，从茅草蜂箱木屋（the thatched beehive huts）到编织睡垫（woven
+      sleeping mats）、篮子、勺袋（spoon bags）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zulutraditionalhandicrafts-307:
+    claim: 木雕师制作餐具，低凳子既可作为坐具也可用作枕头，还有各种各样的碗
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zulutraditionalhandicrafts-308:
+    claim: 陶艺师——为女性保留的职业——采用泥条盘筑法成型，而不使用陶轮
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/amasumpa-zulu-decoration:
+  claim-amasumpazuludecoration-309:
+    claim: 附在陶器表面的由小黏土颗粒排列而成的传统装饰，被称为阿姆萨姆帕（amasumpa）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-amasumpazuludecoration-310:
+    claim: 祖鲁珠饰通过珠子
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/native-training-schools-hybrid-products:
+  claim-nativetrainingschoolshybridproducts-311:
+    claim: 与非洲其他地区类似，南非教育专家鼓励非洲手工艺学生采用西方图案
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nativetrainingschoolshybridproducts-312:
+    claim: 这引起了越来越多的争议，自由主义的教育工作者争论并反对这种传统手工业培训的价值所在
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nativetrainingschoolshybridproducts-313:
+    claim: 培训学校出产的混合型产品很少出现在国际展览中，然而，对传统工艺品的偏爱，使它们成为新的旅游纪念品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-nativetrainingschoolshybridproducts-314:
+    claim: 这有助于延续这样的神话，即南非原始的历史文化依然富有生命力
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/gold-diamond-white-consumer-class:
+  claim-golddiamondwhiteconsumerclass-315:
+    claim: 在19世纪，黄金和钻石的发现有助于足够的财富的积累，并创造出一个白人消费阶层，他们有能力经营与欧洲中产阶级相当的生活方式
+    outcome: supported
+    reason: 原文逐字支持
+  claim-golddiamondwhiteconsumerclass-316:
+    claim: 南非特别鼓励在可能的情况下创造自己的物品
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-golddiamondwhiteconsumerclass-317:
+    claim: 此地远离欧洲，进口物品往往非常昂贵
+    outcome: supported
+    reason: 原文逐字支持
+  claim-golddiamondwhiteconsumerclass-318:
+    claim: 第一产业包括食品加工、服装、家具、造船、制革、建筑、建材、货车制造
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/cape-dutch-furniture:
+  claim-capedutchfurniture-319:
+    claim: 18世纪初，开普敦的工匠们已经开发出了独特风格的木制家具，这种清冷的审美使许多荷兰殖民者想起自己的加尔文派（Calvinist）过往
+    outcome: supported
+    reason: 原文逐字支持
+  claim-capedutchfurniture-320:
+    claim: 家具没有附加的装饰，除了简单的桌椅板凳会做成各种形状的腿
+    outcome: supported
+    reason: 原文逐字支持
+  claim-capedutchfurniture-321:
+    claim: 椅子和长凳有木制、藤编或软垫，藤编被广泛使用
+    outcome: supported
+    reason: 原文逐字支持
+  claim-capedutchfurniture-322:
+    claim: 其他的椅子也和震教徒（Shakers）的家具一样简单
+    outcome: supported
+    reason: 原文逐字支持
+units/works/thomas-christopher-falck-coffee-pot:
+  claim-thomaschristopherfalckcoffeepot-323:
+    claim: 19世纪开普敦金属匠用黄铜、铁和铜制作了很多功能性的产品，包括咖啡罐、咖啡壶、茶壶、水壶、耐热锅、马克杯、电熨斗
+    outcome: supported
+    reason: 原文逐字支持
+  claim-thomaschristopherfalckcoffeepot-324:
+    claim: 咖啡壶的造型十分独特，其形状和装饰各不相同
+    outcome: supported
+    reason: 原文逐字支持
+  claim-thomaschristopherfalckcoffeepot-325:
+    claim: 手柄是华丽的，如托马斯·克里斯托弗·法尔克（Thomas Christopher Falck）的咖啡壶（日期不详）（图33.05）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-thomaschristopherfalckcoffeepot-326:
+    claim: 通过从金属底座切割出来小的图形形状也可以创造装饰
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/duros-furniture-ospop VAT:
+  claim-durosfurnitureospop VAT-327:
+    claim: 犹太移民海曼·奥斯波瓦特（Hyman Ospovat，生卒不详）于1903年在开普敦成立了杜洛斯（Duros）公司，开始生产具有装饰的艺术家具
+    outcome: supported
+    reason: 原文逐字支持
+  claim-durosfurnitureospop VAT-328:
+    claim: 杜洛斯公司采用批量生产，并以较低的价格提供
+    outcome: supported
+    reason: 原文逐字支持
+  claim-durosfurnitureospop VAT-329:
+    claim: 其产品覆盖面很广，诸如休闲室全套家具、茶水推车、边桌、餐厅全套家具、餐边柜、卧室全套家具、鸡尾酒柜及照明灯具等
+    outcome: supported
+    reason: 原文逐字支持
+  claim-durosfurnitureospop VAT-330:
+    claim: 其设计资料是衍生或改编自巴黎的
+    outcome: supported
+    reason: 原文逐字支持
+units/events/johannesburg-empire-exhibition-1936:
+  claim-johannesburgempireexhibition1936-331:
+    claim: 约翰内斯堡在1886年才得以建立，但发展迅速，部分原因是金山附近金矿的发现
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-johannesburgempireexhibition1936-332:
+    claim: 到1939年，约翰内斯堡周边地区的矿山和工厂的密集度已经赶上了欧洲和美国的工业区
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-johannesburgempireexhibition1936-333:
+    claim: 在1936年的帝国展览中，歌颂了约翰内斯堡的现 代化，以此纪念它的第一个50年
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-johannesburgempireexhibition1936-334:
+    claim: 为了能够认识南非在艺术、工业和文化方面的进步，展览精选了一系列装饰艺术展览馆，以此将约翰内斯堡推向世界观众
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/tower-of-light-johannesburg:
+  claim-toweroflightjohannesburg-335:
+    claim: 展览的标志建筑是灯塔（the Tower of Light），一个引人注目的照明柱，方圆几英里都可以看到
+    outcome: supported
+    reason: 原文逐字支持
+  claim-toweroflightjohannesburg-336:
+    claim: 大量的装饰风格展馆都有大的空白表面，并结合了诸如塔和鳍片等多种形状
+    outcome: supported
+    reason: 原文逐字支持
+  claim-toweroflightjohannesburg-337:
+    claim: 用来标识英联邦本土和殖民地的三维网格无衬线字体，使人联想到意大利未来派艺术家福尔图纳托·德佩罗（Fortunato Depero）的字体结构风格
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/jennifer-robinson-exhibition-critique:
+  claim-jenniferrobinsonexhibitioncritique-338:
+    claim: 詹尼弗·罗宾逊（Jennifer Robinson）指出，展品本身倾向于坚持传统的新旧对比，例如牛车和汽车的对比、传统手工和现代工业的对比
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jenniferrobinsonexhibitioncritique-339:
+    claim: 安排了一群来自德兰士瓦的当地铁匠，用来与政府工业现代化进程比较
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jenniferrobinsonexhibitioncritique-340:
+    claim: 在某些地区展馆和声势浩大的非洲盛会等展览中所呈现的历史性描述里，赋予了白人一些特权
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jenniferrobinsonexhibitioncritique-341:
+    claim: 而将非洲人作为国家发展的边缘化代表
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/african-oral-literacy-arabic:
+  claim-africanoralliteracyarabic-342:
+    claim: 尽管整个非洲大陆的部落群体使用了大量的口头语言，但文本的制作经历了漫长的历史
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanoralliteracyarabic-343:
+    claim: 经过数世纪的伊斯兰教传播，特别是在撒哈拉和西非，许多非洲人学会了阿拉伯语的读写
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanoralliteracyarabic-344:
+    claim: 当法国占领北非时，正值阿拉伯印刷文化的高度发达阶段
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africanoralliteracyarabic-345:
+    claim: 在埃塞俄比亚，在古埃塞俄比亚文字（the ancient Ge'ez script）被用作书写方式之前，阿姆哈拉 语（Amharic）作为口头语存在了数个世纪（图33.07）
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/mission-presses-africa:
+  claim-missionpressesafrica-346:
+    claim: 用于各种用途的出版社创立起来。其主要目的是传播基督教教义，这项工作由各传教协会和组织完成
+    outcome: supported
+    reason: 原文逐字支持
+  claim-missionpressesafrica-347:
+    claim: 在15世纪，一些传教士去了非洲，传教活动从18世纪末变得频繁，持续到19世纪末20世纪初
+    outcome: supported
+    reason: 原文逐字支持
+  claim-missionpressesafrica-348:
+    claim: 其他设立出版社的团体是外国企业以及殖民政府
+    outcome: supported
+    reason: 原文逐字支持
+  claim-missionpressesafrica-349:
+    claim: 进行农产品交易的塞拉利昂公司，早在1794年就进口了一台印刷机
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colonial-official-publications-portuguese:
+  claim-colonialofficialpublicationsportuguese-350:
+    claim: 葡萄牙可能是第一个在其殖民地创立官方出 版物的殖民政府
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colonialofficialpublicationsportuguese-351:
+    claim: 其目的是让地方管理者更易于发布自己的法律和官方文件，而不必在里斯本颁布印刷
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialofficialpublicationsportuguese-352:
+    claim: 1836年，葡萄牙政府颁布了一项法令，为了官方公告（Boletins Oficiais）以及其他文件的颁布，殖民地政府应该拥有在当地的出版社
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialofficialpublicationsportuguese-353:
+    claim: 这项法令直到1842年才执行，当时佛得角（Cape Verde）成立了第一家出版社
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/french-language-colonial-education:
+  claim-frenchlanguagecolonialeducation-354:
+    claim: 欧洲语言的传播有不同的来源，特别是殖民政府需要一些初级职员办公
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenchlanguagecolonialeducation-355:
+    claim: 殖民者的语言教学是把当地人融入殖民系统的一种方式
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenchlanguagecolonialeducation-356:
+    claim: 法国殖民地管理者无法容忍本土语言，在殖民地学校重点推行法语教学
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenchlanguagecolonialeducation-357:
+    claim: 非洲作家如阿哈马杜·迪亚涅（Ahmadou Mapaté Diagne）的早期文学创作用的是法语，他在1920年出版 了《马利克的三个遗嘱》（Les
+      trois volontés de Malic）
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/moravian-mission-umshumayeli:
+  claim-moravianmissionumshumayeli-358:
+    claim: 卫斯理卫理公会（Wesleyan Methodists）和公理会（Congregationalists）教友在茨瓦纳语（the Tswana，南非班图族人）的传教场所内部
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moravianmissionumshumayeli-359:
+    claim: 开普殖民地使用科萨语（Xhosa，居住在开普敦的牧民）的人群中，引进了一些出版物
+    outcome: supported
+    reason: 原文逐字支持
+  claim-moravianmissionumshumayeli-360:
+    claim: 卫理公会在1837年至1841年创造了已知最早的非洲南部报纸——《新闻发布者》（Umshumayeli Wendaba）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/lethuli-morija-mission-presses:
+  claim-lethulimorijamissionpresses-361:
+    claim: 在19世纪后期，对于促进南非本土人传教出版物发展起到重大作用的是两大主要中心
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lethulimorijamissionpresses-362:
+    claim: 一个是开普殖民地的勒弗戴尔，1861年长老会在此创办勒弗戴尔传教出版社
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lethulimorijamissionpresses-363:
+    claim: 另外一个是巴苏陀兰的莫里亚，1874年巴黎福音传教士协会在这里建立莫里亚印刷厂
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lethulimorijamissionpresses-364:
+    claim: 勒弗戴尔传教出版社印刷的材料主要使用英语和科萨语，而莫里亚印刷厂出版的书籍、小册子和期刊等却用到多达45种语言
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/ethiopian-government-press-menelik:
+  claim-ethiopiangovernmentpressmenelik-365:
+    claim: 第一台印刷机在1863年被引进到埃塞俄比亚，但直到1911年莫纳利克二世（Menalik）才建立了一个政府出版社
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ethiopiangovernmentpressmenelik-366:
+    claim: 莫纳利克国王的政府出版社只是他广泛的现代化项目的一部分
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ethiopiangovernmentpressmenelik-367:
+    claim: 其他还包括现代化的桥梁和现代公路建设、电报线架设、国家银行和邮政系统的建立，以及医院、西式学校和酒店的开放
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ethiopiangovernmentpressmenelik-368:
+    claim: 莫纳利克国王试图利用出版社刊印刷有助于塞俄比亚发展的官方文件及书籍
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/berhanena-salam-press:
+  claim-berhanenasalampress-369:
+    claim: 1923年，他在皇宫里创办了自己的出版社
+    outcome: supported
+    reason: 原文逐字支持
+  claim-berhanenasalampress-370:
+    claim: 当时被称为摄政王出版社，后更名为“光与和平”（Berhanena Salam）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-berhanenasalampress-371:
+    claim: 出版社用古埃塞俄比亚语和阿姆哈拉语出版了众多宗教书籍，还有一些公共和私人组织的文件以及报纸
+    outcome: supported
+    reason: 原文逐字支持
+  claim-berhanenasalampress-372:
+    claim: 30名员工都是埃萨俄比亚人
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/african-syllabary-inventions:
+  claim-africansyllabaryinventions-373:
+    claim: 除了把口头语言翻译成罗马文字（如 Samuel Crowther 项目），或翻译成阿拉伯字母外
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africansyllabaryinventions-374:
+    claim: 还有一些非洲人发起的创建由音标组成的音节表计划
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africansyllabaryinventions-375:
+    claim: 萨奇·马弗恩迪克瓦（Saki Mafundikwa）曾经描绘过一些音节表
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africansyllabaryinventions-376:
+    claim: 在南非，班图文字同时有语音和象形符号，包括对家庭成员、勇士、酋长和花盆的一些表达
+    outcome: supported
+    reason: 原文逐字支持
+units/works/somali-syllabary-1921:
+  claim-somalisyllabary1921-377:
+    claim: 1921年索马里学者坎纳德（Yaasiin Cismaan Kenadiid, 1919—1988）创建了索马里语音节表
+    outcome: supported
+    reason: 原文逐字支持
+  claim-somalisyllabary1921-378:
+    claim: 不过并未被广泛使用
+    outcome: supported
+    reason: 原文逐字支持
+  claim-somalisyllabary1921-379:
+    claim: 另外一些由个人发明的音节表，例如卡马拉（Kisimi Kama
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/bamum-kingdom-script:
+  claim-bamumkingdomscript-380:
+    claim: 使用音节进行的最广泛的出版计划，是兴建于19世纪末的喀麦隆（Cameroon）巴姆穆王国（Bamum Kingdom，最初是德国殖民地）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bamumkingdomscript-381:
+    claim: 易卜拉欣·恩乔亚国王（Ibrahim Njoya，生卒不详）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bamumkingdomscript-382:
+    claim: 上述这些均采用了一种叫作“SHü-mom”的写作系统
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/ibrahim-njoya:
+  claim-ibrahimnjoya-383:
+    claim: 和他的大臣们不仅发明了文字，而且还用它记录了大量的关于人民的历史手稿
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ibrahimnjoya-384:
+    claim: 他还创造了日历，保持行政记录，并撰写了一部著作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ibrahimnjoya-385:
+    claim: 被萨奇·马弗恩迪克瓦（Saki Mafundikwa）拿来与印度圣经（Kama Sutra）相媲美
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ibrahimnjoya-386:
+    claim: 国王得到一群才华横溢的艺术家的协助，艺术家们创作图像来补充他的文本
+    outcome: supported
+    reason: 原文逐字支持
+units/events/bamum-script-destruction:
+  claim-bamumscriptdestruction-387:
+    claim: 这使人想起欧洲中世纪的手稿传统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bamumscriptdestruction-388:
+    claim: 一战后，法国人从德国人手里争夺喀麦隆时，他们摧毁了恩乔亚国王发明的印刷出版系统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bamumscriptdestruction-389:
+    claim: 摧毁了他的图书馆，焚烧了很多他的著作
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/black-press-south-africa-pioneer:
+  claim-blackpresssouthafricapioneer-390:
+    claim: 与非洲人口的规模相比，19世纪和20世纪初的报纸读者数量相对较少
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackpresssouthafricapioneer-391:
+    claim: 传教士协会是其中重要的出版商，使用本土语言编辑报纸是他们于当地人民建立联系的重要途径之一
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-blackpresssouthafricapioneer-392:
+    claim: 他们的出版活动，例如上述的书籍和报纸样的小册子，与他们创建的学校一样，并结合多种方式教授人民识字
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackpresssouthafricapioneer-393:
+    claim: 在南非，传教士团体首先使用非洲语言出版报纸，因而成为非洲本土出版业的先驱
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/john-tengo-jabavu-imvo:
+  claim-johntengojabavuimvo-394:
+    claim: 1884年，作为一位杰出的政治家、教育家，约翰·坦恩格·伽巴乌（John Tengo Jabavu, 1869—1921）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-johntengojabavuimvo-395:
+    claim: 创立了用科萨语出版的《非洲的观点》（Imvo Zabantsundu）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-johntengojabavuimvo-396:
+    claim: 它是第一个由黑人掌管与撰写 的报纸
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-johntengojabavuimvo-397:
+    claim: 虽然伽巴乌主张黑人应该拥有平等权利，并成为妇女权利
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/solomon-plaatje:
+  claim-solomonplaatje-398:
+    claim: 其他的黑人报纸编辑的前辈们包括所罗门·普拉特耶（Solomon Tshekisho Plaatje, 1876—1932）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-solomonplaatje-399:
+    claim: 普拉特耶精通至少七种语言，他使用英语写作，也关注茨瓦纳语（Setswana language）的保护，首次编译了语音读本
+    outcome: supported
+    reason: 原文逐字支持
+  claim-solomonplaatje-400:
+    claim: 他是《贝邱瓦纳人公报》（Koranta ea Becoana）的合伙人与编辑
+    outcome: supported
+    reason: 原文逐字支持
+  claim-solomonplaatje-401:
+    claim: 为了发表文章，普拉特耶创建了贝专纳印刷厂（the Bechuana Printing Works），它涉及购买印刷机和雇佣印刷工
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/plaatje-editorship-activism:
+  claim-plaatjeeditorshipactivism-402:
+    claim: 还兼任其他两个报纸——《贝专纳人之友》（Tsala ea Becoana）和《人民之友》（Tsala ea Batho）的编辑
+    outcome: supported
+    reason: 原文逐字支持
+  claim-plaatjeeditorshipactivism-403:
+    claim: 像其他黑人编辑一样，普拉特耶积极参与到南非黑人争取公平的斗争之中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-plaatjeeditorshipactivism-404:
+    claim: 特别是反对种族隔离和不公平的土地分配
+    outcome: supported
+    reason: 原文逐字支持
+  claim-plaatjeeditorshipactivism-405:
+    claim: 他被选为南非人国民大会第一任秘书长
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/publications/bantu-world-founding:
+  claim-bantuworldfounding-406:
+    claim: 早期黑人报纸的读者群主要是中产阶级，这些读者也是《班图世界》（Bantu World，创办于1932年）周报的目标群体
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bantuworldfounding-407:
+    claim: 《班图世界》由白人伯特伦·佩弗（Bertram Paver）创立
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bantuworldfounding-408:
+    claim: 在白人出版集团阿尔戈斯印刷公司（the Argus Printing Company）接管这家报纸之前，佩弗和一些黑人投资者合伙经营这家报纸近一年的时间
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bantuworldfounding-409:
+    claim: 受采矿业影响，阿尔戈斯通过旗下的十家周报，在南非黑人出版业中占据着重要位置
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/bantu-world-women-photo-contest:
+  claim-bantuworldwomenphotocontest-410:
+    claim: 创刊后不久，《班图世界》设立了一个妇女主题的版面，对现代非洲女孩的特点与素质展开了持续讨论
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bantuworldwomenphotocontest-411:
+    claim: 该报纸举办选美比赛，并刊登主要参赛者的照片，成为南非乃至整个非洲最早使用摄影照片举办类似比赛的报纸之一
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-bantuworldwomenphotocontest-412:
+    claim: 除了新闻，《班图世界》还出版了诗歌、短篇小说、戏剧以及非洲艺术家的绘画作品
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/bantu-world-professional-training:
+  claim-bantuworldprofessionaltraining-413:
+    claim: 与早期的黑人报纸常常由一到两个人共同经营的模式不同
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bantuworldprofessionaltraining-414:
+    claim: 全国发行的《班图世界》拥有自己的编辑、广告和印刷部门
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bantuworldprofessionaltraining-415:
+    claim: 许多黑人在这里接受了专业培训，成为印刷工、打字员、书记员、推销员和记者
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/workers-herald-1923:
+  claim-workersherald1923-416:
+    claim: 《工人先驱》（Workers'Herald）是较为激进的报纸之一，它不定期地以四种语言发行
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-workersherald1923-417:
+    claim: 1923年，工商业工会（the Industrial and Commercial Workers' Union）正式创刊该报纸
+    outcome: supported
+    reason: 原文逐字支持
+  claim-workersherald1923-418:
+    claim: 到20世纪20年代后期，该工会已成为最重要的黑人政治组织
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/publications/african-newspapers-french-moroccan:
+  claim-africannewspapersfrenchmoroccan-419:
+    claim: 在法属殖民地，本土报纸很少，因为法国政府对当地报纸的控制比英国政府要严格
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africannewspapersfrenchmoroccan-420:
+    claim: 成立于1913年的《La Démocratie du Sénégal》是少数中的一个
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africannewspapersfrenchmoroccan-421:
+    claim: 1907年，被称为青年突尼斯党的一个改良派在法国出版了一份政治性报纸《突尼斯人》（Le Tunisien）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-africannewspapersfrenchmoroccan-422:
+    claim: 《人民行动》（L'Action du Peuple）于1933年在菲斯和摩洛哥创刊
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/ethiopian-multilingual-press:
+  claim-ethiopianmultilingualpress-423:
+    claim: 在埃塞俄比亚，报纸以多种语言出版，使用法语的报纸有《埃塞俄比亚信使》（Le Courrier d'Ethiopie）和《埃塞俄比亚商业》（L'Ethiopie
+      Commerciale）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ethiopianmultilingualpress-424:
+    claim: 创立于1933年的意大利语报纸《公告》（Il Notizario）信奉法西斯主义
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ethiopianmultilingualpress-425:
+    claim: 此外还有四份阿姆哈拉语报纸，包括《Berhanena Salam》周刊，它是一份半官方报刊
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/joao-dos-santos-albasani:
+  claim-joaodossantosalbasani-426:
+    claim: 在莫桑比克的葡萄牙殖民地，桑托斯·阿尔帕萨尼（João dos Santos Albasani, 1876—1922）于1908年创办了一份支持政治社团“非洲工会”（Grêmio
+      Africano）的周报
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joaodossantosalbasani-427:
+    claim: '《非洲：幽默插图年鉴》（O Africano: Almanach Humorístico e Ilustrado）'
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joaodossantosalbasani-428:
+    claim: 《O Africano》发表了一系列批评葡萄牙政府的文章以及一些文学作品和政治漫画
+    outcome: supported
+    reason: 原文逐字支持
+  claim-joaodossantosalbasani-429:
+    claim: 这份刊物因漫画内容而不同于非洲的其他大多数报纸。该报纸一直持续了10年
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/south-africa-graphic-advertising:
+  claim-southafricagraphicadvertising-430:
+    claim: 非洲艺术家在二战前创造了很少的图形图像
+    outcome: supported
+    reason: 原文逐字支持
+  claim-southafricagraphicadvertising-431:
+    claim: 普遍缺乏广告艺术的现象，只有南非是其中一个例外，它是非洲大陆上极少数创造出现代消费者经济的地区
+    outcome: supported
+    reason: 原文逐字支持
+  claim-southafricagraphicadvertising-432:
+    claim: 和欧洲与美国一样，早期南非的画报广告以常规木刻、简单的线条画和混合多种字体的广告为主要特征
+    outcome: supported
+    reason: 原文逐字支持
+  claim-southafricagraphicadvertising-433:
+    claim: 20世纪20年代，照片开始取代线条画
+    outcome: supported
+    reason: 原文逐字支持
+units/works/bon-ami-cleaner-ad:
+  claim-bonamicleanerad-434:
+    claim: 白人的报纸和杂志上的广告描述白人消费者，即使黑人也购买了这些广告产品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bonamicleanerad-435:
+    claim: 产品广告中常见的白人男性与女性形象的一个例外，就是“Bon Ami cleaner”广告
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bonamicleanerad-436:
+    claim: 它描绘了一个微笑的黑人仆人清洗浴缸的场景
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/frederick-pedlar-trade-marks:
+  claim-frederickpedlartrademarks-437:
+    claim: 弗里德里克·潘德拉（Frederick Pedlar）指出，许多非洲部落使用动物形象做自身标识
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frederickpedlartrademarks-438:
+    claim: 而国王也有自己的标志，如阿散蒂金凳子和多孔罐
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frederickpedlartrademarks-439:
+    claim: 是达荷美共和国（Dahomey）基佐国王（Gezo）的徽章
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frederickpedlartrademarks-440:
+    claim: 这个徽章最初意指达荷美共和国的儿童团结一致，每人堵住一个孔，国家才能长存
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/european-trade-company-emblem:
+  claim-europeantradecompanyemblem-441:
+    claim: 欧洲贸易公司采用的其他非洲徽章和符号有：狮子头，理查德和威廉姆国王公司（the firm of Richard and William King）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-europeantradecompanyemblem-442:
+    claim: 独角兽，最 初由 F. and A. Swanzy 和 G. B. Ollivant 相继使用（后者最终选择了一个骑手形象）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-europeantradecompanyemblem-443:
+    claim: 野猪头，尼日利亚南部的 W. B. MacIver 采用
+    outcome: supported
+    reason: 原文逐字支持
+  claim-europeantradecompanyemblem-444:
+    claim: 尤尔根殖民地产品（Jurgen Colonial Products）采用了具有非洲魅力的 anta 形象
+    outcome: supported
+    reason: 原文逐字支持
+units/works/fabric-labels-africa:
+  claim-fabriclabelsafrica-445:
+    claim: 商家们经常将商标结合到他们生产的产品上，如用于出口的棉质面料
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fabriclabelsafrica-446:
+    claim: 面料上不同的设计看似来自非洲传统图案，并拥有相应的名称，如茶卡印刷、班图印刷或彩虹印刷
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fabriclabelsafrica-447:
+    claim: 相较于经常被使用在欧洲本土销售的产品上的非洲黑人的消极刻板形象，这些标签的形象多是充满赞誉的正面描绘
+    outcome: supported
+    reason: 原文逐字支持
+  claim-fabriclabelsafrica-448:
+    claim: 尽管它们美化了非洲当地生活的传统品质，但是确保了非洲人仍能够服从于欧洲白人殖民者
+    outcome: supported
+    reason: 原文逐字支持
+units/works/chaka-print-label:
+  claim-chakaprintlabel-449:
+    claim: 名为“umfaan”的面料标签描绘了如下内容：站在圆形祖鲁屋前面的非洲男人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chakaprintlabel-450:
+    claim: 而“班图印刷”的标签以及“蓝色幻想”（Fancy Blue）的标签描绘着身着进口布料服装的村妇们
+    outcome: supported
+    reason: 原文逐字支持
+  claim-chakaprintlabel-451:
+    claim: 在“茶卡印刷”的一个标签中，手法明显有所不同，刻画了一个祖鲁部落的神话故事人物——手执盾牌祖鲁武士“查卡”（Chaka）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-chakaprintlabel-452:
+    claim: 该盾牌的设计原型便来自进口英国面料的图案（图33.08）
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/colonial-tourism-purposes:
+  claim-colonialtourismpurposes-453:
+    claim: 在殖民统治时期，旅游业成为实现掌权者各种目的的手段。最重要的是，它使得殖民地企业得到了自我验证
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-colonialtourismpurposes-454:
+    claim: 游客可以参观工业企业，见证铁路、公路和新建筑的建设，并通过邂逅作为服务提供者的当地民众，而产生对殖民地善意的认可
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialtourismpurposes-455:
+    claim: 旅游业也推动了新企业的建立，包括酒店建设、交通组织、游猎和导游类项目计划
+    outcome: supported
+    reason: 原文逐字支持
+  claim-colonialtourismpurposes-456:
+    claim: 以及艺术、手工艺、旅游纪念品等生产
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/french-colonial-tourism-poster-institutions:
+  claim-frenchcolonialtourismposterinstitutions-457:
+    claim: 海报在殖民地的复杂局面中扮演着重要的推 动角色
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-frenchcolonialtourismposterinstitutions-458:
+    claim: 负责法属殖民地旅游海报设计任务的机构和企业，主要有殖民地办事处（法国政府殖民部的一个机构），巴黎、里昂和地中海铁路公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenchcolonialtourismposterinstitutions-459:
+    claim: 以及轮船公司，主要包括泛大西洋总公司（C. G. T.）、Messageryies Maritime 和 Compagnie de Navigation
+      Paquet 在内
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frenchcolonialtourismposterinstitutions-460:
+    claim: 殖民地铁路也创作了很多海报，例如突尼斯铁路（Chemins de Fer Tunisiens）和众多地方
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/airline-posters-africa-1919:
+  claim-airlinepostersafrica1919-461:
+    claim: 随着1919年航空旅行的起步，Latécoère公司（后更名为GénéraleAérospatiale）首次提供摩洛哥航班
+    outcome: supported
+    reason: 原文逐字支持
+  claim-airlinepostersafrica1919-462:
+    claim: 诸多航空公司如非洲航空（AirAfrique）、阿特拉斯航空（AirAtlas）、蓝色航空（AirBleu）、邮政航空（Aeropostale）、帝国航空（Imperial
+      Airways）、比利时航空（Sabena）和南非航空公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-airlinepostersafrica1919-463:
+    claim: 也制作了许多海报，以鼓励游客去光顾它们的新航线
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/orientalism-north-africa-posters:
+  claim-orientalismnorthafricaposters-464:
+    claim: 19世纪末的旅游海报，大多数是宣传北非旅游业的，由从事东方传统主义绘画的画家制作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-orientalismnorthafricaposters-465:
+    claim: 无论中东还是北非，这些艺术家都将其描绘成具有异国情调的地方，有着深居闺房的美女、英勇的骑士、穿越沙漠的驼行者或身穿长袍的人们在繁华街市进行货物交易
+    outcome: supported
+    reason: 原文逐字支持
+  claim-orientalismnorthafricaposters-466:
+    claim: 在法国艺术中，对东方主义的崇尚具有悠久的历史传统
+    outcome: supported
+    reason: 原文逐字支持
+  claim-orientalismnorthafricaposters-467:
+    claim: 这可以追溯到1798年至1799年拿破仑在埃及战役中的胜利，包括许多铜版画在内的成千上万的插画都有相应记录
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/eugene-delacroix-orientalism:
+  claim-eugenedelacroixorientalism-468:
+    claim: 作为杰出的东方主义画家之一，欧仁·德拉克罗瓦（Eugène Delacroix）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-eugenedelacroixorientalism-469:
+    claim: 自19世纪30年代以来，创作了很多以阿尔及利亚的后宫女性和 摩洛哥勇士为
+    outcome: supported
+    reason: 原文逐字支持
+  claim-eugenedelacroixorientalism-470:
+    claim: 罗姆伯格的海报让人联想到德拉克罗瓦（Delacroix）的早期作品《摩洛哥的苏丹》和《1845年他的随从》
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/hugo-d-alesi-cgt-poster:
+  claim-hugodalesicgtposter-471:
+    claim: 在P.L.M.和C.G.T.共同运营的航运线的早期旅行海报中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hugodalesicgtposter-472:
+    claim: 以欧洲旅行海报而闻名的艺术家雨果·阿莱西（Hugo d'Alesi, 1849—1906）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hugodalesicgtposter-473:
+    claim: 为C.G.T.创作了一幅海报，画面中描绘了漫步于阿尔及尔湾附近沙滩的几位女性
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/new-generation-french-poster-artists-1920s:
+  claim-newgenerationfrenchposterartists1920s-474:
+    claim: 到了20世纪20年代，为促进北非旅游业的发展，新一代法国艺术家开始创作旅游海报
+    outcome: supported
+    reason: 原文逐字支持
+  claim-newgenerationfrenchposterartists1920s-475:
+    claim: 像 其前辈一样，他们也以北非传统生活场景为描绘对象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-newgenerationfrenchposterartists1920s-476:
+    claim: 但他们少了些浪漫主义色彩，比前辈更强调画家或设计师的价值
+    outcome: supported
+    reason: 原文逐字支持
+  claim-newgenerationfrenchposterartists1920s-477:
+    claim: 有些人对海报的形象进行改良来适应平涂和亮色的技术，这更符合新兴的现代海报形式
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/jacques-majorelle-poster-artist:
+  claim-jacquesmajorelleposterartist-478:
+    claim: 雅屈埃·马若雷勒(Jacques Majorelle, 1886—1962)——新艺术家具设计师路易斯·马若雷勒(Louis Majorelle)的儿子
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jacquesmajorelleposterartist-479:
+    claim: 长期定居于马拉喀什
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jacquesmajorelleposterartist-480:
+    claim: 古斯塔夫-亨利·杰索特(Gustave-Henri Jossot, 1866—1951)——画家、插画家、漫画家和海报艺术家，1911年搬到突尼斯，转信伊斯兰教
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/female-poster-artists-north-africa:
+  claim-femaleposterartistsnorthafrica-481:
+    claim: 这些艺术家中有几位女性艺术家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-femaleposterartistsnorthafrica-482:
+    claim: 其中最出名的是雅屈埃·马若雷勒（Jacques Majorelle）以前的学生奥德特·布吕诺（Odette Bruneau, 1891—1984）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-femaleposterartistsnorthafrica-483:
+    claim: 和阿尔及尔的美术学院学生珍妮·蒂 尔（Jeanne Thil, 1887—1968）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-femaleposterartistsnorthafrica-484:
+    claim: 它强调艺术家的手绘痕迹和独特构图
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/georges-taboureau-sandy-hook:
+  claim-georgestaboureausandyhook-485:
+    claim: 其中最多产的海报艺术家之一是乔治斯·塔博瑞安（Georges Taboureau, 1879—1960，笔名桑迪·胡克，Sandy Hook）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-georgestaboureausandyhook-486:
+    claim: 作为擅长画海上场景的艺术家，塔博瑞安为通往北非以及世界其他地区的主要航运线创作海报
+    outcome: supported
+    reason: 原文逐字支持
+  claim-georgestaboureausandyhook-487:
+    claim: 在他创作的海报中，虽然并不是每一幅都出现轮船，但大部分作品都有描绘
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/michel-bouchaud-west-africa-poster:
+  claim-michelbouchaudwestafricaposter-488:
+    claim: 法国殖民地当局鼓励前往法属西非殖民地旅游，他们描绘的非洲人的生活比欧洲人原始，目的是强化殖民霸权
+    outcome: supported
+    reason: 原文逐字支持
+  claim-michelbouchaudwestafricaposter-489:
+    claim: 在其中一个由设计师米歇尔·波查德（Michel Bouchaud, 1898—?）创作的海报上
+    outcome: supported
+    reason: 原文逐字支持
+  claim-michelbouchaudwestafricaposter-490:
+    claim: 两个非洲妇女裸露肩膀，头顶篮子，这代表了当地村民的生活
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/etal-libya-tourism-1935:
+  claim-etallibyatourism1935-491:
+    claim: 法国私营企业在法属北非洲殖民地旅游业的发展过程中，占据着领先地位
+    outcome: supported
+    reason: 原文逐字支持
+  claim-etallibyatourism1935-492:
+    claim: 利比亚的情况则不同，作为其社团主义政策的一部分，意大利法西斯政府控制着酒店建设、旅游路线的开发和对“旅游系统”有利的其他要素
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-etallibyatourism1935-493:
+    claim: 主要的传播媒介是成立于1935年的利比亚旅游业与酒店协会（ETAL）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-etallibyatourism1935-494:
+    claim: 这个组织取代了之前由政府监管民营旅游企业创办的制度
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/etal-photo-montage-brochures:
+  claim-etalphotomontagebrochures-495:
+    claim: 在 ETAL 总局内设有一个宣传和宣传服务机构，负责管理该组织的所有宣传活动
+    outcome: supported
+    reason: 原文逐字支持
+  claim-etalphotomontagebrochures-496:
+    claim: 其中包括出版物，如小册子、指南、明信片、广告牌和电影，以及在意大利和其他地方的展览和集市上展出
+    outcome: supported
+    reason: 原文逐字支持
+  claim-etalphotomontagebrochures-497:
+    claim: 布赖恩·麦克拉伦（Brian McLaren）指出，小册子中如何使用摄影蒙太奇手法来表现利比亚的旅游体验
+    outcome: supported
+    reason: 原文逐字支持
+  claim-etalphotomontagebrochures-498:
+    claim: 以此协调游客对舒适度的要求和与本土文化真实接触的愿望
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/dana-hale-african-images-advertising:
+  claim-danahaleafricanimagesadvertising-499:
+    claim: 在非洲大陆拥有殖民地的所有欧洲国家，都在产品广告中采用了非洲人的形象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-danahaleafricanimagesadvertising-500:
+    claim: 主要描绘了黑人，不过也有描绘阿拉伯人形象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-danahaleafricanimagesadvertising-501:
+    claim: 如丹纳·希尔（Dana S. Hale）所述，1886年至1913年间的法国，黑人头像是广告的普遍标志
+    outcome: supported
+    reason: 原文逐字支持
+units/works/black-head-trademark-1886-1913:
+  claim-blackheadtrademark18861913-502:
+    claim: 他们的一些身体特征——如嘴唇、牙齿或头发往往会被突出强调或画成漫画
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackheadtrademark18861913-503:
+    claim: 一个厚嘴唇的微笑的黑人头像是工业用油和用品总会（Société Générale de Huiles et Fournitures Industrielles）的商标
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackheadtrademark18861913-504:
+    claim: 使用超过20年
+    outcome: supported
+    reason: 原文逐字支持
+units/works/tetzer-ink-black-child-ad:
+  claim-tetzerinkblackchildad-505:
+    claim: 另一个常见的是非洲黑人儿童，他们通常被描绘成裸体或穿着紧身束带
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tetzerinkblackchildad-506:
+    claim: 德国 Tetzer 墨水的商标即其中一个例子
+    outcome: supported
+    reason: 原文逐字支持
+  claim-tetzerinkblackchildad-507:
+    claim: 它描绘了一名戴着脚 链鼻子上有鼻环的非洲小孩，背上背着一大瓶Tetzer墨水
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/gino-boccasile-moretto:
+  claim-ginoboccasilemoretto-508:
+    claim: 一个更加温和但同样傲慢的形象是Moretto或littlemoor
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ginoboccasilemoretto-509:
+    claim: 这是意大利海报艺术家基诺·博卡赛尔（Gino Boccasile）为Ettore Moretti经常描绘的形象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ginoboccasilemoretto-510:
+    claim: Ettore Moretti是生产防水布、雨衣、野营设备的生产商
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ginoboccasilemoretto-511:
+    claim: 戴着殖民地遮阳帽的两名白人成年人潜入莫雷蒂帐篷，帐篷里是四名畏缩在一起的黑人流浪儿
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/cocoa-advertising-african-youth:
+  claim-cocoaadvertisingafricanyouth-512:
+    claim: 源自非洲当地的产品，如由棕榈油制成的可可和肥皂，也会在产品广告中使用非洲儿童形象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cocoaadvertisingafricanyouth-513:
+    claim: 在英国，所有可可制造商（如吉百利、埃普斯和弗莱）会在广告中描绘出不同姿态的非洲年轻人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cocoaadvertisingafricanyouth-514:
+    claim: 弗莱的可可明信片里，一个笑嘻嘻的黑人种植园工人指着一个大可可豆，对一名扮演约翰牛（John Bull）的白人说
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/sunlight-soap-ad-1906:
+  claim-sunlightsoapad1906-515:
+    claim: 一般情况下，产品广告中的黑人穿的衣服都比较少
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sunlightsoapad1906-516:
+    claim: 1906年，阳光肥皂广告试图拿这个开个玩笑，广告中两个非洲男孩指着晾衣绳上挂的寥寥几件衣物
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sunlightsoapad1906-517:
+    claim: 这则广告的讽刺意味是通过他们说出的这句“我们用阳光肥皂洗衣服”来表达（图33.11）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sunlightsoapad1906-518:
+    claim: 只有一个例外，那就是路德维格设计的一个德国Riquet Sudana巧克力海报
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/blackened-white-soap-ad:
+  claim-blackenedwhitesoapad-519:
+    claim: 最惊人的广告是攻击黑色本身，尤其是在一些肥皂或身体洁肤产品的广告中描绘了非洲人被洗白的画面
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackenedwhitesoapad-520:
+    claim: 在海报艺术家路易斯·波特（Édouard-Louis Baud, 1878—1948）设计的瑞士海报中尤为明显
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-blackenedwhitesoapad-521:
+    claim: 其中一个洗涤剂的广告描绘了一名黑人将双手放入这款洗涤剂中时变白了，一群农民则对这一结果表现出满意的态度
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackenedwhitesoapad-522:
+    claim: 这种把 黑人变白的形象普遍被用在20世纪初的肥皂广告中
+    outcome: supported
+    reason: 原文逐字支持
+units/works/banania-poster:
+  claim-bananiaposter-523:
+    claim: 用黑人形象关联产品的一个最经典的形象，是一名拿着用可可粉、香蕉粉、糖和其他几种配料制成的巧克力饮品的非洲士兵
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-bananiaposter-524:
+    claim: 据传说，1909年，一位名叫皮耶尔·拉德特（Pierre Lardet）的法国记者在尼加拉瓜发现了饮料的配方
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bananiaposter-525:
+    claim: 通过海报艺术家查尔斯·蒂雄（Charles Tichon，生卒不详）描绘的一个微笑的年轻安替列群岛（Antillean）女性形象作为自己的商标
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bananiaposter-526:
+    claim: 1915年他采用一个塞内加尔狙击兵的形象作为饮料的商
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/north-african-arab-ad-images:
+  claim-northafricanarabadimages-527:
+    claim: 对比非洲黑人的大多数贬义描述，北非阿拉伯人形象在产品广告中的应用，尤其在法国，要积极得多
+    outcome: supported
+    reason: 原文逐字支持
+  claim-northafricanarabadimages-528:
+    claim: 北非男人的形象通常会表现为商标上虔诚的穆斯林或撒哈拉沙漠的勇士
+    outcome: supported
+    reason: 原文逐字支持
+  claim-northafricanarabadimages-529:
+    claim: 早期的广告海报以东方主义手法把阿拉伯女性描绘成诱人的侍婢，不过她们是穿着衣服的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-northafricanarabadimages-530:
+    claim: 到20世纪二三十年代，阿拉伯女性的形象有了更为现实的描绘
+    outcome: supported
+    reason: 原文逐字支持

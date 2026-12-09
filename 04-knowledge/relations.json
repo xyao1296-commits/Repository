@@ -184,6 +184,13 @@
       "note": "person→institution，原文「担任…主席」。"
     },
     {
+      "subject": "04-knowledge/units/persons/charles-jonnart-algeria.md",
+      "predicate": "founder_of",
+      "object": "../institutions/native-art-office-algeria.md",
+      "role": "founder",
+      "note": "杰拉德成立阿尔及利亚本土艺术办公室"
+    },
+    {
       "subject": "04-knowledge/units/persons/charles-masterman.md",
       "predicate": "founder_of",
       "object": "../institutions/wartime-publicity-department.md",
@@ -716,6 +723,13 @@
       "note": "原文以“他”指伊顿"
     },
     {
+      "subject": "04-knowledge/units/persons/john-dube-ohlange.md",
+      "predicate": "founder_of",
+      "object": "../institutions/zulu-christian-industrial-school.md",
+      "role": "founder",
+      "note": "杜比创办祖鲁基督教工业学校"
+    },
+    {
       "subject": "04-knowledge/units/persons/john-heartfield-ch21.md",
       "predicate": "member_of",
       "object": "../institutions/malik-verlag-ch21.md",
@@ -905,6 +919,13 @@
       "note": "person→work，原文「他设计和制造」。"
     },
     {
+      "subject": "04-knowledge/units/persons/louis-hubert-lyautey.md",
+      "predicate": "founder_of",
+      "object": "../institutions/lyautey-native-crafts-office-1918.md",
+      "role": "founder",
+      "note": "利奥泰建立摩洛哥本土工艺工业办事处"
+    },
+    {
       "subject": "04-knowledge/units/persons/louis-kalff-ch24.md",
       "predicate": "member_of",
       "object": "../institutions/philips-ch24.md",
@@ -987,6 +1008,13 @@
       "object": "../institutions/bauhaus-dessau-ch21.md",
       "role": "家具工作室负责人",
       "note": "德绍时期"
+    },
+    {
+      "subject": "04-knowledge/units/persons/margaret-trowell.md",
+      "predicate": "taught_at",
+      "object": "../institutions/makerere-college.md",
+      "role": "teacher",
+      "note": "特罗韦尔在马凯雷雷学院任教"
     },
     {
       "subject": "04-knowledge/units/persons/marianne-brandt-ch21.md",
@@ -1519,6 +1547,13 @@
       "object": "../persons/miroslav-feller-ch25.md",
       "role": "创立者",
       "note": "研究所由费勒创立"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/native-art-office-algeria.md",
+      "predicate": "directed_by",
+      "object": "../persons/prosper-ricard.md",
+      "role": "director",
+      "note": "里卡德主持本土艺术办公室陈列室"
     },
     {
       "subject": "04-knowledge/units/institutions/royal-college-of-art.md",
@@ -3710,6 +3745,13 @@
       "object": "../persons/le-corbusier-ch22.md",
       "role": "作者",
       "note": "专著作者"
+    },
+    {
+      "subject": "04-knowledge/units/publications/trowell-african-art-book-1937.md",
+      "predicate": "authored_by",
+      "object": "../persons/margaret-trowell.md",
+      "role": "author",
+      "note": "特罗韦尔著《非洲艺术与手工艺》"
     },
     {
       "subject": "04-knowledge/units/publications/true-principles-pointed-architecture.md",

@@ -6,6 +6,16 @@ code: T7
 dimension: design-knowledge-concepts
 status: proposed
 topics:
+  - ../topics/italian-north-africa-colonialism.md
+  - ../topics/lyabti-morocco-protectorate.md
+  - ../topics/french-north-africa-craft-policy.md
+  - ../topics/african-economic-nationalism.md
+  - ../topics/garveyism-african-business.md
+  - ../topics/trowell-african-art-education.md
+  - ../topics/achimota-college.md
+  - ../topics/tourism-art-graburn.md
+  - ../topics/peripheral-capitalism-amin.md
+  - ../topics/colonial-africa-overview.md
   - ../topics/palestine-british-mandate-balfour.md
   - ../topics/bezalel-school-origin.md
   - ../topics/iraq-midhat-pasha-modernization.md
@@ -238,3 +248,5 @@ topics:
 **第 31 章增补**：接入 [commonwealth-dominion-status-westminster](../topics/commonwealth-dominion-status-westminster.md)、[canada-laurier-nationalism-conscription](../topics/canada-laurier-nationalism-conscription.md)、[canada-us-economic-raw-materials](../topics/canada-us-economic-raw-materials.md)、[canada-industrial-design-late-emergence](../topics/canada-industrial-design-late-emergence.md)、[gauvreau-ecole-du-meuble](../topics/gauvreau-ecole-du-meuble.md)、[quebec-craft-economic-strategy](../topics/quebec-craft-economic-strategy.md)、[australia-federation-nation-identity](../topics/australia-federation-nation-identity.md)、[australia-design-museums-schools](../topics/australia-design-museums-schools.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 32 章增补**：接入 [kemal-ataturk-secular-reforms](../topics/kemal-ataturk-secular-reforms.md)、[turkey-six-arrows-statism](../topics/turkey-six-arrows-statism.md)、[iraq-midhat-pasha-modernization](../topics/iraq-midhat-pasha-modernization.md)、[bezalel-school-origin](../topics/bezalel-school-origin.md)、[palestine-british-mandate-balfour](../topics/palestine-british-mandate-balfour.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 33 章增补**：接入 [colonial-africa-overview](../topics/colonial-africa-overview.md)、[peripheral-capitalism-amin](../topics/peripheral-capitalism-amin.md)、[tourism-art-graburn](../topics/tourism-art-graburn.md)、[achimota-college](../topics/achimota-college.md)、[trowell-african-art-education](../topics/trowell-african-art-education.md)、[garveyism-african-business](../topics/garveyism-african-business.md)、[african-economic-nationalism](../topics/african-economic-nationalism.md)、[french-north-africa-craft-policy](../topics/french-north-africa-craft-policy.md)、[lyabti-morocco-protectorate](../topics/lyabti-morocco-protectorate.md)、[italian-north-africa-colonialism](../topics/italian-north-africa-colonialism.md)；新话题按来源分卡，不合并既有章节内容。
