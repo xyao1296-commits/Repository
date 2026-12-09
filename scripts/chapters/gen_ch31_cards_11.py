@@ -1,0 +1,65 @@
+# -*- coding: utf-8 -*-
+"""块11：T40 新西兰海报广告与宣传活动（铁路工作室、旅游海报、商业海报）。"""
+
+CARDS += [
+    PK("railways-studios", "institution", "studio", "铁路工作室", "Railways Studios", T40,
+       "新西兰铁路1920年成立的宣传部门，制作海报小册子地图图画邮票，人员从10人增至1924年70多名商业艺术家。",
+       "A publicity department set up by NZ Railways in 1920, producing posters, booklets, maps and pictorial stamps, growing from 10 to over 70 staff by 1924.",
+       [("founding", "海报设计的第一大动力来自新西兰铁路，他们在1920年成立了一个宣传部门——铁路工作室（Railways Studios）"),
+        ("products", "铁路工作室的宣传不仅包括海报，还包括小册子、地图和图画邮票（pictorial postage stamp）"),
+        ("growth", "工作人员从最初的10个人，到1924年增长到了70多名商业艺术家、签约画家、摄影师和木匠")],
+       "原文含英文“artists”照录。", []),
+
+    PK("elam-school-commercial-art", "institution", "art_school", "伊拉姆艺术学校", "Elam School of Art", T40,
+       "奥克兰艺术学校，20世纪20年代末开始注重商业艺术，推动字体融入海报整体设计，体现平版印刷最佳色彩。",
+       "An Auckland art school that began emphasizing commercial art in the late 1920s, integrating lettering into poster design and showing the best colour lithography could achieve.",
+       [("focus", "到了20世纪20年代末，一些艺术学校尤其是奥克兰的伊拉姆艺术学校（Elam School of Art），开始注重商业艺术"),
+        ("design", "这些海报不仅体现了平版印刷能做到的最佳的颜色显示，而且将字体融入了整体的设计当中")],
+       "设计教育照录。", []),
+
+    PK("stanley-davis-art-director", "person", "graphic_designer", "斯坦利·戴维斯", "Stanley Davis", T40,
+       "20世纪30年代末任户外广告部门艺术总监，一战后从英国移民新西兰，1922年加入铁路工作室。",
+       "Art director of the outdoor advertising section in the late 1930s, a British immigrant after WWI who joined Railways Studios in 1922.",
+       [("role", "到20世纪30年代末，斯坦利·戴维斯（Stanley Davis, 1882—1938）担任了户外广告部门的艺术总监"),
+        ("background", "戴维斯在第一次世界大战 后从英国移民到了新西兰，并于1922年加入了铁路工作室")],
+       "生卒年照录。", []),
+
+    PK("filmcraft-ltd", "institution", "company", "电影工艺有限公司", "Filmcraft Ltd", T40,
+       "私人工作室，受宣传处委托制作旅行纪录片，1930年被宣传处收购，成为1941年国家电影部门前身。",
+       "A private studio commissioned to make travel documentaries, acquired by the publicity section in 1930 and becoming the precursor of the 1941 National Film Unit.",
+       [("commission", "该部门聘请了一家私人工作室——电影工艺有限公司（Filmcraft Ltd）来制作这些影片"),
+        ("acquisition", "但在1930年，宣传处收购了电影工艺工作室，它也就成为了成立于1941年的国家电影部门的前身")],
+       "机构沿革照录。", []),
+
+    PK("george-bridgeman-safety-posters", "person", "graphic_designer", "乔治·布里奇曼", "George Bridgeman", T40,
+       "英国出生的设计师，任国家宣传工作室艺术总监，20世纪40年代以展示鲁莽驾驶灾难后果的海报促进驾车安全，深知字体设计。",
+       "A British-born designer who became art director of National Publicity Studios, known for 1940s road-safety posters showing the disastrous consequences of reckless driving.",
+       [("role", "他成为了政府国家宣传工作室（National Publicity Studios）的艺术总监，制作关于健康和安全主题的海报"),
+        ("posters", "布里奇曼的代表作是20世纪40年代的几张海报，海报通过展示鲁莽驾驶的灾难性后果——一个悲痛欲绝的司机抱着一个死去的小女孩，旁边还有一辆失控的汽车"),
+        ("typography", "作为一名设计师，他深知字体设计的重要性，并且在自己的海报中运用自如")],
+       "生卒年照录。", []),
+
+    PK("leonard-mitchell-posters", "person", "graphic_designer", "伦纳德·米切尔", "Leonard Mitchell", T40,
+       "商业艺术家与邮票设计师，1930年代为旅游宣传部门设计海报插画，平版旅游海报风格为色彩鲜艳的风景与游客。",
+       "A commercial artist and stamp designer who made posters and illustrations for the tourist publicity section in the 1930s, with colourful scenic lithographic travel posters.",
+       [("career", "伦纳德·米切尔在成为一名商业艺术家前，是一位新人签约作家和室内装饰师"),
+        ("stamps", "同时他也是一位活跃的邮票设计师"),
+        ("style", "米切尔的平版印刷旅游海报有着几种不同的风格。一种是色彩鲜艳的风景，例如他为埃格蒙特山、米尔福德桑德的米特峰设计的海报")],
+       "生卒年照录。", []),
+
+    PK("peter-mcintyre-lithography", "person", "graphic_designer", "彼得·麦金太尔", "Peter McIntyre", T40,
+       "最早设计商业平版海报者之一，为箭牌雨衣与虎牌茶叶制作海报，是但尼丁卡克斯顿印刷公司创始人与平版印刷先驱。",
+       "One of the earliest designers of commercial lithographic posters, for Arrow Brand raincoats and Tiger Teas, and a founder of the Caxton Printing Company in Dunedin.",
+       [("pioneer", "彼得·麦金太尔（Peter McIntyre, 1862—1932）是最早设计这类海报的人之一"),
+        ("work", "他为箭牌雨衣（Arrow Brand）和虎牌茶叶（Tiger Teas）制作的海报便运用了类似很多欧洲和美国同类海报的奢华字体"),
+        ("caxton", "作为但尼丁卡克斯顿印刷公司的创始人及新西兰平版印刷的先驱之一")],
+       "生卒年照录。", []),
+
+    PK("david-payne-tiki", "person", "graphic_designer", "戴维·佩恩", "David Payne", T40,
+       "英国出生的画家版画家，任奥克兰钱德勒公司艺术总监，设计广告公司风格海报，将波利尼西亚木雕作提基培根商标。",
+       "A British-born painter and printmaker, art director of Auckland's Chandler & Co., who designed advertising-style posters and used a Polynesian carving as the Tiki bacon trademark.",
+       [("role", "艺术总监都由戴维·佩恩（David Payne）担任，他是一个英国人，曾在英国伯明翰学习艺术，在1906年来到了新西兰"),
+        ("style", "佩恩也是一位画家和版画家，但他为钱德勒公司做的海报却是广告公司风格的，这是一种运用复制线、醒目的图标或商标以及粗体字相结合的设计形式"),
+        ("tiki", "他还曾将一座媚俗的波利尼西亚木雕造型作为“提基”（Tiki）培根的商标")],
+       "殖民语境与媚俗表述照录。", []),
+]

@@ -6,6 +6,14 @@ code: T7
 dimension: design-knowledge-concepts
 status: proposed
 topics:
+  - ../topics/australia-design-museums-schools.md
+  - ../topics/australia-federation-nation-identity.md
+  - ../topics/quebec-craft-economic-strategy.md
+  - ../topics/gauvreau-ecole-du-meuble.md
+  - ../topics/canada-industrial-design-late-emergence.md
+  - ../topics/canada-us-economic-raw-materials.md
+  - ../topics/canada-laurier-nationalism-conscription.md
+  - ../topics/commonwealth-dominion-status-westminster.md
   - ../topics/uruguay-industrial-schools-university-work.md
   - ../topics/uruguay-circulo-bellas-artes.md
   - ../topics/uruguay-battle-ordonez-reforms.md
@@ -221,3 +229,5 @@ topics:
 **第 29 章增补**：接入 [latam-export-economy](../topics/latam-export-economy.md)、[latam-industrialization-import-substitution](../topics/latam-industrialization-import-substitution.md)、[latam-us-good-neighbor-policy](../topics/latam-us-good-neighbor-policy.md)、[latam-moma-1940-design-competition](../topics/latam-moma-1940-design-competition.md)、[latam-foreign-modernism-national-identity](../topics/latam-foreign-modernism-national-identity.md)、[cuba-platt-amendment-politics](../topics/cuba-platt-amendment-politics.md)、[cuba-art-deco-craft-schools](../topics/cuba-art-deco-craft-schools.md)、[clara-porset-interior-design](../topics/clara-porset-interior-design.md)、[mexico-porfiriato-revolution](../topics/mexico-porfiriato-revolution.md)、[mexico-vasconcelos-education-muralism](../topics/mexico-vasconcelos-education-muralism.md)、[mexico-cardenas-reforms](../topics/mexico-cardenas-reforms.md)、[brazil-republic-vargas-industrialization](../topics/brazil-republic-vargas-industrialization.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 30 章增补**：接入 [chile-parliamentary-democracy-popular-front](../topics/chile-parliamentary-democracy-popular-front.md)、[chile-ibanez-authoritarianism-national-socialism](../topics/chile-ibanez-authoritarianism-national-socialism.md)、[chile-export-economy-import-substitution](../topics/chile-export-economy-import-substitution.md)、[chile-art-industry-education-schools](../topics/chile-art-industry-education-schools.md)、[argentina-middle-class-british-investment](../topics/argentina-middle-class-british-investment.md)、[colombia-coffee-economy-industrialization](../topics/colombia-coffee-economy-industrialization.md)、[venezuela-caudillos-oil-economy](../topics/venezuela-caudillos-oil-economy.md)、[venezuela-art-schools-reform](../topics/venezuela-art-schools-reform.md)、[uruguay-battle-ordonez-reforms](../topics/uruguay-battle-ordonez-reforms.md)、[uruguay-circulo-bellas-artes](../topics/uruguay-circulo-bellas-artes.md)、[uruguay-industrial-schools-university-work](../topics/uruguay-industrial-schools-university-work.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 31 章增补**：接入 [commonwealth-dominion-status-westminster](../topics/commonwealth-dominion-status-westminster.md)、[canada-laurier-nationalism-conscription](../topics/canada-laurier-nationalism-conscription.md)、[canada-us-economic-raw-materials](../topics/canada-us-economic-raw-materials.md)、[canada-industrial-design-late-emergence](../topics/canada-industrial-design-late-emergence.md)、[gauvreau-ecole-du-meuble](../topics/gauvreau-ecole-du-meuble.md)、[quebec-craft-economic-strategy](../topics/quebec-craft-economic-strategy.md)、[australia-federation-nation-identity](../topics/australia-federation-nation-identity.md)、[australia-design-museums-schools](../topics/australia-design-museums-schools.md)；新话题按来源分卡，不合并既有章节内容。

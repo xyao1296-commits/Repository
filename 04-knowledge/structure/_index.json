@@ -2,7 +2,7 @@
   "generated": "2026-12-09",
   "dimension_count": 4,
   "theme_count": 7,
-  "topic_count": 538,
+  "topic_count": 579,
   "dimensions": [
     {
       "path": "04-knowledge/structure/dimensions/design-knowledge-concepts.md",
@@ -41,8 +41,14 @@
       "name_en": "Artefact Form and Everyday Design",
       "dimension": "objects-systems-design",
       "status": "proposed",
-      "topic_count": 74,
+      "topic_count": 80,
       "topics": [
+        "04-knowledge/structure/topics/australia-exhibition-pavilions-1939.md",
+        "04-knowledge/structure/topics/canada-industrial-arts-exhibition-1938.md",
+        "04-knowledge/structure/topics/canada-metalsmiths-noxon.md",
+        "04-knowledge/structure/topics/canada-licensed-modern-furniture-rohde-wright.md",
+        "04-knowledge/structure/topics/canada-institutional-metal-furniture.md",
+        "04-knowledge/structure/topics/canada-furniture-centre-ontario-quebec.md",
         "04-knowledge/structure/topics/colombia-centenary-industrial-exhibition.md",
         "04-knowledge/structure/topics/argentina-1939-worlds-fair-pavilion.md",
         "04-knowledge/structure/topics/argentina-worker-housing-coop.md",
@@ -126,8 +132,14 @@
       "name_en": "Casting, Craftsmen and Invention",
       "dimension": "materials-craft-manufacture",
       "status": "proposed",
-      "topic_count": 44,
+      "topic_count": 50,
       "topics": [
+        "04-knowledge/structure/topics/new-zealand-arts-crafts-primary-industry.md",
+        "04-knowledge/structure/topics/australia-arts-crafts-textiles.md",
+        "04-knowledge/structure/topics/australia-home-design-womens-work.md",
+        "04-knowledge/structure/topics/quebec-crafts-revival-school.md",
+        "04-knowledge/structure/topics/ecole-du-meuble-curriculum-quebec.md",
+        "04-knowledge/structure/topics/quebec-craft-revival-small-production.md",
         "04-knowledge/structure/topics/uruguay-regionalism-figari.md",
         "04-knowledge/structure/topics/colombia-panama-hat-craft.md",
         "04-knowledge/structure/topics/chile-applied-arts-native-identity.md",
@@ -181,8 +193,16 @@
       "name_en": "Defining Design and Systematising Design Knowledge",
       "dimension": "design-knowledge-concepts",
       "status": "proposed",
-      "topic_count": 137,
+      "topic_count": 145,
       "topics": [
+        "04-knowledge/structure/topics/australia-design-museums-schools.md",
+        "04-knowledge/structure/topics/australia-federation-nation-identity.md",
+        "04-knowledge/structure/topics/quebec-craft-economic-strategy.md",
+        "04-knowledge/structure/topics/gauvreau-ecole-du-meuble.md",
+        "04-knowledge/structure/topics/canada-industrial-design-late-emergence.md",
+        "04-knowledge/structure/topics/canada-us-economic-raw-materials.md",
+        "04-knowledge/structure/topics/canada-laurier-nationalism-conscription.md",
+        "04-knowledge/structure/topics/commonwealth-dominion-status-westminster.md",
         "04-knowledge/structure/topics/uruguay-industrial-schools-university-work.md",
         "04-knowledge/structure/topics/uruguay-circulo-bellas-artes.md",
         "04-knowledge/structure/topics/uruguay-battle-ordonez-reforms.md",
@@ -329,8 +349,16 @@
       "name_en": "Engineering Systems and Construction",
       "dimension": "objects-systems-design",
       "status": "proposed",
-      "topic_count": 101,
+      "topic_count": 109,
       "topics": [
+        "04-knowledge/structure/topics/australia-transport-automotive.md",
+        "04-knowledge/structure/topics/australia-government-industry-promotion.md",
+        "04-knowledge/structure/topics/canada-transport-rail-air.md",
+        "04-knowledge/structure/topics/canada-automobile-early-inventors.md",
+        "04-knowledge/structure/topics/canada-agricultural-machinery.md",
+        "04-knowledge/structure/topics/bombardier-snowmobile-quebec-exception.md",
+        "04-knowledge/structure/topics/canada-radio-batteryless-rogers.md",
+        "04-knowledge/structure/topics/canada-wartime-production licensing.md",
         "04-knowledge/structure/topics/argentina-colectivo-urban-transit.md",
         "04-knowledge/structure/topics/argentina-import-substitution-industry.md",
         "04-knowledge/structure/topics/chile-us-corporations-local-assembly.md",
@@ -471,8 +499,21 @@
       "name_en": "The Invention of Writing Systems and Lettering",
       "dimension": "visual-information-symbols",
       "status": "proposed",
-      "topic_count": 175,
+      "topic_count": 188,
       "topics": [
+        "04-knowledge/structure/topics/new-zealand-posters-advertising.md",
+        "04-knowledge/structure/topics/new-zealand-graphic-design-magazines.md",
+        "04-knowledge/structure/topics/australia-emergence-graphic-design.md",
+        "04-knowledge/structure/topics/australia-magazines-books.md",
+        "04-knowledge/structure/topics/australia-tourism-imagery-walkabout.md",
+        "04-knowledge/structure/topics/australia-trademarks-packaging.md",
+        "04-knowledge/structure/topics/australia-graphic-design-commercial-art.md",
+        "04-knowledge/structure/topics/canada-quebec-poster-cartier.md",
+        "04-knowledge/structure/topics/canada-commercial-art-book-design.md",
+        "04-knowledge/structure/topics/canada-graphic-design-poster.md",
+        "04-knowledge/structure/topics/canada-display-design-exhibitions.md",
+        "04-knowledge/structure/topics/quebec-handicraft-paysana-tremblay.md",
+        "04-knowledge/structure/topics/canada-department-stores-art-moderne.md",
         "04-knowledge/structure/topics/uruguay-torres-garcia-constructivism.md",
         "04-knowledge/structure/topics/uruguay-graphic-design-magazines.md",
         "04-knowledge/structure/topics/venezuela-advertising-agencies.md",
@@ -2588,6 +2629,33 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/australia-arts-crafts-textiles.md",
+      "title": "澳大利亚纺织与工艺",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/frances-burke-textiles.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/margaret-preston-indigenous-art.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/australian-glass-manufacturers-ch31.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/australia-commercial-art.md",
       "title": "澳大利亚商业艺术",
       "dimension": "visual-information-symbols",
@@ -2672,6 +2740,180 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/australia-design-museums-schools.md",
+      "title": "澳大利亚设计博物馆与学校",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/lionel-neate.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/awa-radiola.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/hecla-electric.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/sunshine-units-kitchen.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-emergence-graphic-design.md",
+      "title": "澳大利亚平面设计的出现",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/sydney-ure-smith-magazines.md",
+          "role": "key_person",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-exhibition-pavilions-1939.md",
+      "title": "1939年澳大利亚展馆",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/australian-pavilion-1939-design.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-federation-nation-identity.md",
+      "title": "澳大利亚联邦与国家身份",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/alfred-deakin-nation.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/anzac-legend.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/australia-indigenous-policy.md",
+          "role": "key_event",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/australian-federation-1901.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-government-industry-promotion.md",
+      "title": "澳大利亚政府行业推广",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/australian-made-preference-league.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/bureau-of-commerce-industry.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-graphic-design-commercial-art.md",
+      "title": "澳大利亚商业艺术兴起",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/harry-weston-studio.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/hugh-paton-advertising.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/smith-julius-studios.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-home-design-womens-work.md",
+      "title": "澳大利亚妇女作品展与家居",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/eirene-mort.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/cafe-australia.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/australian-womens-work-exhibition.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/australia-industrialization.md",
       "title": "澳大利亚工业化",
       "dimension": "objects-systems-design",
@@ -2709,6 +2951,33 @@
         {
           "card": "04-knowledge/units/events/australian-federation.md",
           "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-magazines-books.md",
+      "title": "澳大利亚杂志与书籍",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/may-gibbs.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/norman-lindsay.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/the-lone-hand.md",
+          "role": "source_publication",
           "primary": true
         }
       ]
@@ -2803,6 +3072,97 @@
         {
           "card": "04-knowledge/units/terms/australian-indigenous-tools.md",
           "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-tourism-imagery-walkabout.md",
+      "title": "《徒步旅行》与旅游图像",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/gert-sellheim.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/harold-clapp-tourism.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/james-northfield-poster.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/walkabout-magazine.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-trademarks-packaging.md",
+      "title": "澳大利亚商标与包装",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/abo-trademark.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/kiwi-shoe-polish-trademark.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/outback-trademark.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/australia-transport-automotive.md",
+      "title": "澳大利亚运输与汽车设计",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/lawrence-wackett.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/holden-motor-body-builders.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/australia-first-car-pioneer.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/ford-coupe-utility.md",
+          "role": "representative_work",
           "primary": true
         }
       ]
@@ -3897,6 +4257,23 @@
         {
           "card": "04-knowledge/units/terms/walbaum-type.md",
           "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/bombardier-snowmobile-quebec-exception.md",
+      "title": "庞巴迪雪地车",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/bombardier-snowmobile.md",
+          "role": "representative_work",
           "primary": true
         }
       ]
@@ -5283,6 +5660,185 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/canada-agricultural-machinery.md",
+      "title": "加拿大农具设备",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/massey-harris-no-20.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/canada-farm-machinery-market.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/fordson-tractor-impact.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-automobile-early-inventors.md",
+      "title": "加拿大早期汽车发明家",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/george-foote-foss.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/canadian-ford-model-t.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/general-motors-canada.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/tom-montgomery-tricycle.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-commercial-art-book-design.md",
+      "title": "加拿大商业艺术与书籍设计",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/j-e-h-macdonald.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/brigdens-ltd.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/group-of-seven-grip.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-department-stores-art-moderne.md",
+      "title": "百货商店与法国现代风格",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/rene-cera.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/canada-department-stores.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-display-design-exhibitions.md",
+      "title": "加拿大展示设计",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/events/canada-pavilion-1939.md",
+          "role": "key_event",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/canadian-national-exhibition.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-furniture-centre-ontario-quebec.md",
+      "title": "加拿大家具产业中心",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/places/canada-furniture-centre.md",
+          "role": "geographical_context",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-graphic-design-poster.md",
+      "title": "加拿大平面设计与海报",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 4,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/raoul-bonin.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/canada-advertising-agencies.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/electrotype-advertising.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/canada-war-posters.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/canada-graphic-design.md",
       "title": "加拿大平面设计",
       "dimension": "visual-information-symbols",
@@ -5356,6 +5912,40 @@
         },
         {
           "card": "04-knowledge/units/terms/canadian-indigenous-design.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-industrial-arts-exhibition-1938.md",
+      "title": "1938年加拿大工业艺术展",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/events/canadian-industrial-arts-exhibition.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-industrial-design-late-emergence.md",
+      "title": "加拿大工业设计滞后",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/canada-industrial-design-lag.md",
           "role": "term_anchor",
           "primary": true
         }
@@ -5454,6 +6044,94 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/canada-institutional-metal-furniture.md",
+      "title": "加拿大机构金属家具",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/canada-institutional-metal-furniture.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-laurier-nationalism-conscription.md",
+      "title": "劳雷尔民族主义与征兵制危机",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/henri-bourassa.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/wilfrid-laurier-ch31.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/canada-conscription-crisis.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-licensed-modern-furniture-rohde-wright.md",
+      "title": "加拿大授权现代家具",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/canada-cantilever-chair.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/canada-licensed-furniture.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-metalsmiths-noxon.md",
+      "title": "金工公司与诺克森",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/artefact-form.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/kenneth-noxon.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/metalsmiths-co.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/canada-print-media.md",
       "title": "加拿大印刷与出版",
       "dimension": "visual-information-symbols",
@@ -5526,6 +6204,111 @@
         {
           "card": "04-knowledge/units/terms/canadian-halftone.md",
           "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-quebec-poster-cartier.md",
+      "title": "魁北克海报与卡蒂耶",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/macdonald-book-design.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-radio-batteryless-rogers.md",
+      "title": "罗杰斯无电池收音机",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/works/rogers-batteryless-radio.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-transport-rail-air.md",
+      "title": "加拿大铁路与航空运输",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 3,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/canadian-pacific-railway-ch31.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/cnr-diesel-locomotive-9000.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/dominion-howe-grain-unloader.md",
+          "role": "representative_work",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-us-economic-raw-materials.md",
+      "title": "加拿大对美经济与原材料",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/canada-raw-materials.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/canada-us-trade-pivot.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/canada-wartime-production licensing.md",
+      "title": "加拿大战时生产与专利授权",
+      "dimension": "objects-systems-design",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/engineering-systems.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/canada-patent-licensing.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/canada-wartime-production.md",
+          "role": "key_event",
           "primary": true
         }
       ]
@@ -6658,6 +7441,28 @@
         {
           "card": "04-knowledge/units/publications/gebrauchsgraphik-ch21.md",
           "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/commonwealth-dominion-status-westminster.md",
+      "title": "英联邦自治领与威斯敏斯特法令",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/commonwealth-dominion.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/statute-of-westminster.md",
+          "role": "term_anchor",
           "primary": true
         }
       ]
@@ -8380,6 +9185,23 @@
         {
           "card": "04-knowledge/units/events/prague-jubilee-exhibition.md",
           "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/ecole-du-meuble-curriculum-quebec.md",
+      "title": "家具学院课程与魁北克",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/ecole-du-meuble-curriculum.md",
+          "role": "term_anchor",
           "primary": true
         }
       ]
@@ -10267,6 +11089,28 @@
         {
           "card": "04-knowledge/units/terms/three-four-ink-colours.md",
           "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/gauvreau-ecole-du-meuble.md",
+      "title": "高夫雷与家具学院",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/jean-marie-gauvreau.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/ecole-du-meuble.md",
+          "role": "key_institution",
           "primary": true
         }
       ]
@@ -15541,6 +16385,167 @@
       ]
     },
     {
+      "path": "04-knowledge/structure/topics/new-zealand-arts-crafts-primary-industry.md",
+      "title": "新西兰艺术手工业与原始工业",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 10,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/chapman-taylor-workshop.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/ernest-godward-carburettor.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/richard-pearse-aircraft.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/ambrico-tableware.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/collier-beale-radio.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/doulton-maori-ware.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/works/maori-motif-chairs.md",
+          "role": "representative_work",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/industrial-efficiency-act-1936.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/terms/nz-import-household-goods.md",
+          "role": "term_anchor",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/events/nz-centennial-exhibition-1940.md",
+          "role": "key_event",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/new-zealand-graphic-design-magazines.md",
+      "title": "新西兰平面设计与出版",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 7,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/andrew-kennaway-henderson.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/frances-hodgkins.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/robert-lowry-fine-printing.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/trevor-lloyd.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/caxton-press-ch31.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/unicorn-press.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/nz-illustrated-magazine.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/new-zealand-posters-advertising.md",
+      "title": "新西兰海报广告与动画形象",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 8,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/david-payne-tiki.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/george-bridgeman-safety-posters.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/leonard-mitchell-posters.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/peter-mcintyre-lithography.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/persons/stanley-davis-art-director.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/elam-school-commercial-art.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/filmcraft-ltd.md",
+          "role": "key_institution",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/institutions/railways-studios.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
       "path": "04-knowledge/structure/topics/nordic-book-design.md",
       "title": "北欧书籍设计",
       "dimension": "visual-information-symbols",
@@ -17543,6 +18548,79 @@
         },
         {
           "card": "04-knowledge/units/publications/true-principles-pointed-architecture.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/quebec-craft-economic-strategy.md",
+      "title": "高夫雷工艺经济战略",
+      "dimension": "design-knowledge-concepts",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/defining-design.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/publications/gauvreau-craft-strategy.md",
+          "role": "source_publication",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/quebec-craft-revival-small-production.md",
+      "title": "魁北克工艺复兴与小生产",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/terms/quebec-craft-revival.md",
+          "role": "term_anchor",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/quebec-crafts-revival-school.md",
+      "title": "魁北克家居艺术学院",
+      "dimension": "materials-craft-manufacture",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/casting-and-craftsmen.md"
+      ],
+      "member_count": 1,
+      "members": [
+        {
+          "card": "04-knowledge/units/institutions/ecole-provinciale-arts-domestiques.md",
+          "role": "key_institution",
+          "primary": true
+        }
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/quebec-handicraft-paysana-tremblay.md",
+      "title": "《风景》杂志与钩针挂毯",
+      "dimension": "visual-information-symbols",
+      "status": "proposed",
+      "themes": [
+        "04-knowledge/structure/themes/writing-and-lettering.md"
+      ],
+      "member_count": 2,
+      "members": [
+        {
+          "card": "04-knowledge/units/persons/georges-tremblay-rugs.md",
+          "role": "key_person",
+          "primary": true
+        },
+        {
+          "card": "04-knowledge/units/publications/paysana-magazine.md",
           "role": "source_publication",
           "primary": true
         }

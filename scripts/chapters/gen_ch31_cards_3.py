@@ -1,0 +1,71 @@
+# -*- coding: utf-8 -*-
+"""块3：T12 魁北克工艺复兴；T13 高夫雷家具学院；T14 家具学院课程；T15 家居艺术学院；T16 风景杂志钩针；T17 工艺经济战略；T18 庞巴迪雪地车。"""
+
+CARDS += [
+    PK("quebec-craft-revival", "term", "design_movement", "魁北克工艺复兴", "Quebec Craft Revival", T12,
+       "1930年省政府启动的工艺复兴计划，倡导手工业与小规模生产，反对大规模生产与美国模式。",
+       "A 1930 provincial program promoting handicraft and small-scale production, opposing mass production and the American model.",
+       [("policy", "在两次世界大战期间，魁北克信奉一种独立的经济发展政策：大力倡导手工业和小规模生产，而非批量生产"),
+        ("plan", "1930年家具学校的成立与一个更大的计划相关，即省政府于同年启动的魁北克工艺品复兴计划"),
+        ("belief", "二者皆反对大规模生产模式，并都基于这样一种信念：工艺品生产，无论是昂贵的家具还是廉价的旅游地毯，都比工业文化更符合魁北克人的生活方式")],
+       "经济政策照录。", []),
+
+    PK("jean-marie-gauvreau", "person", "interior_designer", "让·马利·高夫雷", "Jean-Marie Gauvreau", T13,
+       "魁北克家居室内设计师，首位在布勒学校学习的加拿大人，著《未来室内》并创办家具学院，推崇法国装饰艺术与当地材料。",
+       "Quebec interior designer, first Canadian to study at the École Boulle, author of Nos Intérieurs de Demain and founder of the École du Meuble, advocating French art décor and local materials.",
+       [("book", "在 1929 那年出版的一本开创性的著作《未来室内》（Nos Intérieurs de Demain）中，魁北克的家居室内设计师让·马利·高夫雷（Jean-Marie Gauvreau, 1903—1970）表达了他对魁北克装饰艺术的不满"),
+        ("boulle", "在那里，他成为了第一个在著名的家具与室内设计学校——布勒学校（École Boulle）学习的加拿大人"),
+        ("stance", "他强烈反对美国家具制造商的批量化生产方式，推崇使用当地材料来进行原创手工艺制作")],
+       "生卒年与主张照录。", []),
+
+    PK("ecole-du-meuble", "institution", "design_school", "家具学院", "École du Meuble", T13,
+       "1930年高夫雷与基歇尔·大卫在蒙特利尔创办，初为技术学校一个系，旨在发展工业、为工匠创造工作并复兴传统手工艺。",
+       "Founded in 1930 in Montreal by Gauvreau and Athanase-David as a department of the technical school, aiming to develop industry, create artisan jobs and revive traditional crafts.",
+       [("founding", "同年，他和省书记（Provincial Secretary）路易斯·基歇尔·大卫（Louis Athanase-Davi, 1882—1953）一同创办了家具学院（École du Meuble），刚开始时作为技术学校的一个系，仅有三名学生"),
+        ("goals", "由于该校的宗旨是满足一系列的与发展工业相关的目标——为国内产品创造市场，纠正之前被省级忽视的商业，为工匠提供新的工作"),
+        ("support", "因而获得了政府的支持")],
+       "创办与宗旨照录。", []),
+
+    PK("ecole-du-meuble-curriculum", "term", "concept", "家具学院课程", "École du Meuble Curriculum", T14,
+       "以布勒学校项目为模板，1935年设室内装潢与应用艺术课，1937年独立；帕利苏、圣雅克、苏西、博尔多斯等任教。",
+       "Modelled on the École Boulle, it launched interior decoration and applied arts courses in 1935 and became independent in 1937, with Parizeau, Saint-Jacques, Soucy and Borduas teaching.",
+       [("launch", "以布勒学校的一个类似项目为模板，该课程于 1935 年正式启动"),
+        ("independence", "到 1935 年，家具学院已经逐渐独立，而 1937 年的省级法律则正式确认了这一点"),
+        ("teachers", "二战期间，除了帕利苏和高夫雷自己之外，学校另一位教师是阿方斯·圣雅克（Alphonse Saint-Jacques，生卒不详）")],
+       "课程与教师照录。", []),
+
+    PK("ecole-provinciale-arts-domestiques", "institution", "art_school", "魁北克省家居艺术学院", "École Provinciale des Arts Domestiques", T15,
+       "1930年魁北克农业局在魁北克市创立，培训修女和妇女生产工艺品，重点在纺织并采用标准化方式。",
+       "Founded in 1930 in Quebec City by the Quebec Department of Agriculture to train nuns and women in handicrafts, focused on textiles and using standardized methods.",
+       [("founding", "1930年，基于这项研究，魁北克农业局在魁北克市创立了魁北克省家居艺术学院（the École Provinciale des Arts Domestiques），培训修女和其他妇女生产工艺品"),
+        ("focus", "虽然增加了皮革制造的课程，但课程的重点还是在纺织这一块"),
+        ("standard", "尽管所有的艺术家都被要求使用魁北克的模式和设计，但学校寻求的是用标准化的方式代替个人技术")],
+       "办学内容照录。", []),
+
+    PK("paysana-magazine", "publication", "periodical", "《风景》杂志", "Paysana Magazine", T16,
+       "记者德特-迪斯1938年创办的杂志，倡导农村妇女作为手工艺人的角色。",
+       "A magazine founded in 1938 by journalist Françoise Gaudet-Smet advocating the role of rural women as craft producers.",
+       [("founding", "记者弗朗索瓦·德特-迪斯（Françoise Gaudet-Smet, 1902—1986）在她1938年所创办的杂志《风景》（Paysana）中便倡导了农村妇女作为手工艺人的角色")],
+       "创办年份照录。", []),
+
+    PK("georges-tremblay-rugs", "person", "other", "乔治·爱德华·特伦布莱", "Georges Edouard Tremblay", T16,
+       "画家，受高夫雷鼓励设立工作室，以自己的画作为蓝本制作钩针织毯。",
+       "A painter encouraged by Gauvreau to set up a studio producing hooked rugs based on his own paintings.",
+       [("studio", "随后，他又鼓励画家乔治·爱德华·特伦布莱（Georges Edouard Tremblay, 1902—1987）设立工作室，这样这位画家便可以以自己的画作为蓝本来制作钩针织毯")],
+       "生卒年照录。", []),
+
+    PK("gauvreau-craft-strategy", "publication", "monograph", "《魁北克工匠》", "Artisans du Quebec", T17,
+       "高夫雷另一部著作，展示魁北克手工艺调研，倡导小型工艺企业与区域专业化作为发展基础。",
+       "Another book by Gauvreau surveying Quebec crafts, advocating small craft enterprises and regional specialization as a development base.",
+       [("survey", "第二年，高夫雷出版了另一本书——《魁北克工匠》（Artisans du Quebec），书中展示了一项关于魁北克手工艺的调研，涉及从农村妇女创作的钩针挂毯到独木舟的设计"),
+        ("strategy", "他倡导以小型工艺企业为魁北克省的发展基础，这一理念将所有这些项目联合在了一起"),
+        ("regional", "他预想将区域专业化作为加拿大国民经济的一个可行性战略")],
+       "书名与战略主张照录。", []),
+
+    PK("bombardier-snowmobile", "work", "vehicle", "庞巴迪雪地车", "Bombardier Snowmobile", T18,
+       "约瑟夫-阿曼德·庞巴迪设计生产的雪地车，二战期间发展成相当大规模的企业并迅速扩张，是魁北克工业化的稀有特例。",
+       "Snowmobiles designed and produced by Joseph-Armand Bombardier, which grew into a large enterprise during WWII and expanded rapidly, a rare industrial exception in Quebec.",
+       [("designer", "而约瑟夫-阿曼德庞巴迪（Joseph-Armand Bombardier）所设计和生产的雪地车是一个特例"),
+        ("growth", "在二战期间，它发展成相当大规模的企业，并在此之后迅速扩张")],
+       "人名转写（缺连字符）照录。", []),
+]

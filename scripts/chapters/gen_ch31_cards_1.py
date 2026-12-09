@@ -1,0 +1,70 @@
+# -*- coding: utf-8 -*-
+"""块1：T0 英联邦自治领；T1 劳雷尔民族主义；T2 对美经济原材料；T3 战时生产与专利授权。"""
+
+CARDS += [
+    PK("commonwealth-dominion", "institution", "professional_association", "英联邦与自治领地位", "The Commonwealth and Dominion Status", T0,
+       "1917年英联邦成立承认部分成员为自治领而非殖民地，1931年威斯敏斯特法令结束英国国会干涉，三国仍效忠英国皇室。",
+       "The Commonwealth was founded in 1917 recognizing dominions rather than colonies; the 1931 Statute of Westminster ended British parliamentary interference, though the countries remained loyal to the Crown.",
+       [("founding", "1917年，英联邦成立，承认联盟的部分成员为自治领而非殖民地"),
+        ("statute", "1931年的威斯敏斯特法令结束了英国国会对联邦议会成员内部事务的干涉，并使之成为了独立国家"),
+        ("loyalty", "尽管如此，这些国家仍需效忠于英国皇室"),
+        ("adoption", "加拿大和新西兰很快通过了该法案，而澳大利亚直到1942年才拥有自己国家的法令")],
+       "各国采纳时间按原文照录。", []),
+
+    PK("statute-of-westminster", "term", "concept", "威斯敏斯特法令", "Statute of Westminster", T0,
+       "1931年结束英国国会对自治领内部事务干涉、使之成为独立国家的法令。",
+       "The 1931 statute that ended British parliamentary interference in dominion internal affairs and made them independent states.",
+       [("effect", "1931年的威斯敏斯特法令结束了英国国会对联邦议会成员内部事务的干涉，并使之成为了独立国家")],
+       "法令年份与作用照录。", []),
+
+    PK("wilfrid-laurier-ch31", "person", "other", "威尔弗里德·劳雷尔", "Wilfrid Laurier", T1,
+       "1896至1911年任加拿大总理的坚定民族主义者，期望联合各省各区创建统一政治实体并争取更大自治。",
+       "Prime Minister of Canada from 1896 to 1911, a staunch nationalist who sought to unite the provinces and regions into one political entity and win greater autonomy.",
+       [("term", "1896 年至 1911 年间任加拿大总理的威尔弗里德·劳雷尔（Wilfrid Laurier），是一名坚定的民族主义者"),
+        ("goal", "他期待联合各省份及各地区创建一个统一的政治实体"),
+        ("independence", "劳雷尔希望加拿大政策能与英国分离，并使加拿大成为在大英帝国内的一个独立国家")],
+       "任期与政治主张照录。", []),
+
+    PK("henri-bourassa", "person", "other", "亨利·布拉萨", "Henri Bourassa", T1,
+       "法国民族主义运动领袖，反对与英国合作，成立民族联盟并创办《责任》报推动泛加拿大精神。",
+       "Leader of the French nationalist movement who opposed cooperation with Britain, founded the Ligue Nationaliste and the newspaper Le Devoir to promote a broad Canadian spirit.",
+       [("leader", "由亨利·布拉萨（Henri Bourassa）领导的法国民族主义运动强烈反对与英国合作，想为加拿大争取自主权"),
+        ("league", "1903年，布拉萨成立了民族联盟（Ligue Nationaliste），在讲法语的人群中推动一种“泛加拿大精神”"),
+        ("paper", "1910年，该运动的成员还创办了一份名为《责任》（Le Devoir）的报纸来拥护其观点")],
+       "组织与报刊名照录。", []),
+
+    PK("canada-conscription-crisis", "event", "other", "加拿大征兵制危机", "Canadian Conscription Crisis", T1,
+       "一战中加拿大政府在英军中制定义务兵役制，造成国家分裂并激化法裔加拿大人对英国军事支援要求的反抗。",
+       "During WWI the Canadian government imposed conscription in the British army, splitting the country and intensifying French-Canadian resistance to British military demands.",
+       [("policy", "一战中，劳雷尔卸任总理期间，加拿大政府在英军中制定了义务兵役制"),
+        ("effect", "但是该政策却造成了国家分裂，尤其加剧了法裔加拿大人对英国的军事支援要求的反抗")],
+       "历史政治事件照录，不作价值判断。", []),
+
+    PK("canada-us-trade-pivot", "event", "other", "加拿大对美贸易转向", "Canadian Trade Pivot toward the US", T2,
+       "加拿大逐渐减少与英国政治联系，美国成为其最大贸易伙伴，两国形成全新关系。",
+       "Canada gradually reduced political ties with Britain as the US became its largest trading partner, forming a wholly new relationship between the two countries.",
+       [("shift", "虽然加拿大逐渐减少了与英国的政治联系，但与此同时，它与美国的经济关系正在不断增强"),
+        ("partner", "随着美国成为加拿大最大的贸易伙伴，20世纪见证了两国之间的一种全新的关系")],
+       "贸易关系按原文照录。", []),
+
+    PK("canada-raw-materials", "term", "concept", "加拿大原材料经济", "Canadian Raw-Material Economy", T2,
+       "加拿大作为重要原材料制造商，资源主要来自矿业与农业，也是纸浆和纸张主要生产者。",
+       "Canada as a major raw-material producer, with resources chiefly from mining and agriculture, and a leading producer of pulp and paper.",
+       [("status", "加拿大依然只是一个重要的原材料制造商，其资源主要来自矿业与农业"),
+        ("paper", "同时它也成为了纸浆和纸张的主要生产者")],
+       "经济结构照录。", []),
+
+    PK("canada-wartime-production", "event", "other", "加拿大战时生产", "Canadian Wartime Production", T3,
+       "一战期间加拿大工厂生产从包装箱到训练飞机的战争物资，增强了批量生产能力，但未形成纵向整合的工业体系。",
+       "During WWI Canadian factories produced war materiel from packing boxes to training aircraft, boosting mass-production capacity but without forming vertically integrated industrial systems.",
+       [("output", "一战期间，加拿大工厂生产了一系列从包装箱到训练飞机的战争物资，增强了加拿大批量生产的能力"),
+        ("limit", "这些工厂绝大多数都没有合并形成一个基于持续创新，拥有高度发达基础设施的工业体系")],
+       "战时工业评价照录。", []),
+
+    PK("canada-patent-licensing", "term", "concept", "加拿大专利授权模式", "Canadian Patent-Licensing Model", T3,
+       "加拿大企业家倾向获得美国专利授权而非发展自身产品开发文化，最大企业集中在纺织、运输和农业设备领域。",
+       "Canadian entrepreneurs preferred licensing US patents over developing a native product-development culture; the largest firms clustered in textiles, transport and agricultural equipment.",
+       [("licensing", "加拿大的企业家更倾向于获得美国专利的授权，而非发展自身的产品开发文化"),
+        ("sectors", "加拿大最大的企业主要集中在纺织品、运输和农业设备领域，而诸如家用电器之类的其他商品的生产则规模有限")],
+       "产业模式照录。", []),
+]

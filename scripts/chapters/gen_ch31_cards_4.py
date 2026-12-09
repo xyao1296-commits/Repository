@@ -1,0 +1,76 @@
+# -*- coding: utf-8 -*-
+"""块4：T19 农具设备；T20 早期汽车发明家；T21 铁路与航空运输。"""
+
+CARDS += [
+    PK("canada-farm-machinery-market", "term", "concept", "加拿大农具市场三巨头", "Canadian Farm Machinery Market", T19,
+       "二战前马西-哈里斯、国际收割机与特克舒特犁公司主导加拿大农具市场。",
+       "Before WWII Massey-Harris, International Harvester and Cockshutt Plow dominated the Canadian farm machinery market.",
+       [("three", "在二战之前，主导农具市场的是三家公司：马西-哈里斯（Massey-Harris）、国际收割机（International Harvester）和特克舒特犁公司（Cockshutt Plow Company）"),
+        ("ih", "1903年，随着美国领先农具公司国际收割机的加拿大子公司的成立，它成为马西-哈里斯最强劲的竞争对手")],
+       "公司名称照录。", []),
+
+    PK("fordson-tractor-impact", "event", "movement_milestone", "福斯顿拖拉机的冲击", "Impact of the Fordson Tractor", T19,
+       "亨利·福特1917年推出的福斯顿拖拉机可像T型车一样批量生产，推动农业从畜力蒸汽向汽油发动机转型，加拿大公司被迫进口或引进美国设计。",
+       "Henry Ford's 1917 Fordson tractor, mass-produced like the Model T, drove agriculture from animal and steam power to gasoline engines, forcing Canadian firms to import or license US designs.",
+       [("revolution", "加拿大的农具公司对亨利·福特（Henry Ford）在1917年推出的福斯顿（Fordson）拖拉机所创造的革命毫无防备"),
+        ("mass", "福斯顿拖拉机可以像福特T型车一样在装配线上批量生产，这使之拥有了与福特汽车相同的经济规模"),
+        ("shift", "福斯顿是农业从动物及蒸汽动力向汽油发动机——这种更为有效的动力设备发展的重大转型的核心所在")],
+       "技术转型照录。", []),
+
+    PK("massey-harris-no-20", "work", "product", "马西-哈里斯第20号联合收割机", "Massey-Harris No. 20 Combine", T19,
+       "1937年由汤姆·卡罗尔团队创造的自走式联合收割机，整合电机与性能功能，仅需一名操作者完成收割打谷喷射。",
+       "A 1937 self-propelled combine created by Tom Carroll's team, integrating motor and functions so one operator could reap, thresh and eject grain in continuous operation.",
+       [("creator", "1937年，由一名早年加入公司的澳大利亚机械工程师汤姆·卡罗尔（Tom Carroll, 1888—1968）领导的团队创造了马西-哈里斯自走式联合收割机，被称为第20号"),
+        ("innovation", "由于其电机和所有性能功能都被整合在一台机器中，只需要一名操作者，便可在连续的自动化操作中通过其向上的输送喷嘴收割、打谷并喷射出谷粒流")],
+       "生卒年与技术细节照录。", []),
+
+    PK("tom-montgomery-tricycle", "work", "vehicle", "蒙哥马利三轮车", "Montgomery Tricycle", T20,
+       "1895年汤姆·蒙哥马利设计的三轮车，由一个必须手动上发条的巨大弹簧推动，行驶距离不超过一个城市街区。",
+       "An 1895 tricycle designed by Tom Montgomery, driven by a large hand-wound spring and travelling no more than a city block.",
+       [("design", "1895年，汤姆·蒙哥马利（Tom Montgomery，生卒不详）设计了一辆三轮车，由一个必须手动上发条的巨大弹簧推动，行驶距离不超过一个城市街区")],
+       "设计细节照录。", []),
+
+    PK("george-foote-foss", "person", "engineer", "乔治·福德·福斯", "George Foote Foss", T20,
+       "机械师、铁匠和自行车修理工，据说1897年发明第一辆加拿大汽油车福斯汽车，将引擎装在前方并首创转向柱变速。",
+       "Mechanic, blacksmith and bicycle repairman said to have built the first Canadian gasoline car in 1897, the Fossmobile, with front-mounted engine and steering-column transmission.",
+       [("identity", "乔治·福德·福斯（George Foote Foss, 1876—1968），一名机械师、铁匠和自行车修理工，据说就是他于1897年发明了第一辆加拿大汽油车，即后来的福斯汽车（Fossmobile）"),
+        ("innovation", "与其他设计师不同，福斯将引擎装在了车的前方而非座位下方，从而使汽车更易维护"),
+        ("transmission", "他还将变速器直接安装在转向柱上，这是一个超前的设计")],
+       "生卒年与发明归属照录（原文用“据说”）。", []),
+
+    PK("canadian-ford-model-t", "institution", "company", "加拿大福特公司", "Ford Motor Company of Canada", T20,
+       "1904年成立的第一家在加拿大的美国汽车公司，生产C型车与多款车型，1908年T型车因使用部分加拿大原件而与美国设计有差异。",
+       "The first US car company in Canada, founded in 1904, producing Model C and others; the 1908 Model T differed from US designs by using some Canadian components.",
+       [("founding", "在加拿大成立的第一家美国汽车公司是1904年的加拿大福特公司"),
+        ("models", "1907年，福特制造了四款不同的汽车：B型、C型、R型和S型"),
+       ("difference", "而到1908年，T型车取而代之，并因使用了部分加拿大原件而与美国设计有一些差异")],
+       "年份与车型照录。", []),
+
+    PK("general-motors-canada", "institution", "company", "加拿大通用汽车公司", "General Motors of Canada", T20,
+       "1938年从麦克劳克林出售给美国通用的公司中成立，生产雪佛兰等车型，到1938年已生产300多万辆汽车。",
+       "Formed in 1938 from the company McLaughlin sold to American GM management, producing Chevrolets for the McLaughlin brothers and over three million cars by 1938.",
+       [("origin", "之后，将其重命名为麦克劳克林别克汽车"),
+        ("formation", "到1938年，加拿大通用汽车公司（General Motors of Canada）从麦克劳林出售给美国通用汽车管理公司（American GM management）的公司中成立，并生产了300多万辆汽车")],
+       "公司沿革照录。", []),
+
+    PK("canadian-pacific-railway-ch31", "institution", "company", "加拿大太平洋铁路", "Canadian Pacific Railway", T21,
+       "私人出资建设的横贯东西海岸铁路线，由国家铁路公司联合线路补充，使原材料与商品得以全国运输并抵达港口。",
+       "A privately funded railway linking the coasts, supplemented by Canadian National lines, enabling raw materials and goods to move nationwide and to ports.",
+       [("role", "该铁路网以加拿大太平洋（Canadian Pacific）——一条私人出资建设的铁路线起头，并得到了加拿大国家铁路公司（Canadian National Railroad，简称CNR）联合线路的补充"),
+        ("function", "该铁路网使各类原材料和商品得以在全国各地运输，并且可以运抵至与欧洲或美国相连的港口和铁路")],
+       "铁路网作用照录。", []),
+
+    PK("cnr-diesel-locomotive-9000", "work", "vehicle", "CNR 9000系柴油机车", "CNR 9000 Series Diesel Locomotive", T21,
+       "1928年加拿大国家铁路公司制造的第一台内燃机车，9000系是当时世界最大内燃电力机车，也是北美第一台柴油客运车头。",
+       "The first internal combustion locomotive built by CNR in 1928; the 9000 series was then the world's largest diesel-electric locomotive and North America's first diesel passenger engine.",
+       [("first", "1928年，CNR制造了第一台内燃机车9000系，随后又生产了9001系"),
+        ("status", "当时，9000系是世界上最大的内燃机电 力机车，它也是北美第一台柴油客运火车车头")],
+       "原文转写空格照录。", []),
+
+    PK("dominion-howe-grain-unloader", "work", "product", "多米宁-豪粮食卸货机", "Dominion-Howe Grain Unloader", T21,
+       "由C.D.豪与弗雷德·纽维尔发明的专利，8分钟清空粮车仅需两名操作人员，远优于此前一小时20人的机器。",
+       "A patented unloader invented by C.D. Howe and Fred Newell that emptied a grain car in eight minutes with two operators, versus an hour and twenty men before.",
+       [("inventors", "其中最突出的是多米宁-豪（Dominion-Howe）的粮食卸货机。该机型的基本想法源自一位青年时期移民加拿大的美国工程师C.D.豪（C.D. Howe, 1886—1960）。他与另一位年轻的加拿大工程师弗雷德·纽维尔（Fred Newell，生卒不详）共同合作发明了这项专利"),
+        ("efficiency", "它的粮食卸货机只需8分钟就能清空粮车，不仅如此，该机器仅需两名操作人员，而非之前的20名")],
+       "生卒年与效率数据照录。", []),
+]

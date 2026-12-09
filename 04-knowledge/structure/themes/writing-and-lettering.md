@@ -6,6 +6,19 @@ code: T1
 dimension: visual-information-symbols
 status: proposed
 topics:
+  - ../topics/new-zealand-posters-advertising.md
+  - ../topics/new-zealand-graphic-design-magazines.md
+  - ../topics/australia-emergence-graphic-design.md
+  - ../topics/australia-magazines-books.md
+  - ../topics/australia-tourism-imagery-walkabout.md
+  - ../topics/australia-trademarks-packaging.md
+  - ../topics/australia-graphic-design-commercial-art.md
+  - ../topics/canada-quebec-poster-cartier.md
+  - ../topics/canada-commercial-art-book-design.md
+  - ../topics/canada-graphic-design-poster.md
+  - ../topics/canada-display-design-exhibitions.md
+  - ../topics/quebec-handicraft-paysana-tremblay.md
+  - ../topics/canada-department-stores-art-moderne.md
   - ../topics/uruguay-torres-garcia-constructivism.md
   - ../topics/uruguay-graphic-design-magazines.md
   - ../topics/venezuela-advertising-agencies.md
@@ -271,3 +284,5 @@ topics:
 **第 29 章增补**：接入 [latam-commercial-artists-publishing](../topics/latam-commercial-artists-publishing.md)、[cuba-tourism-tropical-image](../topics/cuba-tourism-tropical-image.md)、[cuba-advertising-magazines](../topics/cuba-advertising-magazines.md)、[cuba-cinema-posters-silkscreen](../topics/cuba-cinema-posters-silkscreen.md)、[mexico-porfirian-illustrated-press](../topics/mexico-porfirian-illustrated-press.md)、[mexico-postrevolution-magazines-caricature](../topics/mexico-postrevolution-magazines-caricature.md)、[mexico-advertising-calendar-art](../topics/mexico-advertising-calendar-art.md)、[mexico-film-posters-golden-age](../topics/mexico-film-posters-golden-age.md)、[mexico-book-design-estridentismo](../topics/mexico-book-design-estridentismo.md)、[mexico-sep-government-graphic-design](../topics/mexico-sep-government-graphic-design.md)、[mexico-leftist-political-graphics-tgp](../topics/mexico-leftist-political-graphics-tgp.md)、[brazil-modern-art-week-avant-garde-typography](../topics/brazil-modern-art-week-avant-garde-typography.md)、[brazil-printing-publishing-magazines-advertising](../topics/brazil-printing-publishing-magazines-advertising.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 30 章增补**：接入 [chile-printing-typography-labor-unions](../topics/chile-printing-typography-labor-unions.md)、[chile-illustrated-press-magazines](../topics/chile-illustrated-press-magazines.md)、[chile-zigzag-publishing-empire](../topics/chile-zigzag-publishing-empire.md)、[chile-advertising-trademarks](../topics/chile-advertising-trademarks.md)、[chile-poster-golden-age](../topics/chile-poster-golden-age.md)、[chile-leftist-graphics](../topics/chile-leftist-graphics.md)、[argentina-illustrated-press-caras-y-caretas](../topics/argentina-illustrated-press-caras-y-caretas.md)、[argentina-sirio-commercial-art](../topics/argentina-sirio-commercial-art.md)、[argentina-advertising-mauzan](../topics/argentina-advertising-mauzan.md)、[argentina-book-design-immigrant-designers](../topics/argentina-book-design-immigrant-designers.md)、[colombia-graphic-design-advertising](../topics/colombia-graphic-design-advertising.md)、[colombia-posters-trujillo-magnenat](../topics/colombia-posters-trujillo-magnenat.md)、[venezuela-illustrated-press-magazines](../topics/venezuela-illustrated-press-magazines.md)、[venezuela-rivero-oramas-graphic-design](../topics/venezuela-rivero-oramas-graphic-design.md)、[venezuela-advertising-agencies](../topics/venezuela-advertising-agencies.md)、[uruguay-graphic-design-magazines](../topics/uruguay-graphic-design-magazines.md)、[uruguay-torres-garcia-constructivism](../topics/uruguay-torres-garcia-constructivism.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 31 章增补**：接入 [canada-department-stores-art-moderne](../topics/canada-department-stores-art-moderne.md)、[quebec-handicraft-paysana-tremblay](../topics/quebec-handicraft-paysana-tremblay.md)、[canada-display-design-exhibitions](../topics/canada-display-design-exhibitions.md)、[canada-graphic-design-poster](../topics/canada-graphic-design-poster.md)、[canada-commercial-art-book-design](../topics/canada-commercial-art-book-design.md)、[canada-quebec-poster-cartier](../topics/canada-quebec-poster-cartier.md)、[australia-graphic-design-commercial-art](../topics/australia-graphic-design-commercial-art.md)、[australia-trademarks-packaging](../topics/australia-trademarks-packaging.md)、[australia-tourism-imagery-walkabout](../topics/australia-tourism-imagery-walkabout.md)、[australia-magazines-books](../topics/australia-magazines-books.md)、[australia-emergence-graphic-design](../topics/australia-emergence-graphic-design.md)、[new-zealand-graphic-design-magazines](../topics/new-zealand-graphic-design-magazines.md)、[new-zealand-posters-advertising](../topics/new-zealand-posters-advertising.md)；新话题按来源分卡，不合并既有章节内容。

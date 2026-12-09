@@ -238,6 +238,12 @@
       "title": "阿方索·比亚乐堤"
     },
     {
+      "id": "04-knowledge/units/persons/alfred-deakin-nation.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "阿尔弗雷德·迪金"
+    },
+    {
       "id": "04-knowledge/units/persons/alfred-h-andrews.md",
       "kind": "ku",
       "type": "person",
@@ -404,6 +410,12 @@
       "kind": "ku",
       "type": "person",
       "title": "安德烈·图波列夫"
+    },
+    {
+      "id": "04-knowledge/units/persons/andrew-kennaway-henderson.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "安德鲁·肯纳威·亨德森"
     },
     {
       "id": "04-knowledge/units/persons/andries-copier-ch24.md",
@@ -1042,6 +1054,12 @@
       "title": "保罗·塞尚"
     },
     {
+      "id": "04-knowledge/units/persons/chapman-taylor-workshop.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "查普曼-泰勒"
+    },
+    {
       "id": "04-knowledge/units/persons/charles-ashbee.md",
       "kind": "ku",
       "type": "person",
@@ -1330,6 +1348,12 @@
       "title": "丹特·吉奥科萨"
     },
     {
+      "id": "04-knowledge/units/persons/david-payne-tiki.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "戴维·佩恩"
+    },
+    {
       "id": "04-knowledge/units/persons/david-rowley.md",
       "kind": "ku",
       "type": "person",
@@ -1564,6 +1588,12 @@
       "title": "纳尔·威玛斯"
     },
     {
+      "id": "04-knowledge/units/persons/eirene-mort.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "艾丽妮·莫特"
+    },
+    {
       "id": "04-knowledge/units/persons/el-lissitzky-ch21.md",
       "kind": "ku",
       "type": "person",
@@ -1706,6 +1736,12 @@
       "kind": "ku",
       "type": "person",
       "title": "恩斯特·吉姆森"
+    },
+    {
+      "id": "04-knowledge/units/persons/ernest-godward-carburettor.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "欧内斯特·戈德沃德"
     },
     {
       "id": "04-knowledge/units/persons/ernest-maindron.md",
@@ -1946,6 +1982,18 @@
       "kind": "ku",
       "type": "person",
       "title": "福尔图纳托·德佩罗"
+    },
+    {
+      "id": "04-knowledge/units/persons/frances-burke-textiles.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "弗朗西斯·伯克"
+    },
+    {
+      "id": "04-knowledge/units/persons/frances-hodgkins.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "弗朗西斯·霍奇金斯"
     },
     {
       "id": "04-knowledge/units/persons/francis-bacon-ch23.md",
@@ -2218,6 +2266,12 @@
       "title": "乔治·伯德伍德爵士"
     },
     {
+      "id": "04-knowledge/units/persons/george-bridgeman-safety-posters.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "乔治·布里奇曼"
+    },
+    {
       "id": "04-knowledge/units/persons/george-cardwardine-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -2246,6 +2300,12 @@
       "kind": "ku",
       "type": "person",
       "title": "乔治·伊士曼"
+    },
+    {
+      "id": "04-knowledge/units/persons/george-foote-foss.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "乔治·福德·福斯"
     },
     {
       "id": "04-knowledge/units/persons/george-grosz-ch21.md",
@@ -2344,6 +2404,12 @@
       "title": "乔治·佩格诺"
     },
     {
+      "id": "04-knowledge/units/persons/georges-tremblay-rugs.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "乔治·爱德华·特伦布莱"
+    },
+    {
       "id": "04-knowledge/units/persons/gerald-spencer-pryse-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -2402,6 +2468,12 @@
       "kind": "ku",
       "type": "person",
       "title": "格里特·里特维德"
+    },
+    {
+      "id": "04-knowledge/units/persons/gert-sellheim.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "格特·赛尔海姆"
     },
     {
       "id": "04-knowledge/units/persons/getulio-vargas.md",
@@ -2812,10 +2884,22 @@
       "title": "哈拉尔德·尼尔森"
     },
     {
+      "id": "04-knowledge/units/persons/harold-clapp-tourism.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "哈罗德·克拉普"
+    },
+    {
       "id": "04-knowledge/units/persons/harry-peach.md",
       "kind": "ku",
       "type": "person",
       "title": "哈利·皮奇"
+    },
+    {
+      "id": "04-knowledge/units/persons/harry-weston-studio.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "哈利·韦斯顿"
     },
     {
       "id": "04-knowledge/units/persons/haruhiko-fujita.md",
@@ -2870,6 +2954,12 @@
       "kind": "ku",
       "type": "person",
       "title": "艾美·亨宁"
+    },
+    {
+      "id": "04-knowledge/units/persons/henri-bourassa.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "亨利·布拉萨"
     },
     {
       "id": "04-knowledge/units/persons/henri-le-monnier-ch22.md",
@@ -3160,6 +3250,12 @@
       "title": "理查德·胡森贝克"
     },
     {
+      "id": "04-knowledge/units/persons/hugh-paton-advertising.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "休·帕顿"
+    },
+    {
       "id": "04-knowledge/units/persons/hugo-junkers.md",
       "kind": "ku",
       "type": "person",
@@ -3250,6 +3346,12 @@
       "title": "J.卡洛斯"
     },
     {
+      "id": "04-knowledge/units/persons/j-e-h-macdonald.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "J.E.H.麦克唐纳"
+    },
+    {
       "id": "04-knowledge/units/persons/jac-jongert-ch24.md",
       "kind": "ku",
       "type": "person",
@@ -3338,6 +3440,12 @@
       "kind": "ku",
       "type": "person",
       "title": "詹姆斯·蒙哥马利·弗拉格"
+    },
+    {
+      "id": "04-knowledge/units/persons/james-northfield-poster.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "詹姆斯·诺斯菲尔德"
     },
     {
       "id": "04-knowledge/units/persons/james-pryde-ch23.md",
@@ -3494,6 +3602,12 @@
       "kind": "ku",
       "type": "person",
       "title": "让·海尔伯格"
+    },
+    {
+      "id": "04-knowledge/units/persons/jean-marie-gauvreau.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "让·马利·高夫雷"
     },
     {
       "id": "04-knowledge/units/persons/jean-prouve-ch22.md",
@@ -4078,6 +4192,12 @@
       "title": "克姆·韦伯"
     },
     {
+      "id": "04-knowledge/units/persons/kenneth-noxon.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "肯尼思·诺克森"
+    },
+    {
       "id": "04-knowledge/units/persons/kenneth-shoesmith-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -4210,6 +4330,12 @@
       "title": "加布里埃尔·德西雷·拉夫丹"
     },
     {
+      "id": "04-knowledge/units/persons/lawrence-wackett.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "劳伦斯·沃克特"
+    },
+    {
       "id": "04-knowledge/units/persons/lazaro-cardenas.md",
       "kind": "ku",
       "type": "person",
@@ -4256,6 +4382,12 @@
       "kind": "ku",
       "type": "person",
       "title": "里昂·塞波莱"
+    },
+    {
+      "id": "04-knowledge/units/persons/leonard-mitchell-posters.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "伦纳德·米切尔"
     },
     {
       "id": "04-knowledge/units/persons/leonard-peskett.md",
@@ -4310,6 +4442,12 @@
       "kind": "ku",
       "type": "person",
       "title": "丽丽·莱许"
+    },
+    {
+      "id": "04-knowledge/units/persons/lionel-neate.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "莱昂内尔·尼特"
     },
     {
       "id": "04-knowledge/units/persons/lisa-johansson-pape-ch26.md",
@@ -4708,6 +4846,12 @@
       "title": "玛格丽特·麦克唐纳"
     },
     {
+      "id": "04-knowledge/units/persons/margaret-preston-indigenous-art.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "玛格丽特·普雷斯顿"
+    },
+    {
       "id": "04-knowledge/units/persons/marguerite-friedlander-ch21.md",
       "kind": "ku",
       "type": "person",
@@ -4880,6 +5024,12 @@
       "kind": "ku",
       "type": "person",
       "title": "马西米兰·沃克斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/may-gibbs.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "梅·吉布斯"
     },
     {
       "id": "04-knowledge/units/persons/mayakovsky-ch20.md",
@@ -5162,6 +5312,12 @@
       "kind": "ku",
       "type": "person",
       "title": "诺曼·贝尔·盖迪斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/norman-lindsay.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "诺曼·林赛"
     },
     {
       "id": "04-knowledge/units/persons/notomi-kaijiro.md",
@@ -5554,6 +5710,12 @@
       "title": "彼得·博阿斯·邦"
     },
     {
+      "id": "04-knowledge/units/persons/peter-mcintyre-lithography.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "彼得·麦金太尔"
+    },
+    {
       "id": "04-knowledge/units/persons/peter-muller-munk.md",
       "kind": "ku",
       "type": "person",
@@ -5746,6 +5908,12 @@
       "title": "兰塞姆·奥茨"
     },
     {
+      "id": "04-knowledge/units/persons/raoul-bonin.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "拉乌尔·博宁"
+    },
+    {
       "id": "04-knowledge/units/persons/raoul-dautry-ch22.md",
       "kind": "ku",
       "type": "person",
@@ -5798,6 +5966,12 @@
       "kind": "ku",
       "type": "person",
       "title": "弗里德里希·海因里希·卡尔与累西腓平版印刷"
+    },
+    {
+      "id": "04-knowledge/units/persons/rene-cera.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "勒内·塞拉"
     },
     {
       "id": "04-knowledge/units/persons/rene-dorand-ch22.md",
@@ -5872,6 +6046,12 @@
       "title": "理查德·保罗·洛斯"
     },
     {
+      "id": "04-knowledge/units/persons/richard-pearse-aircraft.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "理查德·皮尔斯"
+    },
+    {
       "id": "04-knowledge/units/persons/richard-redgrave.md",
       "kind": "ku",
       "type": "person",
@@ -5936,6 +6116,12 @@
       "kind": "ku",
       "type": "person",
       "title": "罗伯特·吉宾斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/robert-lowry-fine-printing.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "罗伯特·罗瑞"
     },
     {
       "id": "04-knowledge/units/persons/robert-mallet-stevens-ch22.md",
@@ -6238,6 +6424,12 @@
       "title": "斯坦尼斯拉夫·维特凯维奇"
     },
     {
+      "id": "04-knowledge/units/persons/stanley-davis-art-director.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "斯坦利·戴维斯"
+    },
+    {
       "id": "04-knowledge/units/persons/stanley-edge-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -6320,6 +6512,12 @@
       "kind": "ku",
       "type": "person",
       "title": "司福尔·比特森"
+    },
+    {
+      "id": "04-knowledge/units/persons/sydney-ure-smith-magazines.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "悉尼·乌尔·史密斯"
     },
     {
       "id": "04-knowledge/units/persons/szymon-syrkus-ch25.md",
@@ -6506,6 +6704,12 @@
       "kind": "ku",
       "type": "person",
       "title": "理查德·特里维西克"
+    },
+    {
+      "id": "04-knowledge/units/persons/trevor-lloyd.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "特雷弗·劳埃德"
     },
     {
       "id": "04-knowledge/units/persons/tristan-tzara-ch22.md",
@@ -6820,6 +7024,12 @@
       "title": "维兰特·赫兹菲尔德"
     },
     {
+      "id": "04-knowledge/units/persons/wilfrid-laurier-ch31.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "威尔弗里德·劳雷尔"
+    },
+    {
       "id": "04-knowledge/units/persons/wilfrid-laurier.md",
       "kind": "ku",
       "type": "person",
@@ -7126,6 +7336,12 @@
       "title": "阿尔帕戈塔斯股份公司"
     },
     {
+      "id": "04-knowledge/units/institutions/ambrico-tableware.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "阿波利克公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/american-designers-gallery.md",
       "kind": "ku",
       "type": "institution",
@@ -7276,10 +7492,22 @@
       "title": "奥迪公司"
     },
     {
+      "id": "04-knowledge/units/institutions/australian-glass-manufacturers-ch31.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "澳大利亚玻璃制造有限公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/australian-glass-manufacturers.md",
       "kind": "ku",
       "type": "institution",
       "title": "澳大利亚玻璃制造有限公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/australian-made-preference-league.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "澳大利亚制造优先联盟"
     },
     {
       "id": "04-knowledge/units/institutions/australian-manufacturing-councils.md",
@@ -7304,6 +7532,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "奥托弗恩公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/awa-radiola.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "澳大拉西亚无线电联合公司"
     },
     {
       "id": "04-knowledge/units/institutions/baltars-ch25.md",
@@ -7438,6 +7672,12 @@
       "title": "巴西武器与本土飞机工业"
     },
     {
+      "id": "04-knowledge/units/institutions/brigdens-ltd.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "布里格登有限公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/british-airways-ltd-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -7480,6 +7720,12 @@
       "title": "布拉奇印刷所"
     },
     {
+      "id": "04-knowledge/units/institutions/bureau-of-commerce-industry.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "工商局"
+    },
+    {
       "id": "04-knowledge/units/institutions/burg-giebichenstein-ch21.md",
       "kind": "ku",
       "type": "institution",
@@ -7516,10 +7762,34 @@
       "title": "加尔各答艺术学校"
     },
     {
+      "id": "04-knowledge/units/institutions/canada-advertising-agencies.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "加拿大广告公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/canada-department-stores.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "加拿大百货商店"
+    },
+    {
+      "id": "04-knowledge/units/institutions/canadian-ford-model-t.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "加拿大福特公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/canadian-national-railways.md",
       "kind": "ku",
       "type": "institution",
       "title": "加拿大国家铁路公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/canadian-pacific-railway-ch31.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "加拿大太平洋铁路"
     },
     {
       "id": "04-knowledge/units/institutions/canadian-pacific-railway.md",
@@ -7544,6 +7814,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "德佩罗艺术之家"
+    },
+    {
+      "id": "04-knowledge/units/institutions/caxton-press-ch31.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "卡克斯顿出版社"
     },
     {
       "id": "04-knowledge/units/institutions/central-school-of-arts-and-crafts.md",
@@ -7642,6 +7918,12 @@
       "title": "科堡车辆厂"
     },
     {
+      "id": "04-knowledge/units/institutions/collier-beale-radio.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "科利尔和比尔公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/colonial-industries-committee.md",
       "kind": "ku",
       "type": "institution",
@@ -7658,6 +7940,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "公共信息委员会"
+    },
+    {
+      "id": "04-knowledge/units/institutions/commonwealth-dominion.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "英联邦与自治领地位"
     },
     {
       "id": "04-knowledge/units/institutions/companhia-grassi-bus.md",
@@ -7882,6 +8170,12 @@
       "title": "多米尼克工作室"
     },
     {
+      "id": "04-knowledge/units/institutions/doulton-maori-ware.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "道尔顿毛利器皿"
+    },
+    {
       "id": "04-knowledge/units/institutions/doves-press.md",
       "kind": "ku",
       "type": "institution",
@@ -7942,6 +8236,18 @@
       "title": "南锡学派"
     },
     {
+      "id": "04-knowledge/units/institutions/ecole-du-meuble.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "家具学院"
+    },
+    {
+      "id": "04-knowledge/units/institutions/ecole-provinciale-arts-domestiques.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "魁北克省家居艺术学院"
+    },
+    {
       "id": "04-knowledge/units/institutions/edinburgh-weaving-mill-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -7976,6 +8282,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "埃尔恩坎托百货"
+    },
+    {
+      "id": "04-knowledge/units/institutions/elam-school-commercial-art.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "伊拉姆艺术学校"
     },
     {
       "id": "04-knowledge/units/institutions/electrolux-ch26.md",
@@ -8086,6 +8398,12 @@
       "title": "菲亚特公司"
     },
     {
+      "id": "04-knowledge/units/institutions/filmcraft-ltd.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "电影工艺有限公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/finmar-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -8180,6 +8498,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "通用汽车“艺术与色彩部”"
+    },
+    {
+      "id": "04-knowledge/units/institutions/general-motors-canada.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "加拿大通用汽车公司"
     },
     {
       "id": "04-knowledge/units/institutions/geo-ch24.md",
@@ -8284,6 +8608,12 @@
       "title": "格里普有限公司"
     },
     {
+      "id": "04-knowledge/units/institutions/group-of-seven-grip.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "七人画派与格瑞普有限公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/grupo-30-30.md",
       "kind": "ku",
       "type": "institution",
@@ -8350,6 +8680,12 @@
       "title": "希尔家"
     },
     {
+      "id": "04-knowledge/units/institutions/hecla-electric.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "赫克拉电气有限公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/helios-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -8372,6 +8708,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "工人住房合作社"
+    },
+    {
+      "id": "04-knowledge/units/institutions/holden-motor-body-builders.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "霍尔顿车身制造公司"
     },
     {
       "id": "04-knowledge/units/institutions/holmegaard-ch26.md",
@@ -9010,6 +9352,12 @@
       "title": "梅赛德斯-奔驰"
     },
     {
+      "id": "04-knowledge/units/institutions/metalsmiths-co.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "金工有限公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/metz-co-ch24.md",
       "kind": "ku",
       "type": "institution",
@@ -9460,6 +9808,12 @@
       "title": "马瑞利收音机公司"
     },
     {
+      "id": "04-knowledge/units/institutions/railways-studios.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "铁路工作室"
+    },
+    {
       "id": "04-knowledge/units/institutions/reklama-mechano-ch25.md",
       "kind": "ku",
       "type": "institution",
@@ -9692,6 +10046,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "斯柯达厂"
+    },
+    {
+      "id": "04-knowledge/units/institutions/smith-julius-studios.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "史密斯与朱利叶斯工作室"
     },
     {
       "id": "04-knowledge/units/institutions/societe-des-artistes-decorateurs-ch22.md",
@@ -9976,6 +10336,12 @@
       "title": "现代艺术联盟"
     },
     {
+      "id": "04-knowledge/units/institutions/unicorn-press.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "独角兽出版社"
+    },
+    {
       "id": "04-knowledge/units/institutions/unit-one-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -10232,6 +10598,12 @@
       "kind": "ku",
       "type": "place",
       "title": "拜占庭（Byzantium）"
+    },
+    {
+      "id": "04-knowledge/units/places/canada-furniture-centre.md",
+      "kind": "ku",
+      "type": "place",
+      "title": "加拿大家具产业中心"
     },
     {
       "id": "04-knowledge/units/places/cape-colony.md",
@@ -10534,6 +10906,18 @@
       "title": "奥斯丁7"
     },
     {
+      "id": "04-knowledge/units/works/australia-first-car-pioneer.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "先锋牌汽车"
+    },
+    {
+      "id": "04-knowledge/units/works/australian-pavilion-1939-design.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "澳大利亚馆1939年展陈"
+    },
+    {
       "id": "04-knowledge/units/works/autobahn-ch27.md",
       "kind": "ku",
       "type": "work",
@@ -10744,6 +11128,12 @@
       "title": "波纹状容器"
     },
     {
+      "id": "04-knowledge/units/works/bombardier-snowmobile.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "庞巴迪雪地车"
+    },
+    {
       "id": "04-knowledge/units/works/boomerang.md",
       "kind": "ku",
       "type": "work",
@@ -10852,6 +11242,12 @@
       "title": "贝科夫书架"
     },
     {
+      "id": "04-knowledge/units/works/cafe-australia.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "澳大利亚咖啡厅"
+    },
+    {
       "id": "04-knowledge/units/works/calico-textile.md",
       "kind": "ku",
       "type": "work",
@@ -10862,6 +11258,18 @@
       "kind": "ku",
       "type": "work",
       "title": "骆驼香烟包装与商标"
+    },
+    {
+      "id": "04-knowledge/units/works/canada-cantilever-chair.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "加拿大悬臂椅"
+    },
+    {
+      "id": "04-knowledge/units/works/canada-institutional-metal-furniture.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "加拿大机构金属家具"
     },
     {
       "id": "04-knowledge/units/works/canape-bateau-ch22.md",
@@ -11078,6 +11486,12 @@
       "kind": "ku",
       "type": "work",
       "title": "波塞特与格雷罗获奖家具"
+    },
+    {
+      "id": "04-knowledge/units/works/cnr-diesel-locomotive-9000.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "CNR 9000系柴油机车"
     },
     {
       "id": "04-knowledge/units/works/coca-cola-trademark.md",
@@ -11344,6 +11758,12 @@
       "title": "“第聂伯河大坝”特刊"
     },
     {
+      "id": "04-knowledge/units/works/dominion-howe-grain-unloader.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "多米宁-豪粮食卸货机"
+    },
+    {
       "id": "04-knowledge/units/works/domus-nova-ch27.md",
       "kind": "ku",
       "type": "work",
@@ -11600,6 +12020,12 @@
       "kind": "ku",
       "type": "work",
       "title": "F-7 三引擎飞机"
+    },
+    {
+      "id": "04-knowledge/units/works/ford-coupe-utility.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "福特库普轻型皮卡"
     },
     {
       "id": "04-knowledge/units/works/ford-exhibit-chicago.md",
@@ -12484,6 +12910,12 @@
       "title": "曼·雷地铁海报"
     },
     {
+      "id": "04-knowledge/units/works/maori-motif-chairs.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "毛利图案雕刻椅"
+    },
+    {
       "id": "04-knowledge/units/works/marianne-brandt-teapot-ch21.md",
       "kind": "ku",
       "type": "work",
@@ -12506,6 +12938,12 @@
       "kind": "ku",
       "type": "work",
       "title": "机枪08"
+    },
+    {
+      "id": "04-knowledge/units/works/massey-harris-no-20.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "马西-哈里斯第20号联合收割机"
     },
     {
       "id": "04-knowledge/units/works/materialized-abstractions.md",
@@ -13300,6 +13738,12 @@
       "title": "马雅科夫斯基诗集封面"
     },
     {
+      "id": "04-knowledge/units/works/rogers-batteryless-radio.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "罗杰斯无电池收音机"
+    },
+    {
       "id": "04-knowledge/units/works/rolls-royce-silver-ghost.md",
       "kind": "ku",
       "type": "work",
@@ -13618,6 +14062,12 @@
       "title": "萨莫斯沙发椅"
     },
     {
+      "id": "04-knowledge/units/works/sunshine-units-kitchen.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "阳光单位厨房设备"
+    },
+    {
       "id": "04-knowledge/units/works/suprematist-teapot.md",
       "kind": "ku",
       "type": "work",
@@ -13730,6 +14180,12 @@
       "kind": "ku",
       "type": "work",
       "title": "TNCA A系列飞机"
+    },
+    {
+      "id": "04-knowledge/units/works/tom-montgomery-tricycle.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "蒙哥马利三轮车"
     },
     {
       "id": "04-knowledge/units/works/toperator-washer.md",
@@ -14710,6 +15166,12 @@
       "title": "《地狱游戏》"
     },
     {
+      "id": "04-knowledge/units/publications/gauvreau-craft-strategy.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《魁北克工匠》"
+    },
+    {
       "id": "04-knowledge/units/publications/gazeta-de-rio-de-janeiro.md",
       "kind": "ku",
       "type": "publication",
@@ -15184,6 +15646,12 @@
       "title": "《纽伦堡纪事》"
     },
     {
+      "id": "04-knowledge/units/publications/nz-illustrated-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《新西兰画刊》"
+    },
+    {
       "id": "04-knowledge/units/publications/old-fashioned-love.md",
       "kind": "ku",
       "type": "publication",
@@ -15194,6 +15662,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《潘》"
+    },
+    {
+      "id": "04-knowledge/units/publications/paysana-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《风景》杂志"
     },
     {
       "id": "04-knowledge/units/publications/pennsylvania-gazette.md",
@@ -15514,6 +15988,12 @@
       "title": "《装饰》"
     },
     {
+      "id": "04-knowledge/units/publications/the-lone-hand.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《孤独之手》杂志"
+    },
+    {
       "id": "04-knowledge/units/publications/the-modern-office-ch27.md",
       "kind": "ku",
       "type": "publication",
@@ -15640,6 +16120,12 @@
       "title": "《Vu》杂志"
     },
     {
+      "id": "04-knowledge/units/publications/walkabout-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《徒步旅行》杂志"
+    },
+    {
       "id": "04-knowledge/units/publications/way-marks.md",
       "kind": "ku",
       "type": "publication",
@@ -15698,6 +16184,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《掌舵》杂志"
+    },
+    {
+      "id": "04-knowledge/units/terms/abo-trademark.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "土著形象商标"
     },
     {
       "id": "04-knowledge/units/terms/acheulean.md",
@@ -15842,6 +16334,12 @@
       "kind": "ku",
       "type": "term",
       "title": "分析性立体主义"
+    },
+    {
+      "id": "04-knowledge/units/terms/anzac-legend.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "安扎克与国家神话"
     },
     {
       "id": "04-knowledge/units/terms/arabic-calligraphy.md",
@@ -16178,6 +16676,36 @@
       "kind": "ku",
       "type": "term",
       "title": "视觉诗（calligramme）"
+    },
+    {
+      "id": "04-knowledge/units/terms/canada-farm-machinery-market.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "加拿大农具市场三巨头"
+    },
+    {
+      "id": "04-knowledge/units/terms/canada-industrial-design-lag.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "加拿大工业设计滞后"
+    },
+    {
+      "id": "04-knowledge/units/terms/canada-licensed-furniture.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "加拿大授权现代家具"
+    },
+    {
+      "id": "04-knowledge/units/terms/canada-patent-licensing.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "加拿大专利授权模式"
+    },
+    {
+      "id": "04-knowledge/units/terms/canada-raw-materials.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "加拿大原材料经济"
     },
     {
       "id": "04-knowledge/units/terms/canadian-development-scheme.md",
@@ -16642,6 +17170,12 @@
       "title": "荷兰功能主义"
     },
     {
+      "id": "04-knowledge/units/terms/ecole-du-meuble-curriculum.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "家具学院课程"
+    },
+    {
       "id": "04-knowledge/units/terms/egyptian-and-sans-serif.md",
       "kind": "ku",
       "type": "term",
@@ -16664,6 +17198,12 @@
       "kind": "ku",
       "type": "term",
       "title": "电力与内燃机技术变革"
+    },
+    {
+      "id": "04-knowledge/units/terms/electrotype-advertising.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "电铸版广告印刷"
     },
     {
       "id": "04-knowledge/units/terms/english-eclecticism-ch23.md",
@@ -17116,6 +17656,12 @@
       "title": "工业设计对本土生产的排斥"
     },
     {
+      "id": "04-knowledge/units/terms/industrial-efficiency-act-1936.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "《工业效率法》"
+    },
+    {
       "id": "04-knowledge/units/terms/industrial-revolution-term.md",
       "kind": "ku",
       "type": "term",
@@ -17266,6 +17812,12 @@
       "title": "厨房科学管理"
     },
     {
+      "id": "04-knowledge/units/terms/kiwi-shoe-polish-trademark.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "鹬鸵鞋油商标"
+    },
+    {
       "id": "04-knowledge/units/terms/kufic.md",
       "kind": "ku",
       "type": "term",
@@ -17402,6 +17954,12 @@
       "kind": "ku",
       "type": "term",
       "title": "路德—克拉纳赫宣传册"
+    },
+    {
+      "id": "04-knowledge/units/terms/macdonald-book-design.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "麦克唐纳书籍与商业设计"
     },
     {
       "id": "04-knowledge/units/terms/machine-aesthetic-ch22.md",
@@ -17656,6 +18214,12 @@
       "title": "20世纪艺术运动"
     },
     {
+      "id": "04-knowledge/units/terms/nz-import-household-goods.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "新西兰进口家居用品"
+    },
+    {
       "id": "04-knowledge/units/terms/obraje.md",
       "kind": "ku",
       "type": "term",
@@ -17750,6 +18314,12 @@
       "kind": "ku",
       "type": "term",
       "title": "奥斯曼妇女画报与广告"
+    },
+    {
+      "id": "04-knowledge/units/terms/outback-trademark.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "内陆型商标"
     },
     {
       "id": "04-knowledge/units/terms/packaging-as-science.md",
@@ -17954,6 +18524,12 @@
       "kind": "ku",
       "type": "term",
       "title": "清廷抵制技术革新"
+    },
+    {
+      "id": "04-knowledge/units/terms/quebec-craft-revival.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "魁北克工艺复兴"
     },
     {
       "id": "04-knowledge/units/terms/quick-start-campaign-ch23.md",
@@ -18188,6 +18764,12 @@
       "kind": "ku",
       "type": "term",
       "title": "西班牙内战海报"
+    },
+    {
+      "id": "04-knowledge/units/terms/statute-of-westminster.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "威斯敏斯特法令"
     },
     {
       "id": "04-knowledge/units/terms/steam-vehicle-precursors.md",
@@ -18874,10 +19456,28 @@
       "title": "黎明宫设计被改造"
     },
     {
+      "id": "04-knowledge/units/events/australia-indigenous-policy.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "澳大利亚原住民政策"
+    },
+    {
+      "id": "04-knowledge/units/events/australian-federation-1901.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "澳大利亚联邦成立"
+    },
+    {
       "id": "04-knowledge/units/events/australian-federation.md",
       "kind": "ku",
       "type": "event",
       "title": "澳大利亚联邦成立"
+    },
+    {
+      "id": "04-knowledge/units/events/australian-womens-work-exhibition.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "澳大利亚妇女作品展览会"
     },
     {
       "id": "04-knowledge/units/events/aviation-military-1910s.md",
@@ -18976,10 +19576,52 @@
       "title": "1940年平面设计特展"
     },
     {
+      "id": "04-knowledge/units/events/canada-conscription-crisis.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "加拿大征兵制危机"
+    },
+    {
+      "id": "04-knowledge/units/events/canada-pavilion-1939.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "加拿大1939年世博展馆"
+    },
+    {
       "id": "04-knowledge/units/events/canada-shipbuilding-golden-age.md",
       "kind": "ku",
       "type": "event",
       "title": "加拿大造船业黄金时代"
+    },
+    {
+      "id": "04-knowledge/units/events/canada-us-trade-pivot.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "加拿大对美贸易转向"
+    },
+    {
+      "id": "04-knowledge/units/events/canada-war-posters.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "加拿大一战海报"
+    },
+    {
+      "id": "04-knowledge/units/events/canada-wartime-production.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "加拿大战时生产"
+    },
+    {
+      "id": "04-knowledge/units/events/canadian-industrial-arts-exhibition.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "加拿大工业艺术展"
+    },
+    {
+      "id": "04-knowledge/units/events/canadian-national-exhibition.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "加拿大国家展览"
     },
     {
       "id": "04-knowledge/units/events/centennial-exposition-1876.md",
@@ -19160,6 +19802,12 @@
       "kind": "ku",
       "type": "event",
       "title": "联邦艺术项目海报部"
+    },
+    {
+      "id": "04-knowledge/units/events/fordson-tractor-impact.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "福斯顿拖拉机的冲击"
     },
     {
       "id": "04-knowledge/units/events/form-ohne-ornament-ch21.md",
@@ -19388,6 +20036,12 @@
       "kind": "ku",
       "type": "event",
       "title": "「新家」展览"
+    },
+    {
+      "id": "04-knowledge/units/events/nz-centennial-exhibition-1940.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "新西兰百年纪念展览"
     },
     {
       "id": "04-knowledge/units/events/nz-shearing-mechanization.md",
@@ -20045,6 +20699,12 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/australia-arts-crafts-textiles.md",
+      "kind": "topic",
+      "title": "澳大利亚纺织与工艺",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/australia-commercial-art.md",
       "kind": "topic",
       "title": "澳大利亚商业艺术",
@@ -20057,10 +20717,58 @@
       "dimension": "design-knowledge-concepts"
     },
     {
+      "id": "04-knowledge/structure/topics/australia-design-museums-schools.md",
+      "kind": "topic",
+      "title": "澳大利亚设计博物馆与学校",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-emergence-graphic-design.md",
+      "kind": "topic",
+      "title": "澳大利亚平面设计的出现",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-exhibition-pavilions-1939.md",
+      "kind": "topic",
+      "title": "1939年澳大利亚展馆",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-federation-nation-identity.md",
+      "kind": "topic",
+      "title": "澳大利亚联邦与国家身份",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-government-industry-promotion.md",
+      "kind": "topic",
+      "title": "澳大利亚政府行业推广",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-graphic-design-commercial-art.md",
+      "kind": "topic",
+      "title": "澳大利亚商业艺术兴起",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-home-design-womens-work.md",
+      "kind": "topic",
+      "title": "澳大利亚妇女作品展与家居",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/australia-industrialization.md",
       "kind": "topic",
       "title": "澳大利亚工业化",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-magazines-books.md",
+      "kind": "topic",
+      "title": "澳大利亚杂志与书籍",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/australia-print-media.md",
@@ -20073,6 +20781,24 @@
       "kind": "topic",
       "title": "澳大利亚产品设计",
       "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-tourism-imagery-walkabout.md",
+      "kind": "topic",
+      "title": "《徒步旅行》与旅游图像",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-trademarks-packaging.md",
+      "kind": "topic",
+      "title": "澳大利亚商标与包装",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/australia-transport-automotive.md",
+      "kind": "topic",
+      "title": "澳大利亚运输与汽车设计",
+      "dimension": "objects-systems-design"
     },
     {
       "id": "04-knowledge/structure/topics/austria-hungary-craft.md",
@@ -20204,6 +20930,12 @@
       "id": "04-knowledge/structure/topics/biedermeier-and-germany.md",
       "kind": "topic",
       "title": "德国与比德迈厄",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/bombardier-snowmobile-quebec-exception.md",
+      "kind": "topic",
+      "title": "庞巴迪雪地车",
       "dimension": "objects-systems-design"
     },
     {
@@ -20345,6 +21077,48 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/canada-agricultural-machinery.md",
+      "kind": "topic",
+      "title": "加拿大农具设备",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-automobile-early-inventors.md",
+      "kind": "topic",
+      "title": "加拿大早期汽车发明家",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-commercial-art-book-design.md",
+      "kind": "topic",
+      "title": "加拿大商业艺术与书籍设计",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-department-stores-art-moderne.md",
+      "kind": "topic",
+      "title": "百货商店与法国现代风格",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-display-design-exhibitions.md",
+      "kind": "topic",
+      "title": "加拿大展示设计",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-furniture-centre-ontario-quebec.md",
+      "kind": "topic",
+      "title": "加拿大家具产业中心",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-graphic-design-poster.md",
+      "kind": "topic",
+      "title": "加拿大平面设计与海报",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/canada-graphic-design.md",
       "kind": "topic",
       "title": "加拿大平面设计",
@@ -20357,9 +21131,45 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/canada-industrial-arts-exhibition-1938.md",
+      "kind": "topic",
+      "title": "1938年加拿大工业艺术展",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-industrial-design-late-emergence.md",
+      "kind": "topic",
+      "title": "加拿大工业设计滞后",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
       "id": "04-knowledge/structure/topics/canada-industrialization.md",
       "kind": "topic",
       "title": "加拿大工业化与交通",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-institutional-metal-furniture.md",
+      "kind": "topic",
+      "title": "加拿大机构金属家具",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-laurier-nationalism-conscription.md",
+      "kind": "topic",
+      "title": "劳雷尔民族主义与征兵制危机",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-licensed-modern-furniture-rohde-wright.md",
+      "kind": "topic",
+      "title": "加拿大授权现代家具",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-metalsmiths-noxon.md",
+      "kind": "topic",
+      "title": "金工公司与诺克森",
       "dimension": "objects-systems-design"
     },
     {
@@ -20367,6 +21177,36 @@
       "kind": "topic",
       "title": "加拿大印刷与出版",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-quebec-poster-cartier.md",
+      "kind": "topic",
+      "title": "魁北克海报与卡蒂耶",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-radio-batteryless-rogers.md",
+      "kind": "topic",
+      "title": "罗杰斯无电池收音机",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-transport-rail-air.md",
+      "kind": "topic",
+      "title": "加拿大铁路与航空运输",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-us-economic-raw-materials.md",
+      "kind": "topic",
+      "title": "加拿大对美经济与原材料",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/canada-wartime-production licensing.md",
+      "kind": "topic",
+      "title": "加拿大战时生产与专利授权",
+      "dimension": "objects-systems-design"
     },
     {
       "id": "04-knowledge/structure/topics/chile-advertising-trademarks.md",
@@ -20583,6 +21423,12 @@
       "kind": "topic",
       "title": "商业艺术与海报",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/commonwealth-dominion-status-westminster.md",
+      "kind": "topic",
+      "title": "英联邦自治领与威斯敏斯特法令",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/concept-of-design.md",
@@ -20831,6 +21677,12 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/ecole-du-meuble-curriculum-quebec.md",
+      "kind": "topic",
+      "title": "家具学院课程与魁北克",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/efficiency-office-home-retail.md",
       "kind": "topic",
       "title": "效率进入办公室、家庭与零售",
@@ -21015,6 +21867,12 @@
       "kind": "topic",
       "title": "未来主义排版与自由词",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/gauvreau-ecole-du-meuble.md",
+      "kind": "topic",
+      "title": "高夫雷与家具学院",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/german-applied-arts.md",
@@ -21767,6 +22625,24 @@
       "dimension": "design-knowledge-concepts"
     },
     {
+      "id": "04-knowledge/structure/topics/new-zealand-arts-crafts-primary-industry.md",
+      "kind": "topic",
+      "title": "新西兰艺术手工业与原始工业",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/new-zealand-graphic-design-magazines.md",
+      "kind": "topic",
+      "title": "新西兰平面设计与出版",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/new-zealand-posters-advertising.md",
+      "kind": "topic",
+      "title": "新西兰海报广告与动画形象",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/nordic-book-design.md",
       "kind": "topic",
       "title": "北欧书籍设计",
@@ -22059,6 +22935,30 @@
       "kind": "topic",
       "title": "普金与哥特复兴",
       "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/quebec-craft-economic-strategy.md",
+      "kind": "topic",
+      "title": "高夫雷工艺经济战略",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/quebec-craft-revival-small-production.md",
+      "kind": "topic",
+      "title": "魁北克工艺复兴与小生产",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/quebec-crafts-revival-school.md",
+      "kind": "topic",
+      "title": "魁北克家居艺术学院",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/quebec-handicraft-paysana-tremblay.md",
+      "kind": "topic",
+      "title": "《风景》杂志与钩针挂毯",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/rationalization-din-standardization.md",
@@ -23210,6 +24110,11 @@
       "object": "../../structure/topics/italy-consumer-products.md"
     },
     {
+      "subject": "04-knowledge/units/persons/alfred-deakin-nation.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-federation-nation-identity.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/alfred-h-andrews.md",
       "predicate": "founder_of",
       "object": "../institutions/a-h-andrews-company.md"
@@ -23368,6 +24273,11 @@
       "subject": "04-knowledge/units/persons/andrei-tupolev.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-transport-aviation.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/andrew-kennaway-henderson.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-graphic-design-magazines.md"
     },
     {
       "subject": "04-knowledge/units/persons/andries-copier-ch24.md",
@@ -23980,6 +24890,11 @@
       "object": "../../structure/topics/avant-garde-term-french-context.md"
     },
     {
+      "subject": "04-knowledge/units/persons/chapman-taylor-workshop.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/charles-ashbee.md",
       "predicate": "founder_of",
       "object": "../institutions/guild-and-school-of-handicraft.md"
@@ -24270,6 +25185,11 @@
       "object": "../../structure/topics/italy-transport-automotive.md"
     },
     {
+      "subject": "04-knowledge/units/persons/david-payne-tiki.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-posters-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/david-rowley.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/shakers.md"
@@ -24485,6 +25405,11 @@
       "object": "../../structure/topics/finland-graphic-design.md"
     },
     {
+      "subject": "04-knowledge/units/persons/eirene-mort.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-home-design-womens-work.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/el-lissitzky-ch21.md",
       "predicate": "part_of_movement",
       "object": "../terms/german-constructivism-ch21.md"
@@ -24623,6 +25548,11 @@
       "subject": "04-knowledge/units/persons/ernest-gimson.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/guilds-and-exhibition-societies.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ernest-godward-carburettor.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
     },
     {
       "subject": "04-knowledge/units/persons/ernest-maindron.md",
@@ -24848,6 +25778,16 @@
       "subject": "04-knowledge/units/persons/fortunato-depero-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-futurism-crafts.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/frances-burke-textiles.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-arts-crafts-textiles.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/frances-hodgkins.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-graphic-design-magazines.md"
     },
     {
       "subject": "04-knowledge/units/persons/francis-bacon-ch23.md",
@@ -25110,6 +26050,11 @@
       "object": "../../structure/topics/india-design-education.md"
     },
     {
+      "subject": "04-knowledge/units/persons/george-bridgeman-safety-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-posters-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/george-cardwardine-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-appliances-and-lighting.md"
@@ -25143,6 +26088,11 @@
       "subject": "04-knowledge/units/persons/george-eastman.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-machines.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/george-foote-foss.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-automobile-early-inventors.md"
     },
     {
       "subject": "04-knowledge/units/persons/george-grosz-ch21.md",
@@ -25240,6 +26190,11 @@
       "object": "../../structure/topics/french-graphic-arts.md"
     },
     {
+      "subject": "04-knowledge/units/persons/georges-tremblay-rugs.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/quebec-handicraft-paysana-tremblay.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/gerald-spencer-pryse-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/empire-marketing-board-posters.md"
@@ -25308,6 +26263,11 @@
       "subject": "04-knowledge/units/persons/gerrit-rietveld-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/de-stijl-and-rietveld.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/gert-sellheim.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-tourism-imagery-walkabout.md"
     },
     {
       "subject": "04-knowledge/units/persons/getulio-vargas.md",
@@ -25690,6 +26650,11 @@
       "object": "../../structure/topics/denmark-silver-ceramics-glass.md"
     },
     {
+      "subject": "04-knowledge/units/persons/harold-clapp-tourism.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-tourism-imagery-walkabout.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/harry-peach.md",
       "predicate": "founder_of",
       "object": "../institutions/dryad-handicrafts.md"
@@ -25698,6 +26663,11 @@
       "subject": "04-knowledge/units/persons/harry-peach.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-applicability-dia.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/harry-weston-studio.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-graphic-design-commercial-art.md"
     },
     {
       "subject": "04-knowledge/units/persons/haruhiko-fujita.md",
@@ -25758,6 +26728,11 @@
       "subject": "04-knowledge/units/persons/hennings.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/zurich-dada-cabaret.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/henri-bourassa.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-laurier-nationalism-conscription.md"
     },
     {
       "subject": "04-knowledge/units/persons/henri-le-monnier-ch22.md",
@@ -26050,6 +27025,11 @@
       "object": "../../structure/topics/zurich-dada-cabaret.md"
     },
     {
+      "subject": "04-knowledge/units/persons/hugh-paton-advertising.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-graphic-design-commercial-art.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/hugo-junkers.md",
       "predicate": "founder_of",
       "object": "../institutions/junkers-factory.md"
@@ -26128,6 +27108,16 @@
       "subject": "04-knowledge/units/persons/j-carlos-brazilian-caricature.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/brazil-printing-publishing-magazines-advertising.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/j-e-h-macdonald.md",
+      "predicate": "member_of",
+      "object": "../institutions/group-of-seven-grip.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/j-e-h-macdonald.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-commercial-art-book-design.md"
     },
     {
       "subject": "04-knowledge/units/persons/jac-jongert-ch24.md",
@@ -26218,6 +27208,11 @@
       "subject": "04-knowledge/units/persons/james-montgomery-flagg.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wwi-american-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/james-northfield-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-tourism-imagery-walkabout.md"
     },
     {
       "subject": "04-knowledge/units/persons/james-pryde-ch23.md",
@@ -26388,6 +27383,16 @@
       "subject": "04-knowledge/units/persons/jean-heiberg-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/sweden-industrial-products.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jean-marie-gauvreau.md",
+      "predicate": "founder_of",
+      "object": "../institutions/ecole-du-meuble.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jean-marie-gauvreau.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/gauvreau-ecole-du-meuble.md"
     },
     {
       "subject": "04-knowledge/units/persons/jean-prouve-ch22.md",
@@ -26970,6 +27975,16 @@
       "object": "../../structure/topics/us-first-wave-modernists-immigrants.md"
     },
     {
+      "subject": "04-knowledge/units/persons/kenneth-noxon.md",
+      "predicate": "member_of",
+      "object": "../institutions/metalsmiths-co.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/kenneth-noxon.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-metalsmiths-noxon.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/kenneth-shoesmith-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/empire-marketing-board-posters.md"
@@ -27090,6 +28105,11 @@
       "object": "../../structure/topics/avant-garde-term-french-context.md"
     },
     {
+      "subject": "04-knowledge/units/persons/lawrence-wackett.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-transport-automotive.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/lazaro-cardenas.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-cardenas-reforms.md"
@@ -27140,6 +28160,11 @@
       "object": "../../structure/topics/french-automobile-design.md"
     },
     {
+      "subject": "04-knowledge/units/persons/leonard-mitchell-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-posters-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/leonard-peskett.md",
       "predicate": "member_of",
       "object": "../institutions/cunard-line.md"
@@ -27188,6 +28213,11 @@
       "subject": "04-knowledge/units/persons/lilly-reich-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bauhaus-meyer-mies.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/lionel-neate.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-design-museums-schools.md"
     },
     {
       "subject": "04-knowledge/units/persons/lisa-johansson-pape-ch26.md",
@@ -27600,6 +28630,11 @@
       "object": "../../structure/topics/netherlands-scotland.md"
     },
     {
+      "subject": "04-knowledge/units/persons/margaret-preston-indigenous-art.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-arts-crafts-textiles.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/marguerite-friedlander-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/glass-ceramics-consumer-goods.md"
@@ -27763,6 +28798,11 @@
       "subject": "04-knowledge/units/persons/maximilian-vox-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/typography-peignot.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/may-gibbs.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-magazines-books.md"
     },
     {
       "subject": "04-knowledge/units/persons/mayakovsky-ch20.md",
@@ -28063,6 +29103,11 @@
       "subject": "04-knowledge/units/persons/norman-bel-geddes.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-bel-geddes.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/norman-lindsay.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-magazines-books.md"
     },
     {
       "subject": "04-knowledge/units/persons/notomi-kaijiro.md",
@@ -28465,6 +29510,11 @@
       "object": "../../structure/topics/denmark-industrial-products.md"
     },
     {
+      "subject": "04-knowledge/units/persons/peter-mcintyre-lithography.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-posters-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/peter-muller-munk.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-first-wave-modernists-immigrants.md"
@@ -28635,6 +29685,11 @@
       "object": "../../structure/topics/american-automobile-early.md"
     },
     {
+      "subject": "04-knowledge/units/persons/raoul-bonin.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-graphic-design-poster.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/raoul-dautry-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-railway-design.md"
@@ -28693,6 +29748,11 @@
       "subject": "04-knowledge/units/persons/recife-lithography-carls.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/brazil-print-illustrated-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/rene-cera.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-department-stores-art-moderne.md"
     },
     {
       "subject": "04-knowledge/units/persons/rene-dorand-ch22.md",
@@ -28755,6 +29815,11 @@
       "object": "../../structure/topics/swiss-constructivist-advertising-education.md"
     },
     {
+      "subject": "04-knowledge/units/persons/richard-pearse-aircraft.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/richard-redgrave.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/summerly-art-manufactures.md"
@@ -28813,6 +29878,16 @@
       "subject": "04-knowledge/units/persons/robert-gibbings-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/monotype-and-british-typography.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/robert-lowry-fine-printing.md",
+      "predicate": "member_of",
+      "object": "../institutions/unicorn-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/robert-lowry-fine-printing.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-graphic-design-magazines.md"
     },
     {
       "subject": "04-knowledge/units/persons/robert-mallet-stevens-ch22.md",
@@ -29120,6 +30195,11 @@
       "object": "../../structure/topics/poland-national-style-zakopane.md"
     },
     {
+      "subject": "04-knowledge/units/persons/stanley-davis-art-director.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-posters-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/stanley-edge-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-automobile-design.md"
@@ -29188,6 +30268,16 @@
       "subject": "04-knowledge/units/persons/sverre-petterson-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/norway-industrial-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/sydney-ure-smith-magazines.md",
+      "predicate": "founder_of",
+      "object": "../institutions/smith-julius-studios.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/sydney-ure-smith-magazines.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-emergence-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/persons/szymon-syrkus-ch25.md",
@@ -29353,6 +30443,11 @@
       "subject": "04-knowledge/units/persons/trevithick.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/steam-power-and-railways.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/trevor-lloyd.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-graphic-design-magazines.md"
     },
     {
       "subject": "04-knowledge/units/persons/tristan-tzara-ch22.md",
@@ -29655,6 +30750,11 @@
       "object": "../../structure/topics/berlin-dada-photomontage.md"
     },
     {
+      "subject": "04-knowledge/units/persons/wilfrid-laurier-ch31.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-laurier-nationalism-conscription.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/wilfrid-laurier.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/canada-industrialization.md"
@@ -29945,6 +31045,11 @@
       "object": "../../structure/topics/argentina-import-substitution-industry.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/ambrico-tableware.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/american-designers-gallery.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-american-designers-gallery-audac.md"
@@ -30080,9 +31185,19 @@
       "object": "../../structure/topics/automobile-design-weimar.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/australian-glass-manufacturers-ch31.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-arts-crafts-textiles.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/australian-glass-manufacturers.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-arts-and-crafts.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/australian-made-preference-league.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-government-industry-promotion.md"
     },
     {
       "subject": "04-knowledge/units/institutions/australian-manufacturing-councils.md",
@@ -30108,6 +31223,11 @@
       "subject": "04-knowledge/units/institutions/autophon-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/swiss-precision-products-industry.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/awa-radiola.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-design-museums-schools.md"
     },
     {
       "subject": "04-knowledge/units/institutions/baltars-ch25.md",
@@ -30220,6 +31340,11 @@
       "object": "../../structure/topics/latam-industrialization-import-substitution.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/brigdens-ltd.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-commercial-art-book-design.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/british-airways-ltd-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/imperial-airways-design.md"
@@ -30255,6 +31380,11 @@
       "object": "../../structure/topics/ottoman-print-calligraphy.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/bureau-of-commerce-industry.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-government-industry-promotion.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/burg-giebichenstein-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/other-design-schools.md"
@@ -30285,9 +31415,29 @@
       "object": "../../structure/topics/india-print-typefounding.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/canada-advertising-agencies.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-graphic-design-poster.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/canada-department-stores.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-department-stores-art-moderne.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/canadian-ford-model-t.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-automobile-early-inventors.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/canadian-national-railways.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/canada-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/canadian-pacific-railway-ch31.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-transport-rail-air.md"
     },
     {
       "subject": "04-knowledge/units/institutions/canadian-pacific-railway.md",
@@ -30308,6 +31458,11 @@
       "subject": "04-knowledge/units/institutions/casa-darte-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-futurism-crafts.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/caxton-press-ch31.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-graphic-design-magazines.md"
     },
     {
       "subject": "04-knowledge/units/institutions/central-school-of-arts-and-crafts.md",
@@ -30390,6 +31545,11 @@
       "object": "../../structure/topics/canada-industrialization.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/collier-beale-radio.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/colonial-industries-committee.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/nz-agriculture-manufacture.md"
@@ -30403,6 +31563,11 @@
       "subject": "04-knowledge/units/institutions/committee-on-public-information.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wwi-american-propaganda.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/commonwealth-dominion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/commonwealth-dominion-status-westminster.md"
     },
     {
       "subject": "04-knowledge/units/institutions/companhia-grassi-bus.md",
@@ -30590,6 +31755,11 @@
       "object": "../../structure/topics/art-deco-style-and-workshops.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/doulton-maori-ware.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/doves-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/private-press-movement.md"
@@ -30640,6 +31810,16 @@
       "object": "../../structure/topics/nancy-glass-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/ecole-du-meuble.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/gauvreau-ecole-du-meuble.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/ecole-provinciale-arts-domestiques.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/quebec-crafts-revival-school.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/edinburgh-weaving-mill-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-ceramics-textiles-carpets.md"
@@ -30668,6 +31848,11 @@
       "subject": "04-knowledge/units/institutions/el-encanto-havana.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/cuba-us-consumer-market.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/elam-school-commercial-art.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-posters-advertising.md"
     },
     {
       "subject": "04-knowledge/units/institutions/electrolux-ch26.md",
@@ -30770,6 +31955,11 @@
       "object": "../../structure/topics/european-automobile-origins.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/filmcraft-ltd.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-posters-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/finmar-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
@@ -30848,6 +32038,11 @@
       "subject": "04-knowledge/units/institutions/general-motors-art-and-color.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-automobile-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/general-motors-canada.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-automobile-early-inventors.md"
     },
     {
       "subject": "04-knowledge/units/institutions/geo-ch24.md",
@@ -30940,6 +32135,11 @@
       "object": "../../structure/topics/canada-graphic-design.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/group-of-seven-grip.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-commercial-art-book-design.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/grupo-30-30.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-sep-government-graphic-design.md"
@@ -30995,6 +32195,11 @@
       "object": "../../structure/topics/british-modern-furniture-transition.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/hecla-electric.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-design-museums-schools.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/helios-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-ceramics-textiles-carpets.md"
@@ -31013,6 +32218,11 @@
       "subject": "04-knowledge/units/institutions/hogar-obrero-cooperativa.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/argentina-worker-housing-coop.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/holden-motor-body-builders.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-transport-automotive.md"
     },
     {
       "subject": "04-knowledge/units/institutions/holmegaard-ch26.md",
@@ -31550,6 +32760,11 @@
       "object": "../../structure/topics/automobile-design-weimar.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/metalsmiths-co.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-metalsmiths-noxon.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/metz-co-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dutch-home-and-appliances.md"
@@ -31925,6 +33140,11 @@
       "object": "../../structure/topics/italy-consumer-products.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/railways-studios.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-posters-advertising.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/reklama-mechano-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/poland-futurism-typography.md"
@@ -32123,6 +33343,16 @@
       "subject": "04-knowledge/units/institutions/skoda-works.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/austria-hungary-craft.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/smith-julius-studios.md",
+      "predicate": "directed_by",
+      "object": "../persons/sydney-ure-smith-magazines.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/smith-julius-studios.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-graphic-design-commercial-art.md"
     },
     {
       "subject": "04-knowledge/units/institutions/societe-des-artistes-decorateurs-ch22.md",
@@ -32370,6 +33600,11 @@
       "object": "../../structure/topics/uam-and-werkbund-1930.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/unicorn-press.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-graphic-design-magazines.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/unit-one-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
@@ -32593,6 +33828,11 @@
       "subject": "04-knowledge/units/places/byzantium.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/iron-age-and-byzantium.md"
+    },
+    {
+      "subject": "04-knowledge/units/places/canada-furniture-centre.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-furniture-centre-ontario-quebec.md"
     },
     {
       "subject": "04-knowledge/units/places/cape-colony.md",
@@ -32900,6 +34140,16 @@
       "object": "../../structure/topics/british-automobile-design.md"
     },
     {
+      "subject": "04-knowledge/units/works/australia-first-car-pioneer.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-transport-automotive.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/australian-pavilion-1939-design.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-exhibition-pavilions-1939.md"
+    },
+    {
       "subject": "04-knowledge/units/works/autobahn-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/germany-autobahn-vehicles.md"
@@ -33150,6 +34400,11 @@
       "object": "../../structure/topics/finland-glass-industry.md"
     },
     {
+      "subject": "04-knowledge/units/works/bombardier-snowmobile.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bombardier-snowmobile-quebec-exception.md"
+    },
+    {
       "subject": "04-knowledge/units/works/boomerang.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-product-design.md"
@@ -33275,6 +34530,11 @@
       "object": "../../structure/topics/soviet-vkhutemas.md"
     },
     {
+      "subject": "04-knowledge/units/works/cafe-australia.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-home-design-womens-work.md"
+    },
+    {
       "subject": "04-knowledge/units/works/calico-textile.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mughal-india-craft.md"
@@ -33283,6 +34543,16 @@
       "subject": "04-knowledge/units/works/camel-cigarette-trademark.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-advertising.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/canada-cantilever-chair.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-licensed-modern-furniture-rohde-wright.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/canada-institutional-metal-furniture.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-institutional-metal-furniture.md"
     },
     {
       "subject": "04-knowledge/units/works/canape-bateau-ch22.md",
@@ -33528,6 +34798,11 @@
       "subject": "04-knowledge/units/works/clara-porset-guerrero-award-furniture.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/latam-moma-1940-design-competition.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/cnr-diesel-locomotive-9000.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-transport-rail-air.md"
     },
     {
       "subject": "04-knowledge/units/works/coca-cola-trademark.md",
@@ -33830,6 +35105,11 @@
       "object": "../../structure/topics/ussr-publications-construction.md"
     },
     {
+      "subject": "04-knowledge/units/works/dominion-howe-grain-unloader.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-transport-rail-air.md"
+    },
+    {
       "subject": "04-knowledge/units/works/domus-nova-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-novecento-craft-debate.md"
@@ -34128,6 +35408,11 @@
       "subject": "04-knowledge/units/works/fokker-f7-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/philips-and-fokker.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/ford-coupe-utility.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-transport-automotive.md"
     },
     {
       "subject": "04-knowledge/units/works/ford-exhibit-chicago.md",
@@ -35185,6 +36470,11 @@
       "object": "../../structure/topics/london-transport-design-system.md"
     },
     {
+      "subject": "04-knowledge/units/works/maori-motif-chairs.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/works/marianne-brandt-teapot-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bauhaus-weimar-ideas.md"
@@ -35213,6 +36503,11 @@
       "subject": "04-knowledge/units/works/maschinengewehr-08.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wwi-machine-guns.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/massey-harris-no-20.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-agricultural-machinery.md"
     },
     {
       "subject": "04-knowledge/units/works/materialized-abstractions.md",
@@ -36100,6 +37395,11 @@
       "object": "../../structure/topics/soviet-book-magazine-design.md"
     },
     {
+      "subject": "04-knowledge/units/works/rogers-batteryless-radio.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-radio-batteryless-rogers.md"
+    },
+    {
       "subject": "04-knowledge/units/works/rolls-royce-silver-ghost.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/european-automobile-origins.md"
@@ -36440,6 +37740,11 @@
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/works/sunshine-units-kitchen.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-design-museums-schools.md"
+    },
+    {
       "subject": "04-knowledge/units/works/suprematist-teapot.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-textile-fashion-ceramics.md"
@@ -36558,6 +37863,11 @@
       "subject": "04-knowledge/units/works/tnca-a-series.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-tnca-aircraft-industry.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/tom-montgomery-tricycle.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-automobile-early-inventors.md"
     },
     {
       "subject": "04-knowledge/units/works/toperator-washer.md",
@@ -37620,6 +38930,16 @@
       "object": "../../structure/topics/russian-futurist-book-design.md"
     },
     {
+      "subject": "04-knowledge/units/publications/gauvreau-craft-strategy.md",
+      "predicate": "authored_by",
+      "object": "../persons/jean-marie-gauvreau.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/gauvreau-craft-strategy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/quebec-craft-economic-strategy.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/gazeta-de-rio-de-janeiro.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/brazil-print-illustrated-press.md"
@@ -38180,6 +39500,11 @@
       "object": "../../structure/topics/printing-and-reformation.md"
     },
     {
+      "subject": "04-knowledge/units/publications/nz-illustrated-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-graphic-design-magazines.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/old-fashioned-love.md",
       "predicate": "authored_by",
       "object": "../persons/kruchenykh.md"
@@ -38193,6 +39518,11 @@
       "subject": "04-knowledge/units/publications/pan.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/german-jugendstil.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/paysana-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/quebec-handicraft-paysana-tremblay.md"
     },
     {
       "subject": "04-knowledge/units/publications/pennsylvania-gazette.md",
@@ -38515,6 +39845,11 @@
       "object": "../../structure/topics/monotype-and-british-typography.md"
     },
     {
+      "subject": "04-knowledge/units/publications/the-lone-hand.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-magazines-books.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/the-modern-office-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-advertising-technique.md"
@@ -38660,6 +39995,11 @@
       "object": "../../structure/topics/fashion-illustration-vu-photography.md"
     },
     {
+      "subject": "04-knowledge/units/publications/walkabout-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-tourism-imagery-walkabout.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/way-marks.md",
       "predicate": "authored_by",
       "object": "../persons/joseph-meacham.md"
@@ -38733,6 +40073,11 @@
       "subject": "04-knowledge/units/publications/zwrotnica-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/poland-photomontage-avantgarde.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/abo-trademark.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-trademarks-packaging.md"
     },
     {
       "subject": "04-knowledge/units/terms/acheulean.md",
@@ -38863,6 +40208,11 @@
       "subject": "04-knowledge/units/terms/analytic-cubism.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/cubism-collage-synthesis.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/anzac-legend.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-federation-nation-identity.md"
     },
     {
       "subject": "04-knowledge/units/terms/arabic-calligraphy.md",
@@ -39173,6 +40523,31 @@
       "subject": "04-knowledge/units/terms/calligramme.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/orphism-calligramme.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/canada-farm-machinery-market.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-agricultural-machinery.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/canada-industrial-design-lag.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-industrial-design-late-emergence.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/canada-licensed-furniture.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-licensed-modern-furniture-rohde-wright.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/canada-patent-licensing.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-wartime-production licensing.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/canada-raw-materials.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-us-economic-raw-materials.md"
     },
     {
       "subject": "04-knowledge/units/terms/canadian-development-scheme.md",
@@ -39565,6 +40940,11 @@
       "object": "../../structure/topics/dutch-functionalism.md"
     },
     {
+      "subject": "04-knowledge/units/terms/ecole-du-meuble-curriculum.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ecole-du-meuble-curriculum-quebec.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/egyptian-and-sans-serif.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/display-type-and-advertising.md"
@@ -39588,6 +40968,11 @@
       "subject": "04-knowledge/units/terms/electricity-internal-combustion.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/modern-design-context-1900.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/electrotype-advertising.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-graphic-design-poster.md"
     },
     {
       "subject": "04-knowledge/units/terms/english-eclecticism-ch23.md",
@@ -39980,6 +41365,11 @@
       "object": "../../structure/topics/colonial-imperialism-exhibitions.md"
     },
     {
+      "subject": "04-knowledge/units/terms/industrial-efficiency-act-1936.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/industrial-revolution-term.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/industrial-revolution-and-factory.md"
@@ -40115,6 +41505,11 @@
       "object": "../../structure/topics/arts-menagers-salon.md"
     },
     {
+      "subject": "04-knowledge/units/terms/kiwi-shoe-polish-trademark.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-trademarks-packaging.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/kufic.md",
       "predicate": "part_of",
       "object": "../terms/arabic-calligraphy.md"
@@ -40248,6 +41643,11 @@
       "subject": "04-knowledge/units/terms/luther-cranach-pamphlets.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/printing-and-reformation.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/macdonald-book-design.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-quebec-poster-cartier.md"
     },
     {
       "subject": "04-knowledge/units/terms/machine-aesthetic-ch22.md",
@@ -40480,6 +41880,11 @@
       "object": "../../structure/topics/italy-novecento-craft-debate.md"
     },
     {
+      "subject": "04-knowledge/units/terms/nz-import-household-goods.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/obraje.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/obraje-colonial-manufacture.md"
@@ -40583,6 +41988,11 @@
       "subject": "04-knowledge/units/terms/ottoman-womens-press.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-print-calligraphy.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/outback-trademark.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-trademarks-packaging.md"
     },
     {
       "subject": "04-knowledge/units/terms/packaging-as-science.md",
@@ -40763,6 +42173,11 @@
       "subject": "04-knowledge/units/terms/qing-resistance-to-technology.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/china-early-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/quebec-craft-revival.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/quebec-craft-revival-small-production.md"
     },
     {
       "subject": "04-knowledge/units/terms/quick-start-campaign-ch23.md",
@@ -41003,6 +42418,11 @@
       "subject": "04-knowledge/units/terms/spanish-civil-war-posters-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/spanish-civil-war-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/statute-of-westminster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/commonwealth-dominion-status-westminster.md"
     },
     {
       "subject": "04-knowledge/units/terms/steam-vehicle-precursors.md",
@@ -41640,9 +43060,29 @@
       "object": "../../structure/topics/de-stijl-and-aubette.md"
     },
     {
+      "subject": "04-knowledge/units/events/australia-indigenous-policy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-federation-nation-identity.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/australian-federation-1901.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-federation-nation-identity.md"
+    },
+    {
       "subject": "04-knowledge/units/events/australian-federation.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/australian-womens-work-exhibition.md",
+      "predicate": "organized_by",
+      "object": "../persons/eirene-mort.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/australian-womens-work-exhibition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/australia-home-design-womens-work.md"
     },
     {
       "subject": "04-knowledge/units/events/aviation-military-1910s.md",
@@ -41730,9 +43170,44 @@
       "object": "../../structure/topics/italy-modernist-graphic.md"
     },
     {
+      "subject": "04-knowledge/units/events/canada-conscription-crisis.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-laurier-nationalism-conscription.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/canada-pavilion-1939.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-display-design-exhibitions.md"
+    },
+    {
       "subject": "04-knowledge/units/events/canada-shipbuilding-golden-age.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/canada-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/canada-us-trade-pivot.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-us-economic-raw-materials.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/canada-war-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-graphic-design-poster.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/canada-wartime-production.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-wartime-production licensing.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/canadian-industrial-arts-exhibition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-industrial-arts-exhibition-1938.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/canadian-national-exhibition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-display-design-exhibitions.md"
     },
     {
       "subject": "04-knowledge/units/events/centennial-exposition-1876.md",
@@ -41893,6 +43368,11 @@
       "subject": "04-knowledge/units/events/federal-art-project-posters.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-government-poster-projects.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/fordson-tractor-impact.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/canada-agricultural-machinery.md"
     },
     {
       "subject": "04-knowledge/units/events/form-ohne-ornament-ch21.md",
@@ -42123,6 +43603,11 @@
       "subject": "04-knowledge/units/events/ny-hjem-1920-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/norway-craft-association.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/nz-centennial-exhibition-1940.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
     },
     {
       "subject": "04-knowledge/units/events/nz-shearing-mechanization.md",
@@ -42433,6 +43918,36 @@
       "subject": "04-knowledge/structure/themes/artefact-form.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/objects-systems-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-exhibition-pavilions-1939.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-industrial-arts-exhibition-1938.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-metalsmiths-noxon.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-licensed-modern-furniture-rohde-wright.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-institutional-metal-furniture.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-furniture-centre-ontario-quebec.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
     },
     {
       "subject": "04-knowledge/structure/topics/colombia-centenary-industrial-exhibition.md",
@@ -42810,6 +44325,36 @@
       "object": "04-knowledge/structure/dimensions/materials-craft-manufacture.md"
     },
     {
+      "subject": "04-knowledge/structure/topics/new-zealand-arts-crafts-primary-industry.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-arts-crafts-textiles.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-home-design-womens-work.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/quebec-crafts-revival-school.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/ecole-du-meuble-curriculum-quebec.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/quebec-craft-revival-small-production.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
       "subject": "04-knowledge/structure/topics/uruguay-regionalism-figari.md",
       "predicate": "part_of_theme",
       "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
@@ -43033,6 +44578,46 @@
       "subject": "04-knowledge/structure/themes/defining-design.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/design-knowledge-concepts.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-design-museums-schools.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-federation-nation-identity.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/quebec-craft-economic-strategy.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/gauvreau-ecole-du-meuble.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-industrial-design-late-emergence.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-us-economic-raw-materials.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-laurier-nationalism-conscription.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/commonwealth-dominion-status-westminster.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
     },
     {
       "subject": "04-knowledge/structure/topics/uruguay-industrial-schools-university-work.md",
@@ -43725,6 +45310,46 @@
       "object": "04-knowledge/structure/dimensions/objects-systems-design.md"
     },
     {
+      "subject": "04-knowledge/structure/topics/australia-transport-automotive.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-government-industry-promotion.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-transport-rail-air.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-automobile-early-inventors.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-agricultural-machinery.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/bombardier-snowmobile-quebec-exception.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-radio-batteryless-rogers.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-wartime-production licensing.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
       "subject": "04-knowledge/structure/topics/argentina-colectivo-urban-transit.md",
       "predicate": "part_of_theme",
       "object": "04-knowledge/structure/themes/engineering-systems.md"
@@ -44283,6 +45908,71 @@
       "subject": "04-knowledge/structure/themes/writing-and-lettering.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/visual-information-symbols.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/new-zealand-posters-advertising.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/new-zealand-graphic-design-magazines.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-emergence-graphic-design.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-magazines-books.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-tourism-imagery-walkabout.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-trademarks-packaging.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/australia-graphic-design-commercial-art.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-quebec-poster-cartier.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-commercial-art-book-design.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-graphic-design-poster.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-display-design-exhibitions.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/quebec-handicraft-paysana-tremblay.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/canada-department-stores-art-moderne.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
     },
     {
       "subject": "04-knowledge/structure/topics/uruguay-torres-garcia-constructivism.md",

@@ -590,6 +590,13 @@
       "note": "person→institution，原文「创立了自己的飞机制造厂」。"
     },
     {
+      "subject": "04-knowledge/units/persons/j-e-h-macdonald.md",
+      "predicate": "member_of",
+      "object": "../institutions/group-of-seven-grip.md",
+      "role": "member",
+      "note": "麦克唐纳为七人画派成员"
+    },
+    {
       "subject": "04-knowledge/units/persons/jac-jongert-ch24.md",
       "predicate": "member_of",
       "object": "../institutions/van-nelle-ch24.md",
@@ -665,6 +672,13 @@
       "object": "../institutions/dutch-ptt-ch24.md",
       "role": "任职",
       "note": "1920 年起任秘书长"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jean-marie-gauvreau.md",
+      "predicate": "founder_of",
+      "object": "../institutions/ecole-du-meuble.md",
+      "role": "founder",
+      "note": "高夫雷与基歇尔·大卫创办家具学院"
     },
     {
       "subject": "04-knowledge/units/persons/jean-victor-dummer-ch22.md",
@@ -798,6 +812,13 @@
       "object": "../institutions/ganz-and-company.md",
       "role": "key_institution",
       "note": "原文直书其加入公司，按 person→institution 记任职。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/kenneth-noxon.md",
+      "predicate": "member_of",
+      "object": "../institutions/metalsmiths-co.md",
+      "role": "member",
+      "note": "诺克森任金工公司董事长"
     },
     {
       "subject": "04-knowledge/units/persons/kirchner.md",
@@ -1213,6 +1234,13 @@
       "note": "原文列其为创立成员（引文取成员句尾），按 person→institution 记。"
     },
     {
+      "subject": "04-knowledge/units/persons/robert-lowry-fine-printing.md",
+      "predicate": "member_of",
+      "object": "../institutions/unicorn-press.md",
+      "role": "member",
+      "note": "罗瑞为独角兽出版社合伙人"
+    },
+    {
       "subject": "04-knowledge/units/persons/rodchenko-ch20.md",
       "predicate": "member_of",
       "object": "../institutions/constructivist-first-group.md",
@@ -1288,6 +1316,13 @@
       "object": "../institutions/tfa-ch24.md",
       "role": "任职",
       "note": "1907—1942 年"
+    },
+    {
+      "subject": "04-knowledge/units/persons/sydney-ure-smith-magazines.md",
+      "predicate": "founder_of",
+      "object": "../institutions/smith-julius-studios.md",
+      "role": "founder",
+      "note": "史密斯与朱利叶斯创办工作室"
     },
     {
       "subject": "04-knowledge/units/persons/tadeusz-gronowski-ch25.md",
@@ -1463,6 +1498,13 @@
       "object": "../persons/william-lethaby.md",
       "role": "key_person",
       "note": "原文直书教授任命，按 institution→person 记主管者。"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/smith-julius-studios.md",
+      "predicate": "directed_by",
+      "object": "../persons/sydney-ure-smith-magazines.md",
+      "role": "director",
+      "note": "史密斯主导工作室与杂志"
     },
     {
       "subject": "04-knowledge/units/institutions/state-school-graphic-art-ch25.md",
@@ -3278,6 +3320,13 @@
       "note": "publication→person，原文记马里内蒂发表宣言。"
     },
     {
+      "subject": "04-knowledge/units/publications/gauvreau-craft-strategy.md",
+      "predicate": "authored_by",
+      "object": "../persons/jean-marie-gauvreau.md",
+      "role": "author",
+      "note": "高夫雷著《魁北克工匠》"
+    },
+    {
       "subject": "04-knowledge/units/publications/gebrauchsgraphik-ch21.md",
       "predicate": "authored_by",
       "object": "../persons/hk-frenzel-ch21.md",
@@ -4046,6 +4095,13 @@
       "object": "../persons/solomon-telingater.md",
       "role": "组建委员会",
       "note": "event→person，「他」承接特林格特。"
+    },
+    {
+      "subject": "04-knowledge/units/events/australian-womens-work-exhibition.md",
+      "predicate": "organized_by",
+      "object": "../persons/eirene-mort.md",
+      "role": "organizer",
+      "note": "莫特为妇女作品展组织者"
     },
     {
       "subject": "04-knowledge/units/events/buy-british-ch23.md",

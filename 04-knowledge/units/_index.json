@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-09",
-  "count": 3295,
-  "source_backed": 3283,
+  "count": 3404,
+  "source_backed": 3392,
   "draft": 12,
   "cards": [
     {
@@ -473,6 +473,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/alfred-deakin-nation.md",
+      "type": "person",
+      "title": "阿尔弗雷德·迪金",
+      "name_en": "Alfred Deakin",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "australia-federation-nation-identity"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/alfred-h-andrews.md",
       "type": "person",
       "title": "阿尔弗雷德·H.安德鲁",
@@ -806,6 +818,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "soviet-transport-aviation"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/andrew-kennaway-henderson.md",
+      "type": "person",
+      "title": "安德鲁·肯纳威·亨德森",
+      "name_en": "Andrew Kennaway Henderson",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-graphic-design-magazines"
       ]
     },
     {
@@ -2081,6 +2105,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/chapman-taylor-workshop.md",
+      "type": "person",
+      "title": "查普曼-泰勒",
+      "name_en": "James Walter Chapman-Taylor",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/charles-ashbee.md",
       "type": "person",
       "title": "查尔斯·罗伯特·阿什比",
@@ -2657,6 +2693,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/david-payne-tiki.md",
+      "type": "person",
+      "title": "戴维·佩恩",
+      "name_en": "David Payne",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-posters-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/david-rowley.md",
       "type": "person",
       "title": "大卫·罗利",
@@ -3125,6 +3173,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/eirene-mort.md",
+      "type": "person",
+      "title": "艾丽妮·莫特",
+      "name_en": "Eirene Mort",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "australia-home-design-womens-work"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/el-lissitzky-ch21.md",
       "type": "person",
       "title": "埃尔·李西茨基",
@@ -3410,6 +3470,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "guilds-and-exhibition-societies"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/ernest-godward-carburettor.md",
+      "type": "person",
+      "title": "欧内斯特·戈德沃德",
+      "name_en": "Ernest Godward",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
       ]
     },
     {
@@ -3890,6 +3962,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "italy-futurism-crafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/frances-burke-textiles.md",
+      "type": "person",
+      "title": "弗朗西斯·伯克",
+      "name_en": "Frances Burke",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "australia-arts-crafts-textiles"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/frances-hodgkins.md",
+      "type": "person",
+      "title": "弗朗西斯·霍奇金斯",
+      "name_en": "Frances Hodgkins",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-graphic-design-magazines"
       ]
     },
     {
@@ -4433,6 +4529,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/george-bridgeman-safety-posters.md",
+      "type": "person",
+      "title": "乔治·布里奇曼",
+      "name_en": "George Bridgeman",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-posters-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/george-cardwardine-ch23.md",
       "type": "person",
       "title": "乔治·卡沃丹",
@@ -4490,6 +4598,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "american-machines"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/george-foote-foss.md",
+      "type": "person",
+      "title": "乔治·福德·福斯",
+      "name_en": "George Foote Foss",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-automobile-early-inventors"
       ]
     },
     {
@@ -4685,6 +4805,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/georges-tremblay-rugs.md",
+      "type": "person",
+      "title": "乔治·爱德华·特伦布莱",
+      "name_en": "Georges Edouard Tremblay",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "quebec-handicraft-paysana-tremblay"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/gerald-spencer-pryse-ch23.md",
       "type": "person",
       "title": "杰拉尔德·普赖斯",
@@ -4802,6 +4934,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "de-stijl-and-rietveld"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/gert-sellheim.md",
+      "type": "person",
+      "title": "格特·赛尔海姆",
+      "name_en": "Gert Sellheim",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-tourism-imagery-walkabout"
       ]
     },
     {
@@ -5621,6 +5765,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/harold-clapp-tourism.md",
+      "type": "person",
+      "title": "哈罗德·克拉普",
+      "name_en": "Harold Clapp",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-tourism-imagery-walkabout"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/harry-peach.md",
       "type": "person",
       "title": "哈利·皮奇",
@@ -5630,6 +5786,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "british-applicability-dia"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/harry-weston-studio.md",
+      "type": "person",
+      "title": "哈利·韦斯顿",
+      "name_en": "Harry Weston",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-graphic-design-commercial-art"
       ]
     },
     {
@@ -5738,6 +5906,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "zurich-dada-cabaret"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/henri-bourassa.md",
+      "type": "person",
+      "title": "亨利·布拉萨",
+      "name_en": "Henri Bourassa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "canada-laurier-nationalism-conscription"
       ]
     },
     {
@@ -6317,6 +6497,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/hugh-paton-advertising.md",
+      "type": "person",
+      "title": "休·帕顿",
+      "name_en": "Hugh Paton",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-graphic-design-commercial-art"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/hugo-junkers.md",
       "type": "person",
       "title": "雨果·容克斯",
@@ -6497,6 +6689,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/j-e-h-macdonald.md",
+      "type": "person",
+      "title": "J.E.H.麦克唐纳",
+      "name_en": "J.E.H. MacDonald",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-commercial-art-book-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/jac-jongert-ch24.md",
       "type": "person",
       "title": "雅各·琼戈特",
@@ -6674,6 +6878,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "wwi-american-posters"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/james-northfield-poster.md",
+      "type": "person",
+      "title": "詹姆斯·诺斯菲尔德",
+      "name_en": "James Northfield",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-tourism-imagery-walkabout"
       ]
     },
     {
@@ -6986,6 +7202,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "sweden-industrial-products"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/jean-marie-gauvreau.md",
+      "type": "person",
+      "title": "让·马利·高夫雷",
+      "name_en": "Jean-Marie Gauvreau",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "gauvreau-ecole-du-meuble"
       ]
     },
     {
@@ -8153,6 +8381,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/kenneth-noxon.md",
+      "type": "person",
+      "title": "肯尼思·诺克森",
+      "name_en": "Kenneth Noxon",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-metalsmiths-noxon"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/kenneth-shoesmith-ch23.md",
       "type": "person",
       "title": "肯尼思·D.休史密斯",
@@ -8417,6 +8657,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/lawrence-wackett.md",
+      "type": "person",
+      "title": "劳伦斯·沃克特",
+      "name_en": "Lawrence Wackett",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "australia-transport-automotive"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/lazaro-cardenas.md",
       "type": "person",
       "title": "拉扎罗·卡德纳斯",
@@ -8510,6 +8762,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "french-automobile-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/leonard-mitchell-posters.md",
+      "type": "person",
+      "title": "伦纳德·米切尔",
+      "name_en": "Leonard Mitchell",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-posters-advertising"
       ]
     },
     {
@@ -8618,6 +8882,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "bauhaus-meyer-mies"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/lionel-neate.md",
+      "type": "person",
+      "title": "莱昂内尔·尼特",
+      "name_en": "Lionel Neate",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "australia-design-museums-schools"
       ]
     },
     {
@@ -9413,6 +9689,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/margaret-preston-indigenous-art.md",
+      "type": "person",
+      "title": "玛格丽特·普雷斯顿",
+      "name_en": "Margaret Preston",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "australia-arts-crafts-textiles"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/marguerite-friedlander-ch21.md",
       "type": "person",
       "title": "玛格丽特·弗里德兰德·维尔登海恩",
@@ -9758,6 +10046,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "typography-peignot"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/may-gibbs.md",
+      "type": "person",
+      "title": "梅·吉布斯",
+      "name_en": "May Gibbs",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-magazines-books"
       ]
     },
     {
@@ -10322,6 +10622,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "us-bel-geddes"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/norman-lindsay.md",
+      "type": "person",
+      "title": "诺曼·林赛",
+      "name_en": "Norman Lindsay",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-magazines-books"
       ]
     },
     {
@@ -11105,6 +11417,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/peter-mcintyre-lithography.md",
+      "type": "person",
+      "title": "彼得·麦金太尔",
+      "name_en": "Peter McIntyre",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-posters-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/peter-muller-munk.md",
       "type": "person",
       "title": "彼特·穆勒-芒克",
@@ -11489,6 +11813,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/raoul-bonin.md",
+      "type": "person",
+      "title": "拉乌尔·博宁",
+      "name_en": "Raoul Bonin",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-graphic-design-poster"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/raoul-dautry-ch22.md",
       "type": "person",
       "title": "拉乌尔·多特里",
@@ -11594,6 +11930,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "brazil-print-illustrated-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/rene-cera.md",
+      "type": "person",
+      "title": "勒内·塞拉",
+      "name_en": "René Cera",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-department-stores-art-moderne"
       ]
     },
     {
@@ -11741,6 +12089,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/richard-pearse-aircraft.md",
+      "type": "person",
+      "title": "理查德·皮尔斯",
+      "name_en": "Richard Pearse",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/richard-redgrave.md",
       "type": "person",
       "title": "理查德·瑞德格瑞福",
@@ -11870,6 +12230,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "monotype-and-british-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/robert-lowry-fine-printing.md",
+      "type": "person",
+      "title": "罗伯特·罗瑞",
+      "name_en": "Robert Lowry",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-graphic-design-magazines"
       ]
     },
     {
@@ -12473,6 +12845,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/stanley-davis-art-director.md",
+      "type": "person",
+      "title": "斯坦利·戴维斯",
+      "name_en": "Stanley Davis",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-posters-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/stanley-edge-ch23.md",
       "type": "person",
       "title": "斯坦利·埃奇",
@@ -12638,6 +13022,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "norway-industrial-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/sydney-ure-smith-magazines.md",
+      "type": "person",
+      "title": "悉尼·乌尔·史密斯",
+      "name_en": "Sydney Ure Smith",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-emergence-graphic-design"
       ]
     },
     {
@@ -13010,6 +13406,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "steam-power-and-railways"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/trevor-lloyd.md",
+      "type": "person",
+      "title": "特雷弗·劳埃德",
+      "name_en": "Trevor Lloyd",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-graphic-design-magazines"
       ]
     },
     {
@@ -13647,6 +14055,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/wilfrid-laurier-ch31.md",
+      "type": "person",
+      "title": "威尔弗里德·劳雷尔",
+      "name_en": "Wilfrid Laurier",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "canada-laurier-nationalism-conscription"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/wilfrid-laurier.md",
       "type": "person",
       "title": "威尔弗里德·劳雷尔",
@@ -14269,6 +14689,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/ambrico-tableware.md",
+      "type": "institution",
+      "title": "阿波利克公司",
+      "name_en": "Ambrico",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/american-designers-gallery.md",
       "type": "institution",
       "title": "美国设计师画廊",
@@ -14569,6 +15001,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/australian-glass-manufacturers-ch31.md",
+      "type": "institution",
+      "title": "澳大利亚玻璃制造有限公司",
+      "name_en": "Australian Glass Manufacturers Co.",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "australia-arts-crafts-textiles"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/australian-glass-manufacturers.md",
       "type": "institution",
       "title": "澳大利亚玻璃制造有限公司",
@@ -14578,6 +15022,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "australia-arts-and-crafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/australian-made-preference-league.md",
+      "type": "institution",
+      "title": "澳大利亚制造优先联盟",
+      "name_en": "Australian Made Preference League",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "australia-government-industry-promotion"
       ]
     },
     {
@@ -14626,6 +15082,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "swiss-precision-products-industry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/awa-radiola.md",
+      "type": "institution",
+      "title": "澳大拉西亚无线电联合公司",
+      "name_en": "Amalgamated Wireless Australasia",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "australia-design-museums-schools"
       ]
     },
     {
@@ -14903,6 +15371,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/brigdens-ltd.md",
+      "type": "institution",
+      "title": "布里格登有限公司",
+      "name_en": "Brigdens Ltd",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-commercial-art-book-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/british-airways-ltd-ch23.md",
       "type": "institution",
       "title": "英国航空有限责任公司",
@@ -14987,6 +15467,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/bureau-of-commerce-industry.md",
+      "type": "institution",
+      "title": "工商局",
+      "name_en": "Bureau of Commerce and Industry",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "australia-government-industry-promotion"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/burg-giebichenstein-ch21.md",
       "type": "institution",
       "title": "哈雷艺术和设计学院",
@@ -15059,6 +15551,42 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/canada-advertising-agencies.md",
+      "type": "institution",
+      "title": "加拿大广告公司",
+      "name_en": "Canadian Advertising Agencies",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-graphic-design-poster"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/canada-department-stores.md",
+      "type": "institution",
+      "title": "加拿大百货商店",
+      "name_en": "Canadian Department Stores",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-department-stores-art-moderne"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/canadian-ford-model-t.md",
+      "type": "institution",
+      "title": "加拿大福特公司",
+      "name_en": "Ford Motor Company of Canada",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-automobile-early-inventors"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/canadian-national-railways.md",
       "type": "institution",
       "title": "加拿大国家铁路公司",
@@ -15068,6 +15596,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "canada-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/canadian-pacific-railway-ch31.md",
+      "type": "institution",
+      "title": "加拿大太平洋铁路",
+      "name_en": "Canadian Pacific Railway",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-transport-rail-air"
       ]
     },
     {
@@ -15116,6 +15656,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "italy-futurism-crafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/caxton-press-ch31.md",
+      "type": "institution",
+      "title": "卡克斯顿出版社",
+      "name_en": "Caxton Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-graphic-design-magazines"
       ]
     },
     {
@@ -15311,6 +15863,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/collier-beale-radio.md",
+      "type": "institution",
+      "title": "科利尔和比尔公司",
+      "name_en": "Collier & Beale",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/colonial-industries-committee.md",
       "type": "institution",
       "title": "殖民地工业委员会",
@@ -15344,6 +15908,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "wwi-american-propaganda"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/commonwealth-dominion.md",
+      "type": "institution",
+      "title": "英联邦与自治领地位",
+      "name_en": "The Commonwealth and Dominion Status",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "commonwealth-dominion-status-westminster"
       ]
     },
     {
@@ -15801,6 +16377,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/doulton-maori-ware.md",
+      "type": "institution",
+      "title": "道尔顿毛利器皿",
+      "name_en": "Doulton Maori Ware",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/doves-press.md",
       "type": "institution",
       "title": "丹弗印刷厂（Doves Press，1900）",
@@ -15921,6 +16509,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/ecole-du-meuble.md",
+      "type": "institution",
+      "title": "家具学院",
+      "name_en": "École du Meuble",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "gauvreau-ecole-du-meuble"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/ecole-provinciale-arts-domestiques.md",
+      "type": "institution",
+      "title": "魁北克省家居艺术学院",
+      "name_en": "École Provinciale des Arts Domestiques",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "quebec-crafts-revival-school"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/edinburgh-weaving-mill-ch23.md",
       "type": "institution",
       "title": "爱丁堡纺织厂",
@@ -15990,6 +16602,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "cuba-us-consumer-market"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/elam-school-commercial-art.md",
+      "type": "institution",
+      "title": "伊拉姆艺术学校",
+      "name_en": "Elam School of Art",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-posters-advertising"
       ]
     },
     {
@@ -16209,6 +16833,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/filmcraft-ltd.md",
+      "type": "institution",
+      "title": "电影工艺有限公司",
+      "name_en": "Filmcraft Ltd",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-posters-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/finmar-ch23.md",
       "type": "institution",
       "title": "芬玛有限责任公司",
@@ -16398,6 +17034,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "us-automobile-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/general-motors-canada.md",
+      "type": "institution",
+      "title": "加拿大通用汽车公司",
+      "name_en": "General Motors of Canada",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-automobile-early-inventors"
       ]
     },
     {
@@ -16605,6 +17253,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/group-of-seven-grip.md",
+      "type": "institution",
+      "title": "七人画派与格瑞普有限公司",
+      "name_en": "Group of Seven and Grip Ltd",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-commercial-art-book-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/grupo-30-30.md",
       "type": "institution",
       "title": "30-30集团",
@@ -16737,6 +17397,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/hecla-electric.md",
+      "type": "institution",
+      "title": "赫克拉电气有限公司",
+      "name_en": "Hecla Electric Pty Ltd",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "australia-design-museums-schools"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/helios-ch23.md",
       "type": "institution",
       "title": "赫利俄斯",
@@ -16782,6 +17454,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "argentina-worker-housing-coop"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/holden-motor-body-builders.md",
+      "type": "institution",
+      "title": "霍尔顿车身制造公司",
+      "name_en": "Holden's Motor Body Builders",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "australia-transport-automotive"
       ]
     },
     {
@@ -18057,6 +18741,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/metalsmiths-co.md",
+      "type": "institution",
+      "title": "金工有限公司",
+      "name_en": "Metalsmiths Co. Ltd",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-metalsmiths-noxon"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/metz-co-ch24.md",
       "type": "institution",
       "title": "梅茨公司",
@@ -18957,6 +19653,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/railways-studios.md",
+      "type": "institution",
+      "title": "铁路工作室",
+      "name_en": "Railways Studios",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-posters-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/reklama-mechano-ch25.md",
       "type": "institution",
       "title": "广告机械师",
@@ -19422,6 +20130,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "austria-hungary-craft"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/smith-julius-studios.md",
+      "type": "institution",
+      "title": "史密斯与朱利叶斯工作室",
+      "name_en": "Smith & Julius Studios",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-graphic-design-commercial-art"
       ]
     },
     {
@@ -19989,6 +20709,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/unicorn-press.md",
+      "type": "institution",
+      "title": "独角兽出版社",
+      "name_en": "Unicorn Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-graphic-design-magazines"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/unit-one-ch23.md",
       "type": "institution",
       "title": "第一单元",
@@ -20502,6 +21234,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "iron-age-and-byzantium"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/places/canada-furniture-centre.md",
+      "type": "place",
+      "title": "加拿大家具产业中心",
+      "name_en": "Canadian Furniture Industry Centre",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-furniture-centre-ontario-quebec"
       ]
     },
     {
@@ -21115,6 +21859,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/australia-first-car-pioneer.md",
+      "type": "work",
+      "title": "先锋牌汽车",
+      "name_en": "Pioneer Car",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "australia-transport-automotive"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/australian-pavilion-1939-design.md",
+      "type": "work",
+      "title": "澳大利亚馆1939年展陈",
+      "name_en": "Australian Pavilion 1939 Display",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "australia-exhibition-pavilions-1939"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/autobahn-ch27.md",
       "type": "work",
       "title": "德国高速公路系统",
@@ -21545,6 +22313,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/bombardier-snowmobile.md",
+      "type": "work",
+      "title": "庞巴迪雪地车",
+      "name_en": "Bombardier Snowmobile",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "bombardier-snowmobile-quebec-exception"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/boomerang.md",
       "type": "work",
       "title": "回飞镖",
@@ -21762,6 +22542,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/cafe-australia.md",
+      "type": "work",
+      "title": "澳大利亚咖啡厅",
+      "name_en": "Café Australia",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "australia-home-design-womens-work"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/calico-textile.md",
       "type": "work",
       "title": "卡利科白棉布",
@@ -21783,6 +22575,30 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "us-advertising"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/canada-cantilever-chair.md",
+      "type": "work",
+      "title": "加拿大悬臂椅",
+      "name_en": "Canadian Cantilever Chair",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-licensed-modern-furniture-rohde-wright"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/canada-institutional-metal-furniture.md",
+      "type": "work",
+      "title": "加拿大机构金属家具",
+      "name_en": "Canadian Institutional Metal Furniture",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-institutional-metal-furniture"
       ]
     },
     {
@@ -22215,6 +23031,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "latam-moma-1940-design-competition"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/cnr-diesel-locomotive-9000.md",
+      "type": "work",
+      "title": "CNR 9000系柴油机车",
+      "name_en": "CNR 9000 Series Diesel Locomotive",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-transport-rail-air"
       ]
     },
     {
@@ -22746,6 +23574,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/dominion-howe-grain-unloader.md",
+      "type": "work",
+      "title": "多米宁-豪粮食卸货机",
+      "name_en": "Dominion-Howe Grain Unloader",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-transport-rail-air"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/domus-nova-ch27.md",
       "type": "work",
       "title": "多姆斯·诺娃家具",
@@ -23259,6 +24099,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "philips-and-fokker"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/ford-coupe-utility.md",
+      "type": "work",
+      "title": "福特库普轻型皮卡",
+      "name_en": "Ford Coupe Utility",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "australia-transport-automotive"
       ]
     },
     {
@@ -25028,6 +25880,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/maori-motif-chairs.md",
+      "type": "work",
+      "title": "毛利图案雕刻椅",
+      "name_en": "Maori-Motif Carved Chair",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/marianne-brandt-teapot-ch21.md",
       "type": "work",
       "title": "布兰德茶壶",
@@ -25073,6 +25937,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "wwi-machine-guns"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/massey-harris-no-20.md",
+      "type": "work",
+      "title": "马西-哈里斯第20号联合收割机",
+      "name_en": "Massey-Harris No. 20 Combine",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-agricultural-machinery"
       ]
     },
     {
@@ -26660,6 +27536,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/rogers-batteryless-radio.md",
+      "type": "work",
+      "title": "罗杰斯无电池收音机",
+      "name_en": "Rogers Batteryless Radio",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-radio-batteryless-rogers"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/rolls-royce-silver-ghost.md",
       "type": "work",
       "title": "劳斯莱斯银魂",
@@ -27297,6 +28185,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/sunshine-units-kitchen.md",
+      "type": "work",
+      "title": "阳光单位厨房设备",
+      "name_en": "Sunshine Units Kitchen",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "australia-design-museums-schools"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/suprematist-teapot.md",
       "type": "work",
       "title": "至上主义茶壶",
@@ -27522,6 +28422,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "mexico-tnca-aircraft-industry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/tom-montgomery-tricycle.md",
+      "type": "work",
+      "title": "蒙哥马利三轮车",
+      "name_en": "Montgomery Tricycle",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-automobile-early-inventors"
       ]
     },
     {
@@ -29501,6 +30413,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/gauvreau-craft-strategy.md",
+      "type": "publication",
+      "title": "《魁北克工匠》",
+      "name_en": "Artisans du Quebec",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "quebec-craft-economic-strategy"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/gazeta-de-rio-de-janeiro.md",
       "type": "publication",
       "title": "《里约热内卢公报》",
@@ -30449,6 +31373,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/nz-illustrated-magazine.md",
+      "type": "publication",
+      "title": "《新西兰画刊》",
+      "name_en": "The New Zealand Illustrated Magazine",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "new-zealand-graphic-design-magazines"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/old-fashioned-love.md",
       "type": "publication",
       "title": "《老式的爱》",
@@ -30470,6 +31406,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "german-jugendstil"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/paysana-magazine.md",
+      "type": "publication",
+      "title": "《风景》杂志",
+      "name_en": "Paysana Magazine",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "quebec-handicraft-paysana-tremblay"
       ]
     },
     {
@@ -31109,6 +32057,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/the-lone-hand.md",
+      "type": "publication",
+      "title": "《孤独之手》杂志",
+      "name_en": "The Lone Hand",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-magazines-books"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/the-modern-office-ch27.md",
       "type": "publication",
       "title": "《现代办公室》",
@@ -31361,6 +32321,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/walkabout-magazine.md",
+      "type": "publication",
+      "title": "《徒步旅行》杂志",
+      "name_en": "Walkabout Magazine",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-tourism-imagery-walkabout"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/way-marks.md",
       "type": "publication",
       "title": "《路标》",
@@ -31478,6 +32450,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "poland-photomontage-avantgarde"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/abo-trademark.md",
+      "type": "term",
+      "title": "土著形象商标",
+      "name_en": "Abo Trademark",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-trademarks-packaging"
       ]
     },
     {
@@ -31766,6 +32750,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "cubism-collage-synthesis"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/anzac-legend.md",
+      "type": "term",
+      "title": "安扎克与国家神话",
+      "name_en": "Anzac and National Myth",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "australia-federation-nation-identity"
       ]
     },
     {
@@ -32438,6 +33434,66 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "orphism-calligramme"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/canada-farm-machinery-market.md",
+      "type": "term",
+      "title": "加拿大农具市场三巨头",
+      "name_en": "Canadian Farm Machinery Market",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-agricultural-machinery"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/canada-industrial-design-lag.md",
+      "type": "term",
+      "title": "加拿大工业设计滞后",
+      "name_en": "Late Emergence of Canadian Industrial Design",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "canada-industrial-design-late-emergence"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/canada-licensed-furniture.md",
+      "type": "term",
+      "title": "加拿大授权现代家具",
+      "name_en": "Licensed Modern Furniture in Canada",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-licensed-modern-furniture-rohde-wright"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/canada-patent-licensing.md",
+      "type": "term",
+      "title": "加拿大专利授权模式",
+      "name_en": "Canadian Patent-Licensing Model",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-wartime-production licensing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/canada-raw-materials.md",
+      "type": "term",
+      "title": "加拿大原材料经济",
+      "name_en": "Canadian Raw-Material Economy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "canada-us-economic-raw-materials"
       ]
     },
     {
@@ -33365,6 +34421,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/ecole-du-meuble-curriculum.md",
+      "type": "term",
+      "title": "家具学院课程",
+      "name_en": "École du Meuble Curriculum",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ecole-du-meuble-curriculum-quebec"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/egyptian-and-sans-serif.md",
       "type": "term",
       "title": "埃及体与无衬线字体",
@@ -33410,6 +34478,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "modern-design-context-1900"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/electrotype-advertising.md",
+      "type": "term",
+      "title": "电铸版广告印刷",
+      "name_en": "Electrotype Advertising Printing",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-graphic-design-poster"
       ]
     },
     {
@@ -34323,6 +35403,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/industrial-efficiency-act-1936.md",
+      "type": "term",
+      "title": "《工业效率法》",
+      "name_en": "Industrial Efficiency Act",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/industrial-revolution-term.md",
       "type": "term",
       "title": "工业革命（术语与起源）",
@@ -34623,6 +35715,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/kiwi-shoe-polish-trademark.md",
+      "type": "term",
+      "title": "鹬鸵鞋油商标",
+      "name_en": "Kiwi Shoe Polish Trademark",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-trademarks-packaging"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/kufic.md",
       "type": "term",
       "title": "库法体（Kufic）",
@@ -34896,6 +36000,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "printing-and-reformation"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/macdonald-book-design.md",
+      "type": "term",
+      "title": "麦克唐纳书籍与商业设计",
+      "name_en": "MacDonald's Book and Commercial Design",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-quebec-poster-cartier"
       ]
     },
     {
@@ -35403,6 +36519,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/nz-import-household-goods.md",
+      "type": "term",
+      "title": "新西兰进口家居用品",
+      "name_en": "NZ Imported Household Goods",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/obraje.md",
       "type": "term",
       "title": "奥夫拉赫",
@@ -35592,6 +36720,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "ottoman-print-calligraphy"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/outback-trademark.md",
+      "type": "term",
+      "title": "内陆型商标",
+      "name_en": "Outback Type Trademark",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "australia-trademarks-packaging"
       ]
     },
     {
@@ -36000,6 +37140,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "china-early-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/quebec-craft-revival.md",
+      "type": "term",
+      "title": "魁北克工艺复兴",
+      "name_en": "Quebec Craft Revival",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "quebec-craft-revival-small-production"
       ]
     },
     {
@@ -36468,6 +37620,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "spanish-civil-war-posters"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/statute-of-westminster.md",
+      "type": "term",
+      "title": "威斯敏斯特法令",
+      "name_en": "Statute of Westminster",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "commonwealth-dominion-status-westminster"
       ]
     },
     {
@@ -37849,6 +39013,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/australia-indigenous-policy.md",
+      "type": "event",
+      "title": "澳大利亚原住民政策",
+      "name_en": "Australian Indigenous Policy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "australia-federation-nation-identity"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/australian-federation-1901.md",
+      "type": "event",
+      "title": "澳大利亚联邦成立",
+      "name_en": "Federation of Australia",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "australia-federation-nation-identity"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/australian-federation.md",
       "type": "event",
       "title": "澳大利亚联邦成立",
@@ -37858,6 +39046,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "australia-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/australian-womens-work-exhibition.md",
+      "type": "event",
+      "title": "澳大利亚妇女作品展览会",
+      "name_en": "Australian Exhibition of Women's Work",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "australia-home-design-womens-work"
       ]
     },
     {
@@ -38063,6 +39263,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/canada-conscription-crisis.md",
+      "type": "event",
+      "title": "加拿大征兵制危机",
+      "name_en": "Canadian Conscription Crisis",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "canada-laurier-nationalism-conscription"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/canada-pavilion-1939.md",
+      "type": "event",
+      "title": "加拿大1939年世博展馆",
+      "name_en": "Canadian Pavilion at the 1939 World's Fair",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-display-design-exhibitions"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/canada-shipbuilding-golden-age.md",
       "type": "event",
       "title": "加拿大造船业黄金时代",
@@ -38072,6 +39296,66 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "canada-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/canada-us-trade-pivot.md",
+      "type": "event",
+      "title": "加拿大对美贸易转向",
+      "name_en": "Canadian Trade Pivot toward the US",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "canada-us-economic-raw-materials"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/canada-war-posters.md",
+      "type": "event",
+      "title": "加拿大一战海报",
+      "name_en": "Canadian WWI Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-graphic-design-poster"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/canada-wartime-production.md",
+      "type": "event",
+      "title": "加拿大战时生产",
+      "name_en": "Canadian Wartime Production",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-wartime-production licensing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/canadian-industrial-arts-exhibition.md",
+      "type": "event",
+      "title": "加拿大工业艺术展",
+      "name_en": "Canadian Industrial Arts Exhibition",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-industrial-arts-exhibition-1938"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/canadian-national-exhibition.md",
+      "type": "event",
+      "title": "加拿大国家展览",
+      "name_en": "Canadian National Exhibition",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "canada-display-design-exhibitions"
       ]
     },
     {
@@ -38432,6 +39716,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "us-government-poster-projects"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/fordson-tractor-impact.md",
+      "type": "event",
+      "title": "福斯顿拖拉机的冲击",
+      "name_en": "Impact of the Fordson Tractor",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "canada-agricultural-machinery"
       ]
     },
     {
@@ -38898,6 +40194,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "norway-craft-association"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/nz-centennial-exhibition-1940.md",
+      "type": "event",
+      "title": "新西兰百年纪念展览",
+      "name_en": "NZ Centennial Exhibition",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "new-zealand-arts-crafts-primary-industry"
       ]
     },
     {

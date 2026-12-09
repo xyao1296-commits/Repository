@@ -6,6 +6,14 @@ code: T6
 dimension: objects-systems-design
 status: proposed
 topics:
+  - ../topics/australia-transport-automotive.md
+  - ../topics/australia-government-industry-promotion.md
+  - ../topics/canada-transport-rail-air.md
+  - ../topics/canada-automobile-early-inventors.md
+  - ../topics/canada-agricultural-machinery.md
+  - ../topics/bombardier-snowmobile-quebec-exception.md
+  - ../topics/canada-radio-batteryless-rogers.md
+  - ../topics/canada-wartime-production licensing.md
   - ../topics/argentina-colectivo-urban-transit.md
   - ../topics/argentina-import-substitution-industry.md
   - ../topics/chile-us-corporations-local-assembly.md
@@ -195,3 +203,5 @@ topics:
 **第 29 章增补**：接入 [latam-us-products-marketing-types](../topics/latam-us-products-marketing-types.md)、[cuba-us-consumer-market](../topics/cuba-us-consumer-market.md)、[mexico-agricultural-equipment-automobiles](../topics/mexico-agricultural-equipment-automobiles.md)、[mexico-tnca-aircraft-industry](../topics/mexico-tnca-aircraft-industry.md)、[brazil-industrial-products-transport](../topics/brazil-industrial-products-transport.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 30 章增补**：接入 [chile-corporfo-state-capitalism](../topics/chile-corporfo-state-capitalism.md)、[chile-private-enterprise-industrial-association](../topics/chile-private-enterprise-industrial-association.md)、[chile-us-corporations-local-assembly](../topics/chile-us-corporations-local-assembly.md)、[argentina-import-substitution-industry](../topics/argentina-import-substitution-industry.md)、[argentina-colectivo-urban-transit](../topics/argentina-colectivo-urban-transit.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 31 章增补**：接入 [canada-wartime-production licensing](../topics/canada-wartime-production licensing.md)、[canada-radio-batteryless-rogers](../topics/canada-radio-batteryless-rogers.md)、[bombardier-snowmobile-quebec-exception](../topics/bombardier-snowmobile-quebec-exception.md)、[canada-agricultural-machinery](../topics/canada-agricultural-machinery.md)、[canada-automobile-early-inventors](../topics/canada-automobile-early-inventors.md)、[canada-transport-rail-air](../topics/canada-transport-rail-air.md)、[australia-government-industry-promotion](../topics/australia-government-industry-promotion.md)、[australia-transport-automotive](../topics/australia-transport-automotive.md)；新话题按来源分卡，不合并既有章节内容。
