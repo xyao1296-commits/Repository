@@ -1,0 +1,50 @@
+# -*- coding: utf-8 -*-
+# 块8：杜兰代与广告、铁路旅游海报 T28-T29
+
+CARDS += [
+ PK("dhurandhar-advertising", "person", "graphic_designer", "莫哈带·杜兰代", "Mahadev Vishwanath Dhurandhar", T28,
+    "印度画家、水彩艺术家，J.J.艺校校长、印度第一位导演，以现实主义风格影响商业广告。",
+    "Indian painter, watercolour artist, J.J. School of Art principal and first Indian film director, whose realism shaped commercial advertising.",
+    [("identity", "印度画家莫哈带·维什瓦纳特·杜兰代（Mahadev Vishwanath Dhurandhar, 1867—1944）绘制的这幅图像以黑天神从女牧牛人那里偷取黄油的故事为蓝本"),
+     ("versatile", "杜兰代不仅是一位认真的画家，同时也是一位水彩艺术家，他为包括南印度铁路（South Indian Railway）在内的英国和印度公司创作了大量的广告"),
+     ("school", "他曾就读于孟买的J.J.艺校（J.J.School of Art），之后在这里执教并担任校长，他还是印度的第一位导演"),
+     ("style", "这所学校因其现实主义绘画风格而闻名，这一风格也在杜兰代的商业创作中得到了充分的展示"),
+     ("influence", "他们后来在孟买新兴的电影工业中成为了重要的海报艺术家及广告册设计师")],
+    "人物身份与影响照录。", [], []),
+
+ PK("woodwards-gripe-water-calendar", "work", "poster", "伍德沃德肠痛水月份牌", "Woodward's Gripe Water Calendar", T28,
+    "1932年杜兰代绘制、将黑天神偷黄油故事与产品疗效结合的月份牌广告。",
+    "A 1932 calendar by Dhurandhar combining the Krishna-butter story with the product's medicinal claim.",
+    [("strategy", "将产品与精神图像或故事结合的策略在1932年为伍德沃德婴儿肠痛水（Woodward's Gripe Water）的月份牌设计中表现得十分明显"),
+     ("story", "广告所要传述的理念是食用黄油可能会令儿童生病，而伍德沃德肠痛水则能对症治疗"),
+     ("reading", "卡贾力·杰恩指出这种将神话与当代故事结合的策略是为了同时迎合印度与英国的受众"),
+     ("domestic", "母亲的形象被刻画为中产阶级家庭主妇")],
+    "广告策略与读解照录。", [], []),
+
+ PK("jj-school-of-art", "institution", "art_school", "J.J.艺校", "J. J. School of Art", T28,
+    "孟买艺术学校，以现实主义绘画风格闻名，培养了大量广告与电影海报设计师。",
+    "A Bombay art school known for its realist painting style that trained many advertising and film poster designers.",
+    [("legacy", "在缺乏专业训练的年代，平面设计师只能通过自习或在艺术学校中进修来为之后的商业创作做准备"),
+     ("fame", "这所学校因其现实主义绘画风格而闻名，这一风格也在杜兰代的商业创作中得到了充分的展示"),
+     ("painter", "佩因特试图模仿孟买J.J.艺校中的那种现实主义风格，这也是当时许多艺术家在绘制广告海报时所使用的方法"),
+     ("proximity", "鉴于J.J.艺校毗邻新的电影制片厂，所以，为数众多的工业海报设计师在此学习也就不足为奇了")],
+    "末句引文照录。", [], []),
+
+ PK("ravi-varma-advertising", "person", "graphic_designer", "拉维·瓦尔马", "Ravi Varma", T28,
+    "印度首位以商业美术盈利的画家，1906年去世后画作仍盛行于广告业界。",
+    "India's first painter to profit from commercial art, whose images remained popular in advertising after his 1906 death.",
+    [("pioneer", "拉维·瓦尔马也许是印度第一位通过商业美术盈利的画家，直至1906年去世之后，他的画作依然还盛行于广告业界"),
+     ("subjects", "尽管作品中常常出现神话题材，但他对肖像画等其他艺术流派也同样有着浓厚的兴趣"),
+     ("cigarettes", "他在为班加罗尔市烟草公司（the City Tobacco Company of Bangalore）生产的王公香烟（Maharaja Cigarettes）创作广告月份牌时便绘制了迈索尔王公形象（图34.06）"),
+     ("appeal", "在这个案例中,受众多为受过教育的印度人,因此,对人民的社会需求给予了承诺的贵族王公形象可能更具有温和的民族主义吸引力")],
+    "原文半角逗号照录。", [], []),
+
+ PK("indian-state-railway-posters", "term", "concept", "印度国家铁路旅游海报", "Indian State Railway Tourism Posters", T29,
+    "20世纪30年代印度国家铁路以异国情调图像与英国海报画家鼓励旅游的海报。",
+    "Posters by the Indian State Railways in the 1930s using exotic imagery and British artists to encourage tourism.",
+    [("purpose", "受统治者掌控的印度国家铁路也在20世纪30年代的广告宣传中使用了大量具有异国情调的图像，以此鼓励英国的旅行者乘坐火车游览印度"),
+     ("influence", "与伦敦地下铁以及英国铁路公司的海报宣传 影响效果相似，印度国家铁路的海报展现了目的地的风景名胜，其中包括许多寺庙站点"),
+     ("people", "为了吸引游客的注意，印度人总是被列为风景的一部分，在一些海报中，他们被令人印象深刻的纪念碑衬托得如同一颗尘埃"),
+     ("artists", "海报画家都是英国人，其中包括为伦敦地下铁及伦敦和东北部铁路公司制作海报的奥斯汀·库珀（Austin Cooper）和弗雷德·泰勒（Fred Taylor）")],
+    "殖民旅游视觉表述照录。", [], []),
+]

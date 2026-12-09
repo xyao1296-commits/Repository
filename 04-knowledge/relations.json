@@ -240,6 +240,13 @@
       "note": "威尔逊以三时代系统为依据，在丹麦国家博物馆「模仿了托姆森的古器排列方式」；原文为模仿排列方式，未称师承或受业。"
     },
     {
+      "subject": "04-knowledge/units/persons/dhurandhar-advertising.md",
+      "predicate": "taught_at",
+      "object": "../institutions/jj-school-of-art.md",
+      "role": "teacher",
+      "note": "杜兰代执教于J.J.艺校并任校长"
+    },
+    {
       "subject": "04-knowledge/units/persons/edison.md",
       "predicate": "founder_of",
       "object": "../institutions/edison-general-electric.md",
@@ -329,6 +336,13 @@
       "object": "../institutions/schneider-et-cie.md",
       "role": "key_institution",
       "note": "原文列兄弟二人创办，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/feng-zikai-cartoon.md",
+      "predicate": "influenced_by",
+      "object": "../persons/li-shutong-commercial-art.md",
+      "role": "influencer",
+      "note": "丰子恺师从李叔同"
     },
     {
       "subject": "04-knowledge/units/persons/fernando-marcos-poster.md",
@@ -513,6 +527,20 @@
       "note": "person→institution，原文「皮奇成立了」。"
     },
     {
+      "subject": "04-knowledge/units/persons/havell-art-education.md",
+      "predicate": "founder_of",
+      "object": "../institutions/central-weaving-institute.md",
+      "role": "founder",
+      "note": "哈弗尔创办中央纺织学院"
+    },
+    {
+      "subject": "04-knowledge/units/persons/havell-art-education.md",
+      "predicate": "influenced_by",
+      "object": "../persons/coomaraswamy-indian-craftsman.md",
+      "role": "influencer",
+      "note": "哈弗尔反工业观点受库马拉斯瓦米影响"
+    },
+    {
       "subject": "04-knowledge/units/persons/hector-guimard.md",
       "predicate": "influenced_by",
       "object": "../persons/victor-horta.md",
@@ -602,6 +630,13 @@
       "object": "../works/aeolipile.md",
       "role": "设计者",
       "note": "图 3.03 图注明确「最初由希罗（亚历山大）设计」；正文只说他「设想」了这一装置。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/huang-chuju-human-elixir.md",
+      "predicate": "founder_of",
+      "object": "../institutions/great-world-entertainment.md",
+      "role": "founder",
+      "note": "黄楚九开办大世界娱乐场"
     },
     {
       "subject": "04-knowledge/units/persons/hugo-junkers.md",
@@ -954,6 +989,13 @@
       "note": "1919沙龙后的低价家具"
     },
     {
+      "subject": "04-knowledge/units/persons/lu-xun-book-design.md",
+      "predicate": "part_of_movement",
+      "object": "../terms/woodcut-movement-luxun.md",
+      "role": "member",
+      "note": "鲁迅倡导新兴版画运动"
+    },
+    {
       "subject": "04-knowledge/units/persons/lucian-bernhard-ch19.md",
       "predicate": "member_of",
       "object": "../institutions/friends-of-the-poster-association.md",
@@ -1255,6 +1297,13 @@
       "note": "迪亚斯推动合并成立国家铁路"
     },
     {
+      "subject": "04-knowledge/units/persons/qian-jun-tao-designer.md",
+      "predicate": "influenced_by",
+      "object": "../persons/feng-zikai-cartoon.md",
+      "role": "influencer",
+      "note": "钱君匋受教于丰子恺"
+    },
+    {
       "subject": "04-knowledge/units/persons/raoul-hausmann-ch21.md",
       "predicate": "designer_of",
       "object": "../works/dada-club-logo-ch21.md",
@@ -1388,6 +1437,13 @@
       "note": "原文直书技术效果来自谢雷特探索，按 person→person 记影响。"
     },
     {
+      "subject": "04-knowledge/units/persons/tsuda-shinobu.md",
+      "predicate": "founder_of",
+      "object": "../institutions/mukei-group.md",
+      "role": "founder",
+      "note": "津田信夫成立无相团体"
+    },
+    {
       "subject": "04-knowledge/units/persons/varvara-stepanova.md",
       "predicate": "member_of",
       "object": "../institutions/constructivist-first-group.md",
@@ -1491,6 +1547,41 @@
       "object": "../institutions/society-of-arts.md",
       "role": "key_institution",
       "note": "原文直书希普利组织成立艺术协会，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/yanagi-soetsu-mingei.md",
+      "predicate": "participated_in",
+      "object": "../events/mingei-exhibition-1928.md",
+      "role": "participant",
+      "note": "柳宗悦为1928年帝国博览会设计民艺展馆"
+    },
+    {
+      "subject": "04-knowledge/units/persons/yanagi-soetsu-mingei.md",
+      "predicate": "participated_in",
+      "object": "../events/taiwan-mingei-movement.md",
+      "role": "participant",
+      "note": "柳宗悦1943年赴台学习民间艺术"
+    },
+    {
+      "subject": "04-knowledge/units/persons/yanase-masamu-proletarian-posters.md",
+      "predicate": "participated_in",
+      "object": "../events/proletarian-art-league-1925.md",
+      "role": "participant",
+      "note": "柳濑正梦参与无产阶级文学艺术联盟"
+    },
+    {
+      "subject": "04-knowledge/units/persons/yanase-masamu-proletarian-posters.md",
+      "predicate": "member_of",
+      "object": "../institutions/mavo-group.md",
+      "role": "member",
+      "note": "柳濑正梦为马沃成员"
+    },
+    {
+      "subject": "04-knowledge/units/persons/yoshino-shinji-rationalization.md",
+      "predicate": "founder_of",
+      "object": "../institutions/iari-institute.md",
+      "role": "founder",
+      "note": "吉野信次推动成立工业艺术研究所"
     },
     {
       "subject": "04-knowledge/units/persons/ze-ev-raban.md",
@@ -3138,6 +3229,13 @@
       "note": "work→person，原文「艾尔弗雷德·利特…的海报」。"
     },
     {
+      "subject": "04-knowledge/units/works/zheng-mantuo-modern-women.md",
+      "predicate": "created_by",
+      "object": "../persons/zheng-mantuo-rub-paint.md",
+      "role": "creator",
+      "note": "郑曼陀绘制现代女性月份牌"
+    },
+    {
       "subject": "04-knowledge/units/publications/291.md",
       "predicate": "authored_by",
       "object": "../persons/stieglitz.md",
@@ -3220,6 +3318,13 @@
       "object": "../persons/herbert-read-ch23.md",
       "role": "作者",
       "note": "1934年出版"
+    },
+    {
+      "subject": "04-knowledge/units/publications/art-and-swadeshi.md",
+      "predicate": "authored_by",
+      "object": "../persons/coomaraswamy-indian-craftsman.md",
+      "role": "author",
+      "note": "库马拉斯瓦米著《艺术与抵制英国货运动》"
     },
     {
       "subject": "04-knowledge/units/publications/asymmetric-typography-ch24.md",
@@ -3509,6 +3614,13 @@
       "note": "按 publication→person 记作者。"
     },
     {
+      "subject": "04-knowledge/units/publications/india-artistic-industrial-revival.md",
+      "predicate": "authored_by",
+      "object": "../persons/havell-art-education.md",
+      "role": "author",
+      "note": "哈弗尔著《印度之艺术基础与工业复兴》"
+    },
+    {
       "subject": "04-knowledge/units/publications/industrial-art-nineteenth-century.md",
       "predicate": "authored_by",
       "object": "../persons/matthew-digby-wyatt.md",
@@ -3635,6 +3747,13 @@
       "note": "原文“他”指莫霍利·纳吉"
     },
     {
+      "subject": "04-knowledge/units/publications/nippon-magazine-1934.md",
+      "predicate": "published_by",
+      "object": "../institutions/nippon-studio-natori.md",
+      "role": "publisher",
+      "note": "《日本》杂志由日本工作室编辑出版"
+    },
+    {
       "subject": "04-knowledge/units/publications/noa-noa.md",
       "predicate": "authored_by",
       "object": "../persons/gauguin-symbolism.md",
@@ -3731,6 +3850,13 @@
       "object": "../persons/gustav-stickley.md",
       "role": "key_person",
       "note": "按 publication→person 记创办/作者。"
+    },
+    {
+      "subject": "04-knowledge/units/publications/the-indian-craftsman.md",
+      "predicate": "authored_by",
+      "object": "../persons/coomaraswamy-indian-craftsman.md",
+      "role": "author",
+      "note": "库马拉斯瓦米著《印度工匠》"
     },
     {
       "subject": "04-knowledge/units/publications/topography-of-typography-ch21.md",
@@ -4256,6 +4382,13 @@
       "object": "../persons/gustave-serrurier-bovy.md",
       "role": "key_person",
       "note": "原文直书其为组织者，按 event→person 记。"
+    },
+    {
+      "subject": "04-knowledge/units/events/mitsukoshi-poster-contest-1911.md",
+      "predicate": "organized_by",
+      "object": "../institutions/mitsukoshi-early-furniture.md",
+      "role": "organizer",
+      "note": "三越百货举办美人画海报比赛"
     },
     {
       "subject": "04-knowledge/units/events/modern-art-exhibition-1928-ch23.md",

@@ -1,0 +1,61 @@
+# -*- coding: utf-8 -*-
+# 块9：印度电影广告与海报 T30-T32
+
+CARDS += [
+ PK("indian-film-advertising", "term", "concept", "印度电影广告", "Indian Film Advertising", T30,
+    "从1896年电影广告、1913年第一部印度电影起，印刷广告伴随电影业兴起。",
+    "Print advertising accompanying the rise of Indian cinema from the 1896 film notice and the 1913 first Indian film.",
+    [("first", "第一幅电影广告是1896年在《印度时代周刊》上为推广“电影放映机”而刊登的，仅于数月之前法国人卢米埃尔兄弟才在巴黎介绍过它"),
+     ("phalke", "17年之后的1913年，D.G.帕克（D.G.Phalke）出品并编导了第一部印度电影《哈里什昌德拉国王》（Raja Harishchandra）"),
+     ("style", "其神话的戏剧视觉风格来自拉维·瓦尔马，而帕克对于瓦尔马绘画作品的了解始自其1905年在艺术家绘画工作室工作时的接触"),
+     ("companies", "1917年，帕克创办了印度电影公司，随后，此类公司便如雨后春笋般地出现了"),
+     ("flyers", "早期的电影广告包括绘画横幅、剪贴画以及海报，在将要上映电影的城镇村庄中，这些印制的广告单被放置在饰有公牛的车辆上四处散发")],
+    "电影史与广告形态照录。", [], []),
+
+ PK("film-poster-as-promotion", "term", "concept", "电影海报作为促销策略", "Film Posters as Promotion", T30,
+    "20世纪20年代起海报及传单成为广告新手法，图片概述电影内容成为促销策略。",
+    "Posters and flyers as a new advertising method from the 1920s, with images summarizing film content as promotion.",
+    [("new", "自20世纪20年代开始，海报及传单成为了广告宣传中的新手法"),
+     ("images", "在电影手册中，图片被用以概述电影的内容，无论是封面还是内页上的图片选取都成为特别重要的促销策略"),
+     ("quality", "众多的工作室倾向于生产廉价的海报而无视视像的质量，但J.J.艺校中那些精熟于现实主义风格的艺术家们却提高了观影公众的审美水平")],
+    "海报促销与质量论述照录。", [], []),
+
+ PK("baburao-painter-kalyan", "work", "poster", "《卡利安的珍宝》海报", "Kalyan Khajina Poster", T31,
+    "佩因特1924年绘制的早期电影海报，采用拉维·瓦尔马审美与19世纪戏剧海报关键场景手法。",
+    "An early 1924 film poster by Painter using Ravi Varma's aesthetic and the 19th-century theatrical poster's key-scene device.",
+    [("work", "巴伯拉·佩因特在1924年绘制的《卡利安的珍宝》（Kalyan Khajina）是最早的电影海报之一，它采用了拉维·瓦尔马的审美观念"),
+     ("roles", "佩因特不仅是一名电影导演，还是一位海报设计师，他的图像策略沿用了19世纪戏剧海报中最为常见的手法，即对最为关键的场景进行描绘"),
+     ("scene", "《卡利安的珍宝》中的这个重要场景就是希瓦吉国王发现了一处巨大的宝藏，然后却发现其中并非藏有预期中的钱币而是一名女性（图34.08）")],
+    "作品与场景照录。", [], []),
+
+ PK("bide-viswanathan", "person", "graphic_designer", "拜德·维斯瓦纳坦", "Bide Viswanathan", T31,
+    "未受专业训练、战后成名的重要印度海报设计师，声名卓著于印度电影海报界。",
+    "An important Indian poster designer without formal training who became prominent in the post-war film poster field.",
+    [("emergence", "其中便有在战后几年声名卓著的海报设计师拜德·维斯瓦纳坦（Bide Viswanathan，生卒不详"),
+     ("training", "但他没有接受过艺术训练，因此，他所表现出来的风格并非艺术学校中那些专业人士所要求的那样")],
+    "英文人名 Bide Viswanathan 为断句合并；末句续行缺失照录。", [], []),
+
+ PK("d-g-pradhan", "person", "graphic_designer", "D.G.普拉丹", "D. G. Pradhan", T32,
+    "1933年为瓦迪亚有声电影公司设计广告、求教于J.J.艺校校友的平面设计师。",
+    "A graphic designer who made advertisements for Wadia Talkies in 1933 and sought help from a J.J. School alumnus.",
+    [("work", "1933年，在有声电影被引进两年之后，D.G.普拉丹（D.G.Pradhan，生卒不详）就为新成立的瓦迪亚有声电影公司设计了广告"),
+     ("learning", "为了弥补没有接受过正统美术教育的缺陷，他求教于原J.J.艺校的学生，后任该校副校长的M.R.阿奇卡尔（M.R.Acharekar,1907—1979）")],
+    "设计师与师承照录。", [], []),
+
+ PK("m-r-acharekar", "person", "graphic_designer", "M.R.阿奇卡尔", "M. R. Acharekar", T32,
+    "J.J.艺校副校长，与普拉丹合作、把摄影与绘画合成为拼贴画的海报设计师。",
+    "The vice-principal of the J.J. School of Art who collaborated with Pradhan on photomontage posters.",
+    [("role", "后任该校副校长的M.R.阿奇卡尔（M.R.Acharekar,1907—1979）"),
+     ("collaboration", "为了增补收入，阿奇卡尔在受雇于普拉丹之后依然为瓦迪亚公司绘制海报"),
+     ("montage", "20世纪30年代期间，他与自己的一位学生莫拉克（Mirajkar）频繁地合作，把摄影与绘画合成为拼贴画")],
+    "拼贴手法照录。", [], []),
+
+ PK("art-deco-indian-film-posters", "term", "style", "艺术装饰与印度电影海报", "Art Deco in Indian Film Posters", T32,
+    "艺术装饰风格经电影海报进入印度、用于英文与天城文字体并视作现代性象征。",
+    "Art Deco entering India through film posters, applied to English and Devanagari type as a symbol of modernity.",
+    [("entry", "艺术装饰风格的图像通过电影海报进入了印度，这里的设计师们视这一风格为现代性的象征"),
+     ("subjects", "20世纪30年代，印度电影的主题得到了扩展，除了原有的传统神话与历史戏剧，还出现了富有现代性的题材"),
+     ("mistry", "在为萨加尔有声电影公司（Sagar Movitone Productions）出产的影片《麦德尔卡博士或妻子》（Dr. Madhurhika or Modern Wife）设计的手册封面上，J. 米斯特里（J. Mistry，生卒不详）运用了艺术装饰风格的字体"),
+     ("hybrid", "这种形式不仅被用于装饰英文文字，还在天城文中得到了应用，他还以喷枪表现装饰主义风格，描绘了一件近似于流线型机车的玻璃仪器")],
+    "末句续行缺失照录不补写。", [], []),
+]

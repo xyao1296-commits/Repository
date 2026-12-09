@@ -1,0 +1,63 @@
+# -*- coding: utf-8 -*-
+# 块7：版式、印刷以及广告 T23-T27
+
+CARDS += [
+ PK("indian-print-culture", "term", "concept", "印度印刷文化与字体", "Indian Print Culture and Typefaces", T23,
+    "平版印刷、天城文字体与莱诺铸排机在印度官方文件、报纸、书籍与杂志上的应用。",
+    "The use of lithography, Devanagari typefaces and Linotype machines in Indian official documents, newspapers, books and magazines.",
+    [("litho", "而印刷文化自19世纪开始便已在加尔各答艺术工作室、拉维·瓦尔马工作室（Ravi Varma Studio）等地普及，这就保证了采用彩色平版技术印刷的神话人物依然能够占有市场"),
+     ("type", "只要不是全部使用土著语言，字体设计在很多情况下都是适用的，在全国范围之内，它们被广泛地应用于官方文件、报纸、书籍以及杂志上"),
+     ("devanagari", "印度的语言种类十分多样，除了为数众多的北印度语者，还有广泛的天城文使用者"),
+     ("linotype", "莱诺铸排机公司（The Linotype company）曾在1935年向孟加拉人介绍了一款排字机，但直到第二次世界大战之后，这款产品都未能付诸使用")],
+    "印刷技术引文照录。", [], []),
+
+ PK("modern-review-journal", "publication", "periodical", "《现代评论》画报", "The Modern Review", T24,
+    "拉玛南达·查特吉1907年创办的英文画报，以石印插画推动民族主义观点。",
+    "An English-language illustrated journal founded in 1907 by Ramananda Chatterjee, advancing nationalism through lithographic illustrations.",
+    [("count", "在印刷历史学家B.S.肯萨凡（B.S.Kesavan）的计算中，20世纪初期有超过500种报纸期刊付梓"),
+     ("founding", "其中由孟加拉人拉玛南达·查特吉(Ramananda Chatterjee,1865—1943)出版的《现代评论》（Modern Review）画报，首刊于1907年，全文以英文发表"),
+     ("effect", "促进了民族主义观点的发展并迅速吸引了全国读者"),
+     ("technology", "当技术改良后，其中的石印插画就被网版印刷所取代，这本杂志的插画影响了全国的出版商")],
+    "期刊史照录，标点照录。", [], []),
+
+ PK("kalyan-magazine", "publication", "periodical", "《卡利安》", "Kalyan", T24,
+    "卡贾力·杰恩关注的北印度画报，接近更多不识字民众。",
+    "A North Indian illustrated magazine noted by Kajri Jain for reaching more illiterate readers.",
+    [("readers", "正如卡贾力·杰恩（Kajri Jain）注意到的，这些杂志接近了更多不识字的民众"),
+     ("first", "《卡利安》（Kalyan）是第一个在北印度出版并以全英文编辑")],
+    "末句续行缺失照录不补写。", [], []),
+
+ PK("indian-advertising-religion", "term", "concept", "印度广告与宗教政治图像", "Religious and Political Imagery in Indian Advertising", T25,
+    "以是否体现宗教及政治信仰区分印度公众参与印刷文化，而非单纯审美愉悦。",
+    "The marker of Indian public participation in print culture as religious and political belief rather than mere aesthetic pleasure.",
+    [("marker", "用以区分印度公众是否广泛参与印刷文化的标志，是这些图像有没有体现出根深蒂固的宗教及政治信仰，而非简单地以审美愉悦为目的"),
+     ("adoption", "这一点也为英国及印度商人所采纳，自19世纪众多公司采用了拉维·瓦尔马的广告设计宗旨后，他们也开始在实践中探索将自己的产品与神话故事结合在一起的方法")],
+    "广告策略论断照录。", [], []),
+
+ PK("kali-cigarette-calendar", "work", "poster", "卡莉香烟月份牌", "Kali Cigarette Calendar", T26,
+    "1908年加尔各答艺术工作室石印月份牌，描绘卡莉女神破坏性一面，融合灵性与政治。",
+    "An 1908 lithographic calendar by the Calcutta Art Studio depicting Kali's destructive aspect, merging spirituality and politics.",
+    [("calendar", "在 1908 年著名的石印卡莉香烟月份牌中，灵性与政治结合在了一起"),
+     ("image", "画面上描绘了卡莉女神最具破坏性的一面，她挥舞着血腥的弯刀（图 34.04）"),
+     ("marks", "每一件由加尔各答艺术工作室制造的产品，在左下角都会有一头象征着英国的小卧狮标记，右下角则有一个无头士兵的形象，这些都令英国政府联想到反抗的意味"),
+     ("reading", "这一释义也得到了文本的印证，它将支持印度穷苦工作者的东印度卷烟厂视作“抵制英国货运动”中的代表性企业")],
+    "政治释义照录。", [], []),
+
+ PK("foreign-brands-india-campaign", "term", "concept", "外资品牌印度营销", "Foreign Brand Campaigns in India", T27,
+    "一战后联合利华、巴塔、邓禄普、通用电气、柯达等公司进入印度中产市场。",
+    "The entry of Lever, Bata, Dunlop, General Electric and Kodak into the Indian middle-class market after World War I.",
+    [("context", "在一战即将结束的时候，印度中产阶级狂热的消费倾向吸引了海外众多大型公司前来设厂或拓展营销业务"),
+     ("lever", "在英国的企业中，联合利华饼干厂（Lever and Associated Biscuit Manufacturers）旨在单独销售肥皂和饼干"),
+     ("brands", "捷克的巴塔公司（Bata）则致力于与本地的制革工厂和制鞋市场展开竞争，邓禄普（Dunlop）专注于轮胎制造，而通用电气（General Electric）与菲利普（Philips）则售卖灯泡"),
+     ("audience", "这些不同点包括：首先，尽管这些待售的产品最主要的市场是在中产阶级，但是印度的消费者可能覆盖了各个阶层")],
+    "品牌名称照录。", [], []),
+
+ PK("kodak-india-campaign", "work", "graphic", "柯达印度手册", "Kodak India Manual", T27,
+    "1931年柯达手册，以被英国化的印度女性手持相机与耍蛇人对照，营造异国情调。",
+    "Kodak's 1931 manual contrasting an Anglicized Indian woman holding a camera with snake charmers to evoke exoticism.",
+    [("manual", "柯达在1931年的手册中展现出了另一种不"),
+     ("image", "手册中的图片描绘了一位被英国化了的印度女性手持柯达相机站立在耍蛇人的面前，在她身后，其他女性头顶陶罐正在行走"),
+     ("exotic", "正如耍蛇人一样，他们在手持相机的现代女性形象的映衬下成为了印度文化充满异国情调的象征（图34.07）"),
+     ("method", "同的方法，这是因为它的相机显然更具现代性而非传统性")],
+    "原句跨图片断为手动合并，「另一种不」+「同的方法」照录。", [], []),
+]

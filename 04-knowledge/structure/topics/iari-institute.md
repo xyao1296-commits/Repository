@@ -1,0 +1,19 @@
+---
+title: 工业艺术研究所
+name_en: "The Industrial Arts Research Institute"
+node_type: topic
+dimension: materials-craft-manufacture
+status: proposed
+---
+
+# 工业艺术研究所
+
+**研究问题**：IARI 如何通过工艺研究、展览与出版物提高出口产品质量？
+
+**成员 KU**（第 36 章新入）：
+- [工业艺术研究所](../../units/institutions/iari-institute.md)（·工业合理化运动）
+- [《工业艺术指南》与《工业艺术新闻》](../../units/publications/industrial-art-g-guide.md)（·工业合理化运动）
+
+**边界**：本 Topic 只收第 36 章对应叙述；同主题的其他章节内容仍留在各自 Topic，按来源分卡不合并。
+
+**来源**：`02-sources/design-history-textbook/ch36-asia-japan-1900-1937.md`。全部成员为 `source_backed`、单来源、`confidence: medium`。

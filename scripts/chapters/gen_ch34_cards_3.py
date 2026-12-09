@@ -1,0 +1,50 @@
+# -*- coding: utf-8 -*-
+# 块3：国外设计师和印度消费者 T9-T11
+
+CARDS += [
+ PK("european-luxury-india-market", "term", "concept", "欧洲奢侈品与印度消费者", "European Luxury Goods and Indian Consumers", T9,
+    "英国公司自18世纪关注印度市场，消费者涵盖王公贵族至亲英派文员。",
+    "The Indian market for British luxury firms from the 18th century, with consumers from princes to Anglophile clerks.",
+    [("firms", "自18世纪开始，生产奢侈品的英国公司开始关注印度市场，他们中的许多都位于世界最大的港口加尔各答，从1776年开始，这里也是英属印度的首都"),
+     ("goods", "其中有灯具、家具的生 产商，也有如钟表和玻璃器皿这类国产品的制造商，此外，建筑师和室内设计师也在印度发现了潜在的商机和客户"),
+     ("consumers", "英国商品及服务的消费者上至豪奢至极的王公贵族，下至接受过大学教育的亲英派文员及其他专业人士"),
+     ("hunting", "打猎是某些王公们最喜欢的运动，他们购买装饰精美的步枪，它们出产于霍兰德（Holland）、雷明顿（Remington），以及其他武器生产商"),
+     ("luxury", "欧洲的顶级公司和商场，如路易威登（Louis Vuitton）、爱马仕（Hermès），以及哈罗兹（Harrods）创造了定制的皮箱、衣柜、野餐篮以及礼品盒")],
+    "「生 产商」转写空格照录。", [], []),
+
+ PK("indian-prince-palaces", "term", "concept", "印度王公宫殿审美", "Aesthetic Tastes of Indian Princes' Palaces", T9,
+    "王公宫殿审美从印度传统形式到欧洲古典、撒拉逊与哥特式的跨度。",
+    "The range of princely palace tastes from Indian traditional forms to European classical, Saracenic and Gothic styles.",
+    [("range", "贵族们对宫殿的审美品位跨度既可从印度的传统形式发展到欧洲古典风格，亦可从印度撒拉逊人发展到印度哥特式风格"),
+     ("styles", "前者是模仿印度本土伊斯兰形式和图案的艺术风格，后者则模仿了英国的哥特式或维多利亚元素"),
+     ("firms", "如华林 & 吉洛（Waring & Gillow）和梅普尔斯有限公司（Maples & Co.）这样的英国家具公司和室内装潢师都在印度设有陈列室及代理人，他们为这些宫殿提供了陈设"),
+     ("umaidsingh", "焦特布尔（Jodhpur）的乌美·辛格（Umaid Singh）就是其中一员，他的乌美巴哈旺宫（Umaid Bhawan Palace）结合了现代装饰风格与古代印度佛塔的形式")],
+    "宫殿风格与厂商照录。", [], []),
+
+ PK("manik-bagh-palace", "work", "interior", "马尼克花园宫殿", "The Manik Bagh Palace", T10,
+    "印多尔王公住所，埃卡特·穆特修斯设计的欧洲现代建筑与装饰风格家具代表。",
+    "The Indore Maharaja's residence, a representative European modernist building and Deco interior designed by Eckart Muthesius.",
+    [("identity", "在以欧洲现代风格设计的宫殿中，最具代表性的当属马尼克花园（Manik Bagh），这是印多尔王公叶什旺特·饶·霍尔卡尔二世（Maharaja Yeshwant Rao Holkar II）及其夫人的住所"),
+     ("architect", "这座宫殿的建筑师是德意志制造联盟创立者赫尔曼·穆特修斯的儿子，德国人埃卡特·穆特修斯（Eckart Muthesius, 1904—1989）"),
+     ("style", "它有着欧洲的现代建筑风格，同时又搭配着现代装饰风格的家具，室外洁净的白墙上点缀着悬挂于窗上的遮雨棚"),
+     ("furniture", "屋内摆放着那些知名设计师的标志性家具，如艾琳·格雷（Eileen Gray）的甲板躺椅，勒·柯布西耶（Le Corbusier）和贝里安（Perriand）的长躺椅")],
+    "英文人名 Le Corbusier 为断句合并，照录。", [], []),
+
+ PK("eckart-muthesius", "person", "architect", "埃卡特·穆特修斯", "Eckart Muthesius", T10,
+    "德意志制造联盟创立者赫尔曼·穆特修斯之子，马尼克花园宫殿及火车车厢、船屋的设计者。",
+    "Son of Deutscher Werkbund founder Hermann Muthesius, designer of Manik Bagh and its train carriage and houseboat.",
+    [("identity", "这座宫殿的建筑师是德意志制造联盟创立者赫尔曼·穆特修斯的儿子，德国人埃卡特·穆特修斯（Eckart Muthesius, 1904—1989）"),
+     ("designs", "在宫殿旁，穆特修斯还为王公设计了一节火车车厢、一辆狩猎篷车、飞机的内部装饰以及一艘船屋"),
+     ("carriage", "这节火车车厢内装备有空调、电力装置以及装有镜子的滑门，同时还有特别设计的餐具、陶瓷及床上用品"),
+     ("houseboat", "而那艘现代船屋则运用流线型元素设计了一个圆形的房间，这个有着奢华窗户的房间在外甲板上环绕出了一个舒适的居住空间")],
+    "建筑师身份与设计照录。", [], []),
+
+ PK("art-deco-india-furniture", "term", "style", "印度艺术装饰风格家具", "Art Deco Furniture in India", T11,
+    "一战后孟买兴起、由英国家具公司推动的艺术装饰风格现代住宅与家具。",
+    "Art Deco modern residences and furniture in Bombay promoted by British firms after World War I.",
+    [("context", "一战之后，中产阶级虽然在总人口中仍然仅占很少的比例，但他们的数量却有了显著的提高，他们推动了如家具、灯具这类廉价的大批量产品在市场上的发展"),
+     ("bombay", "在上个世纪20年代末期，孟买兴建了许多有着艺术装饰风格的现代住宅"),
+     ("firms", "常驻印度的英国家具公司，如约翰·罗伯特有限公司（John Roberts & Co.）、麦肯齐（McKenzie's）以及威廉·杰克斯有限公司（William Jacks & Co.）都大力推动了艺术装饰风格家具进入新住宅的步伐"),
+     ("exhibition", "1937年，在“孟买梦想家居展览会”上也展出了这些与英国同步发")],
+    "末句续行缺失照录不补写。", [], []),
+]

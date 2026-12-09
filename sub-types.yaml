@@ -64,8 +64,8 @@ types:
       monograph=专著（《考工记》按原文作「已知最早的官营手工业文献」）；manifesto 仅草稿卡。
 
   institution:
-    allowed: [design_school, professional_association, studio, gallery, company, art_school, manufacturer, publisher]
-    note: 两个值当前都只有草稿卡（现代设计章节），随该章核实时再确认；本章无 institution 真实卡。
+    allowed: [design_school, professional_association, studio, gallery, company, art_school, manufacturer, publisher, research_institute]
+    note: 两个值当前都只有草稿卡（现代设计章节），随该章核实时再确认；本章无 institution 真实卡。2026-12-09：第36章语料出现工业艺术研究所（IARI）与东京大学航空实验室/横须贺海军航空技术厂，两类均为研究机构，补入 research_institute（现有 2 张真实卡）。
 
   event:
     allowed: [founding, fair, exhibition, movement_milestone, other]

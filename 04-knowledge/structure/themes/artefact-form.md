@@ -6,6 +6,23 @@ code: T5
 dimension: objects-systems-design
 status: proposed
 topics:
+  - ../topics/korean-industry-enterprise.md
+  - ../topics/asia-express-train.md
+  - ../topics/new-mingei.md
+  - ../topics/sharp-radio-hayakawa.md
+  - ../topics/japanese-home-life-reform.md
+  - ../topics/keiji-kobo.md
+  - ../topics/japanese-furniture-reform.md
+  - ../topics/japan-noten-exhibition.md
+  - ../topics/qipai-modern-dress.md
+  - ../topics/shanghai-department-stores.md
+  - ../topics/china-consumer-goods-industry.md
+  - ../topics/urban-transport-rickshaw-sampan.md
+  - ../topics/hong-kong-manufacturing.md
+  - ../topics/gandhi-charkha.md
+  - ../topics/art-deco-india-furniture.md
+  - ../topics/manik-bagh-palace.md
+  - ../topics/european-luxury-india-market.md
   - ../topics/johannesburg-empire-exhibition.md
   - ../topics/rava-colonial-design.md
   - ../topics/tripoli-trade-fair.md
@@ -167,3 +184,9 @@ topics:
 **第 32 章增补**：接入 [turkey-state-exhibitions-consumption](../topics/turkey-state-exhibitions-consumption.md)、[levant-fair-zionist-exhibitions](../topics/levant-fair-zionist-exhibitions.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 33 章增补**：接入 [tripoli-trade-fair](../topics/tripoli-trade-fair.md)、[rava-colonial-design](../topics/rava-colonial-design.md)、[johannesburg-empire-exhibition](../topics/johannesburg-empire-exhibition.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 34 章增补**：接入 [european-luxury-india-market](../topics/european-luxury-india-market.md)、[manik-bagh-palace](../topics/manik-bagh-palace.md)、[art-deco-india-furniture](../topics/art-deco-india-furniture.md)、[gandhi-charkha](../topics/gandhi-charkha.md)、[hong-kong-manufacturing](../topics/hong-kong-manufacturing.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 35 章增补**：接入 [urban-transport-rickshaw-sampan](../topics/urban-transport-rickshaw-sampan.md)、[china-consumer-goods-industry](../topics/china-consumer-goods-industry.md)、[shanghai-department-stores](../topics/shanghai-department-stores.md)、[qipai-modern-dress](../topics/qipai-modern-dress.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 36 章增补**：接入 [japan-noten-exhibition](../topics/japan-noten-exhibition.md)、[japanese-furniture-reform](../topics/japanese-furniture-reform.md)、[keiji-kobo](../topics/keiji-kobo.md)、[japanese-home-life-reform](../topics/japanese-home-life-reform.md)、[sharp-radio-hayakawa](../topics/sharp-radio-hayakawa.md)、[new-mingei](../topics/new-mingei.md)、[asia-express-train](../topics/asia-express-train.md)、[korean-industry-enterprise](../topics/korean-industry-enterprise.md)；新话题按来源分卡，不合并既有章节内容。

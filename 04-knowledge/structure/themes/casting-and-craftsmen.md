@@ -6,6 +6,16 @@ code: T4
 dimension: materials-craft-manufacture
 status: proposed
 topics:
+  - ../topics/taiwan-craft-movement.md
+  - ../topics/mingei-craft-works.md
+  - ../topics/iari-institute.md
+  - ../topics/namiki-pilot-pen.md
+  - ../topics/french-influence-japan-craft.md
+  - ../topics/siam-craft-revival.md
+  - ../topics/handicraft-dominant-production.md
+  - ../topics/havell-art-education.md
+  - ../topics/railway-retail-cart.md
+  - ../topics/indian-handicraft-role.md
   - ../topics/cape-furniture-silverware.md
   - ../topics/zulu-handicrafts.md
   - ../topics/dube-ohange-institute.md
@@ -151,3 +161,9 @@ topics:
 **第 32 章增补**：接入 [ottoman-carpet-export-industry](../topics/ottoman-carpet-export-industry.md)、[turkey-modern-furniture-kitchen](../topics/turkey-modern-furniture-kitchen.md)、[iraq-crafts-shipbuilding-oil](../topics/iraq-crafts-shipbuilding-oil.md)、[transjordan-crafts-school](../topics/transjordan-crafts-school.md)、[bezalel-jewish-style-crafts](../topics/bezalel-jewish-style-crafts.md)、[ashbee-arab-crafts-jerusalem](../topics/ashbee-arab-crafts-jerusalem.md)、[palestine-arab-craftsmen-badran](../topics/palestine-arab-craftsmen-badran.md)、[arabia-yemen-shipbuilding-crafts](../topics/arabia-yemen-shipbuilding-crafts.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 33 章增补**：接入 [east-west-africa-handicrafts](../topics/east-west-africa-handicrafts.md)、[nupe-handicraft-bida](../topics/nupe-handicraft-bida.md)、[indian-artisans-east-africa](../topics/indian-artisans-east-africa.md)、[african-blacksmithing-boatbuilding](../topics/african-blacksmithing-boatbuilding.md)、[african-handcraft-schools](../topics/african-handcraft-schools.md)、[jonnart-algeria-crafts](../topics/jonnart-algeria-crafts.md)、[ricard-moroccan-carpets](../topics/ricard-moroccan-carpets.md)、[moroccan-vocational-schools](../topics/moroccan-vocational-schools.md)、[libyan-indigenous-art-office](../topics/libyan-indigenous-art-office.md)、[balbo-muslim-art-school](../topics/balbo-muslim-art-school.md)、[dube-ohange-institute](../topics/dube-ohange-institute.md)、[zulu-handicrafts](../topics/zulu-handicrafts.md)、[cape-furniture-silverware](../topics/cape-furniture-silverware.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 34 章增补**：接入 [indian-handicraft-role](../topics/indian-handicraft-role.md)、[railway-retail-cart](../topics/railway-retail-cart.md)、[havell-art-education](../topics/havell-art-education.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 35 章增补**：接入 [handicraft-dominant-production](../topics/handicraft-dominant-production.md)、[siam-craft-revival](../topics/siam-craft-revival.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 36 章增补**：接入 [french-influence-japan-craft](../topics/french-influence-japan-craft.md)、[namiki-pilot-pen](../topics/namiki-pilot-pen.md)、[iari-institute](../topics/iari-institute.md)、[mingei-craft-works](../topics/mingei-craft-works.md)、[taiwan-craft-movement](../topics/taiwan-craft-movement.md)；新话题按来源分卡，不合并既有章节内容。

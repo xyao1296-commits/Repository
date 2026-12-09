@@ -6,6 +6,51 @@ code: T1
 dimension: visual-information-symbols
 status: proposed
 topics:
+  - ../topics/korean-press-publishing.md
+  - ../topics/taiwan-graphic-design-exhibitions.md
+  - ../topics/nihon-magazine-studio.md
+  - ../topics/photography-japan-advertising.md
+  - ../topics/proletarian-art-japan.md
+  - ../topics/mavo-group.md
+  - ../topics/film-poster-japan.md
+  - ../topics/shiseido-graphic-design.md
+  - ../topics/bijin-ga-poster.md
+  - ../topics/tokyo-puck-comics.md
+  - ../topics/japan-printing-typography.md
+  - ../topics/art-deco-japan-mitsukoshi.md
+  - ../topics/mukei-group.md
+  - ../topics/siamese-graphic-design.md
+  - ../topics/woodcut-movement-luxun.md
+  - ../topics/shanghai-manga-society.md
+  - ../topics/chinese-typeface-modernization.md
+  - ../topics/qian-jun-tao-designer.md
+  - ../topics/tao-yuanqing-chen-zhifo-covers.md
+  - ../topics/lu-xun-book-design.md
+  - ../topics/pictorial-constructivism-ark.md
+  - ../topics/liangyou-pictorial.md
+  - ../topics/true-record-pictorial.md
+  - ../topics/shanghai-publishing-industry.md
+  - ../topics/xie-zhiguang-newspaper-ad.md
+  - ../topics/huang-chuju-human-elixir.md
+  - ../topics/hang-zhiying-studio.md
+  - ../topics/commercial-press-calendar.md
+  - ../topics/nanyang-brothers-tobacco.md
+  - ../topics/zheng-mantuo-rub-paint.md
+  - ../topics/zhou-muqiao-calendar.md
+  - ../topics/bat-art-department.md
+  - ../topics/yuefenpai-calendar-poster.md
+  - ../topics/kwan-wai-nung-calendar.md
+  - ../topics/aw-boon-haw-tiger-balm.md
+  - ../topics/art-deco-indian-film-posters.md
+  - ../topics/bide-viswanathan.md
+  - ../topics/indian-film-advertising.md
+  - ../topics/indian-state-railway-posters.md
+  - ../topics/dhurandhar-advertising.md
+  - ../topics/foreign-brands-india-campaign.md
+  - ../topics/kali-cigarette-calendar.md
+  - ../topics/indian-advertising-religion.md
+  - ../topics/modern-review-journal.md
+  - ../topics/indian-print-culture.md
   - ../topics/european-ads-african-images.md
   - ../topics/orientalism-north-africa-poster.md
   - ../topics/colonial-tourism-posters.md
@@ -319,3 +364,9 @@ topics:
 **第 32 章增补**：接入 [turkish-language-latin-alphabet](../topics/turkish-language-latin-alphabet.md)、[turkey-graphic-design-national-image](../topics/turkey-graphic-design-national-image.md)、[ihap-hulusi-gorey-commercial-art](../topics/ihap-hulusi-gorey-commercial-art.md)、[turkey-magazines-publishing](../topics/turkey-magazines-publishing.md)、[egypt-department-stores-consumer-culture](../topics/egypt-department-stores-consumer-culture.md)、[egypt-arabic-printing-calligraphy](../topics/egypt-arabic-printing-calligraphy.md)、[egypt-press-magazines-books](../topics/egypt-press-magazines-books.md)、[egypt-advertising-agencies](../topics/egypt-advertising-agencies.md)、[egypt-film-posters](../topics/egypt-film-posters.md)、[egypt-tourism-posters](../topics/egypt-tourism-posters.md)、[palestine-arabic-printing-culture](../topics/palestine-arabic-printing-culture.md)、[palestine-zionist-graphic-biblical-style](../topics/palestine-zionist-graphic-biblical-style.md)、[tel-aviv-commercial-graphic-design](../topics/tel-aviv-commercial-graphic-design.md)、[tel-aviv-film-posters](../topics/tel-aviv-film-posters.md)、[hebrew-typography-modernization](../topics/hebrew-typography-modernization.md)、[lebanon-printing-publishing](../topics/lebanon-printing-publishing.md)、[syria-lebanon-magazines-advertising](../topics/syria-lebanon-magazines-advertising.md)、[syria-lebanon-tourism-posters](../topics/syria-lebanon-tourism-posters.md)、[iran-printing-publishing](../topics/iran-printing-publishing.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 33 章增补**：接入 [african-printing-mission-press](../topics/african-printing-mission-press.md)、[ethiopian-printing-menelik](../topics/ethiopian-printing-menelik.md)、[african-syllabaries](../topics/african-syllabaries.md)、[bamum-script-njoya](../topics/bamum-script-njoya.md)、[black-press-south-africa](../topics/black-press-south-africa.md)、[bantu-world-newspaper](../topics/bantu-world-newspaper.md)、[african-trademarks-labels](../topics/african-trademarks-labels.md)、[colonial-tourism-posters](../topics/colonial-tourism-posters.md)、[orientalism-north-africa-poster](../topics/orientalism-north-africa-poster.md)、[european-ads-african-images](../topics/european-ads-african-images.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 34 章增补**：接入 [indian-print-culture](../topics/indian-print-culture.md)、[modern-review-journal](../topics/modern-review-journal.md)、[indian-advertising-religion](../topics/indian-advertising-religion.md)、[kali-cigarette-calendar](../topics/kali-cigarette-calendar.md)、[foreign-brands-india-campaign](../topics/foreign-brands-india-campaign.md)、[dhurandhar-advertising](../topics/dhurandhar-advertising.md)、[indian-state-railway-posters](../topics/indian-state-railway-posters.md)、[indian-film-advertising](../topics/indian-film-advertising.md)、[bide-viswanathan](../topics/bide-viswanathan.md)、[art-deco-indian-film-posters](../topics/art-deco-indian-film-posters.md)、[aw-boon-haw-tiger-balm](../topics/aw-boon-haw-tiger-balm.md)、[kwan-wai-nung-calendar](../topics/kwan-wai-nung-calendar.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 35 章增补**：接入 [yuefenpai-calendar-poster](../topics/yuefenpai-calendar-poster.md)、[bat-art-department](../topics/bat-art-department.md)、[zhou-muqiao-calendar](../topics/zhou-muqiao-calendar.md)、[zheng-mantuo-rub-paint](../topics/zheng-mantuo-rub-paint.md)、[nanyang-brothers-tobacco](../topics/nanyang-brothers-tobacco.md)、[commercial-press-calendar](../topics/commercial-press-calendar.md)、[hang-zhiying-studio](../topics/hang-zhiying-studio.md)、[huang-chuju-human-elixir](../topics/huang-chuju-human-elixir.md)、[xie-zhiguang-newspaper-ad](../topics/xie-zhiguang-newspaper-ad.md)、[shanghai-publishing-industry](../topics/shanghai-publishing-industry.md)、[true-record-pictorial](../topics/true-record-pictorial.md)、[liangyou-pictorial](../topics/liangyou-pictorial.md)、[pictorial-constructivism-ark](../topics/pictorial-constructivism-ark.md)、[lu-xun-book-design](../topics/lu-xun-book-design.md)、[tao-yuanqing-chen-zhifo-covers](../topics/tao-yuanqing-chen-zhifo-covers.md)、[qian-jun-tao-designer](../topics/qian-jun-tao-designer.md)、[chinese-typeface-modernization](../topics/chinese-typeface-modernization.md)、[shanghai-manga-society](../topics/shanghai-manga-society.md)、[woodcut-movement-luxun](../topics/woodcut-movement-luxun.md)、[siamese-graphic-design](../topics/siamese-graphic-design.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 36 章增补**：接入 [mukei-group](../topics/mukei-group.md)、[art-deco-japan-mitsukoshi](../topics/art-deco-japan-mitsukoshi.md)、[japan-printing-typography](../topics/japan-printing-typography.md)、[tokyo-puck-comics](../topics/tokyo-puck-comics.md)、[bijin-ga-poster](../topics/bijin-ga-poster.md)、[shiseido-graphic-design](../topics/shiseido-graphic-design.md)、[film-poster-japan](../topics/film-poster-japan.md)、[mavo-group](../topics/mavo-group.md)、[proletarian-art-japan](../topics/proletarian-art-japan.md)、[photography-japan-advertising](../topics/photography-japan-advertising.md)、[nihon-magazine-studio](../topics/nihon-magazine-studio.md)、[taiwan-graphic-design-exhibitions](../topics/taiwan-graphic-design-exhibitions.md)、[korean-press-publishing](../topics/korean-press-publishing.md)；新话题按来源分卡，不合并既有章节内容。

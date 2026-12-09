@@ -1,0 +1,18 @@
+---
+title: 旗袍与中西融合
+name_en: "The Qipao and Chinese-Western Hybridity"
+node_type: topic
+dimension: objects-systems-design
+status: proposed
+---
+
+# 旗袍与中西融合
+
+**研究问题**：旗袍如何体现中国传统意象与西方现代性的交融？
+
+**成员 KU**（第 35 章新入）：
+- [旗袍](../../units/works/qipai-modern-dress.md)（摩登上海）
+
+**边界**：本 Topic 只收第 35 章对应叙述；同主题的其他章节内容仍留在各自 Topic，按来源分卡不合并。
+
+**来源**：`02-sources/design-history-textbook/ch35-asia-china-siam-1900-1939.md`。全部成员为 `source_backed`、单来源、`confidence: medium`。

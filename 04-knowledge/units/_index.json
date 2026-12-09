@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-09",
-  "count": 3692,
-  "source_backed": 3680,
+  "count": 3928,
+  "source_backed": 3916,
   "draft": 12,
   "cards": [
     {
@@ -1361,6 +1361,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/aw-boon-haw.md",
+      "type": "person",
+      "title": "胡文虎",
+      "name_en": "Aw Boon Haw",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "aw-boon-haw-tiger-balm"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/axel-salto-ch26.md",
       "type": "person",
       "title": "阿克塞尔·索尔托",
@@ -1382,6 +1394,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "sweden-industrial-products"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/balaram-gandhi-symbolism.md",
+      "type": "person",
+      "title": "S. 巴拉拉姆",
+      "name_en": "S. Balaram",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "gandhi-symbolism-balaram"
       ]
     },
     {
@@ -1709,6 +1733,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/bide-viswanathan.md",
+      "type": "person",
+      "title": "拜德·维斯瓦纳坦",
+      "name_en": "Bide Viswanathan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bide-viswanathan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/blamire-young.md",
       "type": "person",
       "title": "布拉迈尔·杨",
@@ -1913,6 +1949,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/bruno-taut-japan.md",
+      "type": "person",
+      "title": "布鲁诺·陶特在日本",
+      "name_en": "Bruno Taut in Japan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "bruno-taut-japan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/burliuk.md",
       "type": "person",
       "title": "大卫·波里克",
@@ -1970,6 +2018,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "london-transport-design-system"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/cai-yuanpei-art-education.md",
+      "type": "person",
+      "title": "蔡元培",
+      "name_en": "Cai Yuanpei",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "cai-yuanpei-art-education"
       ]
     },
     {
@@ -2489,6 +2549,42 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/chatterton-madras-industry.md",
+      "type": "person",
+      "title": "阿尔弗雷德·查特顿",
+      "name_en": "Alfred Chatterton",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "chatterton-madras-industry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/chen-zhifo-design.md",
+      "type": "person",
+      "title": "陈之佛",
+      "name_en": "Chen Zhifo",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "qian-jun-tao-designer"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/chiang-kai-shek-nanjing-decade.md",
+      "type": "person",
+      "title": "蒋介石与南京十年",
+      "name_en": "Chiang Kai-shek and the Nanjing Decade",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "sun-yat-sen-revolution"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/chiattone-marchi.md",
       "type": "person",
       "title": "马里奥·奇通与弗吉尔奥·马奇",
@@ -2669,6 +2765,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/coomaraswamy-indian-craftsman.md",
+      "type": "person",
+      "title": "阿南达·库马拉斯瓦米",
+      "name_en": "Ananda Kentish Coomaraswamy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "coomaraswamy-indian-craftsman"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/cor-van-eestereen-ch22.md",
       "type": "person",
       "title": "考·范·伊斯特伦",
@@ -2705,6 +2813,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/curzon-commerce-industry.md",
+      "type": "person",
+      "title": "柯曾爵士",
+      "name_en": "Lord Curzon",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "british-industrial-policy-india"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/cyrus-mccormick.md",
       "type": "person",
       "title": "赛勒斯·麦考密克",
@@ -2714,6 +2834,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "american-machines"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/d-g-pradhan.md",
+      "type": "person",
+      "title": "D.G.普拉丹",
+      "name_en": "D. G. Pradhan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "art-deco-indian-film-posters"
       ]
     },
     {
@@ -2906,6 +3038,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "orphism-calligramme"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/dhurandhar-advertising.md",
+      "type": "person",
+      "title": "莫哈带·杜兰代",
+      "name_en": "Mahadev Vishwanath Dhurandhar",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "dhurandhar-advertising"
       ]
     },
     {
@@ -3146,6 +3290,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "us-industrial-design-origins"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/eckart-muthesius.md",
+      "type": "person",
+      "title": "埃卡特·穆特修斯",
+      "name_en": "Eckart Muthesius",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "manik-bagh-palace"
       ]
     },
     {
@@ -4049,6 +4205,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/feng-zikai-cartoon.md",
+      "type": "person",
+      "title": "丰子恺",
+      "name_en": "Feng Zikai",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "shanghai-manga-society"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/ferdinand-champenois.md",
       "type": "person",
       "title": "费迪南·香槟",
@@ -4673,6 +4841,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/gandhi-khadi-politics.md",
+      "type": "person",
+      "title": "莫罕达斯·甘地",
+      "name_en": "Mohandas Gandhi",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "gandhi-khadi-politics"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/garrett-morgan.md",
       "type": "person",
       "title": "加勒特·摩根",
@@ -5213,6 +5393,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/ghanshyamdas-birla.md",
+      "type": "person",
+      "title": "甘西亚德斯·柏拉",
+      "name_en": "Ghanshyamdas Birla",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "indian-industrial-entrepreneurs"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/giacomo-balla-ch27.md",
       "type": "person",
       "title": "贾科莫·巴拉",
@@ -5306,6 +5498,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "italy-fascist-exhibitions"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/godwin-dresser-japan.md",
+      "type": "person",
+      "title": "戈德温与德雷瑟",
+      "name_en": "E. W. Godwin and Christopher Dresser",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-export-strategy"
       ]
     },
     {
@@ -5837,6 +6041,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/hani-motoko-womens-guide.md",
+      "type": "person",
+      "title": "羽仁元子与《女性指南》",
+      "name_en": "Hani Motoko and Women's Guide",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japanese-home-life-reform"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/hannah-hoch-ch21.md",
       "type": "person",
       "title": "汉娜·霍克",
@@ -6029,6 +6245,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/hara-hiromu-japanese-photography.md",
+      "type": "person",
+      "title": "原村弘与现代摄影",
+      "name_en": "Hara Hiromu and Modern Photography",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "photography-japan-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/harald-aars-ch26.md",
       "type": "person",
       "title": "哈拉尔德·阿尔斯",
@@ -6113,6 +6341,42 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/havell-art-education.md",
+      "type": "person",
+      "title": "E. B. 哈弗尔",
+      "name_en": "E. B. Havell",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "havell-art-education"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/hayakawa-tokuji-sharp.md",
+      "type": "person",
+      "title": "早川德次与夏普收音机",
+      "name_en": "Hayakawa Tokuji and Sharp Radios",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "sharp-radio-hayakawa"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/hayashi-kohei-interior.md",
+      "type": "person",
+      "title": "草井由一",
+      "name_en": "Hayashi Kohei",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japanese-home-life-reform"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/heckel.md",
       "type": "person",
       "title": "埃里希·黑克尔",
@@ -6170,6 +6434,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "uam-and-werkbund-1930"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/hem-wetchakon-illustrator.md",
+      "type": "person",
+      "title": "亨·维察孔",
+      "name_en": "Hem Wetchakon",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "siamese-graphic-design"
       ]
     },
     {
@@ -6773,6 +7049,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/horino-masao-tokyo-character.md",
+      "type": "person",
+      "title": "掘野正雄与《东京特色》",
+      "name_en": "Horino Masao and Tokyo Character",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "photography-japan-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/howard-chandler-christie.md",
       "type": "person",
       "title": "霍华德·钱德勒·克里斯蒂",
@@ -6782,6 +7070,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "wwi-american-posters"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/huang-chuju-human-elixir.md",
+      "type": "person",
+      "title": "黄楚九",
+      "name_en": "Huang Chiuju",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "huang-chuju-human-elixir"
       ]
     },
     {
@@ -6998,6 +7298,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "chile-poster-golden-age"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/itaya-hazan-fukuchi-mataichi.md",
+      "type": "person",
+      "title": "板古波山与福田正一",
+      "name_en": "Itaya Hazan and Fukuchi Mataichi",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "french-influence-japan-craft"
       ]
     },
     {
@@ -7322,6 +7634,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "india-design-education"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/jamshetji-tata.md",
+      "type": "person",
+      "title": "贾姆谢特吉·塔塔",
+      "name_en": "Jamshetji Nusserwanji Tata",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "tata-steel-company"
       ]
     },
     {
@@ -8621,6 +8945,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/kamekura-yusaku-montage.md",
+      "type": "person",
+      "title": "龟仓雄策与蒙太奇海报",
+      "name_en": "Kamekura Yusaku and Photomontage Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "nihon-magazine-studio"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/kamensky.md",
       "type": "person",
       "title": "瓦西里·卡门斯基",
@@ -8945,6 +9281,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/kono-takashi-shochiku.md",
+      "type": "person",
+      "title": "河野贵至与松竹海报",
+      "name_en": "Kono Takashi and Shochiku Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "film-poster-japan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/konstantin-yuon.md",
       "type": "person",
       "title": "康斯坦丁·耶昂",
@@ -9002,6 +9350,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "german-constructivism-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/kwan-wai-nung.md",
+      "type": "person",
+      "title": "关蕙农",
+      "name_en": "Kwan Wai Nung",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "kwan-wai-nung-calendar"
       ]
     },
     {
@@ -9329,6 +9689,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/li-shutong-commercial-art.md",
+      "type": "person",
+      "title": "李叔同",
+      "name_en": "Li Shutong",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "qian-jun-tao-designer"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/lilly-reich-ch21.md",
       "type": "person",
       "title": "丽丽·莱许",
@@ -9338,6 +9710,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "bauhaus-meyer-mies"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/lin-fengmian-national-academy.md",
+      "type": "person",
+      "title": "林风眠",
+      "name_en": "Lin Fengmian",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "lin-fengmian-national-academy"
       ]
     },
     {
@@ -9362,6 +9746,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "finland-furniture-stockmann"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/liu-haisu-shanghai-art.md",
+      "type": "person",
+      "title": "刘海粟",
+      "name_en": "Liu Haisu",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "liu-haisu-shanghai-art"
       ]
     },
     {
@@ -9617,6 +10013,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/lu-xun-book-design.md",
+      "type": "person",
+      "title": "鲁迅",
+      "name_en": "Lu Xun",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "lu-xun-book-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/luce-poetic-types.md",
       "type": "person",
       "title": "路易斯·勒内·吕斯与诗歌体",
@@ -9809,6 +10217,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/m-r-acharekar.md",
+      "type": "person",
+      "title": "M.R.阿奇卡尔",
+      "name_en": "M. R. Acharekar",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "art-deco-indian-film-posters"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/macdonald-gill-ch23.md",
       "type": "person",
       "title": "唐纳德·吉尔",
@@ -9890,6 +10310,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "china-print-publishing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/makino-nobuaki-proposal.md",
+      "type": "person",
+      "title": "牧野伸显与工业品提案",
+      "name_en": "Makino Nobuaki and the Industrial Goods Proposal",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-export-strategy"
       ]
     },
     {
@@ -10913,6 +11345,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/moriya-nobuo.md",
+      "type": "person",
+      "title": "森谷延雄",
+      "name_en": "Moriya Nobuo",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japanese-furniture-reform"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/morris-fuller-benton-ch28.md",
       "type": "person",
       "title": "莫里斯·富勒·本顿",
@@ -11222,6 +11666,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "belgium-art-nouveau"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/ogure-joichi.md",
+      "type": "person",
+      "title": "小暮穰一",
+      "name_en": "Ogure Joichi",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japanese-furniture-reform"
       ]
     },
     {
@@ -12293,6 +12749,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/prince-naris-design.md",
+      "type": "person",
+      "title": "拉利斯王子",
+      "name_en": "Prince Naris",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "siamese-graphic-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/privat-livemont.md",
       "type": "person",
       "title": "普瑞沃特·利弗曼特",
@@ -12314,6 +12782,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "ricard-moroccan-carpets"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/qian-jun-tao-designer.md",
+      "type": "person",
+      "title": "钱君匋",
+      "name_en": "Qian Juntao",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "qian-jun-tao-designer"
       ]
     },
     {
@@ -12386,6 +12866,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "art-nouveau-abroad"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/rama-vi-craft-revival.md",
+      "type": "person",
+      "title": "拉玛六世国王",
+      "name_en": "King Vajiravudh (Rama VI)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "siam-craft-revival"
       ]
     },
     {
@@ -12485,6 +12977,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/ravi-varma-advertising.md",
+      "type": "person",
+      "title": "拉维·瓦尔马",
+      "name_en": "Ravi Varma",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "dhurandhar-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/ravi-varma.md",
       "type": "person",
       "title": "拉亚·拉维·瓦尔玛",
@@ -12506,6 +13010,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "olivetti-typewriter"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/rawski-engineering-industry.md",
+      "type": "person",
+      "title": "托马斯·罗斯基",
+      "name_en": "Tomas Rawski",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "shanghai-engineering-industry"
       ]
     },
     {
@@ -13109,6 +13625,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/sakakura-junzo-japan-pavilion.md",
+      "type": "person",
+      "title": "坂仓准三与巴黎日本馆",
+      "name_en": "Sakakura Junzo and the Japanese Pavilion in Paris",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "bauhaus-reception-japan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/samir-amin-peripheral-capitalism.md",
       "type": "person",
       "title": "萨米尔·阿明",
@@ -13154,6 +13682,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "hungary-bauhaus-muhely"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/saneh-khlaikhluan-covers.md",
+      "type": "person",
+      "title": "萨尼赫·克莱克鲁安",
+      "name_en": "Saneh Khlaikhlu'an",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "siamese-graphic-design"
       ]
     },
     {
@@ -13370,6 +13910,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "italy-commercial-graphic"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/siam-chulalongkorn-reform.md",
+      "type": "person",
+      "title": "朱拉隆功国王",
+      "name_en": "King Chulalongkorn",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "siam-craft-revival"
       ]
     },
     {
@@ -13661,6 +14213,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/sun-yat-sen-revolution.md",
+      "type": "person",
+      "title": "孙中山",
+      "name_en": "Sun Yat-sen",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "sun-yat-sen-revolution"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/susie-cooper-ch23.md",
       "type": "person",
       "title": "苏西·库珀",
@@ -13766,6 +14330,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "poland-poster-commercial"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/tao-yuanqing-chen-zhifo-covers.md",
+      "type": "person",
+      "title": "陶元庆",
+      "name_en": "Tao Yuanqing",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tao-yuanqing-chen-zhifo-covers"
       ]
     },
     {
@@ -14141,6 +14717,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/tsuda-shinobu.md",
+      "type": "person",
+      "title": "津田信夫",
+      "name_en": "Tsuda Shinobu",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "mukei-group"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/tullio-obisola-ch27.md",
       "type": "person",
       "title": "图立诺·D.奥比索拉",
@@ -14294,6 +14882,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "greece-politics-industrialisation"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/vera-anstey.md",
+      "type": "person",
+      "title": "维拉·安斯蒂",
+      "name_en": "Vera Anstey",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "india-industrial-commission"
       ]
     },
     {
@@ -14546,6 +15146,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "british-automobile-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/walchand-hirachand.md",
+      "type": "person",
+      "title": "赛斯·沃尔昌德·海拉昌德",
+      "name_en": "Seth Walchand Hirachand",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "indian-industrial-entrepreneurs"
       ]
     },
     {
@@ -14979,6 +15591,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/william-gamble-song-type.md",
+      "type": "person",
+      "title": "威廉·姜别利",
+      "name_en": "William Gamble",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "chinese-typeface-modernization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/william-lethaby-ch23.md",
       "type": "person",
       "title": "威廉姆·莱瑟比",
@@ -15205,6 +15829,66 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/xie-zhiguang-tk-zia.md",
+      "type": "person",
+      "title": "谢之光",
+      "name_en": "Xie Zhiguang",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "xie-zhiguang-newspaper-ad"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/yamamoto-ding-craft-strategy.md",
+      "type": "person",
+      "title": "山本鼎的台湾工艺策略",
+      "name_en": "Yamamoto Ding's Taiwan Craft Strategy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "taiwan-craft-movement"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/yamasei-tokugoro-ads.md",
+      "type": "person",
+      "title": "山明清贵与资生堂广告",
+      "name_en": "Yamasei Tokugoro's Shiseido Ads",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "shiseido-graphic-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/yanagi-soetsu-mingei.md",
+      "type": "person",
+      "title": "柳宗悦与民艺理论",
+      "name_en": "Yanagi Soetsu and Mingei Theory",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "yanagi-mingei-theory"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/yanase-masamu-proletarian-posters.md",
+      "type": "person",
+      "title": "柳濑正梦无产阶级海报",
+      "name_en": "Yanase Masamu's Proletarian Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "proletarian-art-japan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/yaqub-sanu.md",
       "type": "person",
       "title": "雅库布·萨努",
@@ -15214,6 +15898,30 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "ottoman-print-calligraphy"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/yen-shui-long-crafts.md",
+      "type": "person",
+      "title": "颜水龙与南亚手工艺协会",
+      "name_en": "Yen Shui-long and the South Asia Handicraft Association",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "taiwan-craft-movement"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/yoshino-shinji-rationalization.md",
+      "type": "person",
+      "title": "吉野信次与工业合理化",
+      "name_en": "Yoshino Shinji and Industrial Rationalization",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-industrial-rationalization"
       ]
     },
     {
@@ -15262,6 +15970,42 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "wwi-airships"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/zhang-guangyu-commercial-art.md",
+      "type": "person",
+      "title": "张光宇",
+      "name_en": "Zhang Guangyu",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "shanghai-manga-society"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/zheng-mantuo-rub-paint.md",
+      "type": "person",
+      "title": "郑曼陀",
+      "name_en": "Zheng Mantuo",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "zheng-mantuo-rub-paint"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/zhou-muqiao-calendar.md",
+      "type": "person",
+      "title": "周慕桥",
+      "name_en": "Zhou Muqiao",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "zhou-muqiao-calendar"
       ]
     },
     {
@@ -15442,6 +16186,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "argentina-import-substitution-industry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/aluminium-india-company.md",
+      "type": "institution",
+      "title": "印度铝制品公司",
+      "name_en": "Indian Aluminium Company",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "chatterton-madras-industry"
       ]
     },
     {
@@ -15958,6 +16714,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "british-industrial-design-survey"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/bat-art-department.md",
+      "type": "institution",
+      "title": "英美烟草艺术部",
+      "name_en": "BAT Art Department",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bat-art-department"
       ]
     },
     {
@@ -16583,6 +17351,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/central-weaving-institute.md",
+      "type": "institution",
+      "title": "中央纺织学院",
+      "name_en": "Central Weaving Institute",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "flying-shuttle-loom"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/century-guild.md",
       "type": "institution",
       "title": "世纪行会（Century Guild，1882—1888）",
@@ -16796,6 +17576,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "colombia-coffee-economy-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/commercial-press-calendar.md",
+      "type": "institution",
+      "title": "商务印书馆",
+      "name_en": "Commercial Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "commercial-press-calendar"
       ]
     },
     {
@@ -18225,6 +19017,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/great-world-entertainment.md",
+      "type": "institution",
+      "title": "大世界",
+      "name_en": "Great World",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "huang-chuju-human-elixir"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/grip-ltd.md",
       "type": "institution",
       "title": "格里普有限公司",
@@ -18333,6 +19137,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/hang-zhiying-studio.md",
+      "type": "institution",
+      "title": "杭穉英工作室",
+      "name_en": "Hang Zhiying Studio",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "hang-zhiying-studio"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/harper-and-brothers.md",
       "type": "institution",
       "title": "哈珀兄弟公司",
@@ -18414,6 +19230,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "american-furniture-craft"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/hindustan-aircraft.md",
+      "type": "institution",
+      "title": "印度斯坦飞机公司",
+      "name_en": "Hindustan Aircraft",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "hindustan-aircraft"
       ]
     },
     {
@@ -18585,6 +19413,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/hwaseng-department-store.md",
+      "type": "institution",
+      "title": "华生百货公司",
+      "name_en": "Hwaseng Department Store",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "korean-industry-enterprise"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/hylaeans.md",
       "type": "institution",
       "title": "「海琳斯」团体",
@@ -18594,6 +19434,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "russian-futurism-group-zaum"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/iari-institute.md",
+      "type": "institution",
+      "title": "工业艺术研究所",
+      "name_en": "Industrial Arts Research Institute (IARI)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "iari-institute"
       ]
     },
     {
@@ -18645,6 +19497,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/india-industrial-commission.md",
+      "type": "institution",
+      "title": "印度工业委员会",
+      "name_en": "India Industrial Commission",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "india-industrial-commission"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/indian-industrial-association.md",
       "type": "institution",
       "title": "印度工业协会",
@@ -18654,6 +19518,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "india-craft-nationalism"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/indian-industrial-conference.md",
+      "type": "institution",
+      "title": "印度工业会议",
+      "name_en": "Indian Industrial Conference",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "indian-nationalist-industry"
       ]
     },
     {
@@ -18885,6 +19761,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/jamshedpur-technical-institute.md",
+      "type": "institution",
+      "title": "詹谢普尔技术学院",
+      "name_en": "Jamshedpur Technical Institute",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "tata-steel-company"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/jan-nanahen-group.md",
+      "type": "institution",
+      "title": "七人帮",
+      "name_en": "The Seven (Shichinin no Kai)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "commercial-art-japan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/janus-presse.md",
       "type": "institution",
       "title": "杰纳斯出版社与德国私人出版社",
@@ -18894,6 +19794,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "german-lettering-book-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/japan-aviation-research.md",
+      "type": "institution",
+      "title": "日本航空研究机构",
+      "name_en": "Japanese Aviation Research Institutions",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-aviation-industry"
       ]
     },
     {
@@ -18918,6 +19830,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "japan-meiji-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/japan-nyukai-shipbuilding.md",
+      "type": "institution",
+      "title": "日本邮船会社",
+      "name_en": "Nippon Yusen Kaisha",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-shipbuilding"
       ]
     },
     {
@@ -18954,6 +19878,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "china-early-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/jj-school-of-art.md",
+      "type": "institution",
+      "title": "J.J.艺校",
+      "name_en": "J. J. School of Art",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "dhurandhar-advertising"
       ]
     },
     {
@@ -19005,6 +19941,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/kaneko-kinzasha-studio.md",
+      "type": "institution",
+      "title": "金瑞沙商业摄影工作室",
+      "name_en": "Kinzasha Commercial Photography Studio",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "photography-japan-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/karhula-ch26.md",
       "type": "institution",
       "title": "卡尔胡拉-伊塔拉玻璃厂",
@@ -19026,6 +19974,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "greek-advertising-commercial-art"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/keiji-kobo.md",
+      "type": "institution",
+      "title": "形而工坊",
+      "name_en": "Keiji Kobo",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "keiji-kobo"
       ]
     },
     {
@@ -19074,6 +20034,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "japan-design-education"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/korean-textile-industry.md",
+      "type": "institution",
+      "title": "韩国纺织企业",
+      "name_en": "Korean Textile Companies",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "korean-industry-enterprise"
       ]
     },
     {
@@ -19194,6 +20166,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "german-industry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/kwong-sang-hong.md",
+      "type": "institution",
+      "title": "广生行化妆品公司",
+      "name_en": "Kwong Sang Hong Cosmetics Company",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "kwan-wai-nung-calendar"
       ]
     },
     {
@@ -19797,6 +20781,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/mavo-group.md",
+      "type": "institution",
+      "title": "马沃",
+      "name_en": "Mavo",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "mavo-group"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/maxims-advertising-cav.md",
       "type": "institution",
       "title": "马克西姆斯广告公司",
@@ -19917,6 +20913,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/mingei-kobo-matsumoto.md",
+      "type": "institution",
+      "title": "松本健一设计工作室",
+      "name_en": "Matsumoto Ken'ichi's Design Studio",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "mingei-craft-works"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/ministry-of-propaganda-ch27.md",
       "type": "institution",
       "title": "大众启蒙和宣传部",
@@ -19998,6 +21006,30 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "african-printing-mission-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/mitsukoshi-early-furniture.md",
+      "type": "institution",
+      "title": "三越百货早期家具",
+      "name_en": "Mitsukoshi's Early Furniture",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japanese-home-life-reform"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/modern-woodcut-society.md",
+      "type": "institution",
+      "title": "现代版画会",
+      "name_en": "Modern Woodcut Society",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "woodcut-movement-luxun"
       ]
     },
     {
@@ -20085,6 +21117,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/mukei-group.md",
+      "type": "institution",
+      "title": "无相团体",
+      "name_en": "The Mukei Group",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "mukei-group"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/museum-of-modern-art-ch28.md",
       "type": "institution",
       "title": "现代艺术博物馆",
@@ -20121,6 +21165,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/nanyang-brothers-tobacco.md",
+      "type": "institution",
+      "title": "南洋兄弟烟草公司",
+      "name_en": "Nanyang Brothers Tobacco Company",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "nanyang-brothers-tobacco"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/nassjo-chair-factory.md",
       "type": "institution",
       "title": "奈舍制椅厂",
@@ -20142,6 +21198,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "australia-arts-and-crafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/national-products-association.md",
+      "type": "institution",
+      "title": "中华国货维持会",
+      "name_en": "National Products Association",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "national-products-association"
       ]
     },
     {
@@ -20250,6 +21318,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "denmark-industrial-products"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/nippon-studio-natori.md",
+      "type": "institution",
+      "title": "日本工作室",
+      "name_en": "Nippon Studio",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "nihon-magazine-studio"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/nissan-heavy-industry-manchuria.md",
+      "type": "institution",
+      "title": "尼桑重工业发展总公司",
+      "name_en": "Nissan Heavy Industries Development Corporation",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-manchuria-industry"
       ]
     },
     {
@@ -20466,6 +21558,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "ottoman-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/paisa-fund-glass-works.md",
+      "type": "institution",
+      "title": "派萨基金玻璃工坊",
+      "name_en": "The Paisa Fund Glass Works",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "paisa-fund-glass-works"
       ]
     },
     {
@@ -20889,6 +21993,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/rama-vii-art-school.md",
+      "type": "institution",
+      "title": "1933年暹罗艺术学校",
+      "name_en": "The 1933 Siamese Art School",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "siam-craft-revival"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/reklama-mechano-ch25.md",
       "type": "institution",
       "title": "广告机械师",
@@ -21081,6 +22197,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/sanyou-peach-blossom.md",
+      "type": "institution",
+      "title": "三友实业社桃花源陈列室",
+      "name_en": "Sanyou Company's Peach Blossom Stream Showroom",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "shanghai-department-stores"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/saxbo-ch26.md",
       "type": "institution",
       "title": "萨克斯博石器",
@@ -21189,6 +22317,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/seikatsu-kaizen-alliance.md",
+      "type": "institution",
+      "title": "生活方式促进同盟",
+      "name_en": "Lifestyle Improvement Alliance",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "seikatsu-kaizen-alliance"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/select-committee-arts-manufactures-1835.md",
       "type": "institution",
       "title": "艺术与制造特选委员会（1835）",
@@ -21273,6 +22413,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/shanghai-department-stores.md",
+      "type": "institution",
+      "title": "上海四大百货公司",
+      "name_en": "Shanghai's Four Great Department Stores",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "shanghai-department-stores"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/shanghai-manga-society.md",
+      "type": "institution",
+      "title": "上海漫画会",
+      "name_en": "Shanghai Manga Society",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "shanghai-manga-society"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/shell-ch23.md",
       "type": "institution",
       "title": "壳牌汽油公司",
@@ -21282,6 +22446,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "british-automobile-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/shin-kenchiku-kogei-gakuin.md",
+      "type": "institution",
+      "title": "新建筑工业艺术大学",
+      "name_en": "Shin-kenchiku-Kogei-Gakuin",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "bauhaus-reception-japan"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/shiseido-fukuhara-shinzo.md",
+      "type": "institution",
+      "title": "资生堂与福原信三",
+      "name_en": "Shiseido and Fukuhara Shinzo",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "shiseido-graphic-design"
       ]
     },
     {
@@ -21717,6 +22905,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/ta-lung-machinery-works.md",
+      "type": "institution",
+      "title": "大隆铁工厂",
+      "name_en": "Ta-lung Machinery Works",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "ta-lung-machinery-works"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/taito-oy-ch26.md",
       "type": "institution",
       "title": "塔伊托·奥伊",
@@ -21750,6 +22950,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "mexico-leftist-political-graphics-tgp"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/tata-steel-company.md",
+      "type": "institution",
+      "title": "塔塔钢铁公司",
+      "name_en": "Tata Iron and Steel Company (TISCO)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "tata-steel-company"
       ]
     },
     {
@@ -22305,6 +23517,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/warlord-arsenals.md",
+      "type": "institution",
+      "title": "军阀兵工厂",
+      "name_en": "Warlord Arsenals",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "warlord-arsenals"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/wartime-publicity-department.md",
       "type": "institution",
       "title": "英国战时宣传部",
@@ -22521,6 +23745,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/yan-an-luxun-academy.md",
+      "type": "institution",
+      "title": "延安鲁迅艺术文学院",
+      "name_en": "Yan'an Lu Xun Academy of Arts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "woodcut-movement-luxun"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/young-poster-studio.md",
       "type": "institution",
       "title": "杨的海报工作室",
@@ -22665,6 +23901,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/places/modern-shanghai-overview.md",
+      "type": "place",
+      "title": "摩登上海",
+      "name_en": "Modern Shanghai",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "modern-shanghai-overview"
+      ]
+    },
+    {
       "path": "04-knowledge/units/places/mohenjo-daro.md",
       "type": "place",
       "title": "摩亨佐达罗（Mohenjo-Daro）",
@@ -22722,6 +23970,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "siam-printing-publishing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/places/tolstoy-farm.md",
+      "type": "place",
+      "title": "托尔斯泰农场",
+      "name_en": "Tolstoy Farm",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "gandhi-khadi-politics"
       ]
     },
     {
@@ -23167,6 +24427,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/asama-maru-interior.md",
+      "type": "work",
+      "title": "浅间丸室内设计",
+      "name_en": "Asama Maru Interiors",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-shipbuilding"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/asante-brass-weights.md",
       "type": "work",
       "title": "阿桑特黄铜砝码",
@@ -23176,6 +24448,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "african-court-craft"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/asia-express-train.md",
+      "type": "work",
+      "title": "亚洲特快列车",
+      "name_en": "Asia Express Train",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "asia-express-train"
       ]
     },
     {
@@ -23320,6 +24604,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "americas-indigenous-artifacts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/baburao-painter-kalyan.md",
+      "type": "work",
+      "title": "《卡利安的珍宝》海报",
+      "name_en": "Kalyan Khajina Poster",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bide-viswanathan"
       ]
     },
     {
@@ -24930,6 +26226,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/dat-car-hashimoto.md",
+      "type": "work",
+      "title": "DAT汽车",
+      "name_en": "DAT Automobile",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-automobile-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/death-of-tarelkin-stage.md",
       "type": "work",
       "title": "《泰瑞金之死》舞台设计",
@@ -25662,6 +26970,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/flying-shuttle-loom.md",
+      "type": "work",
+      "title": "飞梭织布机",
+      "name_en": "The Flying Shuttle Loom",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "flying-shuttle-loom"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/fokker-e1.md",
       "type": "work",
       "title": "福克E1型飞机",
@@ -25971,6 +27291,42 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "france-industrial-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/gandhi-charkha.md",
+      "type": "work",
+      "title": "甘地纺车",
+      "name_en": "Gandhi's Charkha",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "gandhi-charkha"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/gao-qifeng-visual-identity.md",
+      "type": "work",
+      "title": "《真相画报》封面设计",
+      "name_en": "The True Record Cover Design",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "true-record-pictorial"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/gas-rice-cooker-tokyo-gas.md",
+      "type": "work",
+      "title": "东京燃气公司燃气灶具",
+      "name_en": "Tokyo Gas Cooking Appliances",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japanese-home-life-reform"
       ]
     },
     {
@@ -26983,6 +28339,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/kali-cigarette-calendar.md",
+      "type": "work",
+      "title": "卡莉香烟月份牌",
+      "name_en": "Kali Cigarette Calendar",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "kali-cigarette-calendar"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/kandem-lamp-ch21.md",
       "type": "work",
       "title": "康登台灯",
@@ -27173,6 +28541,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "american-machines"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/kodak-india-campaign.md",
+      "type": "work",
+      "title": "柯达印度手册",
+      "name_en": "Kodak India Manual",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "foreign-brands-india-campaign"
       ]
     },
     {
@@ -27596,6 +28976,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/manik-bagh-palace.md",
+      "type": "work",
+      "title": "马尼克花园宫殿",
+      "name_en": "The Manik Bagh Palace",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "manik-bagh-palace"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/maori-motif-chairs.md",
       "type": "work",
       "title": "毛利图案雕刻椅",
@@ -27701,6 +29093,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "argentina-advertising-mauzan"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/mavo-death-sentence-declared.md",
+      "type": "work",
+      "title": "《死刑宣告》封面与版面",
+      "name_en": "Cover and Layout of Death Sentence Declared",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "mavo-group"
       ]
     },
     {
@@ -27944,6 +29348,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/mitsubishi-a5m-g3m.md",
+      "type": "work",
+      "title": "三菱A5M与G3M飞机",
+      "name_en": "Mitsubishi A5M and G3M Aircraft",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-aviation-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/moche-vessel.md",
       "type": "work",
       "title": "莫希马镫壶",
@@ -28097,6 +29513,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "british-industrial-design-survey"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/namiki-pilot-pen.md",
+      "type": "work",
+      "title": "并木漆艺钢笔",
+      "name_en": "Namiki Lacquer Fountain Pen",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "namiki-pilot-pen"
       ]
     },
     {
@@ -28433,6 +29861,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "tel-aviv-commercial-graphic-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/pacific-c51-locomotive.md",
+      "type": "work",
+      "title": "太平洋C51蒸汽机车",
+      "name_en": "Pacific C51 Steam Locomotive",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-railways-steam"
       ]
     },
     {
@@ -29036,6 +30476,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/qipai-modern-dress.md",
+      "type": "work",
+      "title": "旗袍",
+      "name_en": "The Qipao",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "qipai-modern-dress"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/queen-mary-ch23.md",
       "type": "work",
       "title": "玛丽女王号",
@@ -29105,6 +30557,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "us-radio-city-modern-interior"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/railway-retail-cart.md",
+      "type": "work",
+      "title": "火车站零售车",
+      "name_en": "Railway Station Retail Cart",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "railway-retail-cart"
       ]
     },
     {
@@ -29312,6 +30776,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/rickshaw-china.md",
+      "type": "work",
+      "title": "人力车",
+      "name_en": "The Rickshaw in China",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "urban-transport-rickshaw-sampan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/riihimaki-flower-ch26.md",
       "type": "work",
       "title": "德利玛基花朵系列",
@@ -29504,6 +30980,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/sampan-inland-shipping.md",
+      "type": "work",
+      "title": "平底帆船与舢舨",
+      "name_en": "Chinese Junks and Sampans",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "urban-transport-rickshaw-sampan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/sandeman-port-wine-ad-ch27.md",
       "type": "work",
       "title": "“桑德曼·唐”红酒广告",
@@ -29682,6 +31170,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "kamensky-ferroconcrete-poetry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/siamese-stamps-1883.md",
+      "type": "work",
+      "title": "暹罗邮票",
+      "name_en": "Siamese Postage Stamps",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "siamese-graphic-design"
       ]
     },
     {
@@ -30009,6 +31509,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/sugimoto-typewriter-horizontal.md",
+      "type": "work",
+      "title": "杉本京太打字机与水平排版",
+      "name_en": "Sugimoto's Typewriter and Horizontal Setting",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "japan-printing-typography"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/summa-calculator-ch27.md",
       "type": "work",
       "title": "“大全”（Summa）计算器",
@@ -30105,6 +31617,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/taiwan-handcart-light-rail.md",
+      "type": "work",
+      "title": "台湾轻车与轻轨货车",
+      "name_en": "Taiwan Handcarts and Light Rail Wagons",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-colonial-taiwan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/taj-mahal.md",
       "type": "work",
       "title": "泰姬陵",
@@ -30114,6 +31638,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "mughal-india-craft"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/takamura-toyochika-vase.md",
+      "type": "work",
+      "title": "高村丰周金属花瓶",
+      "name_en": "Takamura Toyochika's Metal Vase",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "mukei-group"
       ]
     },
     {
@@ -30297,6 +31833,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/tiger-balm.md",
+      "type": "work",
+      "title": "虎标万金油包装",
+      "name_en": "Tiger Balm Packaging",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "aw-boon-haw-tiger-balm"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/times-new-roman-ch23.md",
       "type": "work",
       "title": "Times New Roman字体",
@@ -30366,6 +31914,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "johannesburg-empire-exhibition"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/toyota-aa.md",
+      "type": "work",
+      "title": "丰田AA汽车",
+      "name_en": "Toyota AA",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-automobile-industry"
       ]
     },
     {
@@ -30847,6 +32407,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/woodwards-gripe-water-calendar.md",
+      "type": "work",
+      "title": "伍德沃德肠痛水月份牌",
+      "name_en": "Woodward's Gripe Water Calendar",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "dhurandhar-advertising"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/workers-club-model.md",
       "type": "work",
       "title": "工人俱乐部模型",
@@ -30952,6 +32524,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "germany-autobahn-vehicles"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/zheng-mantuo-modern-women.md",
+      "type": "work",
+      "title": "郑曼陀的现代女性月份牌",
+      "name_en": "Zheng Mantuo's Modern Women Calendar Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "zheng-mantuo-rub-paint"
       ]
     },
     {
@@ -31252,6 +32836,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "british-design-criticism"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/art-and-swadeshi.md",
+      "type": "publication",
+      "title": "《艺术与抵制英国货运动》",
+      "name_en": "Art and Swadeshi",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "coomaraswamy-indian-craftsman"
       ]
     },
     {
@@ -31634,6 +33230,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "british-furniture-and-style"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/commercial-art-japan-magazine.md",
+      "type": "publication",
+      "title": "《商业艺术》",
+      "name_en": "Commercial Art",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "commercial-art-japan"
       ]
     },
     {
@@ -32765,6 +34373,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/how-to-advertise-books.md",
+      "type": "publication",
+      "title": "《如何做广告》与《广告心理学》",
+      "name_en": "How to Advertise and Psychology of Advertising",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "shanghai-foreign-ad-agencies"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/hypnerotomachia-layout.md",
       "type": "publication",
       "title": "《寻爱绮梦》版面",
@@ -32813,6 +34433,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/india-artistic-industrial-revival.md",
+      "type": "publication",
+      "title": "《印度之艺术基础与工业复兴》",
+      "name_en": "The Basis for Artistic and Industrial Revival in India",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "havell-art-education"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/indian-vernacular-press.md",
       "type": "publication",
       "title": "印度早期报刊与白话文出版",
@@ -32822,6 +34454,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "india-print-typefounding"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/industrial-art-g-guide.md",
+      "type": "publication",
+      "title": "《工业艺术指南》与《工业艺术新闻》",
+      "name_en": "Industrial Art Guide and Industrial Art News",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "iari-institute"
       ]
     },
     {
@@ -32858,6 +34502,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "us-design-profession"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/industrial-evolution-india.md",
+      "type": "publication",
+      "title": "《印度工业进化》",
+      "name_en": "Industrial Evolution in India",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "chatterton-madras-industry"
       ]
     },
     {
@@ -32957,6 +34613,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/kalyan-magazine.md",
+      "type": "publication",
+      "title": "《卡利安》",
+      "name_en": "Kalyan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "modern-review-journal"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/kao-gong-ji.md",
       "type": "publication",
       "title": "《考工记》（Kao Gong Ji）",
@@ -33014,6 +34682,42 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "brazil-modern-art-week-avant-garde-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/koga-photography-weekly.md",
+      "type": "publication",
+      "title": "《古贺》摄影周刊",
+      "name_en": "Koga Photography Weekly",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "photography-japan-advertising"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/korean-literary-magazines.md",
+      "type": "publication",
+      "title": "韩国文学杂志",
+      "name_en": "Korean Literary Magazines",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "korean-press-publishing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/kosei-kyoku-taikei.md",
+      "type": "publication",
+      "title": "《基础设计教育》",
+      "name_en": "Kosei Kyoku Taikei",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "bauhaus-reception-japan"
       ]
     },
     {
@@ -33122,6 +34826,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "french-poster-and-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/liangyou-pictorial.md",
+      "type": "publication",
+      "title": "《良友画报》",
+      "name_en": "Liangyou Pictorial",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "liangyou-pictorial"
       ]
     },
     {
@@ -33245,6 +34961,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/meishu-shenghuo-nationalism.md",
+      "type": "publication",
+      "title": "《美术生活》与民族主义画报",
+      "name_en": "Meishu Shenghuo and Nationalist Pictorials",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "pictorial-constructivism-ark"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/melbourne-punch.md",
       "type": "publication",
       "title": "《墨尔本潘趣》",
@@ -33302,6 +35030,30 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "dresser-industrial-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/modern-review-journal.md",
+      "type": "publication",
+      "title": "《现代评论》画报",
+      "name_en": "The Modern Review",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "modern-review-journal"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/modern-sketch-resistance.md",
+      "type": "publication",
+      "title": "《时代漫画》",
+      "name_en": "Modern Sketch",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "shanghai-manga-society"
       ]
     },
     {
@@ -33494,6 +35246,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "other-dutch-modernists"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/nippon-magazine-1934.md",
+      "type": "publication",
+      "title": "《日本》杂志",
+      "name_en": "NIPPON Magazine",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "nihon-magazine-studio"
       ]
     },
     {
@@ -34205,6 +35969,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/taut-houses-and-people-of-japan.md",
+      "type": "publication",
+      "title": "《日本的居所与人》",
+      "name_en": "Houses and People of Japan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "bruno-taut-japan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/te-hokioi.md",
       "type": "publication",
       "title": "《军舰鸟报》",
@@ -34265,6 +36041,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/the-indian-craftsman.md",
+      "type": "publication",
+      "title": "《印度工匠》",
+      "name_en": "The Indian Craftsman",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "coomaraswamy-indian-craftsman"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/the-lone-hand.md",
       "type": "publication",
       "title": "《孤独之手》杂志",
@@ -34310,6 +36098,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "us-magazines"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/tokyo-puck-kitazawa.md",
+      "type": "publication",
+      "title": "《东京小精灵》",
+      "name_en": "Tokyo Puck",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tokyo-puck-comics"
       ]
     },
     {
@@ -34394,6 +36194,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "pugin-gothic-revival"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/true-record-pictorial.md",
+      "type": "publication",
+      "title": "《真相画报》",
+      "name_en": "The True Record",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "true-record-pictorial"
       ]
     },
     {
@@ -34589,6 +36401,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/womens-magazines-shanghai.md",
+      "type": "publication",
+      "title": "上海女性杂志",
+      "name_en": "Shanghai Women's Magazines",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "liangyou-pictorial"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/workers-herald-1923.md",
       "type": "publication",
       "title": "《工人先驱》",
@@ -34634,6 +36458,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "chinese-song-innovation"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/xin-qing-nian-new-culture.md",
+      "type": "publication",
+      "title": "《新青年》",
+      "name_en": "New Youth",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "xin-qing-nian-new-culture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/yajima-shuichi-type-guide.md",
+      "type": "publication",
+      "title": "《字体指南》",
+      "name_en": "Typeface Guide",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "japan-printing-typography"
       ]
     },
     {
@@ -35213,6 +37061,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/art-deco-india-furniture.md",
+      "type": "term",
+      "title": "印度艺术装饰风格家具",
+      "name_en": "Art Deco Furniture in India",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "art-deco-india-furniture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/art-deco-indian-film-posters.md",
+      "type": "term",
+      "title": "艺术装饰与印度电影海报",
+      "name_en": "Art Deco in Indian Film Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "art-deco-indian-film-posters"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/art-deco-style-ch22.md",
       "type": "term",
       "title": "装饰艺术风格",
@@ -35633,6 +37505,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/bijin-ga-poster.md",
+      "type": "term",
+      "title": "美人画海报",
+      "name_en": "Bijin-ga Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bijin-ga-poster"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/bijutsu-kogei.md",
       "type": "term",
       "title": "美术与工艺之辨",
@@ -35810,6 +37694,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "british-furniture-and-style"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/british-procurement-policy.md",
+      "type": "term",
+      "title": "英国政府采购优先政策",
+      "name_en": "British Procurement Preference in India",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "british-industrial-policy-india"
       ]
     },
     {
@@ -36233,6 +38129,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/china-consumer-goods-industry.md",
+      "type": "term",
+      "title": "消费品工业与三大件",
+      "name_en": "Consumer Goods Industry and the Three Big Items",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "china-consumer-goods-industry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/china-industrialization-overview.md",
+      "type": "term",
+      "title": "中国工业化与通商口岸",
+      "name_en": "Industrialization and Treaty Ports in China",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "china-industrialization-overview"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/china-lithography-missionaries.md",
       "type": "term",
       "title": "传教士与平版印刷入华",
@@ -36245,6 +38165,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/china-textile-early-industry.md",
+      "type": "term",
+      "title": "纺织业与早期工业化",
+      "name_en": "Textiles and Early Industrialization",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "handicraft-dominant-production"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/china-workshop-production.md",
       "type": "term",
       "title": "中国小作坊生产",
@@ -36254,6 +38186,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "china-early-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/chinese-medicine-packaging.md",
+      "type": "term",
+      "title": "中药包装设计",
+      "name_en": "Chinese Medicine Packaging Design",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "kwan-wai-nung-calendar"
       ]
     },
     {
@@ -37193,6 +39137,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/european-luxury-india-market.md",
+      "type": "term",
+      "title": "欧洲奢侈品与印度消费者",
+      "name_en": "European Luxury Goods and Indian Consumers",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "european-luxury-india-market"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/european-trade-company-emblem.md",
       "type": "term",
       "title": "欧洲贸易公司徽章",
@@ -37241,6 +39197,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/fang-song-typeface.md",
+      "type": "term",
+      "title": "仿宋体",
+      "name_en": "Fang Song Typeface",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "chinese-typeface-modernization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/fascism-ch27.md",
       "type": "term",
       "title": "法西斯主义",
@@ -37274,6 +39242,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "kamensky-ferroconcrete-poetry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/film-poster-as-promotion.md",
+      "type": "term",
+      "title": "电影海报作为促销策略",
+      "name_en": "Film Posters as Promotion",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "indian-film-advertising"
       ]
     },
     {
@@ -37346,6 +39326,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "sweden-werkbund-craft-reform"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/foreign-brands-india-campaign.md",
+      "type": "term",
+      "title": "外资品牌印度营销",
+      "name_en": "Foreign Brand Campaigns in India",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "foreign-brands-india-campaign"
       ]
     },
     {
@@ -37659,6 +39651,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/gandhi-workshop-four-steps.md",
+      "type": "term",
+      "title": "甘地城市作坊四阶段",
+      "name_en": "Gandhi's Four Stages of Urban Workshops",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "gandhi-workshop-four-steps"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/garamond-roman.md",
       "type": "term",
       "title": "加拉蒙罗马字体",
@@ -37692,6 +39696,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "german-constructivism-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/german-new-photography-japan.md",
+      "type": "term",
+      "title": "德国新摄影术在日本的接受",
+      "name_en": "German New Photography in Japan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "photography-japan-advertising"
       ]
     },
     {
@@ -37935,6 +39951,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/handicraft-dominant-production.md",
+      "type": "term",
+      "title": "手工业主导的生产方式",
+      "name_en": "Handicraft-Dominated Production",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "handicraft-dominant-production"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/hangul-press-korea.md",
+      "type": "term",
+      "title": "韩文报刊与文字政策",
+      "name_en": "Hangul Press and Language Policy in Korea",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "korean-press-publishing"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/hangul.md",
       "type": "term",
       "title": "朝鲜语字母表（Hangul）",
@@ -37968,6 +40008,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "hebrew-typography-modernization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/heiti-typeface.md",
+      "type": "term",
+      "title": "黑体",
+      "name_en": "Heiti Typeface",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "chinese-typeface-modernization"
       ]
     },
     {
@@ -38019,6 +40071,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/hong-kong-furniture-firms.md",
+      "type": "term",
+      "title": "中国香港家具制造商",
+      "name_en": "Furniture Manufacturers in Hong Kong, China",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "hong-kong-manufacturing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/hong-kong-manufacturing.md",
+      "type": "term",
+      "title": "中国香港制造文化",
+      "name_en": "Manufacturing Culture in Hong Kong, China",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "hong-kong-manufacturing"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/huszar-advertising-ch24.md",
       "type": "term",
       "title": "哈查尔的广告设计",
@@ -38067,6 +40143,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/india-industrialization-overview.md",
+      "type": "term",
+      "title": "印度工业化争论",
+      "name_en": "Industrialization Debates in India",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "india-industrialization-overview"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/india-railway-expansion.md",
       "type": "term",
       "title": "印度铁路扩张",
@@ -38079,6 +40167,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/indian-advertising-religion.md",
+      "type": "term",
+      "title": "印度广告与宗教政治图像",
+      "name_en": "Religious and Political Imagery in Indian Advertising",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "indian-advertising-religion"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/indian-agricultural-tools.md",
+      "type": "term",
+      "title": "印度农具与金属手工业",
+      "name_en": "Indian Agricultural Tools and Metal Crafts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "indian-handicraft-role"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/indian-artisan-apprenticeship.md",
       "type": "term",
       "title": "印度工匠学徒制",
@@ -38088,6 +40200,66 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "indian-artisans-east-africa"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/indian-film-advertising.md",
+      "type": "term",
+      "title": "印度电影广告",
+      "name_en": "Indian Film Advertising",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "indian-film-advertising"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/indian-handicraft-role.md",
+      "type": "term",
+      "title": "印度手工业角色",
+      "name_en": "The Role of Handicrafts in India",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "indian-handicraft-role"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/indian-prince-palaces.md",
+      "type": "term",
+      "title": "印度王公宫殿审美",
+      "name_en": "Aesthetic Tastes of Indian Princes' Palaces",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "european-luxury-india-market"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/indian-print-culture.md",
+      "type": "term",
+      "title": "印度印刷文化与字体",
+      "name_en": "Indian Print Culture and Typefaces",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "indian-print-culture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/indian-state-railway-posters.md",
+      "type": "term",
+      "title": "印度国家铁路旅游海报",
+      "name_en": "Indian State Railway Tourism Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "indian-state-railway-posters"
       ]
     },
     {
@@ -38172,6 +40344,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "wwi-aviation-pioneers"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/intoxicated-shanghai-montage.md",
+      "type": "term",
+      "title": "醉上海蒙太奇",
+      "name_en": "Intoxicated Shanghai Montage",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "liangyou-pictorial"
       ]
     },
     {
@@ -38295,6 +40479,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/japan-export-quality-strategy.md",
+      "type": "term",
+      "title": "日本出口质量战略",
+      "name_en": "Japan's Export Quality Strategy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-export-strategy"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/japan-heavy-industry-priority.md",
       "type": "term",
       "title": "日本重工业优先战略",
@@ -38304,6 +40500,42 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "japan-meiji-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/japan-heavy-industry-rise.md",
+      "type": "term",
+      "title": "日本重工业崛起",
+      "name_en": "The Rise of Japanese Heavy Industry",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-shipbuilding"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/japan-printing-modernization.md",
+      "type": "term",
+      "title": "日本印刷现代化",
+      "name_en": "Modernization of Japanese Printing",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "japan-printing-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/japan-zaibatsu.md",
+      "type": "term",
+      "title": "日本财阀",
+      "name_en": "Japanese Zaibatsu",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-zaibatsu"
       ]
     },
     {
@@ -38463,6 +40695,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/khadi-limits.md",
+      "type": "term",
+      "title": "土布纺织的经济局限",
+      "name_en": "Economic Limits of Khadi Weaving",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "gandhi-symbolism-balaram"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/khadi-symbol.md",
+      "type": "term",
+      "title": "印度土布作为抵抗象征",
+      "name_en": "Khadi as a Symbol of Resistance",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "gandhi-khadi-politics"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/kharosthi.md",
       "type": "term",
       "title": "佉卢文",
@@ -38508,6 +40764,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "australia-trademarks-packaging"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/korea-colonial-commercialism.md",
+      "type": "term",
+      "title": "韩国殖民地商业主义",
+      "name_en": "Colonial Commercialism in Korea",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-colonial-korea"
       ]
     },
     {
@@ -38859,6 +41127,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/mandarin-butterfly-school.md",
+      "type": "term",
+      "title": "鸳鸯蝴蝶派",
+      "name_en": "Mandarin Duck and Butterfly School",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "xin-qing-nian-new-culture"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/maori-imagery-advertising.md",
       "type": "term",
       "title": "毛利形象广告",
@@ -38880,6 +41160,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "maori-material-culture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/mavo-original-japanese-avantgarde.md",
+      "type": "term",
+      "title": "日本前卫海报的原创性",
+      "name_en": "Originality of Japanese Avant-Garde Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "mavo-group"
       ]
     },
     {
@@ -38928,6 +41220,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "medieval-craft-and-guilds"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/meiji-era-japan.md",
+      "type": "term",
+      "title": "明治时代",
+      "name_en": "The Meiji Era",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-meiji-taisho-showa-overview"
       ]
     },
     {
@@ -38988,6 +41292,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "mexico-deco-nationalism-craft"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/mincho-gothic-typefaces.md",
+      "type": "term",
+      "title": "明朝体与哥特体",
+      "name_en": "Mincho and Gothic Typefaces",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "japan-printing-typography"
       ]
     },
     {
@@ -39147,6 +41463,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/national-products-standards.md",
+      "type": "term",
+      "title": "国货标准与国货之镜",
+      "name_en": "National Products Standards and Commodity Spectacles",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "national-products-standards"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/native-training-schools-hybrid-products.md",
       "type": "term",
       "title": "本土培训学校混合产品",
@@ -39252,6 +41580,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "orientalism-north-africa-poster"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/new-mingei.md",
+      "type": "term",
+      "title": "新兴民艺",
+      "name_en": "New Mingei",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "new-mingei"
       ]
     },
     {
@@ -39468,6 +41808,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "orientalism-north-africa-poster"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/orientalist-handcraft-romanticism.md",
+      "type": "term",
+      "title": "手工浪漫主义",
+      "name_en": "Handcraft Romanticism",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "orientalist-handcraft-romanticism"
       ]
     },
     {
@@ -39780,6 +42132,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "writing-systems"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/pictorial-constructivism-ark.md",
+      "type": "term",
+      "title": "画报与构成主义",
+      "name_en": "Pictorials and Constructivism",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "pictorial-constructivism-ark"
       ]
     },
     {
@@ -40419,6 +42783,42 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/shanghai-bakelite-celluloid.md",
+      "type": "term",
+      "title": "上海装饰艺术产品",
+      "name_en": "Shanghai Art Deco Products",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "modern-shanghai-overview"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/shanghai-foreign-ad-agencies.md",
+      "type": "term",
+      "title": "上海外资广告公司",
+      "name_en": "Foreign Advertising Agencies in Shanghai",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "shanghai-foreign-ad-agencies"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/shanghai-publishing-industry.md",
+      "type": "term",
+      "title": "上海出版业",
+      "name_en": "Shanghai Publishing Industry",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "shanghai-publishing-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/shchukin-morosov-collections.md",
       "type": "term",
       "title": "希丘金与莫罗索夫收藏",
@@ -40443,6 +42843,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/showa-era-japan.md",
+      "type": "term",
+      "title": "昭和时代初期",
+      "name_en": "The Early Showa Era",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-meiji-taisho-showa-overview"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/siamese-advertising-red-lion.md",
+      "type": "term",
+      "title": "暹罗广告与山嘎啤酒红狮",
+      "name_en": "Siamese Advertising and the Red Lion",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "siamese-graphic-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/siamese-book-layout.md",
       "type": "term",
       "title": "暹罗书籍排版",
@@ -40452,6 +42876,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "siam-printing-publishing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/siamese-royal-printing.md",
+      "type": "term",
+      "title": "暹罗皇室印刷品",
+      "name_en": "Siamese Royal Printed Matter",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "siamese-graphic-design"
       ]
     },
     {
@@ -40548,6 +42984,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "nz-design-education"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/southeast-asia-colonial-market.md",
+      "type": "term",
+      "title": "东南亚殖民市场",
+      "name_en": "Colonial Market in Southeast Asia",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "india-industrialization-overview"
       ]
     },
     {
@@ -40731,6 +43179,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/swadeshi-strategies.md",
+      "type": "term",
+      "title": "抵制英国货运动的策略",
+      "name_en": "Strategies of the Swadeshi Movement",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "swadeshi-movement"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/swadeshi.md",
       "type": "term",
       "title": "斯瓦黛西",
@@ -40812,6 +43272,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "syria-lebanon-french-mandate-industry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/taisho-era-japan.md",
+      "type": "term",
+      "title": "大正时代",
+      "name_en": "The Taisho Era",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-meiji-taisho-showa-overview"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/taiwan-colonial-phases.md",
+      "type": "term",
+      "title": "台湾殖民统治三阶段",
+      "name_en": "Three Phases of Japanese Rule in Taiwan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-colonial-taiwan"
       ]
     },
     {
@@ -41115,6 +43599,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/urban-rural-handicraft-shift.md",
+      "type": "term",
+      "title": "城乡手工业转向",
+      "name_en": "Urban-Rural Handicraft Shift",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "railway-retail-cart"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/us-art-education-gap.md",
       "type": "term",
       "title": "美国美术设计教育的缺失",
@@ -41403,6 +43899,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/woodcut-movement-luxun.md",
+      "type": "term",
+      "title": "新兴版画运动",
+      "name_en": "The New Woodcut Movement",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "woodcut-movement-luxun"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/world-center-divide.md",
       "type": "term",
       "title": "世界中心与外围的分野",
@@ -41436,6 +43944,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "japan-prints-books"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/yuefenpai-calendar-poster.md",
+      "type": "term",
+      "title": "月份牌",
+      "name_en": "Yuefenpai Calendar Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "yuefenpai-calendar-poster"
       ]
     },
     {
@@ -42094,6 +44614,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "new-york-duchamp-readymades"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/art-deco-mitsukoshi-1928.md",
+      "type": "event",
+      "title": "三越法国艺术展",
+      "name_en": "French Art Exhibition at Mitsukoshi",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "art-deco-japan-mitsukoshi"
       ]
     },
     {
@@ -42935,6 +45467,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/ford-gm-japan-1925.md",
+      "type": "event",
+      "title": "福特与通用汽车进入日本",
+      "name_en": "Ford and GM Enter Japan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-automobile-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/fordson-tractor-impact.md",
       "type": "event",
       "title": "福斯顿拖拉机的冲击",
@@ -43101,6 +45645,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/indian-nationalist-industry.md",
+      "type": "event",
+      "title": "印度民族工业化组织",
+      "name_en": "Indian Nationalist Industrial Organizations",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "indian-nationalist-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/iran-1921-coup-industrial-policy.md",
       "type": "event",
       "title": "1921年政变与工业政策",
@@ -43173,6 +45729,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/japan-invasion-northeast.md",
+      "type": "event",
+      "title": "日本侵华与东北",
+      "name_en": "Japanese Invasion of Northeast China",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "may-fourth-movement"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/japan-manchuria-colonization.md",
+      "type": "event",
+      "title": "日本侵占中国东北",
+      "name_en": "Japan's Occupation of Northeast China",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-manchuria-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/japan-world-exhibitions.md",
       "type": "event",
       "title": "日本参加国际博览会",
@@ -43194,6 +45774,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "johannesburg-empire-exhibition"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/kao-advertising-ito-masaru.md",
+      "type": "event",
+      "title": "花王肥皂广告改革",
+      "name_en": "Kao Soap Advertising Reform",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "photography-japan-advertising"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/korean-may-fourth-1919.md",
+      "type": "event",
+      "title": "韩国五一运动",
+      "name_en": "Korean May First Movement of 1919",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "korean-industry-enterprise"
       ]
     },
     {
@@ -43281,6 +45885,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/madras-industrial-department.md",
+      "type": "event",
+      "title": "马德拉斯工业部存废",
+      "name_en": "The Madras Industrial Department Controversy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "chatterton-madras-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/manual-and-technical-education-act-1900.md",
       "type": "event",
       "title": "1900年手工和技术教育法案",
@@ -43290,6 +45906,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "nz-design-education"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/may-fourth-movement.md",
+      "type": "event",
+      "title": "五四运动",
+      "name_en": "The May Fourth Movement",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "may-fourth-movement"
       ]
     },
     {
@@ -43329,6 +45957,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/mingei-exhibition-1928.md",
+      "type": "event",
+      "title": "1928年帝国博览会民艺馆",
+      "name_en": "Mingei Pavilion at the 1928 Imperial Exhibition",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "mingei-craft-works"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/mitsukoshi-poster-contest-1911.md",
+      "type": "event",
+      "title": "三越美人画海报比赛",
+      "name_en": "Mitsukoshi Bijin-ga Poster Contest",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "bijin-ga-poster"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/modern-art-exhibition-1928-ch23.md",
       "type": "event",
       "title": "1928年现代艺术展",
@@ -43365,6 +46017,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/motor-vehicle-manufacturing-law-1936.md",
+      "type": "event",
+      "title": "1936年汽车制造事业法",
+      "name_en": "Motor Vehicle Manufacturing Law of 1936",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-automobile-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/munich-workshops-paris-1910.md",
       "type": "event",
       "title": "1910年慕尼黑工作室巴黎沙龙展",
@@ -43389,6 +46053,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/national-products-exhibition-1928.md",
+      "type": "event",
+      "title": "1928年国货展",
+      "name_en": "The 1928 National Products Exhibition",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "national-products-standards"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/new-deal.md",
       "type": "event",
       "title": "新政",
@@ -43398,6 +46074,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "us-new-deal"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/new-life-movement-patronage.md",
+      "type": "event",
+      "title": "新生活运动与购买国货",
+      "name_en": "The New Life Movement and Buying Chinese",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "new-life-movement-patronage"
       ]
     },
     {
@@ -43485,6 +46173,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/noten-exhibition.md",
+      "type": "event",
+      "title": "诺滕年度展览",
+      "name_en": "The Noten Annual Exhibition",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-noten-exhibition"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/novo-estado-exhibition.md",
       "type": "event",
       "title": "新国家展览",
@@ -43566,6 +46266,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "us-moma-modernist-criticism"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/ottawa-agreement-hong-kong.md",
+      "type": "event",
+      "title": "1932年渥太华协定",
+      "name_en": "The Ottawa Agreement (1932)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "hong-kong-manufacturing"
       ]
     },
     {
@@ -43662,6 +46374,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "exhibitions-beyond-britain"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/paris-1925-chinese-exhibition.md",
+      "type": "event",
+      "title": "1925年巴黎装饰艺术博览会中国展",
+      "name_en": "Chinese Exhibition at the 1925 Paris Decorative Arts Fair",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "cai-yuanpei-art-education"
       ]
     },
     {
@@ -43773,6 +46497,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/proletarian-art-league-1925.md",
+      "type": "event",
+      "title": "无产阶级文学艺术联盟",
+      "name_en": "Proletarian Literature and Art League",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "proletarian-art-japan"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/public-holidays-ceremonies.md",
       "type": "event",
       "title": "革命纪念日公众仪式",
@@ -43806,6 +46542,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "british-railway-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/railway-nationalization-1906.md",
+      "type": "event",
+      "title": "1906年铁路国有化",
+      "name_en": "Railway Nationalization of 1906",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "japan-railways-steam"
       ]
     },
     {
@@ -43881,6 +46629,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/siamese-craft-exhibitions.md",
+      "type": "event",
+      "title": "暹罗艺术与手工艺展览会",
+      "name_en": "Siamese Art and Craft Exhibitions",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "siam-craft-revival"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/siamese-kingdom-exhibition.md",
+      "type": "event",
+      "title": "1925年暹罗王国展览会",
+      "name_en": "The 1925 Siamese Kingdom Exhibition",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "siam-craft-revival"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/soviet-poster-campaign.md",
       "type": "event",
       "title": "布尔什维克海报宣传活动",
@@ -43917,6 +46689,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/swadeshi-movement.md",
+      "type": "event",
+      "title": "抵制英国货运动",
+      "name_en": "The Swadeshi Movement",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "swadeshi-movement"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/swedish-1917-exhibition-ch26.md",
       "type": "event",
       "title": "1917年斯德哥尔摩展览",
@@ -43950,6 +46734,42 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "swiss-modern-home-landi-chair"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/taiwan-1935-exhibition.md",
+      "type": "event",
+      "title": "1935年台湾展会",
+      "name_en": "Taiwan Exhibition of 1935",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "taiwan-graphic-design-exhibitions"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/taiwan-education-reform.md",
+      "type": "event",
+      "title": "台湾教育体制同化改革",
+      "name_en": "Education Reform and Assimilation in Taiwan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "japan-colonial-taiwan"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/taiwan-mingei-movement.md",
+      "type": "event",
+      "title": "台湾民艺运动",
+      "name_en": "The Taiwan Mingei Movement",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "taiwan-craft-movement"
       ]
     },
     {
@@ -44178,6 +46998,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "vienna-secession"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/washington-conference-open-door.md",
+      "type": "event",
+      "title": "华盛顿会议与门户开放",
+      "name_en": "Washington Conference and Open Door Policy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "may-fourth-movement"
       ]
     },
     {

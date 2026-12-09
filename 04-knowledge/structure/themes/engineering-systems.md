@@ -6,6 +6,20 @@ code: T6
 dimension: objects-systems-design
 status: proposed
 topics:
+  - ../topics/japan-manchuria-industry.md
+  - ../topics/japan-aviation-industry.md
+  - ../topics/japan-automobile-industry.md
+  - ../topics/japan-railways-steam.md
+  - ../topics/japan-shipbuilding.md
+  - ../topics/warlord-arsenals.md
+  - ../topics/shanghai-engineering-industry.md
+  - ../topics/ta-lung-machinery-works.md
+  - ../topics/hindustan-aircraft.md
+  - ../topics/tata-steel-company.md
+  - ../topics/paisa-fund-glass-works.md
+  - ../topics/chatterton-madras-industry.md
+  - ../topics/flying-shuttle-loom.md
+  - ../topics/gandhi-workshop-four-steps.md
   - ../topics/south-africa-industrialization.md
   - ../topics/palm-oil-processing-machines.md
   - ../topics/african-entrepreneurs-east-africa.md
@@ -220,3 +234,9 @@ topics:
 **第 32 章增补**：接入 [ottoman-late-industrialization](../topics/ottoman-late-industrialization.md)、[egypt-colonial-industrialization](../topics/egypt-colonial-industrialization.md)、[palestine-industrialization](../topics/palestine-industrialization.md)、[syria-lebanon-french-mandate-industry](../topics/syria-lebanon-french-mandate-industry.md)、[persia-qajar-early-industrialization](../topics/persia-qajar-early-industrialization.md)、[iran-reza-shah-industrialization](../topics/iran-reza-shah-industrialization.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 33 章增补**：接入 [africa-colonial-industrialization](../topics/africa-colonial-industrialization.md)、[mayerowitz-ibadan-craft](../topics/mayerowitz-ibadan-craft.md)、[african-entrepreneurs-east-africa](../topics/african-entrepreneurs-east-africa.md)、[palm-oil-processing-machines](../topics/palm-oil-processing-machines.md)、[south-africa-industrialization](../topics/south-africa-industrialization.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 34 章增补**：接入 [gandhi-workshop-four-steps](../topics/gandhi-workshop-four-steps.md)、[flying-shuttle-loom](../topics/flying-shuttle-loom.md)、[chatterton-madras-industry](../topics/chatterton-madras-industry.md)、[paisa-fund-glass-works](../topics/paisa-fund-glass-works.md)、[tata-steel-company](../topics/tata-steel-company.md)、[hindustan-aircraft](../topics/hindustan-aircraft.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 35 章增补**：接入 [ta-lung-machinery-works](../topics/ta-lung-machinery-works.md)、[shanghai-engineering-industry](../topics/shanghai-engineering-industry.md)、[warlord-arsenals](../topics/warlord-arsenals.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 36 章增补**：接入 [japan-shipbuilding](../topics/japan-shipbuilding.md)、[japan-railways-steam](../topics/japan-railways-steam.md)、[japan-automobile-industry](../topics/japan-automobile-industry.md)、[japan-aviation-industry](../topics/japan-aviation-industry.md)、[japan-manchuria-industry](../topics/japan-manchuria-industry.md)；新话题按来源分卡，不合并既有章节内容。

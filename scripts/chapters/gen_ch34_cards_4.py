@@ -1,0 +1,56 @@
+# -*- coding: utf-8 -*-
+# 块4：甘地与印度土布 T12-T14
+
+CARDS += [
+ PK("gandhi-khadi-politics", "person", "other", "莫罕达斯·甘地", "Mohandas Gandhi", T12,
+    "1915年自南非回到印度、以印度土布与非暴力抵抗推动独立的政治领袖。",
+    "The political leader who returned from South Africa in 1915 and advanced independence through khadi and non-violent resistance.",
+    [("return", "1915年，莫罕达斯·甘地（Mohandas Gandhi, 1869—1948）自南非回到印度，在这之前，由他所倡导的抵抗英国统治运动并未获得足够的势头"),
+     ("ruskin", "在阅读了《给未来者言》（Unto This Last）这本书后，约翰·拉斯金（John Ruskin）对现代文明的批判令他的生活发生了巨大的改变"),
+     ("values", "甘地从拉斯金那里所获得的，是一种简单生活的价值观，这不受物质积累的束缚"),
+     ("resist", "自从确认了英国社会无法成为自由印度的可行范本之后，甘地就开始拒绝使用欧洲的布料，而是穿着以印度土布制成的服装")],
+    "政治领袖 sub_type 无对应值，用 other。", [], []),
+
+ PK("tolstoy-farm", "place", "region", "托尔斯泰农场", "Tolstoy Farm", T12,
+    "1910年甘地在约翰内斯堡附近创建、实践简单生活的公社农场。",
+    "The communal farm founded by Gandhi near Johannesburg in 1910 to practice the simple life.",
+    [("founding", "1910年，当甘地与家人及朋友在距离约翰内斯堡不远的地方创建了托尔斯泰农场之后，他的理想得以付诸实施"),
+     ("name", "甘地之所以用俄罗斯作家列夫·托尔斯泰之名命名这个农场，是为了展示他对这位作家的精神及道德信仰的认同"),
+     ("practice", "农场的住户们自己建造房屋，自己烘焙面包，甚至开始自己制作凉鞋，这正是对甘地带回印度的“简单生活”的实践")],
+    "农场为地理实体，按 place/region 收录。", [], []),
+
+ PK("gandhi-charkha", "work", "product", "甘地纺车", "Gandhi's Charkha", T13,
+    "甘地1921年向公众介绍的木质手摇纺车，成为民族象征与非暴力抵抗工具。",
+    "The wooden hand-spinning wheel Gandhi introduced in 1921 as a national symbol and tool of non-violent resistance.",
+    [("introduce", "1921年，甘地说服了印度国民大会党（the Indian National Congress）不仅接受“自治”作为主要的工作目标，还认识到“抵制英国货运动”是一项具有价值的政治策略"),
+     ("charkha", "为了制作这种布料，甘地向公众介绍了一种后来成为民族象征的，名为“纱车”（charkha）的木质手摇纺车（图34.03）"),
+     ("practice", "每天，他在纺车边工作半个小时，以此向他的追随者们证明可以用一种非暴力的方式抵抗英国的生产制造"),
+     ("purpose", "不过，纺织并非甘地的一项行为艺术，他将之视为逐步灌输抗争理念的方法，并可为穷人提供经济资助"),
+     ("association", "1925年，甘地成立了全印度纺")],
+    "末句续行缺失照录不补写。", [], []),
+
+ PK("khadi-symbol", "term", "concept", "印度土布作为抵抗象征", "Khadi as a Symbol of Resistance", T12,
+    "土布逐渐成为印度抵抗象征，被尼赫鲁称为“自由的制服”。",
+    "Khadi becoming a symbol of Indian resistance, called the 'uniform of freedom' by Nehru.",
+    [("symbol", "对于印度人，尤其是接受过教育的那些人而言，土布逐渐成为了抵抗的象征"),
+     ("congress", "到了1921年，印度国民大会党的所有成员都穿着土布服装"),
+     ("uniform", "此后，这种服装就成了印度独立后的第一位总理贾瓦拉哈尔·尼赫鲁（Jawaharlal Nehru）所说的“自由的制服”"),
+     ("dhoti", "其中包括一种可环绕在身上的腰布（dhoti），偶尔地，他还会戴着一顶以几片土布缝制而成的白色“甘地帽”")],
+    "象征意义照录。", [], []),
+
+ PK("balaram-gandhi-symbolism", "person", "design_theorist", "S. 巴拉拉姆", "S. Balaram", T14,
+    "设计学者，将甘地纺纱行为比作神话中克利须那神吟唱薄伽梵歌。",
+    "A design scholar who compared Gandhi's spinning to the myth of Krishna singing the Bhagavad Gita.",
+    [("identity", "正如设计学者 S. 巴拉拉姆（S. Balaram）所示，甘地为他身边的事物赋予了新意，印度土布就这样具有了象征性的意义"),
+     ("analogy", "巴拉拉姆将甘地在政治动乱中的纺纱行为比作置身于战争之中的克利须那神（Lord Krishna，译者注：亦称“黑天”）在歌唱伟大史诗《摩呵婆多罗》（Mahabharataepic）中的《薄伽梵歌》（Bhagavad-Gita）"),
+     ("rhetoric", "他也将甘地影响上百万民众的能力归功于其运用象征及修辞手法的创举")],
+    "译者注与书名转写照录。", [], []),
+
+ PK("khadi-limits", "term", "concept", "土布纺织的经济局限", "Economic Limits of Khadi Weaving", T14,
+    "巴拉拉姆辨析指出土布纺织未令印度经济独立，而成为自立的民族符号。",
+    "Balaram's observation that khadi weaving did not make India economically independent but became a symbol of self-reliance.",
+    [("finding", "在巴拉拉姆的辨析中，我们可以看到，甘地倡导的土布纺织并未令印度的经济得以独立，反而成为了一种自立的民族符号，从而鼓舞了无数人参与到反抗英国的斗争中来"),
+     ("irony", "讽刺的是，虽然甘地借鉴了19至20世纪一些艺术院校改革者即手工艺理想主义者，如吉卜林（Kipling）、伯德伍德（Birdwood）、哈弗尔、库马拉斯瓦米对于欧洲工业文明的批判理念"),
+     ("view", "但事实上，甘地对抗机器的决心与态度比这些人更大，同时，甘地也认识到，除非印度成为不再受英国统治的独立 国家，否则，就不可能有在平静村庄中吟唱着田园诗的艺术家")],
+    "「独立 国家」转写空格照录。", [], []),
+]

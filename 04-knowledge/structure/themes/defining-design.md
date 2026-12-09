@@ -6,6 +6,39 @@ code: T7
 dimension: design-knowledge-concepts
 status: proposed
 topics:
+  - ../topics/japan-colonial-korea.md
+  - ../topics/japan-colonial-taiwan.md
+  - ../topics/commercial-art-japan.md
+  - ../topics/yanagi-mingei-theory.md
+  - ../topics/seikatsu-kaizen-alliance.md
+  - ../topics/bauhaus-reception-japan.md
+  - ../topics/bruno-taut-japan.md
+  - ../topics/japan-industrial-rationalization.md
+  - ../topics/japan-export-strategy.md
+  - ../topics/japan-zaibatsu.md
+  - ../topics/japan-meiji-taisho-showa-overview.md
+  - ../topics/xin-qing-nian-new-culture.md
+  - ../topics/shanghai-foreign-ad-agencies.md
+  - ../topics/new-life-movement-patronage.md
+  - ../topics/national-products-standards.md
+  - ../topics/national-products-association.md
+  - ../topics/modern-shanghai-overview.md
+  - ../topics/liu-haisu-shanghai-art.md
+  - ../topics/lin-fengmian-national-academy.md
+  - ../topics/cai-yuanpei-art-education.md
+  - ../topics/may-fourth-movement.md
+  - ../topics/sun-yat-sen-revolution.md
+  - ../topics/china-industrialization-overview.md
+  - ../topics/indian-industrial-entrepreneurs.md
+  - ../topics/indian-nationalist-industry.md
+  - ../topics/india-industrial-commission.md
+  - ../topics/british-industrial-policy-india.md
+  - ../topics/gandhi-symbolism-balaram.md
+  - ../topics/gandhi-khadi-politics.md
+  - ../topics/coomaraswamy-indian-craftsman.md
+  - ../topics/orientalist-handcraft-romanticism.md
+  - ../topics/swadeshi-movement.md
+  - ../topics/india-industrialization-overview.md
   - ../topics/italian-north-africa-colonialism.md
   - ../topics/lyabti-morocco-protectorate.md
   - ../topics/french-north-africa-craft-policy.md
@@ -250,3 +283,9 @@ topics:
 **第 32 章增补**：接入 [kemal-ataturk-secular-reforms](../topics/kemal-ataturk-secular-reforms.md)、[turkey-six-arrows-statism](../topics/turkey-six-arrows-statism.md)、[iraq-midhat-pasha-modernization](../topics/iraq-midhat-pasha-modernization.md)、[bezalel-school-origin](../topics/bezalel-school-origin.md)、[palestine-british-mandate-balfour](../topics/palestine-british-mandate-balfour.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 33 章增补**：接入 [colonial-africa-overview](../topics/colonial-africa-overview.md)、[peripheral-capitalism-amin](../topics/peripheral-capitalism-amin.md)、[tourism-art-graburn](../topics/tourism-art-graburn.md)、[achimota-college](../topics/achimota-college.md)、[trowell-african-art-education](../topics/trowell-african-art-education.md)、[garveyism-african-business](../topics/garveyism-african-business.md)、[african-economic-nationalism](../topics/african-economic-nationalism.md)、[french-north-africa-craft-policy](../topics/french-north-africa-craft-policy.md)、[lyabti-morocco-protectorate](../topics/lyabti-morocco-protectorate.md)、[italian-north-africa-colonialism](../topics/italian-north-africa-colonialism.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 34 章增补**：接入 [india-industrialization-overview](../topics/india-industrialization-overview.md)、[swadeshi-movement](../topics/swadeshi-movement.md)、[orientalist-handcraft-romanticism](../topics/orientalist-handcraft-romanticism.md)、[coomaraswamy-indian-craftsman](../topics/coomaraswamy-indian-craftsman.md)、[gandhi-khadi-politics](../topics/gandhi-khadi-politics.md)、[gandhi-symbolism-balaram](../topics/gandhi-symbolism-balaram.md)、[british-industrial-policy-india](../topics/british-industrial-policy-india.md)、[india-industrial-commission](../topics/india-industrial-commission.md)、[indian-nationalist-industry](../topics/indian-nationalist-industry.md)、[indian-industrial-entrepreneurs](../topics/indian-industrial-entrepreneurs.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 35 章增补**：接入 [china-industrialization-overview](../topics/china-industrialization-overview.md)、[sun-yat-sen-revolution](../topics/sun-yat-sen-revolution.md)、[may-fourth-movement](../topics/may-fourth-movement.md)、[cai-yuanpei-art-education](../topics/cai-yuanpei-art-education.md)、[lin-fengmian-national-academy](../topics/lin-fengmian-national-academy.md)、[liu-haisu-shanghai-art](../topics/liu-haisu-shanghai-art.md)、[modern-shanghai-overview](../topics/modern-shanghai-overview.md)、[national-products-association](../topics/national-products-association.md)、[national-products-standards](../topics/national-products-standards.md)、[new-life-movement-patronage](../topics/new-life-movement-patronage.md)、[shanghai-foreign-ad-agencies](../topics/shanghai-foreign-ad-agencies.md)、[xin-qing-nian-new-culture](../topics/xin-qing-nian-new-culture.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 36 章增补**：接入 [japan-meiji-taisho-showa-overview](../topics/japan-meiji-taisho-showa-overview.md)、[japan-zaibatsu](../topics/japan-zaibatsu.md)、[japan-export-strategy](../topics/japan-export-strategy.md)、[japan-industrial-rationalization](../topics/japan-industrial-rationalization.md)、[bruno-taut-japan](../topics/bruno-taut-japan.md)、[bauhaus-reception-japan](../topics/bauhaus-reception-japan.md)、[seikatsu-kaizen-alliance](../topics/seikatsu-kaizen-alliance.md)、[yanagi-mingei-theory](../topics/yanagi-mingei-theory.md)、[commercial-art-japan](../topics/commercial-art-japan.md)、[japan-colonial-taiwan](../topics/japan-colonial-taiwan.md)、[japan-colonial-korea](../topics/japan-colonial-korea.md)；新话题按来源分卡，不合并既有章节内容。
