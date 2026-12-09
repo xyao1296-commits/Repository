@@ -135,6 +135,13 @@
       "note": "按 person→institution 记创办。"
     },
     {
+      "subject": "04-knowledge/units/persons/boris-schatz.md",
+      "predicate": "founder_of",
+      "object": "../institutions/bezalel-school-founding.md",
+      "role": "founder",
+      "note": "斯科特兹创办贝扎雷学校"
+    },
+    {
       "subject": "04-knowledge/units/persons/candace-wheeler.md",
       "predicate": "founder_of",
       "object": "../institutions/associated-artists.md",
@@ -280,6 +287,13 @@
       "object": "../institutions/kelmscott-press.md",
       "role": "key_institution",
       "note": "原文称沃克讲座促成创办，按 person→institution 记促成者，confidence 标 medium。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ephraim-moshe-lilien.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bezalel-school-founding.md",
+      "role": "teacher",
+      "note": "利林在贝扎雷教授艺术"
     },
     {
       "subject": "04-knowledge/units/persons/ernst-keller-ch24.md",
@@ -812,6 +826,13 @@
       "object": "../institutions/ganz-and-company.md",
       "role": "key_institution",
       "note": "原文直书其加入公司，按 person→institution 记任职。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/kemal-ataturk.md",
+      "predicate": "founder_of",
+      "object": "../institutions/revolutionary-peoples-party.md",
+      "role": "founder",
+      "note": "阿塔图尔克创建革命人民党"
     },
     {
       "subject": "04-knowledge/units/persons/kenneth-noxon.md",
@@ -1442,6 +1463,13 @@
       "object": "../institutions/society-of-arts.md",
       "role": "key_institution",
       "note": "原文直书希普利组织成立艺术协会，按 person→institution 记创办者。"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ze-ev-raban.md",
+      "predicate": "member_of",
+      "object": "../institutions/bezalel-school-founding.md",
+      "role": "member",
+      "note": "拉班任职贝扎雷学院"
     },
     {
       "subject": "04-knowledge/units/institutions/arabia-ch26.md",
@@ -2417,6 +2445,13 @@
       "note": "1934 年设计"
     },
     {
+      "subject": "04-knowledge/units/works/kulup-rakisi-label.md",
+      "predicate": "created_by",
+      "object": "../persons/ihap-hulusi-gorey.md",
+      "role": "creator",
+      "note": "戈里设计拉克俱乐部标签"
+    },
+    {
       "subject": "04-knowledge/units/works/la-gloria-de-don-ramiro-illustrations.md",
       "predicate": "created_by",
       "object": "../persons/alejandro-sirio.md",
@@ -2681,6 +2716,13 @@
       "object": "../institutions/opel-ch21.md",
       "role": "制造商",
       "note": "1924年起"
+    },
+    {
+      "subject": "04-knowledge/units/works/pachter-hoffmann-logo.md",
+      "predicate": "created_by",
+      "object": "../persons/pesach-irshay.md",
+      "role": "creator",
+      "note": "埃沙设计工作室标志"
     },
     {
       "subject": "04-knowledge/units/works/paimio-41-chair-ch26.md",
@@ -2996,6 +3038,20 @@
       "object": "../persons/mies-van-der-rohe-ch24.md",
       "role": "设计者",
       "note": "密斯设计"
+    },
+    {
+      "subject": "04-knowledge/units/works/turkish-airline-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/ihap-hulusi-gorey.md",
+      "role": "creator",
+      "note": "戈里设计航空公司海报"
+    },
+    {
+      "subject": "04-knowledge/units/works/turkish-state-bank-posters.md",
+      "predicate": "created_by",
+      "object": "../persons/ihap-hulusi-gorey.md",
+      "role": "creator",
+      "note": "戈里设计银行海报"
     },
     {
       "subject": "04-knowledge/units/works/vickers-machine-gun.md",

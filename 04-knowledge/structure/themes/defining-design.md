@@ -6,6 +6,11 @@ code: T7
 dimension: design-knowledge-concepts
 status: proposed
 topics:
+  - ../topics/palestine-british-mandate-balfour.md
+  - ../topics/bezalel-school-origin.md
+  - ../topics/iraq-midhat-pasha-modernization.md
+  - ../topics/turkey-six-arrows-statism.md
+  - ../topics/kemal-ataturk-secular-reforms.md
   - ../topics/australia-design-museums-schools.md
   - ../topics/australia-federation-nation-identity.md
   - ../topics/quebec-craft-economic-strategy.md
@@ -231,3 +236,5 @@ topics:
 **第 30 章增补**：接入 [chile-parliamentary-democracy-popular-front](../topics/chile-parliamentary-democracy-popular-front.md)、[chile-ibanez-authoritarianism-national-socialism](../topics/chile-ibanez-authoritarianism-national-socialism.md)、[chile-export-economy-import-substitution](../topics/chile-export-economy-import-substitution.md)、[chile-art-industry-education-schools](../topics/chile-art-industry-education-schools.md)、[argentina-middle-class-british-investment](../topics/argentina-middle-class-british-investment.md)、[colombia-coffee-economy-industrialization](../topics/colombia-coffee-economy-industrialization.md)、[venezuela-caudillos-oil-economy](../topics/venezuela-caudillos-oil-economy.md)、[venezuela-art-schools-reform](../topics/venezuela-art-schools-reform.md)、[uruguay-battle-ordonez-reforms](../topics/uruguay-battle-ordonez-reforms.md)、[uruguay-circulo-bellas-artes](../topics/uruguay-circulo-bellas-artes.md)、[uruguay-industrial-schools-university-work](../topics/uruguay-industrial-schools-university-work.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 31 章增补**：接入 [commonwealth-dominion-status-westminster](../topics/commonwealth-dominion-status-westminster.md)、[canada-laurier-nationalism-conscription](../topics/canada-laurier-nationalism-conscription.md)、[canada-us-economic-raw-materials](../topics/canada-us-economic-raw-materials.md)、[canada-industrial-design-late-emergence](../topics/canada-industrial-design-late-emergence.md)、[gauvreau-ecole-du-meuble](../topics/gauvreau-ecole-du-meuble.md)、[quebec-craft-economic-strategy](../topics/quebec-craft-economic-strategy.md)、[australia-federation-nation-identity](../topics/australia-federation-nation-identity.md)、[australia-design-museums-schools](../topics/australia-design-museums-schools.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 32 章增补**：接入 [kemal-ataturk-secular-reforms](../topics/kemal-ataturk-secular-reforms.md)、[turkey-six-arrows-statism](../topics/turkey-six-arrows-statism.md)、[iraq-midhat-pasha-modernization](../topics/iraq-midhat-pasha-modernization.md)、[bezalel-school-origin](../topics/bezalel-school-origin.md)、[palestine-british-mandate-balfour](../topics/palestine-british-mandate-balfour.md)；新话题按来源分卡，不合并既有章节内容。

@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-09",
-  "count": 3404,
-  "source_backed": 3392,
+  "count": 3546,
+  "source_backed": 3534,
   "draft": 12,
   "cards": [
     {
@@ -386,6 +386,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "india-design-education"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/alexander-saroukhan.md",
+      "type": "person",
+      "title": "亚历山大·萨罗汉恩",
+      "name_en": "Alexander Saroukhan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-press-magazines-books"
       ]
     },
     {
@@ -1469,6 +1481,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/ben-avi-latin-hebrew-proposal.md",
+      "type": "person",
+      "title": "耶塔马·本-艾维",
+      "name_en": "Ittamar Ben-Avi",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "hebrew-typography-modernization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/ben-nicholson-ch23.md",
       "type": "person",
       "title": "本·尼克尔森",
@@ -1697,6 +1721,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/boris-schatz.md",
+      "type": "person",
+      "title": "鲍里斯·斯科特兹",
+      "name_en": "Boris Schatz",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "bezalel-school-origin"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/branko-ve-poljanski-ch25.md",
       "type": "person",
       "title": "布兰科·耶·普兰詹斯基",
@@ -1850,6 +1886,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "russian-futurism-group-zaum"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/butrus-al-bustani.md",
+      "type": "person",
+      "title": "布斯塔尼",
+      "name_en": "Butrus al-Bustani",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "lebanon-printing-publishing"
       ]
     },
     {
@@ -2114,6 +2162,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "new-zealand-arts-crafts-primary-industry"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/charles-ashbee-ch32.md",
+      "type": "person",
+      "title": "查尔斯·罗伯特·阿什比",
+      "name_en": "Charles Robert Ashbee",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ashbee-arab-crafts-jerusalem"
       ]
     },
     {
@@ -2597,6 +2657,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/dabo-poster-designer.md",
+      "type": "person",
+      "title": "达沃",
+      "name_en": "Dabo (Geoffroy d'Aboville)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "syria-lebanon-tourism-posters"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/dadabhai-naroji.md",
       "type": "person",
       "title": "达达拜·那鲁吉",
@@ -2690,6 +2762,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "italy-transport-automotive"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/david-ohannessian.md",
+      "type": "person",
+      "title": "戴维·欧迪安",
+      "name_en": "David Ohannessian",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ashbee-arab-crafts-jerusalem"
       ]
     },
     {
@@ -3245,6 +3329,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/eli-yahu-koren-hebrew-bible.md",
+      "type": "person",
+      "title": "埃利亚胡·科恩",
+      "name_en": "Eliyahu Koren",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/elise-djo-bourgeois-ch22.md",
       "type": "person",
       "title": "埃莉斯·波切-布尔乔亚",
@@ -3386,6 +3482,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "cuba-art-deco-craft-schools"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/ephraim-moshe-lilien.md",
+      "type": "person",
+      "title": "以法谨·摩西·利林",
+      "name_en": "Ephraim Moshe Lilien",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "palestine-zionist-graphic-biblical-style"
       ]
     },
     {
@@ -4238,6 +4346,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "french-furniture-modernism"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/franz-krausz.md",
+      "type": "person",
+      "title": "弗朗茨·克劳兹",
+      "name_en": "Franz Krausz",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
       ]
     },
     {
@@ -5186,6 +5306,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "new-frankfurt-housing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/grete-schutte-lihotzky-turkey.md",
+      "type": "person",
+      "title": "格瑞特·斯楚特-丽奥茨基",
+      "name_en": "Grete Schütte-Lihotzky",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "turkey-modern-furniture-kitchen"
       ]
     },
     {
@@ -6569,6 +6701,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/ihap-hulusi-gorey.md",
+      "type": "person",
+      "title": "伊哈珀·胡鲁斯·戈里",
+      "name_en": "Ihap Hulusi Gorey",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "ihap-hulusi-gorey-commercial-art"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/ilarie-voronca-ch25.md",
       "type": "person",
       "title": "伊拉·沃罗卡",
@@ -6818,6 +6962,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "cuba-advertising-magazines"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/jamal-badran.md",
+      "type": "person",
+      "title": "贾马尔·巴德朗",
+      "name_en": "Jamal Badran",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "palestine-arab-craftsmen-badran"
       ]
     },
     {
@@ -8141,6 +8297,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/jurji-zaidan.md",
+      "type": "person",
+      "title": "朱瑞·扎依丹",
+      "name_en": "Jurji Zaidan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-press-magazines-books"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/kaare-klint-ch26.md",
       "type": "person",
       "title": "卡雷·克林特",
@@ -8378,6 +8546,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "us-first-wave-modernists-immigrants"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/kemal-ataturk.md",
+      "type": "person",
+      "title": "凯末尔·阿塔图尔克",
+      "name_en": "Kemal Ataturk",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "kemal-ataturk-secular-reforms"
       ]
     },
     {
@@ -8954,6 +9134,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "yugoslavia-avantgarde-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/lord-cromer-egypt.md",
+      "type": "person",
+      "title": "劳德·克罗莫",
+      "name_en": "Lord Cromer",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "egypt-colonial-industrialization"
       ]
     },
     {
@@ -10169,6 +10361,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/midhat-pasha-baghdad.md",
+      "type": "person",
+      "title": "米德哈特·帕沙",
+      "name_en": "Midhat Pasha",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "iraq-midhat-pasha-modernization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/mieczyslaw-szczuka-ch25.md",
       "type": "person",
       "title": "米谢斯拉夫·斯杜卡",
@@ -10829,6 +11033,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/otte-wallish.md",
+      "type": "person",
+      "title": "奥特·万里斯",
+      "name_en": "Otte Wallish",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/ottmar-mergenthaler.md",
       "type": "person",
       "title": "沃特玛·马金撒勒",
@@ -11378,6 +11594,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "norway-graphic-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/pesach-irshay.md",
+      "type": "person",
+      "title": "潘沙耶·埃沙",
+      "name_en": "Pesach (István) Irshay",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
       ]
     },
     {
@@ -12029,6 +12257,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/reza-shah-pahlavi.md",
+      "type": "person",
+      "title": "礼萨·帕列维国王",
+      "name_en": "Reza Shah Pahlavi",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "iran-reza-shah-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/ricardo-rendon.md",
       "type": "person",
       "title": "里卡多·伦多",
@@ -12329,6 +12569,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/ronald-storrs.md",
+      "type": "person",
+      "title": "罗纳德·斯托尔斯",
+      "name_en": "Ronald Storrs",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ashbee-arab-crafts-jerusalem"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/rozanova.md",
       "type": "person",
       "title": "奥尔加·罗赞诺伐",
@@ -12410,6 +12662,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "vienna-secession"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/rudy-deutsch.md",
+      "type": "person",
+      "title": "鲁迪·多伊奇",
+      "name_en": "Rudy Deutsch",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
       ]
     },
     {
@@ -12602,6 +12866,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "expressionism-woodcut-bookdesign"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/persons/sedad-eldem-turkish-pavilion.md",
+      "type": "person",
+      "title": "萨德·安德姆",
+      "name_en": "Sedad Eldem",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "turkey-state-exhibitions-consumption"
       ]
     },
     {
@@ -14497,6 +14773,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/persons/ze-ev-raban.md",
+      "type": "person",
+      "title": "Ze'ev 拉班",
+      "name_en": "Ze'ev Raban",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "palestine-zionist-graphic-biblical-style"
+      ]
+    },
+    {
       "path": "04-knowledge/units/persons/zeng-guofan.md",
       "type": "person",
       "title": "曾国藩",
@@ -14713,6 +15001,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/american-mission-press.md",
+      "type": "institution",
+      "title": "美国出版社",
+      "name_en": "American Mission Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "lebanon-printing-publishing"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/american-society-of-manufacture.md",
       "type": "institution",
       "title": "美国制造商协会",
@@ -14749,6 +15049,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/amman-crafts-school.md",
+      "type": "institution",
+      "title": "安曼工艺美术学校",
+      "name_en": "Amman Crafts School",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "transjordan-crafts-school"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/ansaldo.md",
       "type": "institution",
       "title": "安萨尔多厂",
@@ -14770,6 +15082,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "finland-ceramics-arabia"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/arabic-language-academy-egypt.md",
+      "type": "institution",
+      "title": "阿拉伯语言研究院",
+      "name_en": "Arabic Language Academy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-arabic-printing-calligraphy"
       ]
     },
     {
@@ -14914,6 +15238,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "american-furniture-craft"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/association-jewish-commercial-artists.md",
+      "type": "institution",
+      "title": "犹太人商业艺术家联盟",
+      "name_en": "Association of Jewish Commercial Artists",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
       ]
     },
     {
@@ -15121,6 +15457,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/bank-melli-iran.md",
+      "type": "institution",
+      "title": "伊朗国家银行",
+      "name_en": "Bank Melli (National Bank)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "iran-reza-shah-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/bassett-gray-ch23.md",
       "type": "institution",
       "title": "巴西特-格雷",
@@ -15236,6 +15584,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "british-automobile-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/bezalel-school-founding.md",
+      "type": "institution",
+      "title": "贝扎雷工艺美术学校",
+      "name_en": "Bezalel Academy of Arts and Crafts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "bezalel-school-origin"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/bezalel-workshop-branches.md",
+      "type": "institution",
+      "title": "贝扎雷手工制品联合商店",
+      "name_en": "Bezalel United Crafts Workshops",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "bezalel-jewish-style-crafts"
       ]
     },
     {
@@ -15656,6 +16028,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "italy-futurism-crafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/catholic-press-jesuits.md",
+      "type": "institution",
+      "title": "天主教出版社",
+      "name_en": "Catholic Press of the Jesuit Fathers",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "lebanon-printing-publishing"
       ]
     },
     {
@@ -16533,6 +16917,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/economy-savings-association.md",
+      "type": "institution",
+      "title": "国民经济与储蓄协会",
+      "name_en": "Economy and Savings Association",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "turkey-state-exhibitions-consumption"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/edinburgh-weaving-mill-ch23.md",
       "type": "institution",
       "title": "爱丁堡纺织厂",
@@ -16578,6 +16974,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "chile-zigzag-publishing-empire"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/egypt-manual-trade-workers-union.md",
+      "type": "institution",
+      "title": "手工业者联盟",
+      "name_en": "Manual Trade Workers' Union",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "egypt-colonial-industrialization"
       ]
     },
     {
@@ -17094,6 +17502,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "germany-furniture-uniform"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/german-templars-palestine.md",
+      "type": "institution",
+      "title": "德国圣殿骑士",
+      "name_en": "German Templars in Palestine",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "palestine-industrialization"
       ]
     },
     {
@@ -17745,6 +18165,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/iran-junkers-airline.md",
+      "type": "institution",
+      "title": "伊朗容克斯航空公司",
+      "name_en": "Junkers Airline Company of Iran",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "iran-reza-shah-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/iran-military-factories.md",
+      "type": "institution",
+      "title": "伊朗军工厂",
+      "name_en": "Iranian Military Factories",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "iran-reza-shah-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/iri-ch27.md",
       "type": "institution",
       "title": "工业重建委员会（IRI）",
@@ -17778,6 +18222,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "italy-novecento-craft-debate"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/islamic-orphanage-craft-school.md",
+      "type": "institution",
+      "title": "伊斯兰孤儿院技术学校",
+      "name_en": "Islamic Orphanage Technical School",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "palestine-arab-craftsmen-badran"
       ]
     },
     {
@@ -17958,6 +18414,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "japan-design-education"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/kamal-al-molk-school.md",
+      "type": "institution",
+      "title": "Kamal-al-Molk 艺术学校",
+      "name_en": "Kamal-al-Molk Art School",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "persia-qajar-early-industrialization"
       ]
     },
     {
@@ -18333,6 +18801,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/lebanon-art-trade-school.md",
+      "type": "institution",
+      "title": "黎巴嫩艺术贸易学校",
+      "name_en": "École Libanaise des Arts et Métiers",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "syria-lebanon-french-mandate-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/leerdam-glass-ch24.md",
       "type": "institution",
       "title": "莱尔丹公司",
@@ -18342,6 +18822,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "dutch-home-and-appliances"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/leo-stein-company.md",
+      "type": "institution",
+      "title": "斯泰因公司",
+      "name_en": "L. Stein and Company",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "palestine-industrialization"
       ]
     },
     {
@@ -18861,6 +19353,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/misr-bank.md",
+      "type": "institution",
+      "title": "埃及银行",
+      "name_en": "Misr Bank",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "egypt-colonial-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/misr-spinning-weaving-company.md",
+      "type": "institution",
+      "title": "埃及纺纱织造公司",
+      "name_en": "Misr Spinning and Weaving Company",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "egypt-colonial-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/monotype-corporation-ch23.md",
       "type": "institution",
       "title": "蒙纳公司",
@@ -19197,6 +19713,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/oriental-carpet-company.md",
+      "type": "institution",
+      "title": "东方地毯制造有限公司",
+      "name_en": "Oriental Carpet Manufacturing Company",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ottoman-carpet-export-industry"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/orion-ch25.md",
       "type": "institution",
       "title": "Orion电气公司",
@@ -19266,6 +19794,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "ottoman-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/pal-bell-company.md",
+      "type": "institution",
+      "title": "帕尔-贝尔公司",
+      "name_en": "Pal-Bell Co. Ltd",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "palestine-industrialization"
       ]
     },
     {
@@ -19641,6 +20181,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/qajar-government-press.md",
+      "type": "institution",
+      "title": "卡加王朝政府印刷部门",
+      "name_en": "Qajar Government Printing Department",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "iran-printing-publishing"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/radiomarelli-ch27.md",
       "type": "institution",
       "title": "马瑞利收音机公司",
@@ -19686,6 +20238,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "french-automobile-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/revolutionary-peoples-party.md",
+      "type": "institution",
+      "title": "革命人民党",
+      "name_en": "Revolutionary People's Party (RPP)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "kemal-ataturk-secular-reforms"
       ]
     },
     {
@@ -19929,6 +20493,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/sednaoui-department-store.md",
+      "type": "institution",
+      "title": "瑟德纳欧百货公司",
+      "name_en": "Sednaoui Department Store",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-department-stores-consumer-culture"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/select-committee-arts-manufactures-1835.md",
       "type": "institution",
       "title": "艺术与制造特选委员会（1835）",
@@ -19998,6 +20574,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "shakers"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/shamir-brothers-studio.md",
+      "type": "institution",
+      "title": "沙米尔兄弟工作室",
+      "name_en": "Shamir Brothers Studio",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
       ]
     },
     {
@@ -20217,6 +20805,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/institutions/sop-advertising-agency.md",
+      "type": "institution",
+      "title": "埃及广告协会",
+      "name_en": "Société Egyptienne de Publicité (SOP)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-advertising-agencies"
+      ]
+    },
+    {
       "path": "04-knowledge/units/institutions/sotpe-machete.md",
       "type": "institution",
       "title": "技工画家雕塑家联盟与《开山刀》",
@@ -20346,6 +20946,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "department-store-design-studios"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/sumerbank.md",
+      "type": "institution",
+      "title": "苏美尔银行",
+      "name_en": "Sumerbank",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "turkey-six-arrows-statism"
       ]
     },
     {
@@ -20670,6 +21282,30 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "australia-commercial-art"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/turkish-girls-institutes.md",
+      "type": "institution",
+      "title": "土耳其女子学院",
+      "name_en": "Turkish Girls' Institutes",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "turkey-modern-furniture-kitchen"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/institutions/turkish-petroleum-company-iraq.md",
+      "type": "institution",
+      "title": "土耳其石油公司",
+      "name_en": "Turkish Petroleum Company (TPC)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "iraq-crafts-shipbuilding-oil"
       ]
     },
     {
@@ -21225,6 +21861,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/places/arabian-peninsula-desert-tribes.md",
+      "type": "place",
+      "title": "阿拉伯半岛",
+      "name_en": "Arabian Peninsula",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "arabia-yemen-shipbuilding-crafts"
+      ]
+    },
+    {
       "path": "04-knowledge/units/places/byzantium.md",
       "type": "place",
       "title": "拜占庭（Byzantium）",
@@ -21532,6 +22180,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "finland-ceramics-arabia"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/aharoni-typeface.md",
+      "type": "work",
+      "title": "Aharoni 字体",
+      "name_en": "Aharoni Typeface",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "hebrew-typography-modernization"
       ]
     },
     {
@@ -21931,6 +22591,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/baghdad-railway.md",
+      "type": "work",
+      "title": "巴格达铁路",
+      "name_en": "The Baghdad Railway",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "ottoman-late-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/banjo-typeface-ch22.md",
       "type": "work",
       "title": "班卓琴体",
@@ -22238,6 +22910,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "argentina-bkf-chair-austral-group"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/black-hand-poster-1929.md",
+      "type": "work",
+      "title": "1929年黑手党告示",
+      "name_en": "1929 Black Hand Notice",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "palestine-arabic-printing-culture"
       ]
     },
     {
@@ -23574,6 +24258,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/dome-of-rock-ceramics.md",
+      "type": "work",
+      "title": "圆顶清真寺陶瓷",
+      "name_en": "Dome of the Rock Ceramics",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ashbee-arab-crafts-jerusalem"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/dominion-howe-grain-unloader.md",
       "type": "work",
       "title": "多米宁-豪粮食卸货机",
@@ -23742,6 +24438,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/egypt-railway-tourism-posters.md",
+      "type": "work",
+      "title": "埃及国家铁路旅游海报",
+      "name_en": "Egyptian State Railways Tourism Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-tourism-posters"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/egyptian-folding-chair.md",
       "type": "work",
       "title": "埃及折叠椅（Egyptian folding chair）",
@@ -23850,6 +24558,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/enver-pasha-simplified-arabic.md",
+      "type": "work",
+      "title": "恩韦·帕夏简化阿拉伯字母表",
+      "name_en": "Enver Pasha's Simplified Arabic Alphabet",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "turkish-language-latin-alphabet"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/erbar-ch21.md",
       "type": "work",
       "title": "几何体字体",
@@ -23859,6 +24579,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "modern-type-new-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/eric-gill-arabic-typeface.md",
+      "type": "work",
+      "title": "吉尔阿拉伯字体",
+      "name_en": "Eric Gill's Arabic Typeface",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "palestine-arabic-printing-culture"
       ]
     },
     {
@@ -24078,6 +24810,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/flying-camel-logo.md",
+      "type": "work",
+      "title": "飞行中的骆驼标志",
+      "name_en": "The Flying Camel Logo",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "levant-fair-zionist-exhibitions"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/fokker-e1.md",
       "type": "work",
       "title": "福克E1型飞机",
@@ -24195,6 +24939,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "monotype-and-british-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/frank-ruhl-typeface.md",
+      "type": "work",
+      "title": "Frank-Rühl 字体",
+      "name_en": "Frank-Rühl Typeface",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "hebrew-typography-modernization"
       ]
     },
     {
@@ -24474,6 +25230,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/gorey-egypt-tourism-posters.md",
+      "type": "work",
+      "title": "戈里埃及旅游海报",
+      "name_en": "Gorey's Egypt Tourism Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-tourism-posters"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/government-house-jerusalem.md",
+      "type": "work",
+      "title": "政府大厦装修",
+      "name_en": "Government House, Jerusalem",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ashbee-arab-crafts-jerusalem"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/grasset-type.md",
       "type": "work",
       "title": "格拉谢特体",
@@ -24606,6 +25386,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/guffa-boat.md",
+      "type": "work",
+      "title": "库筏",
+      "name_en": "Guffa",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "iraq-crafts-shipbuilding-oil"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/guinness-posters-ch23.md",
       "type": "work",
       "title": "吉尼斯招贴",
@@ -24675,6 +25467,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "soviet-photomontage-publication"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/haim-typeface.md",
+      "type": "work",
+      "title": "哈伊姆字体",
+      "name_en": "Haim Typeface",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "hebrew-typography-modernization"
       ]
     },
     {
@@ -24759,6 +25563,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "medieval-craft-and-guilds"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/hejaz-railway.md",
+      "type": "work",
+      "title": "汉志铁路",
+      "name_en": "Hejaz Railway",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "ottoman-late-industrialization"
       ]
     },
     {
@@ -25303,6 +26119,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/kalak-raft.md",
+      "type": "work",
+      "title": "卡拉克木筏",
+      "name_en": "Kalak",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "iraq-crafts-shipbuilding-oil"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/kandem-lamp-ch21.md",
       "type": "work",
       "title": "康登台灯",
@@ -25505,6 +26333,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "dutch-home-and-appliances"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/kulup-rakisi-label.md",
+      "type": "work",
+      "title": "拉克俱乐部标签",
+      "name_en": "Kulup Rakisi Label",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "ihap-hulusi-gorey-commercial-art"
       ]
     },
     {
@@ -26408,6 +27248,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/new-york-worlds-fair-palestine-pavilion.md",
+      "type": "work",
+      "title": "纽约世博巴勒斯坦馆",
+      "name_en": "Palestine Pavilion at the New York World's Fair",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "levant-fair-zionist-exhibitions"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/newcomen-watt-engine.md",
       "type": "work",
       "title": "纽克曼抽水机与瓦特蒸汽机",
@@ -26672,6 +27524,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/pachter-hoffmann-logo.md",
+      "type": "work",
+      "title": "帕切特与霍夫曼工作室标志",
+      "name_en": "Pachter and Hoffmann Iron Works Logo",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/pacific-locomotives-ch23.md",
       "type": "work",
       "title": "太平洋号机车",
@@ -26729,6 +27593,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "jinrikisha-and-transport"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/palestine-1927-stamps.md",
+      "type": "work",
+      "title": "1927年巴勒斯坦邮票",
+      "name_en": "Palestine Stamps of 1927",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "palestine-british-mandate-balfour"
       ]
     },
     {
@@ -26873,6 +27749,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "uam-and-werkbund-1930"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/persian-banknotes.md",
+      "type": "work",
+      "title": "波斯纸币",
+      "name_en": "Persian Banknotes",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "iran-printing-publishing"
       ]
     },
     {
@@ -27029,6 +27917,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "statistical-graphics"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/plm-tourism-posters.md",
+      "type": "work",
+      "title": "PLM 旅游海报",
+      "name_en": "PLM Tourism Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "syria-lebanon-tourism-posters"
       ]
     },
     {
@@ -27269,6 +28169,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "wwi-airships"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/raban-book-illustrations.md",
+      "type": "work",
+      "title": "拉班书籍插图",
+      "name_en": "Raban's Book Illustrations",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "palestine-zionist-graphic-biblical-style"
       ]
     },
     {
@@ -28317,6 +29229,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/tel-aviv-film-posters.md",
+      "type": "work",
+      "title": "特拉维夫电影海报",
+      "name_en": "Tel Aviv Film Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-film-posters"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/tenora.md",
       "type": "work",
       "title": "《单簧管》",
@@ -28461,6 +29385,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/works/trans-iranian-railway.md",
+      "type": "work",
+      "title": "跨伊朗铁路",
+      "name_en": "Trans-Iranian Railway",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "iran-reza-shah-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/works/trebuchet.md",
       "type": "work",
       "title": "抛石机（Trebuchet）",
@@ -28494,6 +29430,30 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "czech-functionalism-furniture"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/turkish-airline-poster.md",
+      "type": "work",
+      "title": "土耳其国家航空公司海报",
+      "name_en": "Turkish State Airlines Poster",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "ihap-hulusi-gorey-commercial-art"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/turkish-state-bank-posters.md",
+      "type": "work",
+      "title": "土耳其国家银行海报",
+      "name_en": "Turkish State Bank Posters",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "ihap-hulusi-gorey-commercial-art"
       ]
     },
     {
@@ -28804,6 +29764,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "american-wood-type"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/works/wembley-palestine-pavilion.md",
+      "type": "work",
+      "title": "温布利巴勒斯坦展馆",
+      "name_en": "Palestine Pavilion at Wembley",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "palestine-arab-craftsmen-badran"
       ]
     },
     {
@@ -29128,6 +30100,54 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "leftist-publishing-aiz"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/al-ahram-newspaper.md",
+      "type": "publication",
+      "title": "《金字塔报》",
+      "name_en": "al-Ahram",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-press-magazines-books"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/al-dabbur-magazine.md",
+      "type": "publication",
+      "title": "《黄蜂》",
+      "name_en": "al-Dabbur",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "syria-lebanon-magazines-advertising"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/al-hilal-magazine.md",
+      "type": "publication",
+      "title": "《新月》",
+      "name_en": "al-Hilal",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-press-magazines-books"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/al-musawar-magazine.md",
+      "type": "publication",
+      "title": "《插画》",
+      "name_en": "al-Musawar",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-press-magazines-books"
       ]
     },
     {
@@ -30113,6 +31133,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/egypt-household-textbooks.md",
+      "type": "publication",
+      "title": "埃及家政教科书",
+      "name_en": "Egyptian Household Textbooks",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-department-stores-consumer-culture"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/el-cojo-ilustrado.md",
       "type": "publication",
       "title": "《插图跛子》",
@@ -30206,6 +31238,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "french-typography"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/ettelaat-newspaper.md",
+      "type": "publication",
+      "title": "《信息》报",
+      "name_en": "Ettela'at",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "iran-printing-publishing"
       ]
     },
     {
@@ -30809,6 +31853,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/iran-e-bastan-magazine.md",
+      "type": "publication",
+      "title": "《古代伊朗》",
+      "name_en": "Iran-e Bastan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "iran-printing-publishing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/iran-e-emruz-magazine.md",
+      "type": "publication",
+      "title": "《今日伊朗》",
+      "name_en": "Iran-e Emruz (Today's Iran)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "iran-printing-publishing"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/irradiador-horizonte-covers.md",
       "type": "publication",
       "title": "《照明者》与《地平线》封面",
@@ -30890,6 +31958,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "private-press-movement"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/kemalist-turkey-magazine.md",
+      "type": "publication",
+      "title": "《基马尔主义的土耳其》",
+      "name_en": "La Turquie Kamaliste",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "turkey-magazines-publishing"
       ]
     },
     {
@@ -31121,6 +32201,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/mehregan-magazine.md",
+      "type": "publication",
+      "title": "《迈赫尔甘》",
+      "name_en": "Mehregan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "iran-printing-publishing"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/mein-kampf-ch27.md",
       "type": "publication",
       "title": "《我的奋斗》",
@@ -31310,6 +32402,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "bauhaus-weimar-ideas"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/new-woman-magazine.md",
+      "type": "publication",
+      "title": "《新女性》",
+      "name_en": "al-Mar'a al-Jadida",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "syria-lebanon-magazines-advertising"
       ]
     },
     {
@@ -31685,6 +32789,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/resimli-ay-magazine.md",
+      "type": "publication",
+      "title": "《插画月刊》",
+      "name_en": "Resimli Ay",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "turkey-magazines-publishing"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/revista-de-revistas.md",
       "type": "publication",
       "title": "《精品杂志》",
@@ -31757,6 +32873,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/publications/ruz-al-yusuf-magazine.md",
+      "type": "publication",
+      "title": "《罗斯·阿尔-约瑟夫》",
+      "name_en": "Ruz al-Yusuf",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-press-magazines-books"
+      ]
+    },
+    {
       "path": "04-knowledge/units/publications/saga-books.md",
       "type": "publication",
       "title": "左贺版《伊势物语》",
@@ -31790,6 +32918,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "greek-design-history"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/publications/schonfield-new-hebrew-typography.md",
+      "type": "publication",
+      "title": "《新的希伯来印刷》",
+      "name_en": "The New Hebrew Typography",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "hebrew-typography-modernization"
       ]
     },
     {
@@ -32777,6 +33917,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/arabic-modern-typeface-proposals.md",
+      "type": "term",
+      "title": "阿拉伯语现代字体方案",
+      "name_en": "Modern Arabic Typeface Proposals",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-arabic-printing-calligraphy"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/arabic-type-rome.md",
       "type": "term",
       "title": "罗马的阿拉伯文字体",
@@ -33173,6 +34325,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/bedouin-crafts-transjordan.md",
+      "type": "term",
+      "title": "贝都因织造",
+      "name_en": "Bedouin Weaving in Transjordan",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "transjordan-crafts-school"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/beggarstaff-brothers-ch23.md",
       "type": "term",
       "title": "巴格斯大夫·布拉泽斯",
@@ -33206,6 +34370,30 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "expressionism-woodcut-bookdesign"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/bezalel-jewish-image-systems.md",
+      "type": "term",
+      "title": "贝扎雷犹太图像系统",
+      "name_en": "Bezalel Jewish Image Systems",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "bezalel-jewish-style-crafts"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/bezalel-workshops-souvenirs.md",
+      "type": "term",
+      "title": "贝扎雷纪念品生产",
+      "name_en": "Bezalel Souvenir Production",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "bezalel-jewish-style-crafts"
       ]
     },
     {
@@ -33413,6 +34601,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/cairo-european-goods.md",
+      "type": "term",
+      "title": "开罗欧式商品消费",
+      "name_en": "Cairo's European Goods Consumption",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-department-stores-consumer-culture"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/calavera.md",
       "type": "term",
       "title": "骷髅形象",
@@ -33590,6 +34790,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "manuscripts-and-emblem"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/carpetmaker-deskilling.md",
+      "type": "term",
+      "title": "地毯工匠非技能化",
+      "name_en": "Deskilling of Carpetmakers",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "ottoman-carpet-export-industry"
       ]
     },
     {
@@ -34433,6 +35645,54 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/egypt-advertising-nationalism.md",
+      "type": "term",
+      "title": "埃及广告与民族认同",
+      "name_en": "Egyptian Advertising and National Identity",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-advertising-agencies"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/egypt-advertising-origins.md",
+      "type": "term",
+      "title": "埃及商业广告的兴起",
+      "name_en": "Rise of Egyptian Commercial Advertising",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-advertising-agencies"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/egypt-arabic-press.md",
+      "type": "term",
+      "title": "埃及阿拉伯出版业",
+      "name_en": "Egyptian Arabic Publishing",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-press-magazines-books"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/egypt-film-poster-style.md",
+      "type": "term",
+      "title": "埃及电影海报风格",
+      "name_en": "Egyptian Film Poster Style",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-film-posters"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/egyptian-and-sans-serif.md",
       "type": "term",
       "title": "埃及体与无衬线字体",
@@ -35259,6 +36519,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/hebrew-typography-modernization.md",
+      "type": "term",
+      "title": "希伯来字体现代化",
+      "name_en": "Modernization of Hebrew Typography",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "hebrew-typography-modernization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/heraldry.md",
       "type": "term",
       "title": "纹章与徽章（Heraldry and Badges）",
@@ -35448,6 +36720,42 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "wwi-aviation-pioneers"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/iran-industrial-limits.md",
+      "type": "term",
+      "title": "伊朗工业化限度",
+      "name_en": "Limits of Iranian Industrialization",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "iran-reza-shah-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/iran-womens-press.md",
+      "type": "term",
+      "title": "伊朗妇女报刊",
+      "name_en": "Iranian Women's Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "iran-printing-publishing"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/iraq-craft-workshops.md",
+      "type": "term",
+      "title": "伊拉克手工作坊",
+      "name_en": "Iraqi Craft Workshops",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "iraq-crafts-shipbuilding-oil"
       ]
     },
     {
@@ -35703,6 +37011,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/kibbutz-industry.md",
+      "type": "term",
+      "title": "基布兹工业",
+      "name_en": "Kibbutz Industry",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "palestine-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/kitchen-scientific-management-ch22.md",
       "type": "term",
       "title": "厨房科学管理",
@@ -35724,6 +37044,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "australia-trademarks-packaging"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/krausz-poster-style.md",
+      "type": "term",
+      "title": "克劳兹海报风格",
+      "name_en": "Krausz's Poster Style",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
       ]
     },
     {
@@ -36699,6 +38031,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/ottoman-shoe-industry.md",
+      "type": "term",
+      "title": "奥斯曼制鞋业",
+      "name_en": "Ottoman Shoemaking Industry",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "ottoman-late-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/ottoman-telegraph.md",
       "type": "term",
       "title": "奥斯曼电报与怕电苏丹",
@@ -36744,6 +38088,18 @@
       "primary_dimension": "materials-craft-manufacture",
       "topics": [
         "american-advertising-illustration"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/palestine-arabic-press.md",
+      "type": "term",
+      "title": "巴勒斯坦阿拉伯报刊",
+      "name_en": "Palestinian Arabic Press",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "palestine-arabic-printing-culture"
       ]
     },
     {
@@ -36840,6 +38196,30 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "global-industrialization-periphery"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/persia-handicraft-production.md",
+      "type": "term",
+      "title": "波斯家庭手工业",
+      "name_en": "Persian Household Handicrafts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "persia-qajar-early-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/persian-crafts-skills.md",
+      "type": "term",
+      "title": "波斯工匠技艺",
+      "name_en": "Persian Craft Skills",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "persia-qajar-early-industrialization"
       ]
     },
     {
@@ -37515,6 +38895,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/six-arrows-doctrine.md",
+      "type": "term",
+      "title": "六支箭",
+      "name_en": "Altı Ok (Six Arrows)",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "turkey-six-arrows-statism"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/skyscraper-furniture.md",
       "type": "term",
       "title": "“摩天大楼”家具",
@@ -37695,6 +39087,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/street-signs-palestine.md",
+      "type": "term",
+      "title": "巴勒斯坦街道标识",
+      "name_en": "Street Signage in Palestine",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "palestine-arabic-printing-culture"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/stuttgart-school.md",
       "type": "term",
       "title": "斯图加特学派",
@@ -37812,6 +39216,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "us-postwar-industrial-rise"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/syria-lebanon-mandate-industry.md",
+      "type": "term",
+      "title": "叙利亚黎巴嫩托管工业",
+      "name_en": "Mandate Industry in Syria and Lebanon",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "syria-lebanon-french-mandate-industry"
       ]
     },
     {
@@ -37980,6 +39396,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "ottoman-calligraphy-and-print"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/turkey-graphic-old-new-contrast.md",
+      "type": "term",
+      "title": "土耳其新旧着装对比手法",
+      "name_en": "Turkish Old-New Dress Contrast",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "turkey-graphic-design-national-image"
       ]
     },
     {
@@ -38391,6 +39819,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/terms/yemen-jewish-craftsmen.md",
+      "type": "term",
+      "title": "也门犹太工匠",
+      "name_en": "Yemenite Jewish Craftsmen",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "arabia-yemen-shipbuilding-crafts"
+      ]
+    },
+    {
       "path": "04-knowledge/units/terms/yokohama-prints.md",
       "type": "term",
       "title": "横滨版画与西方风俗",
@@ -38448,6 +39888,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "yugoslavia-avantgarde-press"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/terms/zionist-graphics-biblical-style.md",
+      "type": "term",
+      "title": "犹太复国主义图形与圣经风格",
+      "name_en": "Zionist Graphics and the Biblical Style",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "palestine-zionist-graphic-biblical-style"
       ]
     },
     {
@@ -38917,6 +40369,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/procedures/yemen-dhow-shipbuilding.md",
+      "type": "procedure",
+      "title": "也门单桅三角帆船制造",
+      "name_en": "Yemeni Dhow Shipbuilding",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "materials-craft-manufacture",
+      "topics": [
+        "arabia-yemen-shipbuilding-crafts"
+      ]
+    },
+    {
       "path": "04-knowledge/units/procedures/zinc-etching.md",
       "type": "procedure",
       "title": "锌版蚀刻",
@@ -39085,6 +40549,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/balfour-declaration.md",
+      "type": "event",
+      "title": "贝尔福宣言",
+      "name_en": "Balfour Declaration",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "palestine-british-mandate-balfour"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/barcelona-1929-exhibition-ch24.md",
       "type": "event",
       "title": "1929年巴塞罗那国际展览",
@@ -39236,6 +40712,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "settler-colonial-framework"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/british-mandate-palestine.md",
+      "type": "event",
+      "title": "英国对巴勒斯坦的托管",
+      "name_en": "British Mandate over Palestine",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "palestine-british-mandate-balfour"
       ]
     },
     {
@@ -39671,6 +41159,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/egypt-film-industry.md",
+      "type": "event",
+      "title": "埃及电影业兴起",
+      "name_en": "Rise of the Egyptian Film Industry",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "egypt-film-posters"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/egypt-mohammad-ali-industrialization.md",
+      "type": "event",
+      "title": "穆罕默德·阿里工业化尝试",
+      "name_en": "Muhammad Ali's Industrialization Attempts",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "egypt-colonial-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/emb-poster-campaign-ch23.md",
       "type": "event",
       "title": "帝国营销管理局海报活动",
@@ -39692,6 +41204,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "germany-nazi-graphic-exhibitions"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/etibank-five-year-plans.md",
+      "type": "event",
+      "title": "土耳其五年计划",
+      "name_en": "Turkish Five-Year Plans",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "turkey-six-arrows-statism"
       ]
     },
     {
@@ -39885,6 +41409,54 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/iran-1921-coup-industrial-policy.md",
+      "type": "event",
+      "title": "1921年政变与工业政策",
+      "name_en": "1921 Coup and Industrial Policy",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "iran-reza-shah-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/iran-oil-concession.md",
+      "type": "event",
+      "title": "伊朗石油特许权",
+      "name_en": "Iranian Oil Concession",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "persia-qajar-early-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/iraq-monarchy-independence.md",
+      "type": "event",
+      "title": "伊拉克君主政体与独立",
+      "name_en": "Iraqi Monarchy and Independence",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "iraq-midhat-pasha-modernization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/izmir-international-fair.md",
+      "type": "event",
+      "title": "伊兹密尔国际博览会",
+      "name_en": "Izmir International Fair",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "turkey-state-exhibitions-consumption"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/jaipur-exhibition-1883.md",
       "type": "event",
       "title": "斋浦尔展览",
@@ -39954,6 +41526,18 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "german-lettering-book-design"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/levant-fair-1934.md",
+      "type": "event",
+      "title": "1934年黎凡特展会",
+      "name_en": "Levant Fair 1934",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "levant-fair-zionist-exhibitions"
       ]
     },
     {
@@ -40281,6 +41865,30 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/ottoman-tanzimat-reforms.md",
+      "type": "event",
+      "title": "坦志麦特改革",
+      "name_en": "Tanzimat Reforms",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "ottoman-late-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/palestine-war-supplies-production.md",
+      "type": "event",
+      "title": "巴勒斯坦战时生产",
+      "name_en": "Palestine's Wartime Production",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "levant-fair-zionist-exhibitions"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/paris-1855-expo.md",
       "type": "event",
       "title": "1855 年巴黎世界博览会",
@@ -40377,6 +41985,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/persian-constitutional-revolution.md",
+      "type": "event",
+      "title": "波斯立宪革命",
+      "name_en": "Persian Constitutional Revolution",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "persia-qajar-early-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/persian-modernisation.md",
       "type": "event",
       "title": "波斯恺加王朝现代化",
@@ -40437,6 +42057,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/qajar-dynasty-modernization.md",
+      "type": "event",
+      "title": "卡加王朝近代化",
+      "name_en": "Qajar Dynasty Modernization",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "persia-qajar-early-industrialization"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/railway-grouping-1921-ch23.md",
       "type": "event",
       "title": "1921年铁路法实施",
@@ -40482,6 +42114,18 @@
       "primary_dimension": "objects-systems-design",
       "topics": [
         "arts-menagers-salon"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/san-remo-conference-mandate.md",
+      "type": "event",
+      "title": "圣雷莫会议",
+      "name_en": "San Remo Conference",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "syria-lebanon-french-mandate-industry"
       ]
     },
     {
@@ -40581,6 +42225,18 @@
       ]
     },
     {
+      "path": "04-knowledge/units/events/tel-aviv-commercial-art-boom.md",
+      "type": "event",
+      "title": "特拉维夫商业艺术勃兴",
+      "name_en": "Tel Aviv Commercial Art Boom",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "tel-aviv-commercial-graphic-design"
+      ]
+    },
+    {
       "path": "04-knowledge/units/events/three-shocks-french-culture.md",
       "type": "event",
       "title": "法国文化的三重冲击",
@@ -40662,6 +42318,42 @@
       "primary_dimension": "visual-information-symbols",
       "topics": [
         "germany-nazi-graphic-exhibitions"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/turkey-1927-industry-incentive-law.md",
+      "type": "event",
+      "title": "1927年工业鼓励法",
+      "name_en": "1927 Industrial Incentive Law",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "design-knowledge-concepts",
+      "topics": [
+        "kemal-ataturk-secular-reforms"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/turkey-1933-economic-exhibition.md",
+      "type": "event",
+      "title": "1933年国民经济博览会",
+      "name_en": "1933 National Economy Exhibition",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "turkey-state-exhibitions-consumption"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/turkish-alphabet-reform-1928.md",
+      "type": "event",
+      "title": "1928年字母改革",
+      "name_en": "1928 Alphabet Reform",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "visual-information-symbols",
+      "topics": [
+        "turkish-language-latin-alphabet"
       ]
     },
     {
@@ -40830,6 +42522,18 @@
       "primary_dimension": "design-knowledge-concepts",
       "topics": [
         "china-early-industrialization"
+      ]
+    },
+    {
+      "path": "04-knowledge/units/events/young-turk-revolution-1908.md",
+      "type": "event",
+      "title": "青年土耳其革命",
+      "name_en": "The Young Turk Revolution",
+      "evidence_status": "source_backed",
+      "draft": false,
+      "primary_dimension": "objects-systems-design",
+      "topics": [
+        "ottoman-late-industrialization"
       ]
     }
   ]

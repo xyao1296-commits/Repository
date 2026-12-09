@@ -6,6 +6,8 @@ code: T5
 dimension: objects-systems-design
 status: proposed
 topics:
+  - ../topics/levant-fair-zionist-exhibitions.md
+  - ../topics/turkey-state-exhibitions-consumption.md
   - ../topics/australia-exhibition-pavilions-1939.md
   - ../topics/canada-industrial-arts-exhibition-1938.md
   - ../topics/canada-metalsmiths-noxon.md
@@ -158,3 +160,5 @@ topics:
 **第 30 章增补**：接入 [chile-state-industry-support-exhibitions](../topics/chile-state-industry-support-exhibitions.md)、[argentina-modern-furniture-bauhaus](../topics/argentina-modern-furniture-bauhaus.md)、[argentina-bkf-chair-austral-group](../topics/argentina-bkf-chair-austral-group.md)、[argentina-worker-housing-coop](../topics/argentina-worker-housing-coop.md)、[argentina-1939-worlds-fair-pavilion](../topics/argentina-1939-worlds-fair-pavilion.md)、[colombia-centenary-industrial-exhibition](../topics/colombia-centenary-industrial-exhibition.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 31 章增补**：接入 [canada-furniture-centre-ontario-quebec](../topics/canada-furniture-centre-ontario-quebec.md)、[canada-institutional-metal-furniture](../topics/canada-institutional-metal-furniture.md)、[canada-licensed-modern-furniture-rohde-wright](../topics/canada-licensed-modern-furniture-rohde-wright.md)、[canada-metalsmiths-noxon](../topics/canada-metalsmiths-noxon.md)、[canada-industrial-arts-exhibition-1938](../topics/canada-industrial-arts-exhibition-1938.md)、[australia-exhibition-pavilions-1939](../topics/australia-exhibition-pavilions-1939.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 32 章增补**：接入 [turkey-state-exhibitions-consumption](../topics/turkey-state-exhibitions-consumption.md)、[levant-fair-zionist-exhibitions](../topics/levant-fair-zionist-exhibitions.md)；新话题按来源分卡，不合并既有章节内容。

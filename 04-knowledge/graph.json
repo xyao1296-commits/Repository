@@ -196,6 +196,12 @@
       "title": "亚历山大·亨特博士"
     },
     {
+      "id": "04-knowledge/units/persons/alexander-saroukhan.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "亚历山大·萨罗汉恩"
+    },
+    {
       "id": "04-knowledge/units/persons/alexandre-horowitz-ch24.md",
       "kind": "ku",
       "type": "person",
@@ -736,6 +742,12 @@
       "title": "贝尔·科根"
     },
     {
+      "id": "04-knowledge/units/persons/ben-avi-latin-hebrew-proposal.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "耶塔马·本-艾维"
+    },
+    {
       "id": "04-knowledge/units/persons/ben-nicholson-ch23.md",
       "kind": "ku",
       "type": "person",
@@ -850,6 +862,12 @@
       "title": "鲍里斯·库斯妥基耶夫"
     },
     {
+      "id": "04-knowledge/units/persons/boris-schatz.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "鲍里斯·斯科特兹"
+    },
+    {
       "id": "04-knowledge/units/persons/branko-ve-poljanski-ch25.md",
       "kind": "ku",
       "type": "person",
@@ -926,6 +944,12 @@
       "kind": "ku",
       "type": "person",
       "title": "大卫·波里克"
+    },
+    {
+      "id": "04-knowledge/units/persons/butrus-al-bustani.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "布斯塔尼"
     },
     {
       "id": "04-knowledge/units/persons/buzzi.md",
@@ -1058,6 +1082,12 @@
       "kind": "ku",
       "type": "person",
       "title": "查普曼-泰勒"
+    },
+    {
+      "id": "04-knowledge/units/persons/charles-ashbee-ch32.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "查尔斯·罗伯特·阿什比"
     },
     {
       "id": "04-knowledge/units/persons/charles-ashbee.md",
@@ -1300,6 +1330,12 @@
       "title": "赛勒斯·麦考密克"
     },
     {
+      "id": "04-knowledge/units/persons/dabo-poster-designer.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "达沃"
+    },
+    {
       "id": "04-knowledge/units/persons/dadabhai-naroji.md",
       "kind": "ku",
       "type": "person",
@@ -1346,6 +1382,12 @@
       "kind": "ku",
       "type": "person",
       "title": "丹特·吉奥科萨"
+    },
+    {
+      "id": "04-knowledge/units/persons/david-ohannessian.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "戴维·欧迪安"
     },
     {
       "id": "04-knowledge/units/persons/david-payne-tiki.md",
@@ -1624,6 +1666,12 @@
       "title": "阿尔伯特·哈伯德"
     },
     {
+      "id": "04-knowledge/units/persons/eli-yahu-koren-hebrew-bible.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "埃利亚胡·科恩"
+    },
+    {
       "id": "04-knowledge/units/persons/elise-djo-bourgeois-ch22.md",
       "kind": "ku",
       "type": "person",
@@ -1694,6 +1742,12 @@
       "kind": "ku",
       "type": "person",
       "title": "恩里克·加西亚·卡布雷拉"
+    },
+    {
+      "id": "04-knowledge/units/persons/ephraim-moshe-lilien.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "以法谨·摩西·利林"
     },
     {
       "id": "04-knowledge/units/persons/eric-gardberg-ch26.md",
@@ -2120,6 +2174,12 @@
       "kind": "ku",
       "type": "person",
       "title": "弗朗茨·乔代恩"
+    },
+    {
+      "id": "04-knowledge/units/persons/franz-krausz.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "弗朗茨·克劳兹"
     },
     {
       "id": "04-knowledge/units/persons/franz-schuster-ch21.md",
@@ -2594,6 +2654,12 @@
       "kind": "ku",
       "type": "person",
       "title": "玛格丽特·许特·利霍茨基"
+    },
+    {
+      "id": "04-knowledge/units/persons/grete-schutte-lihotzky-turkey.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "格瑞特·斯楚特-丽奥茨基"
     },
     {
       "id": "04-knowledge/units/persons/gris.md",
@@ -3286,6 +3352,12 @@
       "title": "伊戈尔·西科斯基"
     },
     {
+      "id": "04-knowledge/units/persons/ihap-hulusi-gorey.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "伊哈珀·胡鲁斯·戈里"
+    },
+    {
       "id": "04-knowledge/units/persons/ilarie-voronca-ch25.md",
       "kind": "ku",
       "type": "person",
@@ -3410,6 +3482,12 @@
       "kind": "ku",
       "type": "person",
       "title": "杰米·瓦尔斯"
+    },
+    {
+      "id": "04-knowledge/units/persons/jamal-badran.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "贾马尔·巴德朗"
     },
     {
       "id": "04-knowledge/units/persons/james-crossen.md",
@@ -4072,6 +4150,12 @@
       "title": "朱尔斯·麦耶-格拉非"
     },
     {
+      "id": "04-knowledge/units/persons/jurji-zaidan.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "朱瑞·扎依丹"
+    },
+    {
       "id": "04-knowledge/units/persons/kaare-klint-ch26.md",
       "kind": "ku",
       "type": "person",
@@ -4190,6 +4274,12 @@
       "kind": "ku",
       "type": "person",
       "title": "克姆·韦伯"
+    },
+    {
+      "id": "04-knowledge/units/persons/kemal-ataturk.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "凯末尔·阿塔图尔克"
     },
     {
       "id": "04-knowledge/units/persons/kenneth-noxon.md",
@@ -4478,6 +4568,12 @@
       "kind": "ku",
       "type": "person",
       "title": "胡波米·密西奇"
+    },
+    {
+      "id": "04-knowledge/units/persons/lord-cromer-egypt.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "劳德·克罗莫"
     },
     {
       "id": "04-knowledge/units/persons/lord-dalhousie.md",
@@ -5086,6 +5182,12 @@
       "title": "米其林兄弟"
     },
     {
+      "id": "04-knowledge/units/persons/midhat-pasha-baghdad.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "米德哈特·帕沙"
+    },
+    {
       "id": "04-knowledge/units/persons/mieczyslaw-szczuka-ch25.md",
       "kind": "ku",
       "type": "person",
@@ -5416,6 +5518,12 @@
       "title": "奥斯瓦尔德·德·安德拉德"
     },
     {
+      "id": "04-knowledge/units/persons/otte-wallish.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "奥特·万里斯"
+    },
+    {
       "id": "04-knowledge/units/persons/ottmar-mergenthaler.md",
       "kind": "ku",
       "type": "person",
@@ -5690,6 +5798,12 @@
       "kind": "ku",
       "type": "person",
       "title": "佩·拉森·克隆格"
+    },
+    {
+      "id": "04-knowledge/units/persons/pesach-irshay.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "潘沙耶·埃沙"
     },
     {
       "id": "04-knowledge/units/persons/peter-behrens-ch17.md",
@@ -6016,6 +6130,12 @@
       "title": "雷克斯·惠斯勒"
     },
     {
+      "id": "04-knowledge/units/persons/reza-shah-pahlavi.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "礼萨·帕列维国王"
+    },
+    {
       "id": "04-knowledge/units/persons/ricardo-rendon.md",
       "kind": "ku",
       "type": "person",
@@ -6166,6 +6286,12 @@
       "title": "罗斯·苏塔"
     },
     {
+      "id": "04-knowledge/units/persons/ronald-storrs.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "罗纳德·斯托尔斯"
+    },
+    {
       "id": "04-knowledge/units/persons/rozanova.md",
       "kind": "ku",
       "type": "person",
@@ -6206,6 +6332,12 @@
       "kind": "ku",
       "type": "person",
       "title": "鲁道夫·凡·拉里奇"
+    },
+    {
+      "id": "04-knowledge/units/persons/rudy-deutsch.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "鲁迪·多伊奇"
     },
     {
       "id": "04-knowledge/units/persons/ruklevsky-reklam-film.md",
@@ -6302,6 +6434,12 @@
       "kind": "ku",
       "type": "person",
       "title": "卡尔·施密特-劳特劳夫"
+    },
+    {
+      "id": "04-knowledge/units/persons/sedad-eldem-turkish-pavilion.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "萨德·安德姆"
     },
     {
       "id": "04-knowledge/units/persons/selim-khan-magomedov.md",
@@ -7240,6 +7378,12 @@
       "title": "登涅克·罗斯曼"
     },
     {
+      "id": "04-knowledge/units/persons/ze-ev-raban.md",
+      "kind": "ku",
+      "type": "person",
+      "title": "Ze'ev 拉班"
+    },
+    {
       "id": "04-knowledge/units/persons/zeng-guofan.md",
       "kind": "ku",
       "type": "person",
@@ -7348,6 +7492,12 @@
       "title": "美国设计师画廊"
     },
     {
+      "id": "04-knowledge/units/institutions/american-mission-press.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "美国出版社"
+    },
+    {
       "id": "04-knowledge/units/institutions/american-society-of-manufacture.md",
       "kind": "ku",
       "type": "institution",
@@ -7366,6 +7516,12 @@
       "title": "美国铸字公司（ATF）"
     },
     {
+      "id": "04-knowledge/units/institutions/amman-crafts-school.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "安曼工艺美术学校"
+    },
+    {
       "id": "04-knowledge/units/institutions/ansaldo.md",
       "kind": "ku",
       "type": "institution",
@@ -7376,6 +7532,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "阿拉伯公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/arabic-language-academy-egypt.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "阿拉伯语言研究院"
     },
     {
       "id": "04-knowledge/units/institutions/argentina-industrial-union-gm.md",
@@ -7448,6 +7610,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "装饰艺术协会"
+    },
+    {
+      "id": "04-knowledge/units/institutions/association-jewish-commercial-artists.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "犹太人商业艺术家联盟"
     },
     {
       "id": "04-knowledge/units/institutions/aston-martin-ch23.md",
@@ -7552,6 +7720,12 @@
       "title": "邦&奥拉夫森公司"
     },
     {
+      "id": "04-knowledge/units/institutions/bank-melli-iran.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "伊朗国家银行"
+    },
+    {
       "id": "04-knowledge/units/institutions/bassett-gray-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -7604,6 +7778,18 @@
       "kind": "ku",
       "type": "institution",
       "title": "宾利"
+    },
+    {
+      "id": "04-knowledge/units/institutions/bezalel-school-founding.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "贝扎雷工艺美术学校"
+    },
+    {
+      "id": "04-knowledge/units/institutions/bezalel-workshop-branches.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "贝扎雷手工制品联合商店"
     },
     {
       "id": "04-knowledge/units/institutions/bki-ch24.md",
@@ -7814,6 +8000,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "德佩罗艺术之家"
+    },
+    {
+      "id": "04-knowledge/units/institutions/catholic-press-jesuits.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "天主教出版社"
     },
     {
       "id": "04-knowledge/units/institutions/caxton-press-ch31.md",
@@ -8248,6 +8440,12 @@
       "title": "魁北克省家居艺术学院"
     },
     {
+      "id": "04-knowledge/units/institutions/economy-savings-association.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "国民经济与储蓄协会"
+    },
+    {
       "id": "04-knowledge/units/institutions/edinburgh-weaving-mill-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -8270,6 +8468,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "蜿蜒出版社"
+    },
+    {
+      "id": "04-knowledge/units/institutions/egypt-manual-trade-workers-union.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "手工业者联盟"
     },
     {
       "id": "04-knowledge/units/institutions/egyptian-institute-journals.md",
@@ -8528,6 +8732,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "德国劳工总会"
+    },
+    {
+      "id": "04-knowledge/units/institutions/german-templars-palestine.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "德国圣殿骑士"
     },
     {
       "id": "04-knowledge/units/institutions/german-type-foundries-ch27.md",
@@ -8854,6 +9064,18 @@
       "title": "国际收割机公司"
     },
     {
+      "id": "04-knowledge/units/institutions/iran-junkers-airline.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "伊朗容克斯航空公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/iran-military-factories.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "伊朗军工厂"
+    },
+    {
       "id": "04-knowledge/units/institutions/iri-ch27.md",
       "kind": "ku",
       "type": "institution",
@@ -8870,6 +9092,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "ISIA（国家艺术工业学院）"
+    },
+    {
+      "id": "04-knowledge/units/institutions/islamic-orphanage-craft-school.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "伊斯兰孤儿院技术学校"
     },
     {
       "id": "04-knowledge/units/institutions/isogiz-ch27.md",
@@ -8960,6 +9188,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "香川县工艺学校"
+    },
+    {
+      "id": "04-knowledge/units/institutions/kamal-al-molk-school.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "Kamal-al-Molk 艺术学校"
     },
     {
       "id": "04-knowledge/units/institutions/kanazawa-industrial-school.md",
@@ -9148,10 +9382,22 @@
       "title": "拉美早期印刷所"
     },
     {
+      "id": "04-knowledge/units/institutions/lebanon-art-trade-school.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "黎巴嫩艺术贸易学校"
+    },
+    {
       "id": "04-knowledge/units/institutions/leerdam-glass-ch24.md",
       "kind": "ku",
       "type": "institution",
       "title": "莱尔丹公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/leo-stein-company.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "斯泰因公司"
     },
     {
       "id": "04-knowledge/units/institutions/les-vingt.md",
@@ -9412,6 +9658,18 @@
       "title": "《世界艺术》艺术家团体"
     },
     {
+      "id": "04-knowledge/units/institutions/misr-bank.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "埃及银行"
+    },
+    {
+      "id": "04-knowledge/units/institutions/misr-spinning-weaving-company.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "埃及纺纱织造公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/monotype-corporation-ch23.md",
       "kind": "ku",
       "type": "institution",
@@ -9580,6 +9838,12 @@
       "title": "法西斯青年志愿者组织"
     },
     {
+      "id": "04-knowledge/units/institutions/oriental-carpet-company.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "东方地毯制造有限公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/orion-ch25.md",
       "kind": "ku",
       "type": "institution",
@@ -9614,6 +9878,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "奥斯曼军事工厂"
+    },
+    {
+      "id": "04-knowledge/units/institutions/pal-bell-company.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "帕尔-贝尔公司"
     },
     {
       "id": "04-knowledge/units/institutions/pan-american-airways.md",
@@ -9802,6 +10072,12 @@
       "title": "普梯洛夫公司"
     },
     {
+      "id": "04-knowledge/units/institutions/qajar-government-press.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "卡加王朝政府印刷部门"
+    },
+    {
       "id": "04-knowledge/units/institutions/radiomarelli-ch27.md",
       "kind": "ku",
       "type": "institution",
@@ -9824,6 +10100,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "雷诺公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/revolutionary-peoples-party.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "革命人民党"
     },
     {
       "id": "04-knowledge/units/institutions/ricas-munari-studio-ch27.md",
@@ -9946,6 +10228,12 @@
       "title": "西尔斯设计部"
     },
     {
+      "id": "04-knowledge/units/institutions/sednaoui-department-store.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "瑟德纳欧百货公司"
+    },
+    {
       "id": "04-knowledge/units/institutions/select-committee-arts-manufactures-1835.md",
       "kind": "ku",
       "type": "institution",
@@ -9980,6 +10268,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "震颤派"
+    },
+    {
+      "id": "04-knowledge/units/institutions/shamir-brothers-studio.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "沙米尔兄弟工作室"
     },
     {
       "id": "04-knowledge/units/institutions/shell-ch23.md",
@@ -10090,6 +10384,12 @@
       "title": "Solac家用电器公司"
     },
     {
+      "id": "04-knowledge/units/institutions/sop-advertising-agency.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "埃及广告协会"
+    },
+    {
       "id": "04-knowledge/units/institutions/sotpe-machete.md",
       "kind": "ku",
       "type": "institution",
@@ -10154,6 +10454,12 @@
       "kind": "ku",
       "type": "institution",
       "title": "斯塔迪工作室"
+    },
+    {
+      "id": "04-knowledge/units/institutions/sumerbank.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "苏美尔银行"
     },
     {
       "id": "04-knowledge/units/institutions/summerly-art-manufactures.md",
@@ -10316,6 +10622,18 @@
       "kind": "ku",
       "type": "institution",
       "title": "绰德尔有限公司"
+    },
+    {
+      "id": "04-knowledge/units/institutions/turkish-girls-institutes.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "土耳其女子学院"
+    },
+    {
+      "id": "04-knowledge/units/institutions/turkish-petroleum-company-iraq.md",
+      "kind": "ku",
+      "type": "institution",
+      "title": "土耳其石油公司"
     },
     {
       "id": "04-knowledge/units/institutions/tuskegee-institute.md",
@@ -10594,6 +10912,12 @@
       "title": "苏黎世应用艺术学校"
     },
     {
+      "id": "04-knowledge/units/places/arabian-peninsula-desert-tribes.md",
+      "kind": "ku",
+      "type": "place",
+      "title": "阿拉伯半岛"
+    },
+    {
       "id": "04-knowledge/units/places/byzantium.md",
       "kind": "ku",
       "type": "place",
@@ -10742,6 +11066,12 @@
       "kind": "ku",
       "type": "work",
       "title": "AH晚餐具"
+    },
+    {
+      "id": "04-knowledge/units/works/aharoni-typeface.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "Aharoni 字体"
     },
     {
       "id": "04-knowledge/units/works/albarello.md",
@@ -10942,6 +11272,12 @@
       "title": "百加得大厦"
     },
     {
+      "id": "04-knowledge/units/works/baghdad-railway.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "巴格达铁路"
+    },
+    {
       "id": "04-knowledge/units/works/banjo-typeface-ch22.md",
       "kind": "ku",
       "type": "work",
@@ -11090,6 +11426,12 @@
       "kind": "ku",
       "type": "work",
       "title": "BKF 蝴蝶椅"
+    },
+    {
+      "id": "04-knowledge/units/works/black-hand-poster-1929.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "1929年黑手党告示"
     },
     {
       "id": "04-knowledge/units/works/black-square.md",
@@ -11758,6 +12100,12 @@
       "title": "“第聂伯河大坝”特刊"
     },
     {
+      "id": "04-knowledge/units/works/dome-of-rock-ceramics.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "圆顶清真寺陶瓷"
+    },
+    {
       "id": "04-knowledge/units/works/dominion-howe-grain-unloader.md",
       "kind": "ku",
       "type": "work",
@@ -11842,6 +12190,12 @@
       "title": "蛋壳漆艺花瓶"
     },
     {
+      "id": "04-knowledge/units/works/egypt-railway-tourism-posters.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "埃及国家铁路旅游海报"
+    },
+    {
       "id": "04-knowledge/units/works/egyptian-folding-chair.md",
       "kind": "ku",
       "type": "work",
@@ -11896,10 +12250,22 @@
       "title": "Eno水果盐海报"
     },
     {
+      "id": "04-knowledge/units/works/enver-pasha-simplified-arabic.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "恩韦·帕夏简化阿拉伯字母表"
+    },
+    {
       "id": "04-knowledge/units/works/erbar-ch21.md",
       "kind": "ku",
       "type": "work",
       "title": "几何体字体"
+    },
+    {
+      "id": "04-knowledge/units/works/eric-gill-arabic-typeface.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "吉尔阿拉伯字体"
     },
     {
       "id": "04-knowledge/units/works/ericsson-telephone-ch26.md",
@@ -12010,6 +12376,12 @@
       "title": "「与Aero航空一起飞」海报"
     },
     {
+      "id": "04-knowledge/units/works/flying-camel-logo.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "飞行中的骆驼标志"
+    },
+    {
       "id": "04-knowledge/units/works/fokker-e1.md",
       "kind": "ku",
       "type": "work",
@@ -12068,6 +12440,12 @@
       "kind": "ku",
       "type": "work",
       "title": "《四福音》"
+    },
+    {
+      "id": "04-knowledge/units/works/frank-ruhl-typeface.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "Frank-Rühl 字体"
     },
     {
       "id": "04-knowledge/units/works/frankfurt-kitchen-ch21.md",
@@ -12208,6 +12586,18 @@
       "title": "金色字体（GOLDEN）及附属字体"
     },
     {
+      "id": "04-knowledge/units/works/gorey-egypt-tourism-posters.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "戈里埃及旅游海报"
+    },
+    {
+      "id": "04-knowledge/units/works/government-house-jerusalem.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "政府大厦装修"
+    },
+    {
       "id": "04-knowledge/units/works/grasset-type.md",
       "kind": "ku",
       "type": "work",
@@ -12274,6 +12664,12 @@
       "title": "《开山刀》报头设计"
     },
     {
+      "id": "04-knowledge/units/works/guffa-boat.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "库筏"
+    },
+    {
       "id": "04-knowledge/units/works/guinness-posters-ch23.md",
       "kind": "ku",
       "type": "work",
@@ -12308,6 +12704,12 @@
       "kind": "ku",
       "type": "work",
       "title": "《小山羊》"
+    },
+    {
+      "id": "04-knowledge/units/works/haim-typeface.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "哈伊姆字体"
     },
     {
       "id": "04-knowledge/units/works/halle-tea-set-ch21.md",
@@ -12350,6 +12752,12 @@
       "kind": "ku",
       "type": "work",
       "title": "重轮犁（Heavy Wheel Plough）"
+    },
+    {
+      "id": "04-knowledge/units/works/hejaz-railway.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "汉志铁路"
     },
     {
       "id": "04-knowledge/units/works/herman-miller-eog.md",
@@ -12622,6 +13030,12 @@
       "title": "威廉大王号远洋客轮"
     },
     {
+      "id": "04-knowledge/units/works/kalak-raft.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "卡拉克木筏"
+    },
+    {
       "id": "04-knowledge/units/works/kandem-lamp-ch21.md",
       "kind": "ku",
       "type": "work",
@@ -12722,6 +13136,12 @@
       "kind": "ku",
       "type": "work",
       "title": "Krat 系列家具"
+    },
+    {
+      "id": "04-knowledge/units/works/kulup-rakisi-label.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "拉克俱乐部标签"
     },
     {
       "id": "04-knowledge/units/works/kumlien-type-ch26.md",
@@ -13174,6 +13594,12 @@
       "title": "诺伊兰字体"
     },
     {
+      "id": "04-knowledge/units/works/new-york-worlds-fair-palestine-pavilion.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "纽约世博巴勒斯坦馆"
+    },
+    {
       "id": "04-knowledge/units/works/newcomen-watt-engine.md",
       "kind": "ku",
       "type": "work",
@@ -13306,6 +13732,12 @@
       "title": "俄里翁号"
     },
     {
+      "id": "04-knowledge/units/works/pachter-hoffmann-logo.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "帕切特与霍夫曼工作室标志"
+    },
+    {
       "id": "04-knowledge/units/works/pacific-locomotives-ch23.md",
       "kind": "ku",
       "type": "work",
@@ -13334,6 +13766,12 @@
       "kind": "ku",
       "type": "work",
       "title": "轿子（日式轿子）"
+    },
+    {
+      "id": "04-knowledge/units/works/palestine-1927-stamps.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "1927年巴勒斯坦邮票"
     },
     {
       "id": "04-knowledge/units/works/panama-hat.md",
@@ -13406,6 +13844,12 @@
       "kind": "ku",
       "type": "work",
       "title": "佩里安躺椅"
+    },
+    {
+      "id": "04-knowledge/units/works/persian-banknotes.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "波斯纸币"
     },
     {
       "id": "04-knowledge/units/works/pesack-housing-ch22.md",
@@ -13484,6 +13928,12 @@
       "kind": "ku",
       "type": "work",
       "title": "普莱费尔柱形统计图"
+    },
+    {
+      "id": "04-knowledge/units/works/plm-tourism-posters.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "PLM 旅游海报"
     },
     {
       "id": "04-knowledge/units/works/plymouth-ch21.md",
@@ -13604,6 +14054,12 @@
       "kind": "ku",
       "type": "work",
       "title": "R80飞艇"
+    },
+    {
+      "id": "04-knowledge/units/works/raban-book-illustrations.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "拉班书籍插图"
     },
     {
       "id": "04-knowledge/units/works/radio-balilla-ch27.md",
@@ -14128,6 +14584,12 @@
       "title": "提革福特展厅"
     },
     {
+      "id": "04-knowledge/units/works/tel-aviv-film-posters.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "特拉维夫电影海报"
+    },
+    {
       "id": "04-knowledge/units/works/tenora.md",
       "kind": "ku",
       "type": "work",
@@ -14200,6 +14662,12 @@
       "title": "托腾住宅"
     },
     {
+      "id": "04-knowledge/units/works/trans-iranian-railway.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "跨伊朗铁路"
+    },
+    {
       "id": "04-knowledge/units/works/trebuchet.md",
       "kind": "ku",
       "type": "work",
@@ -14216,6 +14684,18 @@
       "kind": "ku",
       "type": "work",
       "title": "图跟哈特别墅钢制皮革餐椅"
+    },
+    {
+      "id": "04-knowledge/units/works/turkish-airline-poster.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "土耳其国家航空公司海报"
+    },
+    {
+      "id": "04-knowledge/units/works/turkish-state-bank-posters.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "土耳其国家银行海报"
     },
     {
       "id": "04-knowledge/units/works/typ-k-lamp-ch23.md",
@@ -14366,6 +14846,12 @@
       "kind": "ku",
       "type": "work",
       "title": "威尔斯侧边剉铣机与木活字目录"
+    },
+    {
+      "id": "04-knowledge/units/works/wembley-palestine-pavilion.md",
+      "kind": "ku",
+      "type": "work",
+      "title": "温布利巴勒斯坦展馆"
     },
     {
       "id": "04-knowledge/units/works/werkbund-hotel-1930-ch22.md",
@@ -14528,6 +15014,30 @@
       "kind": "ku",
       "type": "publication",
       "title": "AIZ"
+    },
+    {
+      "id": "04-knowledge/units/publications/al-ahram-newspaper.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《金字塔报》"
+    },
+    {
+      "id": "04-knowledge/units/publications/al-dabbur-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《黄蜂》"
+    },
+    {
+      "id": "04-knowledge/units/publications/al-hilal-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《新月》"
+    },
+    {
+      "id": "04-knowledge/units/publications/al-musawar-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《插画》"
     },
     {
       "id": "04-knowledge/units/publications/album-mexicano.md",
@@ -15016,6 +15526,12 @@
       "title": "《睡梦中的男孩》"
     },
     {
+      "id": "04-knowledge/units/publications/egypt-household-textbooks.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "埃及家政教科书"
+    },
+    {
       "id": "04-knowledge/units/publications/el-cojo-ilustrado.md",
       "kind": "ku",
       "type": "publication",
@@ -15062,6 +15578,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "吕斯《论新式排版》"
+    },
+    {
+      "id": "04-knowledge/units/publications/ettelaat-newspaper.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《信息》报"
     },
     {
       "id": "04-knowledge/units/publications/etude-mouvement-art-decoratif-allemagne.md",
@@ -15364,6 +15886,18 @@
       "title": "《积分》杂志"
     },
     {
+      "id": "04-knowledge/units/publications/iran-e-bastan-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《古代伊朗》"
+    },
+    {
+      "id": "04-knowledge/units/publications/iran-e-emruz-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《今日伊朗》"
+    },
+    {
       "id": "04-knowledge/units/publications/irradiador-horizonte-covers.md",
       "kind": "ku",
       "type": "publication",
@@ -15404,6 +15938,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《杰弗雷·乔叟作品集》（凯尔姆斯哥特版，1896）"
+    },
+    {
+      "id": "04-knowledge/units/publications/kemalist-turkey-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《基马尔主义的土耳其》"
     },
     {
       "id": "04-knowledge/units/publications/klange.md",
@@ -15520,6 +16060,12 @@
       "title": "《力学》（Mechanics，希罗）"
     },
     {
+      "id": "04-knowledge/units/publications/mehregan-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《迈赫尔甘》"
+    },
+    {
       "id": "04-knowledge/units/publications/mein-kampf-ch27.md",
       "kind": "ku",
       "type": "publication",
@@ -15614,6 +16160,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《新版式》随笔"
+    },
+    {
+      "id": "04-knowledge/units/publications/new-woman-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《新女性》"
     },
     {
       "id": "04-knowledge/units/publications/new-zealand-graphic.md",
@@ -15802,6 +16354,12 @@
       "title": "《理想国》（Republic）"
     },
     {
+      "id": "04-knowledge/units/publications/resimli-ay-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《插画月刊》"
+    },
+    {
       "id": "04-knowledge/units/publications/revista-de-revistas.md",
       "kind": "ku",
       "type": "publication",
@@ -15838,6 +16396,12 @@
       "title": "《皇家公报》"
     },
     {
+      "id": "04-knowledge/units/publications/ruz-al-yusuf-magazine.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《罗斯·阿尔-约瑟夫》"
+    },
+    {
       "id": "04-knowledge/units/publications/saga-books.md",
       "kind": "ku",
       "type": "publication",
@@ -15854,6 +16418,12 @@
       "kind": "ku",
       "type": "publication",
       "title": "《希腊号角》"
+    },
+    {
+      "id": "04-knowledge/units/publications/schonfield-new-hebrew-typography.md",
+      "kind": "ku",
+      "type": "publication",
+      "title": "《新的希伯来印刷》"
     },
     {
       "id": "04-knowledge/units/publications/scribners-monthly.md",
@@ -16348,6 +16918,12 @@
       "title": "阿拉伯书法"
     },
     {
+      "id": "04-knowledge/units/terms/arabic-modern-typeface-proposals.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "阿拉伯语现代字体方案"
+    },
+    {
       "id": "04-knowledge/units/terms/arabic-type-rome.md",
       "kind": "ku",
       "type": "term",
@@ -16546,6 +17122,12 @@
       "title": "BBC室内设计原则"
     },
     {
+      "id": "04-knowledge/units/terms/bedouin-crafts-transjordan.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "贝都因织造"
+    },
+    {
       "id": "04-knowledge/units/terms/beggarstaff-brothers-ch23.md",
       "kind": "ku",
       "type": "term",
@@ -16562,6 +17144,18 @@
       "kind": "ku",
       "type": "term",
       "title": "柏林表现主义期刊封面"
+    },
+    {
+      "id": "04-knowledge/units/terms/bezalel-jewish-image-systems.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "贝扎雷犹太图像系统"
+    },
+    {
+      "id": "04-knowledge/units/terms/bezalel-workshops-souvenirs.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "贝扎雷纪念品生产"
     },
     {
       "id": "04-knowledge/units/terms/biedermeier-style.md",
@@ -16666,6 +17260,12 @@
       "title": "时间记录仪与打孔卡"
     },
     {
+      "id": "04-knowledge/units/terms/cairo-european-goods.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "开罗欧式商品消费"
+    },
+    {
       "id": "04-knowledge/units/terms/calavera.md",
       "kind": "ku",
       "type": "term",
@@ -16754,6 +17354,12 @@
       "kind": "ku",
       "type": "term",
       "title": "卡洛林小草书体"
+    },
+    {
+      "id": "04-knowledge/units/terms/carpetmaker-deskilling.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "地毯工匠非技能化"
     },
     {
       "id": "04-knowledge/units/terms/carriage-color-coding.md",
@@ -17176,6 +17782,30 @@
       "title": "家具学院课程"
     },
     {
+      "id": "04-knowledge/units/terms/egypt-advertising-nationalism.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "埃及广告与民族认同"
+    },
+    {
+      "id": "04-knowledge/units/terms/egypt-advertising-origins.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "埃及商业广告的兴起"
+    },
+    {
+      "id": "04-knowledge/units/terms/egypt-arabic-press.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "埃及阿拉伯出版业"
+    },
+    {
+      "id": "04-knowledge/units/terms/egypt-film-poster-style.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "埃及电影海报风格"
+    },
+    {
       "id": "04-knowledge/units/terms/egyptian-and-sans-serif.md",
       "kind": "ku",
       "type": "term",
@@ -17584,6 +18214,12 @@
       "title": "奥斯曼的巴黎现代化"
     },
     {
+      "id": "04-knowledge/units/terms/hebrew-typography-modernization.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "希伯来字体现代化"
+    },
+    {
       "id": "04-knowledge/units/terms/heraldry.md",
       "kind": "ku",
       "type": "term",
@@ -17678,6 +18314,24 @@
       "kind": "ku",
       "type": "term",
       "title": "射击电动协调装置"
+    },
+    {
+      "id": "04-knowledge/units/terms/iran-industrial-limits.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "伊朗工业化限度"
+    },
+    {
+      "id": "04-knowledge/units/terms/iran-womens-press.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "伊朗妇女报刊"
+    },
+    {
+      "id": "04-knowledge/units/terms/iraq-craft-workshops.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "伊拉克手工作坊"
     },
     {
       "id": "04-knowledge/units/terms/isotype-ch25.md",
@@ -17806,6 +18460,12 @@
       "title": "佉卢文"
     },
     {
+      "id": "04-knowledge/units/terms/kibbutz-industry.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "基布兹工业"
+    },
+    {
       "id": "04-knowledge/units/terms/kitchen-scientific-management-ch22.md",
       "kind": "ku",
       "type": "term",
@@ -17816,6 +18476,12 @@
       "kind": "ku",
       "type": "term",
       "title": "鹬鸵鞋油商标"
+    },
+    {
+      "id": "04-knowledge/units/terms/krausz-poster-style.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "克劳兹海报风格"
     },
     {
       "id": "04-knowledge/units/terms/kufic.md",
@@ -18304,6 +18970,12 @@
       "title": "奥斯曼海军军械厂"
     },
     {
+      "id": "04-knowledge/units/terms/ottoman-shoe-industry.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "奥斯曼制鞋业"
+    },
+    {
       "id": "04-knowledge/units/terms/ottoman-telegraph.md",
       "kind": "ku",
       "type": "term",
@@ -18326,6 +18998,12 @@
       "kind": "ku",
       "type": "term",
       "title": "包装成为一门科学"
+    },
+    {
+      "id": "04-knowledge/units/terms/palestine-arabic-press.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "巴勒斯坦阿拉伯报刊"
     },
     {
       "id": "04-knowledge/units/terms/papier-colle.md",
@@ -18374,6 +19052,18 @@
       "kind": "ku",
       "type": "term",
       "title": "外围工业化不稳定"
+    },
+    {
+      "id": "04-knowledge/units/terms/persia-handicraft-production.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "波斯家庭手工业"
+    },
+    {
+      "id": "04-knowledge/units/terms/persian-crafts-skills.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "波斯工匠技艺"
     },
     {
       "id": "04-knowledge/units/terms/phoenician-alphabet.md",
@@ -18712,6 +19402,12 @@
       "title": "暹罗书籍排版"
     },
     {
+      "id": "04-knowledge/units/terms/six-arrows-doctrine.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "六支箭"
+    },
+    {
       "id": "04-knowledge/units/terms/skyscraper-furniture.md",
       "kind": "ku",
       "type": "term",
@@ -18802,6 +19498,12 @@
       "title": "流畅设计形式"
     },
     {
+      "id": "04-knowledge/units/terms/street-signs-palestine.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "巴勒斯坦街道标识"
+    },
+    {
       "id": "04-knowledge/units/terms/stuttgart-school.md",
       "kind": "ku",
       "type": "term",
@@ -18860,6 +19562,12 @@
       "kind": "ku",
       "type": "term",
       "title": "两次大战之间的合成材料"
+    },
+    {
+      "id": "04-knowledge/units/terms/syria-lebanon-mandate-industry.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "叙利亚黎巴嫩托管工业"
     },
     {
       "id": "04-knowledge/units/terms/taylor-scientific-management.md",
@@ -18944,6 +19652,12 @@
       "kind": "ku",
       "type": "term",
       "title": "图格拉（Tughra）"
+    },
+    {
+      "id": "04-knowledge/units/terms/turkey-graphic-old-new-contrast.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "土耳其新旧着装对比手法"
     },
     {
       "id": "04-knowledge/units/terms/tuscan-and-novelty.md",
@@ -19150,6 +19864,12 @@
       "title": "世界中心与外围的分野"
     },
     {
+      "id": "04-knowledge/units/terms/yemen-jewish-craftsmen.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "也门犹太工匠"
+    },
+    {
       "id": "04-knowledge/units/terms/yokohama-prints.md",
       "kind": "ku",
       "type": "term",
@@ -19178,6 +19898,12 @@
       "kind": "ku",
       "type": "term",
       "title": "顶点主义"
+    },
+    {
+      "id": "04-knowledge/units/terms/zionist-graphics-biblical-style.md",
+      "kind": "ku",
+      "type": "term",
+      "title": "犹太复国主义图形与圣经风格"
     },
     {
       "id": "04-knowledge/units/terms/zurich-dada-kandinsky-influence.md",
@@ -19408,6 +20134,12 @@
       "title": "木版向平版铜版的更替"
     },
     {
+      "id": "04-knowledge/units/procedures/yemen-dhow-shipbuilding.md",
+      "kind": "ku",
+      "type": "procedure",
+      "title": "也门单桅三角帆船制造"
+    },
+    {
       "id": "04-knowledge/units/procedures/zinc-etching.md",
       "kind": "ku",
       "type": "procedure",
@@ -19492,6 +20224,12 @@
       "title": "巴巴安居展"
     },
     {
+      "id": "04-knowledge/units/events/balfour-declaration.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "贝尔福宣言"
+    },
+    {
       "id": "04-knowledge/units/events/barcelona-1929-exhibition-ch24.md",
       "kind": "ku",
       "type": "event",
@@ -19562,6 +20300,12 @@
       "kind": "ku",
       "type": "event",
       "title": "1931年英联邦与三地独立"
+    },
+    {
+      "id": "04-knowledge/units/events/british-mandate-palestine.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "英国对巴勒斯坦的托管"
     },
     {
       "id": "04-knowledge/units/events/buy-british-ch23.md",
@@ -19780,6 +20524,18 @@
       "title": "荷兰工业博览会"
     },
     {
+      "id": "04-knowledge/units/events/egypt-film-industry.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "埃及电影业兴起"
+    },
+    {
+      "id": "04-knowledge/units/events/egypt-mohammad-ali-industrialization.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "穆罕默德·阿里工业化尝试"
+    },
+    {
       "id": "04-knowledge/units/events/emb-poster-campaign-ch23.md",
       "kind": "ku",
       "type": "event",
@@ -19790,6 +20546,12 @@
       "kind": "ku",
       "type": "event",
       "title": "“永恒的犹太人”展"
+    },
+    {
+      "id": "04-knowledge/units/events/etibank-five-year-plans.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "土耳其五年计划"
     },
     {
       "id": "04-knowledge/units/events/fascist-revolution-exhibition-ch27.md",
@@ -19882,6 +20644,30 @@
       "title": "1851年印度殖民地展区"
     },
     {
+      "id": "04-knowledge/units/events/iran-1921-coup-industrial-policy.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1921年政变与工业政策"
+    },
+    {
+      "id": "04-knowledge/units/events/iran-oil-concession.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "伊朗石油特许权"
+    },
+    {
+      "id": "04-knowledge/units/events/iraq-monarchy-independence.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "伊拉克君主政体与独立"
+    },
+    {
+      "id": "04-knowledge/units/events/izmir-international-fair.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "伊兹密尔国际博览会"
+    },
+    {
       "id": "04-knowledge/units/events/jaipur-exhibition-1883.md",
       "kind": "ku",
       "type": "event",
@@ -19916,6 +20702,12 @@
       "kind": "ku",
       "type": "event",
       "title": "1914年莱比锡图书工业与图形艺术国际展"
+    },
+    {
+      "id": "04-knowledge/units/events/levant-fair-1934.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1934年黎凡特展会"
     },
     {
       "id": "04-knowledge/units/events/loeuvre-artistique.md",
@@ -20080,6 +20872,18 @@
       "title": "奥斯曼铁路建设"
     },
     {
+      "id": "04-knowledge/units/events/ottoman-tanzimat-reforms.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "坦志麦特改革"
+    },
+    {
+      "id": "04-knowledge/units/events/palestine-war-supplies-production.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "巴勒斯坦战时生产"
+    },
+    {
       "id": "04-knowledge/units/events/paris-1855-expo.md",
       "kind": "ku",
       "type": "event",
@@ -20128,6 +20932,12 @@
       "title": "巴黎牌香烟海报大赛"
     },
     {
+      "id": "04-knowledge/units/events/persian-constitutional-revolution.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "波斯立宪革命"
+    },
+    {
       "id": "04-knowledge/units/events/persian-modernisation.md",
       "kind": "ku",
       "type": "event",
@@ -20158,6 +20968,12 @@
       "title": "革命纪念日公众仪式"
     },
     {
+      "id": "04-knowledge/units/events/qajar-dynasty-modernization.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "卡加王朝近代化"
+    },
+    {
       "id": "04-knowledge/units/events/railway-grouping-1921-ch23.md",
       "kind": "ku",
       "type": "event",
@@ -20180,6 +20996,12 @@
       "kind": "ku",
       "type": "event",
       "title": "家居艺术沙龙"
+    },
+    {
+      "id": "04-knowledge/units/events/san-remo-conference-mandate.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "圣雷莫会议"
     },
     {
       "id": "04-knowledge/units/events/semana-de-arte-moderna-1922.md",
@@ -20230,6 +21052,12 @@
       "title": "1939年瑞士国家展览会"
     },
     {
+      "id": "04-knowledge/units/events/tel-aviv-commercial-art-boom.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "特拉维夫商业艺术勃兴"
+    },
+    {
       "id": "04-knowledge/units/events/three-shocks-french-culture.md",
       "kind": "ku",
       "type": "event",
@@ -20270,6 +21098,24 @@
       "kind": "ku",
       "type": "event",
       "title": "拜耶展览三部曲"
+    },
+    {
+      "id": "04-knowledge/units/events/turkey-1927-industry-incentive-law.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1927年工业鼓励法"
+    },
+    {
+      "id": "04-knowledge/units/events/turkey-1933-economic-exhibition.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1933年国民经济博览会"
+    },
+    {
+      "id": "04-knowledge/units/events/turkish-alphabet-reform-1928.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "1928年字母改革"
     },
     {
       "id": "04-knowledge/units/events/uam-salon-1934-ch22.md",
@@ -20354,6 +21200,12 @@
       "kind": "ku",
       "type": "event",
       "title": "洋务运动"
+    },
+    {
+      "id": "04-knowledge/units/events/young-turk-revolution-1908.md",
+      "kind": "ku",
+      "type": "event",
+      "title": "青年土耳其革命"
     },
     {
       "id": "04-knowledge/structure/dimensions/design-knowledge-concepts.md",
@@ -20579,6 +21431,12 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/arabia-yemen-shipbuilding-crafts.md",
+      "kind": "topic",
+      "title": "阿拉伯半岛与也门造船工艺",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/arctic-survival-technology.md",
       "kind": "topic",
       "title": "北极生存技术",
@@ -20691,6 +21549,12 @@
       "kind": "topic",
       "title": "家居艺术沙龙",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/ashbee-arab-crafts-jerusalem.md",
+      "kind": "topic",
+      "title": "阿什比与耶路撒冷工艺复兴",
+      "dimension": "materials-craft-manufacture"
     },
     {
       "id": "04-knowledge/structure/topics/australia-arts-and-crafts.md",
@@ -20919,6 +21783,18 @@
       "kind": "topic",
       "title": "柏林达达与蒙太奇",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/bezalel-jewish-style-crafts.md",
+      "kind": "topic",
+      "title": "贝扎雷犹太风格手工艺",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/bezalel-school-origin.md",
+      "kind": "topic",
+      "title": "贝扎雷工艺美术学校起源",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/bicycle-revolution.md",
@@ -21689,6 +22565,48 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/egypt-advertising-agencies.md",
+      "kind": "topic",
+      "title": "埃及广告业",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/egypt-arabic-printing-calligraphy.md",
+      "kind": "topic",
+      "title": "埃及阿拉伯印刷与书法",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/egypt-colonial-industrialization.md",
+      "kind": "topic",
+      "title": "埃及殖民工业化",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/egypt-department-stores-consumer-culture.md",
+      "kind": "topic",
+      "title": "埃及百货与消费文化",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/egypt-film-posters.md",
+      "kind": "topic",
+      "title": "埃及电影海报",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/egypt-press-magazines-books.md",
+      "kind": "topic",
+      "title": "埃及报刊书籍出版",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/egypt-tourism-posters.md",
+      "kind": "topic",
+      "title": "埃及旅游海报",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/empire-marketing-board-posters.md",
       "kind": "topic",
       "title": "帝国营销管理局与海报",
@@ -22037,6 +22955,12 @@
       "dimension": "design-knowledge-concepts"
     },
     {
+      "id": "04-knowledge/structure/topics/hebrew-typography-modernization.md",
+      "kind": "topic",
+      "title": "希伯来字体现代化",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/hong-kong-design.md",
       "kind": "topic",
       "title": "香港地区设计",
@@ -22065,6 +22989,12 @@
       "kind": "topic",
       "title": "匈牙利工业设计",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/ihap-hulusi-gorey-commercial-art.md",
+      "kind": "topic",
+      "title": "戈里与土耳其商业艺术",
+      "dimension": "visual-information-symbols"
     },
     {
       "id": "04-knowledge/structure/topics/imperial-airways-design.md",
@@ -22125,6 +23055,30 @@
       "kind": "topic",
       "title": "工业革命与工厂体系",
       "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/iran-printing-publishing.md",
+      "kind": "topic",
+      "title": "伊朗印刷出版与杂志",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/iran-reza-shah-industrialization.md",
+      "kind": "topic",
+      "title": "伊朗礼萨国王工业化",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/iraq-crafts-shipbuilding-oil.md",
+      "kind": "topic",
+      "title": "伊拉克手工业与石油",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/iraq-midhat-pasha-modernization.md",
+      "kind": "topic",
+      "title": "伊拉克早期现代化",
+      "dimension": "design-knowledge-concepts"
     },
     {
       "id": "04-knowledge/structure/topics/iron-age-and-byzantium.md",
@@ -22331,6 +23285,12 @@
       "dimension": "visual-information-symbols"
     },
     {
+      "id": "04-knowledge/structure/topics/kemal-ataturk-secular-reforms.md",
+      "kind": "topic",
+      "title": "凯末尔世俗改革",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
       "id": "04-knowledge/structure/topics/korean-metal-type-and-hangul.md",
       "kind": "topic",
       "title": "朝鲜金属活字与谚文",
@@ -22403,10 +23363,22 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/lebanon-printing-publishing.md",
+      "kind": "topic",
+      "title": "黎巴嫩印刷出版",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/leftist-publishing-aiz.md",
       "kind": "topic",
       "title": "左翼出版与AIZ",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/levant-fair-zionist-exhibitions.md",
+      "kind": "topic",
+      "title": "黎凡特展会与犹太展览",
+      "dimension": "objects-systems-design"
     },
     {
       "id": "04-knowledge/structure/topics/london-transport-design-system.md",
@@ -22751,6 +23723,12 @@
       "dimension": "materials-craft-manufacture"
     },
     {
+      "id": "04-knowledge/structure/topics/ottoman-carpet-export-industry.md",
+      "kind": "topic",
+      "title": "东方地毯出口产业",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
       "id": "04-knowledge/structure/topics/ottoman-court-craft.md",
       "kind": "topic",
       "title": "奥斯曼宫廷工艺",
@@ -22763,9 +23741,45 @@
       "dimension": "objects-systems-design"
     },
     {
+      "id": "04-knowledge/structure/topics/ottoman-late-industrialization.md",
+      "kind": "topic",
+      "title": "奥斯曼帝国晚期工业化",
+      "dimension": "objects-systems-design"
+    },
+    {
       "id": "04-knowledge/structure/topics/ottoman-print-calligraphy.md",
       "kind": "topic",
       "title": "奥斯曼印刷、期刊与书法",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/palestine-arab-craftsmen-badran.md",
+      "kind": "topic",
+      "title": "阿拉伯工匠与巴德朗",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/palestine-arabic-printing-culture.md",
+      "kind": "topic",
+      "title": "巴勒斯坦阿拉伯印刷文化",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/palestine-british-mandate-balfour.md",
+      "kind": "topic",
+      "title": "英国托管与贝尔福宣言",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/palestine-industrialization.md",
+      "kind": "topic",
+      "title": "巴勒斯坦工业化",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/palestine-zionist-graphic-biblical-style.md",
+      "kind": "topic",
+      "title": "犹太复国主义图形与圣经风格",
       "dimension": "visual-information-symbols"
     },
     {
@@ -22791,6 +23805,12 @@
       "kind": "topic",
       "title": "波斯现代化与印刷",
       "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/persia-qajar-early-industrialization.md",
+      "kind": "topic",
+      "title": "波斯卡加王朝早期工业化",
+      "dimension": "objects-systems-design"
     },
     {
       "id": "04-knowledge/structure/topics/philips-and-fokker.md",
@@ -23387,6 +24407,24 @@
       "dimension": "visual-information-symbols"
     },
     {
+      "id": "04-knowledge/structure/topics/syria-lebanon-french-mandate-industry.md",
+      "kind": "topic",
+      "title": "叙利亚黎巴嫩托管与工业",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/syria-lebanon-magazines-advertising.md",
+      "kind": "topic",
+      "title": "叙利亚黎巴嫩杂志",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/syria-lebanon-tourism-posters.md",
+      "kind": "topic",
+      "title": "叙利亚黎巴嫩旅游海报",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/systematization-of-design-knowledge.md",
       "kind": "topic",
       "title": "设计知识的系统化",
@@ -23405,9 +24443,63 @@
       "dimension": "design-knowledge-concepts"
     },
     {
+      "id": "04-knowledge/structure/topics/tel-aviv-commercial-graphic-design.md",
+      "kind": "topic",
+      "title": "特拉维夫商业图形设计",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/tel-aviv-film-posters.md",
+      "kind": "topic",
+      "title": "特拉维夫电影海报",
+      "dimension": "visual-information-symbols"
+    },
+    {
       "id": "04-knowledge/structure/topics/trademarks-logos.md",
       "kind": "topic",
       "title": "商标与标志",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/transjordan-crafts-school.md",
+      "kind": "topic",
+      "title": "外约旦工艺美术学校",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/turkey-graphic-design-national-image.md",
+      "kind": "topic",
+      "title": "土耳其平面设计与国家形象",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/turkey-magazines-publishing.md",
+      "kind": "topic",
+      "title": "土耳其杂志与出版",
+      "dimension": "visual-information-symbols"
+    },
+    {
+      "id": "04-knowledge/structure/topics/turkey-modern-furniture-kitchen.md",
+      "kind": "topic",
+      "title": "土耳其现代家具与厨房",
+      "dimension": "materials-craft-manufacture"
+    },
+    {
+      "id": "04-knowledge/structure/topics/turkey-six-arrows-statism.md",
+      "kind": "topic",
+      "title": "土耳其六支箭与国家主义",
+      "dimension": "design-knowledge-concepts"
+    },
+    {
+      "id": "04-knowledge/structure/topics/turkey-state-exhibitions-consumption.md",
+      "kind": "topic",
+      "title": "土耳其国家展览与消费",
+      "dimension": "objects-systems-design"
+    },
+    {
+      "id": "04-knowledge/structure/topics/turkish-language-latin-alphabet.md",
+      "kind": "topic",
+      "title": "土耳其文字拉丁化",
       "dimension": "visual-information-symbols"
     },
     {
@@ -24070,6 +25162,11 @@
       "object": "../../structure/topics/india-design-education.md"
     },
     {
+      "subject": "04-knowledge/units/persons/alexander-saroukhan.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-press-magazines-books.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/alexandre-horowitz-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/philips-and-fokker.md"
@@ -24595,6 +25692,11 @@
       "object": "../../structure/topics/us-women-designers.md"
     },
     {
+      "subject": "04-knowledge/units/persons/ben-avi-latin-hebrew-proposal.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/hebrew-typography-modernization.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/ben-nicholson-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/isokon-and-british-modern-furniture.md"
@@ -24705,6 +25807,16 @@
       "object": "../../structure/topics/soviet-1905-revolution-satire.md"
     },
     {
+      "subject": "04-knowledge/units/persons/boris-schatz.md",
+      "predicate": "founder_of",
+      "object": "../institutions/bezalel-school-founding.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/boris-schatz.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bezalel-school-origin.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/branko-ve-poljanski-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/yugoslavia-avantgarde-press.md"
@@ -24768,6 +25880,11 @@
       "subject": "04-knowledge/units/persons/burliuk.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/russian-futurism-group-zaum.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/butrus-al-bustani.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/lebanon-printing-publishing.md"
     },
     {
       "subject": "04-knowledge/units/persons/buzzi.md",
@@ -24893,6 +26010,11 @@
       "subject": "04-knowledge/units/persons/chapman-taylor-workshop.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/new-zealand-arts-crafts-primary-industry.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/charles-ashbee-ch32.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ashbee-arab-crafts-jerusalem.md"
     },
     {
       "subject": "04-knowledge/units/persons/charles-ashbee.md",
@@ -25140,6 +26262,11 @@
       "object": "../../structure/topics/american-machines.md"
     },
     {
+      "subject": "04-knowledge/units/persons/dabo-poster-designer.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/syria-lebanon-tourism-posters.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/dadabhai-naroji.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/india-craft-nationalism.md"
@@ -25183,6 +26310,11 @@
       "subject": "04-knowledge/units/persons/dante-giacosa-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-transport-automotive.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/david-ohannessian.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ashbee-arab-crafts-jerusalem.md"
     },
     {
       "subject": "04-knowledge/units/persons/david-payne-tiki.md",
@@ -25450,6 +26582,11 @@
       "object": "../../structure/topics/american-arts-and-crafts.md"
     },
     {
+      "subject": "04-knowledge/units/persons/eli-yahu-koren-hebrew-bible.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/elise-djo-bourgeois-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/uam-and-werkbund-1930.md"
@@ -25513,6 +26650,16 @@
       "subject": "04-knowledge/units/persons/enrique-garcia-cabrera.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/cuba-art-deco-craft-schools.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ephraim-moshe-lilien.md",
+      "predicate": "taught_at",
+      "object": "../institutions/bezalel-school-founding.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ephraim-moshe-lilien.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-zionist-graphic-biblical-style.md"
     },
     {
       "subject": "04-knowledge/units/persons/eric-gardberg-ch26.md",
@@ -25908,6 +27055,11 @@
       "subject": "04-knowledge/units/persons/frantz-jourdain.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-furniture-modernism.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/franz-krausz.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/persons/franz-schuster-ch21.md",
@@ -26378,6 +27530,11 @@
       "subject": "04-knowledge/units/persons/grete-schutte-lihotzky-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/new-frankfurt-housing.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/grete-schutte-lihotzky-turkey.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-modern-furniture-kitchen.md"
     },
     {
       "subject": "04-knowledge/units/persons/gris.md",
@@ -27060,6 +28217,11 @@
       "object": "../../structure/topics/soviet-transport-aviation.md"
     },
     {
+      "subject": "04-knowledge/units/persons/ihap-hulusi-gorey.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ihap-hulusi-gorey-commercial-art.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/ilarie-voronca-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/romanian-avantgarde.md"
@@ -27183,6 +28345,11 @@
       "subject": "04-knowledge/units/persons/jaime-valls.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/cuba-advertising-magazines.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/jamal-badran.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-arab-craftsmen-badran.md"
     },
     {
       "subject": "04-knowledge/units/persons/james-crossen.md",
@@ -27850,6 +29017,11 @@
       "object": "../../structure/topics/paris-art-nouveau.md"
     },
     {
+      "subject": "04-knowledge/units/persons/jurji-zaidan.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-press-magazines-books.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/kaare-klint-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/denmark-craft-institutions-klint.md"
@@ -27973,6 +29145,16 @@
       "subject": "04-knowledge/units/persons/kem-weber.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-first-wave-modernists-immigrants.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/kemal-ataturk.md",
+      "predicate": "founder_of",
+      "object": "../institutions/revolutionary-peoples-party.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/kemal-ataturk.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/kemal-ataturk-secular-reforms.md"
     },
     {
       "subject": "04-knowledge/units/persons/kenneth-noxon.md",
@@ -28253,6 +29435,11 @@
       "subject": "04-knowledge/units/persons/ljubomir-micic-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/yugoslavia-avantgarde-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/lord-cromer-egypt.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-colonial-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/persons/lord-dalhousie.md",
@@ -28865,6 +30052,11 @@
       "object": "../../structure/topics/european-automobile-origins.md"
     },
     {
+      "subject": "04-knowledge/units/persons/midhat-pasha-baghdad.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iraq-midhat-pasha-modernization.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/mieczyslaw-szczuka-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/poland-constructivism-blok.md"
@@ -29205,6 +30397,11 @@
       "object": "../../structure/topics/brazil-modern-art-week-avant-garde-typography.md"
     },
     {
+      "subject": "04-knowledge/units/persons/otte-wallish.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/ottmar-mergenthaler.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-mass-communication.md"
@@ -29483,6 +30680,11 @@
       "subject": "04-knowledge/units/persons/per-lasson-krogh-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/norway-graphic-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/pesach-irshay.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/persons/peter-behrens-ch17.md",
@@ -29790,6 +30992,11 @@
       "object": "../../structure/topics/london-transport-design-system.md"
     },
     {
+      "subject": "04-knowledge/units/persons/reza-shah-pahlavi.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-reza-shah-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/ricardo-rendon.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/colombia-graphic-design-advertising.md"
@@ -29955,6 +31162,11 @@
       "object": "../../structure/topics/baltars-luther-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/persons/ronald-storrs.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ashbee-arab-crafts-jerusalem.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/rozanova.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/russian-futurist-book-design.md"
@@ -29988,6 +31200,11 @@
       "subject": "04-knowledge/units/persons/rudolf-von-larisch.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/vienna-secession.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/rudy-deutsch.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/persons/ruklevsky-reklam-film.md",
@@ -30068,6 +31285,11 @@
       "subject": "04-knowledge/units/persons/schmidt-rotluff.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/expressionism-woodcut-bookdesign.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/sedad-eldem-turkish-pavilion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-state-exhibitions-consumption.md"
     },
     {
       "subject": "04-knowledge/units/persons/selim-khan-magomedov.md",
@@ -30965,6 +32187,16 @@
       "object": "../../structure/topics/sutar-functionalist-graphic.md"
     },
     {
+      "subject": "04-knowledge/units/persons/ze-ev-raban.md",
+      "predicate": "member_of",
+      "object": "../institutions/bezalel-school-founding.md"
+    },
+    {
+      "subject": "04-knowledge/units/persons/ze-ev-raban.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-zionist-graphic-biblical-style.md"
+    },
+    {
       "subject": "04-knowledge/units/persons/zeng-guofan.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/china-early-industrialization.md"
@@ -31055,6 +32287,11 @@
       "object": "../../structure/topics/us-american-designers-gallery-audac.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/american-mission-press.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/lebanon-printing-publishing.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/american-society-of-manufacture.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-manufacturing-system.md"
@@ -31070,6 +32307,11 @@
       "object": "../../structure/topics/us-typography.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/amman-crafts-school.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/transjordan-crafts-school.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/ansaldo.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italian-industrialization.md"
@@ -31083,6 +32325,11 @@
       "subject": "04-knowledge/units/institutions/arabia-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/finland-ceramics-arabia.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/arabic-language-academy-egypt.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-arabic-printing-calligraphy.md"
     },
     {
       "subject": "04-knowledge/units/institutions/argentina-industrial-union-gm.md",
@@ -31148,6 +32395,11 @@
       "subject": "04-knowledge/units/institutions/associated-artists.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-furniture-craft.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/association-jewish-commercial-artists.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/institutions/aston-martin-ch23.md",
@@ -31240,6 +32492,11 @@
       "object": "../../structure/topics/denmark-industrial-products.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/bank-melli-iran.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-reza-shah-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/bassett-gray-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-industrial-design-survey.md"
@@ -31283,6 +32540,16 @@
       "subject": "04-knowledge/units/institutions/bentley-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-automobile-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/bezalel-school-founding.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bezalel-school-origin.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/bezalel-workshop-branches.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bezalel-jewish-style-crafts.md"
     },
     {
       "subject": "04-knowledge/units/institutions/bki-ch24.md",
@@ -31458,6 +32725,11 @@
       "subject": "04-knowledge/units/institutions/casa-darte-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-futurism-crafts.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/catholic-press-jesuits.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/lebanon-printing-publishing.md"
     },
     {
       "subject": "04-knowledge/units/institutions/caxton-press-ch31.md",
@@ -31820,6 +33092,11 @@
       "object": "../../structure/topics/quebec-crafts-revival-school.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/economy-savings-association.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-state-exhibitions-consumption.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/edinburgh-weaving-mill-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-ceramics-textiles-carpets.md"
@@ -31838,6 +33115,11 @@
       "subject": "04-knowledge/units/institutions/editorial-zigzag.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/chile-zigzag-publishing-empire.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/egypt-manual-trade-workers-union.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-colonial-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/institutions/egyptian-institute-journals.md",
@@ -32063,6 +33345,11 @@
       "subject": "04-knowledge/units/institutions/german-labour-front-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/germany-furniture-uniform.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/german-templars-palestine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/institutions/german-type-foundries-ch27.md",
@@ -32345,6 +33632,16 @@
       "object": "../../structure/topics/american-machines.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/iran-junkers-airline.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-reza-shah-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/iran-military-factories.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-reza-shah-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/iri-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-industry-autarky.md"
@@ -32358,6 +33655,11 @@
       "subject": "04-knowledge/units/institutions/isia-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-novecento-craft-debate.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/islamic-orphanage-craft-school.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-arab-craftsmen-badran.md"
     },
     {
       "subject": "04-knowledge/units/institutions/isogiz-ch27.md",
@@ -32433,6 +33735,11 @@
       "subject": "04-knowledge/units/institutions/kagawa-craft-school.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/japan-design-education.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/kamal-al-molk-school.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/persia-qajar-early-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/institutions/kanazawa-industrial-school.md",
@@ -32590,9 +33897,19 @@
       "object": "../../structure/topics/mexico-print-graphic-design.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/lebanon-art-trade-school.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/syria-lebanon-french-mandate-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/leerdam-glass-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dutch-home-and-appliances.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/leo-stein-company.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/institutions/les-vingt.md",
@@ -32810,6 +34127,16 @@
       "object": "../../structure/topics/eastern-europe-art-nouveau.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/misr-bank.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-colonial-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/misr-spinning-weaving-company.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-colonial-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/monotype-corporation-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/monotype-and-british-typography.md"
@@ -32950,6 +34277,11 @@
       "object": "../../structure/topics/italy-fascism-mussolini.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/oriental-carpet-company.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ottoman-carpet-export-industry.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/orion-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/hungary-industrial-design.md"
@@ -32978,6 +34310,11 @@
       "subject": "04-knowledge/units/institutions/ottoman-military-factories.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/pal-bell-company.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/institutions/pan-american-airways.md",
@@ -33135,6 +34472,11 @@
       "object": "../../structure/topics/russian-industrialisation.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/qajar-government-press.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-printing-publishing.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/radiomarelli-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/italy-consumer-products.md"
@@ -33153,6 +34495,11 @@
       "subject": "04-knowledge/units/institutions/renault-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-automobile-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/revolutionary-peoples-party.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/kemal-ataturk-secular-reforms.md"
     },
     {
       "subject": "04-knowledge/units/institutions/ricas-munari-studio-ch27.md",
@@ -33260,6 +34607,11 @@
       "object": "../../structure/topics/us-industrial-design-outside-new-york.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/sednaoui-department-store.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-department-stores-consumer-culture.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/select-committee-arts-manufactures-1835.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/design-reform-and-education.md"
@@ -33288,6 +34640,11 @@
       "subject": "04-knowledge/units/institutions/shakers.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/shakers.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/shamir-brothers-studio.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/institutions/shell-ch23.md",
@@ -33385,6 +34742,11 @@
       "object": "../../structure/topics/spanish-industrial-products.md"
     },
     {
+      "subject": "04-knowledge/units/institutions/sop-advertising-agency.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-advertising-agencies.md"
+    },
+    {
       "subject": "04-knowledge/units/institutions/sotpe-machete.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-leftist-political-graphics-tgp.md"
@@ -33443,6 +34805,11 @@
       "subject": "04-knowledge/units/institutions/studium-studio-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/department-store-design-studios.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/sumerbank.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-six-arrows-statism.md"
     },
     {
       "subject": "04-knowledge/units/institutions/summerly-art-manufactures.md",
@@ -33583,6 +34950,16 @@
       "subject": "04-knowledge/units/institutions/troedel-and-co.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-commercial-art.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/turkish-girls-institutes.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-modern-furniture-kitchen.md"
+    },
+    {
+      "subject": "04-knowledge/units/institutions/turkish-petroleum-company-iraq.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iraq-crafts-shipbuilding-oil.md"
     },
     {
       "subject": "04-knowledge/units/institutions/tuskegee-institute.md",
@@ -33820,6 +35197,11 @@
       "object": "../../structure/topics/swiss-commercial-posters.md"
     },
     {
+      "subject": "04-knowledge/units/places/arabian-peninsula-desert-tribes.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/arabia-yemen-shipbuilding-crafts.md"
+    },
+    {
       "subject": "04-knowledge/units/places/byzantium.md",
       "predicate": "named_after",
       "object": "../persons/byzas.md"
@@ -33978,6 +35360,11 @@
       "subject": "04-knowledge/units/works/ah-dinnerware-ch26.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/finland-ceramics-arabia.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/aharoni-typeface.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/hebrew-typography-modernization.md"
     },
     {
       "subject": "04-knowledge/units/works/albarello.md",
@@ -34170,6 +35557,11 @@
       "object": "../../structure/topics/cuba-art-deco-architecture-metalwork.md"
     },
     {
+      "subject": "04-knowledge/units/works/baghdad-railway.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ottoman-late-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/works/banjo-typeface-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/typography-peignot.md"
@@ -34348,6 +35740,11 @@
       "subject": "04-knowledge/units/works/bkf-chair.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/argentina-bkf-chair-austral-group.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/black-hand-poster-1929.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-arabic-printing-culture.md"
     },
     {
       "subject": "04-knowledge/units/works/black-square.md",
@@ -35105,6 +36502,11 @@
       "object": "../../structure/topics/ussr-publications-construction.md"
     },
     {
+      "subject": "04-knowledge/units/works/dome-of-rock-ceramics.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ashbee-arab-crafts-jerusalem.md"
+    },
+    {
       "subject": "04-knowledge/units/works/dominion-howe-grain-unloader.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/canada-transport-rail-air.md"
@@ -35200,6 +36602,11 @@
       "object": "../../structure/topics/french-luxury-furniture.md"
     },
     {
+      "subject": "04-knowledge/units/works/egypt-railway-tourism-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-tourism-posters.md"
+    },
+    {
       "subject": "04-knowledge/units/works/egyptian-folding-chair.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/furniture-and-objects.md"
@@ -35260,9 +36667,19 @@
       "object": "../../structure/topics/british-advertising-graphic-design.md"
     },
     {
+      "subject": "04-knowledge/units/works/enver-pasha-simplified-arabic.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkish-language-latin-alphabet.md"
+    },
+    {
       "subject": "04-knowledge/units/works/erbar-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/modern-type-new-typography.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/eric-gill-arabic-typeface.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-arabic-printing-culture.md"
     },
     {
       "subject": "04-knowledge/units/works/ericsson-telephone-ch26.md",
@@ -35390,6 +36807,11 @@
       "object": "../../structure/topics/sweden-poster-beckman.md"
     },
     {
+      "subject": "04-knowledge/units/works/flying-camel-logo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/levant-fair-zionist-exhibitions.md"
+    },
+    {
       "subject": "04-knowledge/units/works/fokker-e1.md",
       "predicate": "created_by",
       "object": "../persons/antony-fokker.md"
@@ -35448,6 +36870,11 @@
       "subject": "04-knowledge/units/works/four-gospels-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/monotype-and-british-typography.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/frank-ruhl-typeface.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/hebrew-typography-modernization.md"
     },
     {
       "subject": "04-knowledge/units/works/frankfurt-kitchen-ch21.md",
@@ -35605,6 +37032,16 @@
       "object": "../../structure/topics/private-press-movement.md"
     },
     {
+      "subject": "04-knowledge/units/works/gorey-egypt-tourism-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-tourism-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/government-house-jerusalem.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ashbee-arab-crafts-jerusalem.md"
+    },
+    {
       "subject": "04-knowledge/units/works/grasset-type.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-graphic-arts.md"
@@ -35680,6 +37117,11 @@
       "object": "../../structure/topics/mexico-leftist-political-graphics-tgp.md"
     },
     {
+      "subject": "04-knowledge/units/works/guffa-boat.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iraq-crafts-shipbuilding-oil.md"
+    },
+    {
       "subject": "04-knowledge/units/works/guinness-posters-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-commercial-illustration-humour.md"
@@ -35718,6 +37160,11 @@
       "subject": "04-knowledge/units/works/had-gadya-lissitzky.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/soviet-photomontage-publication.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/haim-typeface.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/hebrew-typography-modernization.md"
     },
     {
       "subject": "04-knowledge/units/works/halle-tea-set-ch21.md",
@@ -35778,6 +37225,11 @@
       "subject": "04-knowledge/units/works/heavy-wheel-plough.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/medieval-craft-and-guilds.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/hejaz-railway.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ottoman-late-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/works/herman-miller-eog.md",
@@ -36095,6 +37547,11 @@
       "object": "../../structure/topics/german-industry.md"
     },
     {
+      "subject": "04-knowledge/units/works/kalak-raft.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iraq-crafts-shipbuilding-oil.md"
+    },
+    {
       "subject": "04-knowledge/units/works/kandem-lamp-ch21.md",
       "predicate": "manufactured_by",
       "object": "../institutions/korting-matthiesen-ch21.md"
@@ -36243,6 +37700,16 @@
       "subject": "04-knowledge/units/works/krat-furniture-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/dutch-home-and-appliances.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/kulup-rakisi-label.md",
+      "predicate": "created_by",
+      "object": "../persons/ihap-hulusi-gorey.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/kulup-rakisi-label.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ihap-hulusi-gorey-commercial-art.md"
     },
     {
       "subject": "04-knowledge/units/works/kumlien-type-ch26.md",
@@ -36780,6 +38247,11 @@
       "object": "../../structure/topics/modern-type-new-typography.md"
     },
     {
+      "subject": "04-knowledge/units/works/new-york-worlds-fair-palestine-pavilion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/levant-fair-zionist-exhibitions.md"
+    },
+    {
       "subject": "04-knowledge/units/works/newcomen-watt-engine.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/steam-power-and-railways.md"
@@ -36920,6 +38392,16 @@
       "object": "../../structure/topics/british-ocean-liners.md"
     },
     {
+      "subject": "04-knowledge/units/works/pachter-hoffmann-logo.md",
+      "predicate": "created_by",
+      "object": "../persons/pesach-irshay.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/pachter-hoffmann-logo.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
+    },
+    {
       "subject": "04-knowledge/units/works/pacific-locomotives-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-railway-design.md"
@@ -36948,6 +38430,11 @@
       "subject": "04-knowledge/units/works/palanquin.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/jinrikisha-and-transport.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/palestine-1927-stamps.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-british-mandate-balfour.md"
     },
     {
       "subject": "04-knowledge/units/works/panama-hat.md",
@@ -37028,6 +38515,11 @@
       "subject": "04-knowledge/units/works/perriand-chaise-longue-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/uam-and-werkbund-1930.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/persian-banknotes.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-printing-publishing.md"
     },
     {
       "subject": "04-knowledge/units/works/pesack-housing-ch22.md",
@@ -37118,6 +38610,11 @@
       "subject": "04-knowledge/units/works/playfair-bar-chart.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/statistical-graphics.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/plm-tourism-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/syria-lebanon-tourism-posters.md"
     },
     {
       "subject": "04-knowledge/units/works/plymouth-ch21.md",
@@ -37263,6 +38760,11 @@
       "subject": "04-knowledge/units/works/r80-airship.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wwi-airships.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/raban-book-illustrations.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-zionist-graphic-biblical-style.md"
     },
     {
       "subject": "04-knowledge/units/works/radio-balilla-ch27.md",
@@ -37805,6 +39307,11 @@
       "object": "../../structure/topics/us-teague.md"
     },
     {
+      "subject": "04-knowledge/units/works/tel-aviv-film-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-film-posters.md"
+    },
+    {
       "subject": "04-knowledge/units/works/tenora.md",
       "predicate": "created_by",
       "object": "../persons/braque.md"
@@ -37885,6 +39392,11 @@
       "object": "../../structure/topics/bauhaus-meyer-mies.md"
     },
     {
+      "subject": "04-knowledge/units/works/trans-iranian-railway.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-reza-shah-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/works/trebuchet.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/medieval-machines-and-instruments.md"
@@ -37908,6 +39420,26 @@
       "subject": "04-knowledge/units/works/tugendhat-chair-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/czech-functionalism-furniture.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/turkish-airline-poster.md",
+      "predicate": "created_by",
+      "object": "../persons/ihap-hulusi-gorey.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/turkish-airline-poster.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ihap-hulusi-gorey-commercial-art.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/turkish-state-bank-posters.md",
+      "predicate": "created_by",
+      "object": "../persons/ihap-hulusi-gorey.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/turkish-state-bank-posters.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ihap-hulusi-gorey-commercial-art.md"
     },
     {
       "subject": "04-knowledge/units/works/typ-k-lamp-ch23.md",
@@ -38053,6 +39585,11 @@
       "subject": "04-knowledge/units/works/wells-wood-type-machine.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-wood-type.md"
+    },
+    {
+      "subject": "04-knowledge/units/works/wembley-palestine-pavilion.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-arab-craftsmen-badran.md"
     },
     {
       "subject": "04-knowledge/units/works/werkbund-hotel-1930-ch22.md",
@@ -38233,6 +39770,26 @@
       "subject": "04-knowledge/units/publications/aiz-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/leftist-publishing-aiz.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/al-ahram-newspaper.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-press-magazines-books.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/al-dabbur-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/syria-lebanon-magazines-advertising.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/al-hilal-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-press-magazines-books.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/al-musawar-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-press-magazines-books.md"
     },
     {
       "subject": "04-knowledge/units/publications/album-mexicano.md",
@@ -38780,6 +40337,11 @@
       "object": "../../structure/topics/expressionism-woodcut-bookdesign.md"
     },
     {
+      "subject": "04-knowledge/units/publications/egypt-household-textbooks.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-department-stores-consumer-culture.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/el-cojo-ilustrado.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/venezuela-illustrated-press-magazines.md"
@@ -38823,6 +40385,11 @@
       "subject": "04-knowledge/units/publications/essai-nouvelle-typographie.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-typography.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/ettelaat-newspaper.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-printing-publishing.md"
     },
     {
       "subject": "04-knowledge/units/publications/etude-mouvement-art-decoratif-allemagne.md",
@@ -39175,6 +40742,16 @@
       "object": "../../structure/topics/romanian-avantgarde.md"
     },
     {
+      "subject": "04-knowledge/units/publications/iran-e-bastan-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-printing-publishing.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/iran-e-emruz-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-printing-publishing.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/irradiador-horizonte-covers.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-book-design-estridentismo.md"
@@ -39223,6 +40800,11 @@
       "subject": "04-knowledge/units/publications/kelmscott-chaucer.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/private-press-movement.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/kemalist-turkey-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-magazines-publishing.md"
     },
     {
       "subject": "04-knowledge/units/publications/klange.md",
@@ -39345,6 +40927,11 @@
       "object": "../../structure/topics/greek-craft-and-invention.md"
     },
     {
+      "subject": "04-knowledge/units/publications/mehregan-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-printing-publishing.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/mein-kampf-ch27.md",
       "predicate": "authored_by",
       "object": "../persons/adolf-hitler-ch27.md"
@@ -39463,6 +41050,11 @@
       "subject": "04-knowledge/units/publications/new-typography-essay-ch21.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/bauhaus-weimar-ideas.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/new-woman-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/syria-lebanon-magazines-advertising.md"
     },
     {
       "subject": "04-knowledge/units/publications/new-zealand-graphic.md",
@@ -39655,6 +41247,11 @@
       "object": "../../structure/topics/greek-craft-and-invention.md"
     },
     {
+      "subject": "04-knowledge/units/publications/resimli-ay-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-magazines-publishing.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/revista-de-revistas.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/mexico-postrevolution-magazines-caricature.md"
@@ -39695,6 +41292,11 @@
       "object": "../../structure/topics/siam-printing-publishing.md"
     },
     {
+      "subject": "04-knowledge/units/publications/ruz-al-yusuf-magazine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-press-magazines-books.md"
+    },
+    {
       "subject": "04-knowledge/units/publications/saga-books.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/japanese-print-and-script.md"
@@ -39708,6 +41310,11 @@
       "subject": "04-knowledge/units/publications/salpinx-hellenike.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/greek-design-history.md"
+    },
+    {
+      "subject": "04-knowledge/units/publications/schonfield-new-hebrew-typography.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/hebrew-typography-modernization.md"
     },
     {
       "subject": "04-knowledge/units/publications/scribners-monthly.md",
@@ -40225,6 +41832,11 @@
       "object": "../../structure/topics/islamic-calligraphy.md"
     },
     {
+      "subject": "04-knowledge/units/terms/arabic-modern-typeface-proposals.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-arabic-printing-calligraphy.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/arabic-type-rome.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-calligraphy-and-print.md"
@@ -40390,6 +42002,11 @@
       "object": "../../structure/topics/bbc-broadcasting-house-design.md"
     },
     {
+      "subject": "04-knowledge/units/terms/bedouin-crafts-transjordan.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/transjordan-crafts-school.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/beggarstaff-brothers-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/empire-marketing-board-posters.md"
@@ -40403,6 +42020,16 @@
       "subject": "04-knowledge/units/terms/berlin-expressionist-periodicals.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/expressionism-woodcut-bookdesign.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/bezalel-jewish-image-systems.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bezalel-jewish-style-crafts.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/bezalel-workshops-souvenirs.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/bezalel-jewish-style-crafts.md"
     },
     {
       "subject": "04-knowledge/units/terms/biedermeier-style.md",
@@ -40510,6 +42137,11 @@
       "object": "../../structure/topics/efficiency-office-home-retail.md"
     },
     {
+      "subject": "04-knowledge/units/terms/cairo-european-goods.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-department-stores-consumer-culture.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/calavera.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/posada-popular-print.md"
@@ -40593,6 +42225,11 @@
       "subject": "04-knowledge/units/terms/carolingian-minuscule.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/manuscripts-and-emblem.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/carpetmaker-deskilling.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ottoman-carpet-export-industry.md"
     },
     {
       "subject": "04-knowledge/units/terms/carriage-color-coding.md",
@@ -40943,6 +42580,26 @@
       "subject": "04-knowledge/units/terms/ecole-du-meuble-curriculum.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ecole-du-meuble-curriculum-quebec.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/egypt-advertising-nationalism.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-advertising-agencies.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/egypt-advertising-origins.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-advertising-agencies.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/egypt-arabic-press.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-press-magazines-books.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/egypt-film-poster-style.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-film-posters.md"
     },
     {
       "subject": "04-knowledge/units/terms/egyptian-and-sans-serif.md",
@@ -41305,6 +42962,11 @@
       "object": "../../structure/topics/france-industrial-design.md"
     },
     {
+      "subject": "04-knowledge/units/terms/hebrew-typography-modernization.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/hebrew-typography-modernization.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/heraldry.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/manuscripts-and-emblem.md"
@@ -41388,6 +43050,21 @@
       "subject": "04-knowledge/units/terms/interrupter-gear.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/wwi-aviation-pioneers.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/iran-industrial-limits.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-reza-shah-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/iran-womens-press.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-printing-publishing.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/iraq-craft-workshops.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iraq-crafts-shipbuilding-oil.md"
     },
     {
       "subject": "04-knowledge/units/terms/isotype-ch25.md",
@@ -41500,6 +43177,11 @@
       "object": "../../structure/topics/indian-craft-and-scripts.md"
     },
     {
+      "subject": "04-knowledge/units/terms/kibbutz-industry.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/kitchen-scientific-management-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/arts-menagers-salon.md"
@@ -41508,6 +43190,11 @@
       "subject": "04-knowledge/units/terms/kiwi-shoe-polish-trademark.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/australia-trademarks-packaging.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/krausz-poster-style.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
     },
     {
       "subject": "04-knowledge/units/terms/kufic.md",
@@ -41980,6 +43667,11 @@
       "object": "../../structure/topics/ottoman-arms-and-ships.md"
     },
     {
+      "subject": "04-knowledge/units/terms/ottoman-shoe-industry.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ottoman-late-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/ottoman-telegraph.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-industrialization.md"
@@ -41998,6 +43690,11 @@
       "subject": "04-knowledge/units/terms/packaging-as-science.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/american-advertising-illustration.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/palestine-arabic-press.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-arabic-printing-culture.md"
     },
     {
       "subject": "04-knowledge/units/terms/papier-colle.md",
@@ -42043,6 +43740,16 @@
       "subject": "04-knowledge/units/terms/peripheral-industrialization.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/global-industrialization-periphery.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/persia-handicraft-production.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/persia-qajar-early-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/persian-crafts-skills.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/persia-qajar-early-industrialization.md"
     },
     {
       "subject": "04-knowledge/units/terms/phoenician-alphabet.md",
@@ -42365,6 +44072,11 @@
       "object": "../../structure/topics/siam-printing-publishing.md"
     },
     {
+      "subject": "04-knowledge/units/terms/six-arrows-doctrine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-six-arrows-statism.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/skyscraper-furniture.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-first-wave-modernists-immigrants.md"
@@ -42450,6 +44162,11 @@
       "object": "../../structure/topics/british-ceramics-textiles-carpets.md"
     },
     {
+      "subject": "04-knowledge/units/terms/street-signs-palestine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-arabic-printing-culture.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/stuttgart-school.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/german-lettering-book-design.md"
@@ -42508,6 +44225,11 @@
       "subject": "04-knowledge/units/terms/synthetic-materials-ch28.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/us-postwar-industrial-rise.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/syria-lebanon-mandate-industry.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/syria-lebanon-french-mandate-industry.md"
     },
     {
       "subject": "04-knowledge/units/terms/taylor-scientific-management.md",
@@ -42583,6 +44305,11 @@
       "subject": "04-knowledge/units/terms/tughra.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/ottoman-calligraphy-and-print.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/turkey-graphic-old-new-contrast.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-graphic-design-national-image.md"
     },
     {
       "subject": "04-knowledge/units/terms/tuscan-and-novelty.md",
@@ -42765,6 +44492,11 @@
       "object": "../../structure/topics/global-industrialization-periphery.md"
     },
     {
+      "subject": "04-knowledge/units/terms/yemen-jewish-craftsmen.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/arabia-yemen-shipbuilding-crafts.md"
+    },
+    {
       "subject": "04-knowledge/units/terms/yokohama-prints.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/japan-prints-books.md"
@@ -42793,6 +44525,11 @@
       "subject": "04-knowledge/units/terms/zenitism-ch25.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/yugoslavia-avantgarde-press.md"
+    },
+    {
+      "subject": "04-knowledge/units/terms/zionist-graphics-biblical-style.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-zionist-graphic-biblical-style.md"
     },
     {
       "subject": "04-knowledge/units/terms/zurich-dada-kandinsky-influence.md",
@@ -43015,6 +44752,11 @@
       "object": "../../structure/topics/japan-signs-advertising.md"
     },
     {
+      "subject": "04-knowledge/units/procedures/yemen-dhow-shipbuilding.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/arabia-yemen-shipbuilding-crafts.md"
+    },
+    {
       "subject": "04-knowledge/units/procedures/zinc-etching.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/posada-popular-print.md"
@@ -43095,6 +44837,11 @@
       "object": "../../structure/topics/sutar-functionalist-graphic.md"
     },
     {
+      "subject": "04-knowledge/units/events/balfour-declaration.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-british-mandate-balfour.md"
+    },
+    {
       "subject": "04-knowledge/units/events/barcelona-1929-exhibition-ch24.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/spain-1929-exhibition-modern-architecture.md"
@@ -43153,6 +44900,11 @@
       "subject": "04-knowledge/units/events/british-commonwealth-1931.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/settler-colonial-framework.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/british-mandate-palestine.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/palestine-british-mandate-balfour.md"
     },
     {
       "subject": "04-knowledge/units/events/buy-british-ch23.md",
@@ -43350,6 +45102,16 @@
       "object": "../../structure/topics/dutch-craft-industry-organisations.md"
     },
     {
+      "subject": "04-knowledge/units/events/egypt-film-industry.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-film-posters.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/egypt-mohammad-ali-industrialization.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/egypt-colonial-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/events/emb-poster-campaign-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/empire-marketing-board-posters.md"
@@ -43358,6 +45120,11 @@
       "subject": "04-knowledge/units/events/eternal-jew-exhibition-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/germany-nazi-graphic-exhibitions.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/etibank-five-year-plans.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-six-arrows-statism.md"
     },
     {
       "subject": "04-knowledge/units/events/fascist-revolution-exhibition-ch27.md",
@@ -43455,6 +45222,26 @@
       "object": "../../structure/topics/india-railways-deindustrialization.md"
     },
     {
+      "subject": "04-knowledge/units/events/iran-1921-coup-industrial-policy.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iran-reza-shah-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/iran-oil-concession.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/persia-qajar-early-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/iraq-monarchy-independence.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/iraq-midhat-pasha-modernization.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/izmir-international-fair.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-state-exhibitions-consumption.md"
+    },
+    {
       "subject": "04-knowledge/units/events/jaipur-exhibition-1883.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/india-exhibitions.md"
@@ -43483,6 +45270,11 @@
       "subject": "04-knowledge/units/events/leipzig-1914-exhibition.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/german-lettering-book-design.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/levant-fair-1934.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/levant-fair-zionist-exhibitions.md"
     },
     {
       "subject": "04-knowledge/units/events/loeuvre-artistique.md",
@@ -43640,6 +45432,16 @@
       "object": "../../structure/topics/ottoman-industrialization.md"
     },
     {
+      "subject": "04-knowledge/units/events/ottoman-tanzimat-reforms.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ottoman-late-industrialization.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/palestine-war-supplies-production.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/levant-fair-zionist-exhibitions.md"
+    },
+    {
       "subject": "04-knowledge/units/events/paris-1855-expo.md",
       "predicate": "organized_by",
       "object": "../persons/napoleon-iii.md"
@@ -43690,6 +45492,11 @@
       "object": "../../structure/topics/argentina-poster-and-press.md"
     },
     {
+      "subject": "04-knowledge/units/events/persian-constitutional-revolution.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/persia-qajar-early-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/events/persian-modernisation.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/persia-modernization-print.md"
@@ -43715,6 +45522,11 @@
       "object": "../../structure/topics/soviet-rosta-windows-agitporcelain.md"
     },
     {
+      "subject": "04-knowledge/units/events/qajar-dynasty-modernization.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/persia-qajar-early-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/units/events/railway-grouping-1921-ch23.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/british-railway-design.md"
@@ -43738,6 +45550,11 @@
       "subject": "04-knowledge/units/events/salon-des-arts-menagers-ch22.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/arts-menagers-salon.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/san-remo-conference-mandate.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/syria-lebanon-french-mandate-industry.md"
     },
     {
       "subject": "04-knowledge/units/events/semana-de-arte-moderna-1922.md",
@@ -43795,6 +45612,11 @@
       "object": "../../structure/topics/swiss-modern-home-landi-chair.md"
     },
     {
+      "subject": "04-knowledge/units/events/tel-aviv-commercial-art-boom.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/tel-aviv-commercial-graphic-design.md"
+    },
+    {
       "subject": "04-knowledge/units/events/three-shocks-french-culture.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/french-decor-fine-art-hierarchy.md"
@@ -43828,6 +45650,21 @@
       "subject": "04-knowledge/units/events/trilogy-exhibitions-ch27.md",
       "predicate": "topic_member",
       "object": "../../structure/topics/germany-nazi-graphic-exhibitions.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/turkey-1927-industry-incentive-law.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/kemal-ataturk-secular-reforms.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/turkey-1933-economic-exhibition.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkey-state-exhibitions-consumption.md"
+    },
+    {
+      "subject": "04-knowledge/units/events/turkish-alphabet-reform-1928.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/turkish-language-latin-alphabet.md"
     },
     {
       "subject": "04-knowledge/units/events/uam-salon-1934-ch22.md",
@@ -43915,9 +45752,24 @@
       "object": "../../structure/topics/china-early-industrialization.md"
     },
     {
+      "subject": "04-knowledge/units/events/young-turk-revolution-1908.md",
+      "predicate": "topic_member",
+      "object": "../../structure/topics/ottoman-late-industrialization.md"
+    },
+    {
       "subject": "04-knowledge/structure/themes/artefact-form.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/objects-systems-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/levant-fair-zionist-exhibitions.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/turkey-state-exhibitions-consumption.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/artefact-form.md"
     },
     {
       "subject": "04-knowledge/structure/topics/australia-exhibition-pavilions-1939.md",
@@ -44325,6 +46177,46 @@
       "object": "04-knowledge/structure/dimensions/materials-craft-manufacture.md"
     },
     {
+      "subject": "04-knowledge/structure/topics/arabia-yemen-shipbuilding-crafts.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/palestine-arab-craftsmen-badran.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/ashbee-arab-crafts-jerusalem.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/bezalel-jewish-style-crafts.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/transjordan-crafts-school.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/iraq-crafts-shipbuilding-oil.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/turkey-modern-furniture-kitchen.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/ottoman-carpet-export-industry.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
+    },
+    {
       "subject": "04-knowledge/structure/topics/new-zealand-arts-crafts-primary-industry.md",
       "predicate": "part_of_theme",
       "object": "04-knowledge/structure/themes/casting-and-craftsmen.md"
@@ -44578,6 +46470,31 @@
       "subject": "04-knowledge/structure/themes/defining-design.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/design-knowledge-concepts.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/palestine-british-mandate-balfour.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/bezalel-school-origin.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/iraq-midhat-pasha-modernization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/turkey-six-arrows-statism.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/kemal-ataturk-secular-reforms.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/defining-design.md"
     },
     {
       "subject": "04-knowledge/structure/topics/australia-design-museums-schools.md",
@@ -45310,6 +47227,36 @@
       "object": "04-knowledge/structure/dimensions/objects-systems-design.md"
     },
     {
+      "subject": "04-knowledge/structure/topics/iran-reza-shah-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/persia-qajar-early-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/syria-lebanon-french-mandate-industry.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/palestine-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/egypt-colonial-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/ottoman-late-industrialization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/engineering-systems.md"
+    },
+    {
       "subject": "04-knowledge/structure/topics/australia-transport-automotive.md",
       "predicate": "part_of_theme",
       "object": "04-knowledge/structure/themes/engineering-systems.md"
@@ -45908,6 +47855,101 @@
       "subject": "04-knowledge/structure/themes/writing-and-lettering.md",
       "predicate": "part_of_dimension",
       "object": "04-knowledge/structure/dimensions/visual-information-symbols.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/iran-printing-publishing.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/syria-lebanon-tourism-posters.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/syria-lebanon-magazines-advertising.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/lebanon-printing-publishing.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/hebrew-typography-modernization.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/tel-aviv-film-posters.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/tel-aviv-commercial-graphic-design.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/palestine-zionist-graphic-biblical-style.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/palestine-arabic-printing-culture.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/egypt-tourism-posters.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/egypt-film-posters.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/egypt-advertising-agencies.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/egypt-press-magazines-books.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/egypt-arabic-printing-calligraphy.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/egypt-department-stores-consumer-culture.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/turkey-magazines-publishing.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/ihap-hulusi-gorey-commercial-art.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/turkey-graphic-design-national-image.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
+    },
+    {
+      "subject": "04-knowledge/structure/topics/turkish-language-latin-alphabet.md",
+      "predicate": "part_of_theme",
+      "object": "04-knowledge/structure/themes/writing-and-lettering.md"
     },
     {
       "subject": "04-knowledge/structure/topics/new-zealand-posters-advertising.md",

@@ -1,0 +1,7 @@
+# 证据表 — 犹太复国主义图形与圣经风格
+
+| evidence_id | ku_id | field | source_id | source_span | original_quote | claim_scope | independence_group | accessed_date |
+|---|---|---|---|---|---|---|---|---|
+| evd-zionist-graphics-biblical-style-001 | units/terms/zionist-graphics-biblical-style | definition | design-history-textbook | 「犹太复国主义图形」 | “犹太复国主义图形”这一术语不是严格限制为直接推动犹太复国主义运动的图形设计 | source_claim | book_design-history-textbook | — |
+| evd-zionist-graphics-biblical-style-002 | units/terms/zionist-graphics-biblical-style | scope | design-history-textbook | 「犹太复国主义图形」 | 从广义上看，它指的是传达犹太复国主义理想的图 像设计、文字和插图，尤其是巴勒斯坦犹太人家园的愿景 | source_claim | book_design-history-textbook | — |
+| evd-zionist-graphics-biblical-style-003 | units/terms/zionist-graphics-biblical-style | style | design-history-textbook | 「犹太复国主义图形」 | 最初被称为“圣经风格”，描绘圣经中的人物和景色，并用复杂的阿拉伯式花纹装饰图像 | source_claim | book_design-history-textbook | — |

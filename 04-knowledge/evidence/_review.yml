@@ -47981,3 +47981,1724 @@ units/persons/david-payne-tiki:
     claim: 他还曾将一座媚俗的波利尼西亚木雕造型作为“提基”（Tiki）培根的商标
     outcome: supported
     reason: 原文逐字支持
+units/events/ottoman-tanzimat-reforms:
+  claim-ottomantanzimatreforms-001:
+    claim: 在1839年至1876年的“坦志麦特”时期（Tanzimat），奥斯曼帝国曾经经历了一系列近代化变革，颁布了新的宪法以及改革军队，同时波及银行业、制造业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ottomantanzimatreforms-002:
+    claim: 然而，这一系列的宪政改革仅昙花一现，很快被召回
+    outcome: supported
+    reason: 原文逐字支持
+units/events/young-turk-revolution-1908:
+  claim-youngturkrevolution1908-003:
+    claim: 爆发于1908年的“青年土耳其革命”（The Young Turk Revolution），复辟了一度暂停的宪法与议会
+    outcome: supported
+    reason: 原文逐字支持
+  claim-youngturkrevolution1908-004:
+    claim: 同时，帝国统治下的阿拉伯人要求更多的自治权，加剧了社会动荡
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/hejaz-railway:
+  claim-hejazrailway-005:
+    claim: 于1900年奠基，1908年竣工的汉志铁路（Hijaz，沙特阿拉伯某省名）， 在德国工程师的协助下由奥斯曼人修建完成
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hejazrailway-006:
+    claim: 苏丹阿卜杜勒·哈密德二世（Sultan Abdul Hamid II）打算用这条铁路将大马士革（Damascus）的朝圣者送往麦地那（Medina），尽管如此，这条铁路仍有其战略意义
+    outcome: supported
+    reason: 原文逐字支持
+units/works/baghdad-railway:
+  claim-baghdadrailway-007:
+    claim: 巴格达铁路（The Baghdad）于1903年开始施工，但直到1940年都没有完成
+    outcome: supported
+    reason: 原文逐字支持
+  claim-baghdadrailway-008:
+    claim: 德国的银行和公司最先出资，并由德国工程师进行早期施工。一战结束后，融资与施工均由其他投资者接管
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/ottoman-shoe-industry:
+  claim-ottomanshoeindustry-009:
+    claim: 制鞋业是帝国手工业的支柱产业，当时的制鞋业并不是独立的大工厂经营，而是分散在数百个小作坊里进行生产加工
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ottomanshoeindustry-010:
+    claim: 这些小工厂几乎承担了国内大部分的用鞋需求，满足了国内市场的需求，成为当时为数极少的不依赖进口的本土零售行业
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/oriental-carpet-company:
+  claim-orientalcarpetcompany-011:
+    claim: 东方地毯制造有限公司由英国商人于1908年在伊兹密尔创立，由当地一个家族经营管理
+    outcome: supported
+    reason: 原文逐字支持
+  claim-orientalcarpetcompany-012:
+    claim: 公司在德国和奥地利的技术人员的帮助下，集中了纺纱、染色和打结花边等工艺流程，并整合了一些手工作坊的编制工艺
+    outcome: supported
+    reason: 原文逐字支持
+  claim-orientalcarpetcompany-013:
+    claim: 与此相反，该公司设立有设计部门，拥有来自英国和法国的设计师，他们通过构思，改造地毯的样式，试图迎合欧洲社会的东方主义者的品位
+    outcome: supported
+    reason: 原文逐字支持
+  claim-orientalcarpetcompany-014:
+    claim: 通过将西方的技术引进到生产、营销及经营过程，甚至是手工编织环节中，东方地毯制造公司击败竞争对手，至1913年已经控制了该地区75%的地毯生产
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/carpetmaker-deskilling:
+  claim-carpetmakerdeskilling-015:
+    claim: 在劳动分工的主要影响下，安纳托利亚地区的劳工们逐渐非技能化（deskilling of carpetmakers）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-carpetmakerdeskilling-016:
+    claim: 这种地毯是半工业产品，以其低廉的价格取代了波斯及帝国土耳其地区的妇女制作的精良手工产品
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/kemal-ataturk:
+  claim-kemalataturk-017:
+    claim: 凯末尔·阿塔图尔克（Kemal Ataturk）在1923年就任土耳其第一任总统时，曾以各种方式推进并实现国家的现代化
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-kemalataturk-018:
+    claim: 虽然土耳其共和国的新的公民大多数是穆斯林，但阿塔图尔克力图使土耳其蜕变为现代化的世俗国家，并以欧洲作为其制定政策和生活方式的参照系
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/revolutionary-peoples-party:
+  claim-revolutionarypeoplesparty-019:
+    claim: 阿塔图尔克与一群拥护西方文化的知识分子创建了自己的政党，即革命人民党（Revolutionary People's Party，RPP）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-revolutionarypeoplesparty-020:
+    claim: 自上而下实行了阿塔图尔克的改革举措，促使革命人民党在文化、法律、经济领域畅通无阻地实行变革
+    outcome: supported
+    reason: 原文逐字支持
+units/events/turkey-1927-industry-incentive-law:
+  claim-turkey1927industryincentivelaw-021:
+    claim: 1927年，政府出台了鼓励工业发展的法律，提供了多种激励新企业的措施，诸如免费土地使用、退税、降低运输成本以及与年产量百分比挂钩的政府补贴等
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkey1927industryincentivelaw-022:
+    claim: 该法律还要求政府机关尽可能地购买国产产品
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/turkish-alphabet-reform-1928:
+  claim-turkishalphabetreform1928-023:
+    claim: 1928年，阿塔图尔克宣布 土耳其从此使用拉丁字母书写
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkishalphabetreform1928-024:
+    claim: 对阿塔图尔克而言，这是最高效的现代化变革，同步实行了一套被新共和国所认同的土耳其语书写系统，同时逐步减少并最终割裂了与原奥斯曼帝国时期使用阿拉伯字母书写和印刷的文学的联系
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkishalphabetreform1928-025:
+    claim: 阿塔图尔克宣称，相比阿拉伯字母，拉丁字母在发音及书写方面都更为简单，会使不识字的人们更容易阅读和书写（图32.01）
+    outcome: supported
+    reason: 原文逐字支持
+units/works/enver-pasha-simplified-arabic:
+  claim-enverpashasimplifiedarabic-026:
+    claim: 在第一次世界大战期间，恩韦·帕夏（Enver Pasha, 1881—1922，奥斯曼帝国陆军总司令）曾推行过一个简化的阿拉伯字母表来提高士兵的阅读能力
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-enverpashasimplifiedarabic-027:
+    claim: 这种字母表被用于官方的军事文书，只是战后没有持续
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/six-arrows-doctrine:
+  claim-sixarrowsdoctrine-028:
+    claim: 在 1931 年的革命人民党（土耳其人民党）代表大会上，阿塔图尔克提出了 6 条基本原则作为其执政基础，被称为六支箭（Altı Ok）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sixarrowsdoctrine-029:
+    claim: 作为 6 大原则之一的国家主义，宣布政府在土耳其经济发展中承担主要责任
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sixarrowsdoctrine-030:
+    claim: 实施 6 项原则的核心是以阿塔图尔克为核心的强有力的政府
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/sumerbank:
+  claim-sumerbank-031:
+    claim: 在国家主义成为国家经济方针后，政府建立了苏美尔银行（Sumerbank），其职责是监管现 有国营工厂和企业，建立新的国营工厂和企业，并参与与个体工商业的合营事务
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sumerbank-032:
+    claim: 随着时间的推移，苏美尔银行（Sumerbank）逐渐参与到整个工业生产领域，包括重工业和日用品行业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sumerbank-033:
+    claim: 苏美尔银行（Sumerbank）还开设了连锁百货公司，出售其工厂生产的鞋类和纺织类产品
+    outcome: supported
+    reason: 原文逐字支持
+units/events/etibank-five-year-plans:
+  claim-etibankfiveyearplans-034:
+    claim: 阿塔图尔克仍参照苏联的经验实施了经济发展五年计划
+    outcome: supported
+    reason: 原文逐字支持
+  claim-etibankfiveyearplans-035:
+    claim: 与苏联将重工业放在首位不同的是，土耳其的第一个五年计划的重点落在日用品生产领域，当然重工业领域也备受关注
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-etibankfiveyearplans-036:
+    claim: 这些计划大多由赫梯银行（Etibank）实行，该银行活跃于矿产和石油勘探、电力设施、煤矿开采等领域
+    outcome: supported
+    reason: 原文逐字支持
+  claim-etibankfiveyearplans-037:
+    claim: 土耳其的第二个五年计划则更多关注重资本行业，如采矿、电力、港口及重型机械等
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/economy-savings-association:
+  claim-economysavingsassociation-038:
+    claim: 1929年，政府成立了国民经济与储蓄协会，来倡导国货与推行理性消费
+    outcome: supported
+    reason: 原文逐字支持
+  claim-economysavingsassociation-039:
+    claim: 意图使人们远离前奥斯曼帝国贵族阶层的奢侈消费，而转换至西方中产阶级的消费模式
+    outcome: supported
+    reason: 原文逐字支持
+  claim-economysavingsassociation-040:
+    claim: 到 1933 年，国民经济和储蓄协会下设了 210 个分支机构，遍布土耳其的城市和村镇
+    outcome: supported
+    reason: 原文逐字支持
+units/events/turkey-1933-economic-exhibition:
+  claim-turkey1933economicexhibition-041:
+    claim: 1933年，土耳其共和国成立十周年庆典的时候，国民经济与储蓄协会在国内举办了一个重大的国民经济博览会
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkey1933economicexhibition-042:
+    claim: 展出了土耳其一系列工农业产品，包括结合了传统手工业的纺织品与地毯，各种各样的食品，描绘铁路线路与电力系统的地图、图片等等
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkey1933economicexhibition-043:
+    claim: 将工业化理想融入国家主义的宏伟蓝图是阿塔图尔克6大基本原则的特色之处，在这种结合下，企业、消费、个人价值都与国家建设紧密结合在一起
+    outcome: supported
+    reason: 原文逐字支持
+units/events/izmir-international-fair:
+  claim-izmirinternationalfair-044:
+    claim: 土耳其共和国最具雄心的展览项目是伊兹密尔国际博览会（Izmir International Fair），其脱胎于1927年以来一年一度的工业展览
+    outcome: supported
+    reason: 原文逐字支持
+  claim-izmirinternationalfair-045:
+    claim: 1933年启动，1936年迁址于文化公园（Kulturpark），为了容纳众多的展馆而进行了专门设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-izmirinternationalfair-046:
+    claim: 1936年博览会上仅有3个外国展馆，其中一个是埃及
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/sedad-eldem-turkish-pavilion:
+  claim-sedadeldemturkishpavilion-047:
+    claim: 在1931年的布达佩斯国际博览会上，现代建筑设计师萨德·安德姆（Sedad Eldem, 1908—1988）设计了土耳其展馆
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/turkey-graphic-old-new-contrast:
+  claim-turkeygraphicoldnewcontrast-048:
+    claim: 图形图像中变化 最为显著的就是不再出现佩戴毡帽的男子及蒙面纱的女子，取而代之的是穿着现代服装的男女
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-turkeygraphicoldnewcontrast-049:
+    claim: 将现代与传统着装的人群进行对比实际上是阿塔图尔克政权采用的一种类比手法，以突出旧与新的比较
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkeygraphicoldnewcontrast-050:
+    claim: 这种对比在共和人民党（Republican People's Party）的政治宣传海报中表现得尤为显著
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/ihap-hulusi-gorey:
+  claim-ihaphulusigorey-051:
+    claim: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey, 1898—1986）是个例外，他出身于开罗的一个土耳其裔家庭，并在那里度过了早年时光，后来去往慕尼黑学习了5年的绘画与商业艺术
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ihaphulusigorey-052:
+    claim: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）最后离开了外交部，投身于商业艺术中，并于1929年开办了 自己的工作室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ihaphulusigorey-053:
+    claim: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）的许多工作都是为土耳其政府机构及企业做的，事实上，正是他为阿塔图尔克政权创立了整体的平面形象
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/kulup-rakisi-label:
+  claim-kuluprakisilabel-054:
+    claim: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）早期最成功的一次设计委托项目是为拉克俱乐部（Kulup Rakisi）——著名的土耳其酒俗称为“狮子奶”的拉克酒设计标签
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-kuluprakisilabel-055:
+    claim: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）以自己为模特（图32.02）设计了两位身着考究晚礼服的英俊绅士，以此将该酒品的消费群体定位在富有阶层（图32.03）
+    outcome: supported
+    reason: 原文逐字支持
+units/works/turkish-state-bank-posters:
+  claim-turkishstatebankposters-056:
+    claim: 其中主要的客户是国家彩票
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkishstatebankposters-057:
+    claim: 在为土耳其实业银行（Is Bankasi）所设计的海报中，强有力地支持阿塔图尔克鼓励储蓄的政策，海报中塑造了衣着讲究的中产阶级男人及女人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkishstatebankposters-058:
+    claim: 而在农业银行（Ziraat Bankasi）的海报中，设计师描绘了一个正斜倚在座椅上的老人，一边抽烟一边沉思
+    outcome: supported
+    reason: 原文逐字支持
+units/works/turkish-airline-poster:
+  claim-turkishairlineposter-059:
+    claim: 伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）在新土耳其国家航空公司的海报设计中，完全支持现代主义的宏图大略
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkishairlineposter-060:
+    claim: 他很有可能为航空公司设计了这个商标：一只抽象的飞行中的鸟，几乎直接脱胎于德国汉莎 航空公司(Lufthansa)的标志
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/publications/resimli-ay-magazine:
+  claim-resimliaymagazine-061:
+    claim: 《插画月刊》（Resimli Ay）这样的流行画报在土耳其共和国成立的第一年发行时，使用了阿拉伯字母
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-resimliaymagazine-062:
+    claim: 自1928年，拉丁字母替代了阿拉伯字母以后，新的刊物如同雨后春笋般涌现
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/kemalist-turkey-magazine:
+  claim-kemalistturkeymagazine-063:
+    claim: 作为政府的宣传物的《基马尔主义的土耳其》（Kemalist Turkey），由内政部新闻办公室主办
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kemalistturkeymagazine-064:
+    claim: 这是一家类似于《USSR建筑》（USSR in Construction）的摄影杂志，也许是使用了它的模式，为外国读者精选了一些法文、德文或者英文的短文
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-kemalistturkeymagazine-065:
+    claim: 《基马尔主义的土耳其》（La Turquie Kamaliste）的办刊目的是通过展示描绘现代生活以及新型建筑的图片，来推广土耳其的现代化工业化国家的形象
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/turkish-girls-institutes:
+  claim-turkishgirlsinstitutes-066:
+    claim: 教育部（Ministry of Education）开设了若干女子学院（Girls' Institutes），城市中产阶级家庭的女孩在这里接受关于烹饪、家务、育儿等内容的系统教育
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkishgirlsinstitutes-067:
+    claim: 这些课程中讲授如何安排家居空间布局，并对比了传统家庭里缺乏布局的厨房与现代化住房内合理布局的厨房
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/grete-schutte-lihotzky-turkey:
+  claim-greteschuttelihotzkyturkey-068:
+    claim: 奥地利建筑师格瑞特·斯楚特-丽奥茨基（Grete Schütte-Lihotzky）是创立女子学院的积极分子，曾设计了超高效率的法兰克福厨房
+    outcome: supported
+    reason: 原文逐字支持
+  claim-greteschuttelihotzkyturkey-069:
+    claim: 格瑞特·斯楚特-丽奥茨基（Schütte-Lihotzky）于1938年至1941年间因躲避德国纳粹而居留在土耳其
+    outcome: supported
+    reason: 原文逐字支持
+units/events/egypt-mohammad-ali-industrialization:
+  claim-egyptmohammadaliindustrialization-070:
+    claim: 在 19 世纪期间, 穆罕默德·阿里 (Mohammad Ali）和伊斯梅尔·巴夏（Ismael Pasha）发起了一些大胆的工业化尝试
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptmohammadaliindustrialization-071:
+    claim: 之后，埃及自1882年成为英殖民地起，一直都无法自由地追求自己的经济利益
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptmohammadaliindustrialization-072:
+    claim: 19世纪埃及的三大开发项目——铁路、苏伊士运河和阿斯旺水坝都是由外国人修建的
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/lord-cromer-egypt:
+  claim-lordcromeregypt-073:
+    claim: 劳德·克罗莫（Lord Cromer）1883年至1907年期间在埃及担任英国总理事
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lordcromeregypt-074:
+    claim: 在埃及，劳德·克罗莫（Lord Cromer）主要反对棉纺织业的保护性关税，而这实际上挫败了印度潜在的主要的工业动力
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lordcromeregypt-075:
+    claim: 但是他支持将英国的经济利益放在首位的殖民主义原则
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/misr-bank:
+  claim-misrbank-076:
+    claim: 随后，私有制的埃及银行（Misr Bank）于1920年由埃及政府出资建立
+    outcome: supported
+    reason: 原文逐字支持
+  claim-misrbank-077:
+    claim: 1920年至1930年间，该银行成立了近20家涉及商品与服务的企业，其经营范围包括印刷出版业、运输业、渔业、织造业、矿业、旅游业，甚至还有电影业
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/misr-spinning-weaving-company:
+  claim-misrspinningweavingcompany-078:
+    claim: 其领军企业是成立于1927年的埃及纺纱织造公司（the Misr Spinning and W
+    outcome: supported
+    reason: 原文逐字支持
+  claim-misrspinningweavingcompany-079:
+    claim: 在两次世界大战期间，埃及有相当一部分实业公司从原材料生产过渡到商品生产，因而埃及的独立性越来越强
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/institutions/egypt-manual-trade-workers-union:
+  claim-egyptmanualtradeworkersunion-080:
+    claim: 加入“手工业者联盟”（the Manual Trade Workers' Union），该联盟由民族主义党派“瓦克夫”（Waqf）于1909年成立
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptmanualtradeworkersunion-081:
+    claim: 在该联盟的努力下达到的一个成就是1919年发动了民族主义起义，罢工浪潮出现，同时诸多新的联盟形成了
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/sednaoui-department-store:
+  claim-sednaouidepartmentstore-082:
+    claim: 第一次世界大战前的几年里，开罗的购物文化高速发展，拥有无数百货商店，以更为引人注目的建筑和优雅的购物环境而激烈竞争
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sednaouidepartmentstore-083:
+    claim: 这些商店大部分都属于犹太人，但其中一位业主是来自叙利亚的拿撒勒人瑟德纳欧（Sednaoui）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sednaouidepartmentstore-084:
+    claim: 瑟德纳欧（Sednaoui）百货公司由法国设计师乔治·帕尔克（Geor
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/cairo-european-goods:
+  claim-cairoeuropeangoods-085:
+    claim: 开罗以及埃及其他地方的百货公司，出售来自巴黎、伦敦和欧洲其他国家首都的最新商品
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cairoeuropeangoods-086:
+    claim: 对于那些受过教育的埃及人来说，法国是文化和时尚的“麦加”
+    outcome: supported
+    reason: 原文逐字支持
+  claim-cairoeuropeangoods-087:
+    claim: 都致力于如下目标，即在开罗建成一个像拉菲德百货商店（Galeries Lafayette）、好商家百货公司（Bon Marché）和巴黎春天百货公司（P
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/egypt-household-textbooks:
+  claim-egypthouseholdtextbooks-088:
+    claim: 对于中上层阶级的女性来说，形成对国内家具本土审美趣味的渠道之一来自家政教科书
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egypthouseholdtextbooks-089:
+    claim: 此类书籍如弗朗西斯·米哈伊尔（Francis Mikhail）的《家庭组织》（Household Organization）和安通·阿尔-葛马依（Antun
+      al-Gamayyil）的《女孩》（Th
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/arabic-language-academy-egypt:
+  claim-arabiclanguageacademyegypt-090:
+    claim: 1932年，阿拉伯语言研究院由皇室赞助成立，教育部负责管理
+    outcome: supported
+    reason: 原文逐字支持
+  claim-arabiclanguageacademyegypt-091:
+    claim: 研究院成立的目的之一是改造古典阿拉伯语，使之适应现代用法，其次是减少阿拉伯语地区的文盲
+    outcome: supported
+    reason: 原文逐字支持
+  claim-arabiclanguageacademyegypt-092:
+    claim: 基于后一个目标，研究院在1938年发起了一场运动，其目的在于使得阿拉伯语更易读写
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/arabic-modern-typeface-proposals:
+  claim-arabicmoderntypefaceproposals-093:
+    claim: 最为激进的建议来自阿卜杜勒·阿齐兹·法赫米（Ab
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-arabicmoderntypefaceproposals-094:
+    claim: 伊莱亚斯·阿卡维, 新阿拉伯字母设计的第二个方案, 大约 1943 年
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/egypt-arabic-press:
+  claim-egyptarabicpress-095:
+    claim: 尽管在英国的统治下，因为英国政府很少控制这些报纸、杂志、期刊以及书籍的出版发行，埃及的阿拉伯出版业繁荣发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptarabicpress-096:
+    claim: 主要的出版商都是叙利亚人，他们大多信仰基督教，而且在埃及的数量十分巨大
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptarabicpress-097:
+    claim: 通过高水平的语言造诣、世俗观念、精湛的商业技巧，这些叙利亚出版商使得埃及成为一个繁荣的出版中心
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/al-ahram-newspaper:
+  claim-alahramnewspaper-098:
+    claim: 日报在19世纪80年代末期已经超过周报和月刊的地位，在1900年时，成为了新闻传播的主要工具
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alahramnewspaper-099:
+    claim: 具有领先地位的刊物都由叙利亚人在1900年以前创立，如《金字塔报》（al-Ahram
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/al-hilal-magazine:
+  claim-alhilalmagazine-100:
+    claim: 《新月》由朱瑞·扎依丹（Jurji Zaidan, 1861—1914）于1892年创办，也由贝鲁特迁至开罗
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alhilalmagazine-101:
+    claim: 《新月》（Al-Hilal）率先引入了时尚、运动、旅游和电影的内容，并采用具有吸引力的版式设计来展示，配有高质量的插图、卡通图片和照片
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/jurji-zaidan:
+  claim-jurjizaidan-102:
+    claim: 朱瑞·扎依丹（Jurji Zaidan），《新月》（al-Hilal）杂志的创办者，是较早的杂志广告的倡导者
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jurjizaidan-103:
+    claim: 在1920年到1930年间，新月出版公司由他的儿子们经营，成为了杂志广告的重要推动者
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/al-musawar-magazine:
+  claim-almusawarmagazine-104:
+    claim: 《插画》（al-Musawar, The Illustrated）是新月出版公司（Dar al-Hilal）的另一本流行杂志，这本非政治性的周刊创刊于1924年
+    outcome: supported
+    reason: 原文逐字支持
+  claim-almusawarmagazine-105:
+    claim: 它的封面是由粗体的书法体标题与漫画或者与当下时事相关的巨幅照片组成
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/ruz-al-yusuf-magazine:
+  claim-ruzalyusufmagazine-106:
+    claim: 《罗斯·阿尔-约瑟夫》（Ruz al-Yusuf, Rose al-Yusuf），由著名女演员法蒂玛·阿尔-约瑟夫（Fatima al-Yusuf）于1928年创刊
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ruzalyusufmagazine-107:
+    claim: 《剪贴报》（al-Kashkul, Scrapbook）的主 要竞争对手是艺术文化类刊物《罗斯·阿尔-约瑟夫》
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/alexander-saroukhan:
+  claim-alexandersaroukhan-108:
+    claim: 阿尔-泰比依（al-Tabi'i）聘请了一位美国卡通画家及漫画家亚历山大·萨罗汉恩（
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alexandersaroukhan-109:
+    claim: 亚历山大·萨罗汉恩（Alexander Saroukhan）为《终结时刻》（Akhir Sa'a）所创作的首个封面，描绘了漫画家本人和阿尔-泰比依（al-Tabi'i）手持写有杂志标题的横幅
+    outcome: supported
+    reason: 原文逐字支持
+  claim-alexandersaroukhan-110:
+    claim: 萨罗汉恩（Alexander Saroukhan）于1929年创作了这个代表保守的埃及中产阶级的漫画形象
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/egypt-advertising-origins:
+  claim-egyptadvertisingorigins-111:
+    claim: 商业广告是随着报纸的首次大批量发行，在19世纪90年代 开始出现
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptadvertisingorigins-112:
+    claim: 起初仅仅是文字广告，随着印刷技术的提高，报纸和杂志为扩大读者群，插图加入了广告之中
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptadvertisingorigins-113:
+    claim: 朱瑞·扎依丹（Jurji Zaidan），《新月》（al-Hilal）杂志的创办者，是较早的杂志广告的倡导者
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/sop-advertising-agency:
+  claim-sopadvertisingagency-114:
+    claim: 开罗历史最悠久的广告代理商成立于1906年，即“东方广告社团”（the Société Orientale de Publicité, SOP）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sopadvertisingagency-115:
+    claim: SOP在几年后更名为“埃及广告协会”（Société Egyptienne de Publicité）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sopadvertisingagency-116:
+    claim: 到1939年，SOP已涉及报纸发行（自有几份英语与法语版日报）、印刷设备、户外广告等业务
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/egypt-advertising-nationalism:
+  claim-egyptadvertisingnationalism-117:
+    claim: 埃及的广告文本和插图经常将所宣传的商品与现代生活方式联系起来，这里通常指的是西方的生活方式
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptadvertisingnationalism-118:
+    claim: 埃及人被鼓励购买国货，将此视为一种爱国行 为；同时，广告商也试图将产品的产地与消费者的民族认同感联系起来
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptadvertisingnationalism-119:
+    claim: 这在一则埃及香烟广告中表现得一览无余，该广告描绘了一位举着香烟的男士，如同举着步枪一样，随时准备战斗
+    outcome: supported
+    reason: 原文逐字支持
+units/events/egypt-film-industry:
+  claim-egyptfilmindustry-120:
+    claim: 除了作为阿拉伯世界的主要出版中心外，埃及也是该地区的主要电影产地，其电影作品广泛传播至整个阿拉伯世界
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptfilmindustry-121:
+    claim: 卢米埃兄弟（Lumière）于1896年在亚历山大港放映了他们自己的电影，吸引了外籍商客们开始进口更多的电影并开设电影院
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptfilmindustry-122:
+    claim: 1925年，埃及电影业迎来了其发展史上的重大突破，即埃及银行建立了埃及剧场及影院公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptfilmindustry-123:
+    claim: 到20世纪30年代初期，埃及已经有可能制作出有声电影，电影业发展出了多个种类
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/egypt-film-poster-style:
+  claim-egyptfilmposterstyle-124:
+    claim: 最初，电影海报是用黑白招贴，上面粗略地绘制着类似于报纸和杂志广告那样的插画
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptfilmposterstyle-125:
+    claim: 20世纪40年代初期，采用石印术的彩色海报成为推广新电影的标准手法
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptfilmposterstyle-126:
+    claim: 此类海报往往突出演员而非故事，强调演员的明星特征而非剧情
+    outcome: supported
+    reason: 原文逐字支持
+units/works/egypt-railway-tourism-posters:
+  claim-egyptrailwaytourismposters-127:
+    claim: 1911年，国家铁路局将诸多线路合并成立了埃及国家铁路，并开展了一项广告宣传活动来吸引游客乘坐火车
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptrailwaytourismposters-128:
+    claim: 推出的一系列海报中描绘着一幅幅这样的画面：贝都因人（Bedouins）和他们的骆驼、原始帆船和一座座金字塔，标题是日落下的尼罗河或黄昏时分的埃及
+    outcome: supported
+    reason: 原文逐字支持
+  claim-egyptrailwaytourismposters-129:
+    claim: 通过这些图像把埃及描绘成一个现世安稳的世外桃源，从而勾起了外国读者对东方世界的遐想
+    outcome: supported
+    reason: 原文逐字支持
+units/works/gorey-egypt-tourism-posters:
+  claim-goreyegypttourismposters-130:
+    claim: 他们委托土耳其平面设计师伊哈珀·胡鲁斯·戈里（Ihap Hulusi Gorey）设计了一些海报
+    outcome: supported
+    reason: 原文逐字支持
+  claim-goreyegypttourismposters-131:
+    claim: 设计师使用更为当代的语言描绘过去的事物，在其中一幅海报中甚至将埃及描绘为神秘浪漫之地
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/midhat-pasha-baghdad:
+  claim-midhatpashabaghdad-132:
+    claim: 1869年，随着米德哈特·帕沙（Midhat Pasha, 1822—1883）就任巴格达首领，现代化进程得到了一次重要推进
+    outcome: supported
+    reason: 原文逐字支持
+  claim-midhatpashabaghdad-133:
+    claim: 他引进了合理的城市规划技术，包括建设城市给水系统、铺砌路面、架设路灯
+    outcome: supported
+    reason: 原文逐字支持
+  claim-midhatpashabaghdad-134:
+    claim: 同时建设有轨电车、纺织厂和医院，以及跨越底格里斯河的桥梁
+    outcome: supported
+    reason: 原文逐字支持
+  claim-midhatpashabaghdad-135:
+    claim: 他还建立了一家印刷厂，印刷了现代化的教科书
+    outcome: supported
+    reason: 原文逐字支持
+units/events/iraq-monarchy-independence:
+  claim-iraqmonarchyindependence-136:
+    claim: 第一次世界大战开始时，英国入侵了伊拉克。一战结束时奥斯曼帝国瓦解，英国最终取得该地区的控制权
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-iraqmonarchyindependence-137:
+    claim: 1921年建立君主政体，是伊拉克人向独立迈出的第一步，直至1932年完成独立
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/iraq-craft-workshops:
+  claim-iraqcraftworkshops-138:
+    claim: 农业是伊拉克经济的支柱，辅以大量的小手工作坊，这些作坊以传统技艺生产并满足国内需求
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iraqcraftworkshops-139:
+    claim: 这些作坊生产的产品包括服装，如阿拉伯头巾，一种用金银线刺绣的大方巾；awtar，一种棉织的长袍；供国内及欧洲的皮革制品；金银手工艺品；质量上乘的铜器以及陶瓷器具
+    outcome: supported
+    reason: 原文逐字支持
+units/works/guffa-boat:
+  claim-guffaboat-140:
+    claim: 造船业是伊拉克的特长，手工作坊沿河散布。库筏（Guffa）是一种使用柳条编织的古老圆形船只（图32.18）
+    outcome: supported
+    reason: 原文逐字支持
+units/works/kalak-raft:
+  claim-kalakraft-141:
+    claim: 在提克里特（Tikrit）专门制造卡拉克（kalaks），一种由充气羊皮支撑的木筏
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kalakraft-142:
+    claim: 这些船只可以运输包括人及动物在内的重负荷。20世纪30年代，卡拉克（kalak）产业衰落，被现代船只取而代之
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/turkish-petroleum-company-iraq:
+  claim-turkishpetroleumcompanyiraq-143:
+    claim: 1912年，英国、荷兰、德国各方的代表机构组成了土耳其石油公司（the Turkish Petroleum Company, TPC），并获得了政府特许在摩苏尔和巴格达周围寻找石油
+    outcome: supported
+    reason: 原文逐字支持
+  claim-turkishpetroleumcompanyiraq-144:
+    claim: 1927年，在基尔库克附近发现石油，从此，石油便成为伊拉克的主要输出物，并缓解了对发展制造业经济的需求
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/amman-crafts-school:
+  claim-ammancraftsschool-145:
+    claim: 政府试图通过在安曼（Amman）建立工艺美术学校，来促进工艺制作，学校提供3至4年的理论和实践课程
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ammancraftsschool-146:
+    claim: 不同年级设有木工、皮革、编织和装饰专业
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ammancraftsschool-147:
+    claim: 此期间，机械化工厂发展的主要障碍是缺乏电力，仅仅在安曼才有电力设施
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/bedouin-crafts-transjordan:
+  claim-bedouincraftstransjordan-148:
+    claim: 称为阿巴亚（abayas）（阿拉伯长袍）的贝都因人服装与织毯和地毯一同被织造
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bedouincraftstransjordan-149:
+    claim: 贝都因织工同时制作 iqals 或头饰（head dresses）并编织皮带（plaited belts）
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/bezalel-school-founding:
+  claim-bezalelschoolfounding-150:
+    claim: 借助犹太复国主义运动，在瓦尔特·克拉内（Walter Crane）和约翰·拉斯金的理论的启发下， 并对索菲亚工艺美术学校进行调查了解后，鲍里斯·斯科特兹（Boris
+      Schatz）于1906年在巴勒斯坦开设了贝扎雷艺术与手工艺学校
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-bezalelschoolfounding-151:
+    claim: 斯科特兹（Boris Schatz）将学校分为3个部分：艺术学校，针对最有才华的学生；工作坊、夜校，针对各种各样的手工技能；博物馆，用来收藏犹太艺术珍品、文物、该地区的动植物
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-bezalelschoolfounding-152:
+    claim: 1909年，贝扎雷学校拥有银器工艺、木石雕刻、木工等专业，以及一个专门研究镶嵌画的部门
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/boris-schatz:
+  claim-borisschatz-153:
+    claim: 1905年第七次犹太复国主义大会上，俄国雕塑家鲍里斯·斯科特兹（Boris Schatz, 1867—1932）提了一个建议，以圣经人物贝扎雷·本·尤里（Bezalel
+      ben Uri）的名字为工艺美术学
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-borisschatz-154:
+    claim: 斯科特兹（Boris Schatz）试图建立一种“犹太风格”，可以通过一种独特的图像系统实现
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/bezalel-jewish-image-systems:
+  claim-bezaleljewishimagesystems-155:
+    claim: 工作坊针对不同的物体所采用的图像系统是不同的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bezaleljewishimagesystems-156:
+    claim: 艺术史学家奴瑞兹·夏伊洛·科恩（Nurith Shiloh Cohen）已经对此做过清晰的描述，并把它分为3种类型
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bezaleljewishimagesystems-157:
+    claim: 第一种类型是犹太人及犹太复国主义者（Jewish and Zionist）的符号和图像，包括六角大卫之星（the six-pointed Star
+      of David）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/bezalel-workshops-souvenirs:
+  claim-bezalelworkshopssouvenirs-158:
+    claim: 贝扎雷学校重视出口物品的生产，强调为在国内出售的商品，特别是纪念品，进行适当的价格调整
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bezalelworkshopssouvenirs-159:
+    claim: 除去类似犹太教灯台这样的仪式用物品， 工作坊还生产其他多种物品，包括带有镶嵌物的木箱、珠宝、办公用品、瓷砖、藤制家具、地毯、香烟盒以及各种各样的印刷品（图32.20）
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/bezalel-workshop-branches:
+  claim-bezalelworkshopbranches-160:
+    claim: 因经济困难而引起的一系列解雇事件后，自1913年起，一些贝扎雷学校的教职人员开始在巴勒斯坦开设独立的工作室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bezalelworkshopbranches-161:
+    claim: 这些工作室以贝扎雷学校的分支机构或者子公司的形式运作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bezalelworkshopbranches-162:
+    claim: 它们被称 为贝扎雷手工制品联合商店，这个名字与“手工联盟”（the United Crafts）类似，后者由美国人古斯塔夫·斯蒂克利（Gustav
+      Stickley）于19世纪晚期在美国创立
+    outcome: supported
+    reason: 原文逐字支持
+units/events/balfour-declaration:
+  claim-balfourdeclaration-163:
+    claim: 1917年出台了一个政治文件——《贝尔福宣言》，这一宣言使英国托管下的巴勒斯坦变得十分复杂
+    outcome: supported
+    reason: 原文逐字支持
+  claim-balfourdeclaration-164:
+    claim: 该宣言指定英国支持犹太人在不损害现存阿拉伯社会利益的前提下，建立自己的国家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-balfourdeclaration-165:
+    claim: 但是这项任务几乎无法完成，同时导致了冲突的持续上演
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/british-mandate-palestine:
+  claim-britishmandatepalestine-166:
+    claim: 1917年，英国在巴勒斯坦建立了一个军事管理机构
+    outcome: supported
+    reason: 原文逐字支持
+  claim-britishmandatepalestine-167:
+    claim: 没有征求大多数阿拉伯居民的意见，列强在圣莫雷会议上授予英国对巴勒斯坦的托管权，紧接着，英国在此建立了一个民事管理机构
+    outcome: supported
+    reason: 原文逐字支持
+  claim-britishmandatepalestine-168:
+    claim: 他们建立邮政系统、修筑道路和建设电信基础设施，并设立学校
+    outcome: supported
+    reason: 原文逐字支持
+  claim-britishmandatepalestine-169:
+    claim: 英语、阿拉伯语和希伯来语成为这里的三种官方语言
+    outcome: supported
+    reason: 原文逐字支持
+units/works/palestine-1927-stamps:
+  claim-palestine1927stamps-170:
+    claim: 邮票方案通过设计竞赛确定，大多数参与者是英国艺术家
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palestine1927stamps-171:
+    claim: 一组四幅邮票在1927年发行，使用了英语、阿拉伯语和希伯来语三种语言，描绘着诸如拉结墓、圆顶清真寺和城堡（the Citadel）（图32.21）等地点
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palestine1927stamps-172:
+    claim: 这些都意在传达一种可能性，即不同族群共居在巴勒斯坦，以及共享公共图像系统
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/charles-ashbee-ch32:
+  claim-charlesashbeech32-173:
+    claim: 1918年，罗纳德·斯托尔斯（Ronald Storrs）时任英国在巴勒斯坦的军事长官，他邀 请英国工艺美术运动的领袖查尔斯·罗伯特·阿什比（Chares
+      Robert Ashbee, 1863—1942）到耶路撒冷担任他的民事顾问
+    outcome: supported
+    reason: 原文逐字支持
+  claim-charlesashbeech32-174:
+    claim: 历史学家诺亚·瓦斯勒-罗宾（Noah Hysler-Rubin）指出，阿什比（Chares Robert Ashbee）就任耶路撒冷的短暂时期内（1918—1922）最大的成就体现在手工艺方面，而非城市的规划
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-charlesashbeech32-175:
+    claim: 阿什比（Ashbee）建立了一家编织工作室——耶路撒冷纺织厂，大量的学徒使用红十字会捐献的织布机进行练习
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/ronald-storrs:
+  claim-ronaldstorrs-176:
+    claim: Storrs 被 T. E. 劳伦斯（T. E. Laurence）认为是英国主要的东方主义者，对中东心怀浪漫主义憧憬
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ronaldstorrs-177:
+    claim: 罗纳德·斯托尔斯（Ronald Storrs）禁止在耶路撒冷使用现代建筑材料，要求使用耶路撒冷石头；禁止在耶路撒冷和伯利恒之间建设电车轨道
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ronaldstorrs-178:
+    claim: 耶路撒冷的户外广告仅限于某些地区的布告栏
+    outcome: supported
+    reason: 原文逐字支持
+units/works/dome-of-rock-ceramics:
+  claim-domeofrockceramics-179:
+    claim: 阿什比（Ashbee）复兴传统手工艺最雄心勃勃的行为，是创建圆顶清真寺陶瓷（Dome of the R
+    outcome: supported
+    reason: 原文逐字支持
+  claim-domeofrockceramics-180:
+    claim: 阿什比（Ashbee）委托欧迪安（Ohannessian）的圆顶清真寺陶瓷项目是制造三种语言的陶瓷路标，保留了耶路撒冷的传统特征
+    outcome: supported
+    reason: 原文逐字支持
+  claim-domeofrockceramics-181:
+    claim: 三种语言的陶瓷路标
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/david-ohannessian:
+  claim-davidohannessian-181:
+    claim: 欧迪安（Ohannessian）获得委托为富裕的穆斯林人进行房屋装饰，对门和窗框上的瓷砖进行绘画雕刻
+    outcome: supported
+    reason: 原文逐字支持
+  claim-davidohannessian-182:
+    claim: 在装饰过程中，他使用阿拉伯花饰再配上房屋主人自选的文字雕刻内容
+    outcome: supported
+    reason: 原文逐字支持
+  claim-davidohannessian-183:
+    claim: 欧迪安（Ohannessian）在耶路撒冷的产品结合了他个人对土耳其的穆斯林工艺传统的认知、英国官员阿什比（Ashbee）和斯托尔斯（Storrs）等引进的艺术观念
+    outcome: supported
+    reason: 原文逐字支持
+units/works/government-house-jerusalem:
+  claim-governmenthousejerusalem-184:
+    claim: 1920年，他指导了对政府大厦（Government House）的重新装修，这是托管期高级专员（High Commissioner）的府邸
+    outcome: supported
+    reason: 原文逐字支持
+  claim-governmenthousejerusalem-185:
+    claim: 阿什比（Ashbee）通过这些委任工程展示了来自耶路撒冷三大教派的工匠之间相互合作的可能性
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-governmenthousejerusalem-186:
+    claim: 阿什比的政府大厦装修工程是一项将国内工艺应用到建筑设计中的先锋工程，激励了许多富裕的巴勒斯坦阿拉伯人开始参照上文描述的欧迪安（David Ohannessian）的做法着手装修自己的住居
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/jamal-badran:
+  claim-jamalbadran-187:
+    claim: 贾马尔·巴德朗（Jamal Badran, 1909—1999）是阿拉伯手工业者的领袖型人物，他创立了独特的个人风格
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jamalbadran-188:
+    claim: 1934年，托管政府向巴德朗提供奖学金，资助其在伦敦的工艺美术中心学校学习，他主修了多种工艺美术科目
+    outcome: supported
+    reason: 原文逐字支持
+  claim-jamalbadran-189:
+    claim: 20世纪30年代末，巴德朗和他的家人们在耶路撒冷开办了巴德朗工作室，目的是提高当地的手工艺水平，并寻求新技术与伊斯兰传统工艺的结合
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/islamic-orphanage-craft-school:
+  claim-islamicorphanagecraftschool-190:
+    claim: 这所孤儿院经营了一家技术学校，向穆斯林孤儿们教授传统的手工技艺
+    outcome: supported
+    reason: 原文逐字支持
+  claim-islamicorphanagecraftschool-191:
+    claim: 这些技术包括装订术、编织、家具制造、剪裁、制鞋、金属加工、制陶、雕刻、装饰以及伊斯兰书法
+    outcome: supported
+    reason: 原文逐字支持
+units/works/wembley-palestine-pavilion:
+  claim-wembleypalestinepavilion-192:
+    claim: 1924年，在温布利（Wembley）举办的大英帝国展览会（the British Empire Exhibition）中，英国委托设计的巴勒斯坦展馆呈现出一种永恒的世外桃源的形象
+    outcome: supported
+    reason: 原文逐字支持
+  claim-wembleypalestinepavilion-193:
+    claim: 该展馆由英国建筑家奥斯丁·哈里森（Austen St. Barbe Harrison, 1891—1976）设计，旨在展现典型的传统阿拉伯文化
+    outcome: supported
+    reason: 原文逐字支持
+  claim-wembleypalestinepavilion-194:
+    claim: 展馆的建设费用由托管政府和犹太发起人共同承担
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/german-templars-palestine:
+  claim-germantemplarspalestine-195:
+    claim: 参与其中的分别有美国农民、1868年建立第一个殖民地的德国圣殿骑士（the German Templars）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-germantemplarspalestine-196:
+    claim: 圣殿骑士带来了收割机、打谷机、轻重型铁耙，包括马力铁耙和之后的蒸汽动力铁耙
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/leo-stein-company:
+  claim-leosteincompany-197:
+    claim: 斯泰因逐渐将自己的作坊从维修进口器材转变成生产各式金属部件，例如磨粉机和粮筒仓的底座等
+    outcome: supported
+    reason: 原文逐字支持
+  claim-leosteincompany-198:
+    claim: 到1908年，斯泰因的工厂拥有150名员工
+    outcome: supported
+    reason: 原文逐字支持
+  claim-leosteincompany-199:
+    claim: 斯泰因于1926年去世，接管其公司的银行没能继续经营下去，而于1935年关闭
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/pal-bell-company:
+  claim-palbellcompany-200:
+    claim: 帕尔-贝尔公司（Pal-Bell Co. Ltd，也称Palbell）专门生产供艺术家欣赏的青铜和黄铜物件——装饰性的碗、大口水壶、容器、花瓶、水罐、三脚架和烟灰缸等
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palbellcompany-201:
+    claim: 帕尔-贝尔由雕刻家莫里斯·阿斯卡隆（Maurice Ascalon, 1913—2003）创立，并担任该公司的首席设计师
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/kibbutz-industry:
+  claim-kibbutzindustry-202:
+    claim: 农庄里设有一些小型的工厂和作坊进行生产，主要满足自己的需求：农业机械和农具、家具、玩具和食品装罐
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kibbutzindustry-203:
+    claim: 基布兹有一家为农产品制作包装盒的工厂，随后发展成为巴勒斯坦最大的胶合板和壁板生产商
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/terms/palestine-arabic-press:
+  claim-palestinearabicpress-204:
+    claim: 1908年的土耳其革命大大增加了出版发行的自由，使巴勒斯坦和奥斯曼其他地区的报纸发行量快速增长
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-palestinearabicpress-205:
+    claim: 哈比卜·哈纳尼亚（Jurji Habib Hananya, 1857—1920）在土耳其革命以后，开始发行一种半周刊的阿拉伯报纸——《耶路撒冷报》（al-Quds）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palestinearabicpress-206:
+    claim: 1908年年底之前创办的使用阿拉伯语言的15种报纸杂志中就有《耶路撒冷报》
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palestinearabicpress-207:
+    claim: 巴勒斯坦的阿拉伯报纸出版社大部分属于小本经营，还兼顾诸如印刷带有信头的信纸和信封、个人卡片和婚礼邀请函等
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/black-hand-poster-1929:
+  claim-blackhandposter1929-208:
+    claim: 1929年由秘密的阿拉伯组织——黑手党——发行的一张告示就是个例子，告示里呼吁大家共同抵制犹太复国主义
+    outcome: supported
+    reason: 原文逐字支持
+  claim-blackhandposter1929-209:
+    claim: 海报上印着一只五指分开的黑色手印，这种图像在政治告示中比较少见
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/street-signs-palestine:
+  claim-streetsignspalestine-210:
+    claim: 奥斯曼期间，阿拉伯公共空间中尤为缺少的是街道标识
+    outcome: supported
+    reason: 原文逐字支持
+  claim-streetsignspalestine-211:
+    claim: 英国占领并开始行使托管权以后，英国人在全国推广文字标识，为街道命名、辨别公共建筑、标识高速道路，以及使用阿拉伯语、英语、希伯来语标识来表明犹太人或阿拉伯人的定居点
+    outcome: supported
+    reason: 原文逐字支持
+units/works/eric-gill-arabic-typeface:
+  claim-ericgillarabictypeface-212:
+    claim: 亚瑟·沃科普（Sir Arthur Wauchope）爵士委托埃里克·希 尔（Eric Gill）设计出来的，亚瑟·沃科普爵士在1931年成为英国在巴勒斯坦的高级官员
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ericgillarabictypeface-213:
+    claim: 他指出，他的灵感来自圆顶清真寺内部圆周上刻着的碑文
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ericgillarabictypeface-214:
+    claim: 由于亚瑟·沃科普调离耶路撒冷，以及一连串导致第二次世界大战爆发的事件的发生，希尔（Eric Gill）的阿拉伯字体没有雕刻出来
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/zionist-graphics-biblical-style:
+  claim-zionistgraphicsbiblicalstyle-215:
+    claim: “犹太复国主义图形”这一术语不是严格限制为直接推动犹太复国主义运动的图形设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zionistgraphicsbiblicalstyle-216:
+    claim: 从广义上看，它指的是传达犹太复国主义理想的图 像设计、文字和插图，尤其是巴勒斯坦犹太人家园的愿景
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zionistgraphicsbiblicalstyle-217:
+    claim: 最初被称为“圣经风格”，描绘圣经中的人物和景色，并用复杂的阿拉伯式花纹装饰图像
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/ephraim-moshe-lilien:
+  claim-ephraimmoshelilien-218:
+    claim: 第一位采用圣经风格的犹太复国主义图形艺术家是以法谨·摩西·利林（Ephraim Moshe Lilien, 1874—1925），他来自加利西亚
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-ephraimmoshelilien-219:
+    claim: 利林曾经是慕尼黑《青年风格》（Jugendstil）杂志的插画师，为许多犹太主题的书籍制作插画，为犹太复国主义出版物和宣传资料提供插画和排版
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ephraimmoshelilien-220:
+    claim: 他为学校设计了图形校徽，刻画了两个带着翅膀的赤裸人物，跪在桌子上，据推测应该是十诫（Ten Commandments）（图32.28）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/persons/ze-ev-raban:
+  claim-zeevraban-221:
+    claim: 圣经风格的主要支持者是贝扎雷的老师罗宾（Ze'ev Raban），他之前在慕尼黑艺术工商学校（Munich Kunstgewerbeschule，应用艺术学校）和布鲁士的皇家艺术学院读书
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zeevraban-222:
+    claim: 他于1912年加入贝扎雷学院，直到1929年学校关闭。罗宾担任金属模锻系的主任，教授绘画和雕刻，同时也为学校制作海报和设计图形
+    outcome: supported
+    reason: 原文逐字支持
+  claim-zeevraban-223:
+    claim: 20世纪二三十年代，罗宾（Raban）是巴勒斯坦的居于首位的设计师
+    outcome: supported
+    reason: 原文逐字支持
+units/works/raban-book-illustrations:
+  claim-rabanbookillustrations-224:
+    claim: 同年，罗宾为两本书籍制作插图——《歌中歌》（The Song of Songs）和Aleph Beth
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rabanbookillustrations-225:
+    claim: 在Aleph Beth中，每一个希伯来字母表（Hebrew alphabet）中的字母占用一整页
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rabanbookillustrations-226:
+    claim: 的乌托邦小说《重建耶路撒冷》（Jerusalem Rebuilt）——设计了书名页并制作插图
+    outcome: supported
+    reason: 原文逐字支持
+units/events/levant-fair-1934:
+  claim-levantfair1934-227:
+    claim: 从设计方面看，1934年的黎凡特（Levant）展览会是一个里程碑事件
+    outcome: supported
+    reason: 原文逐字支持
+  claim-levantfair1934-228:
+    claim: 展览共包含了74个展馆，接待了超过60万观展人数——特拉维夫 市人口的6倍
+    outcome: supported
+    reason: 原文逐字支持
+  claim-levantfair1934-229:
+    claim: 其中以白色调为主的长方形建筑散发着地中海的气息
+    outcome: supported
+    reason: 原文逐字支持
+  claim-levantfair1934-230:
+    claim: 犹太族建筑师制定了该展会的计划并设计了展会的建筑，整个过程没有阿拉伯人参与其中
+    outcome: supported
+    reason: 原文逐字支持
+units/works/flying-camel-logo:
+  claim-flyingcamellogo-231:
+    claim: 本次展会的标志是“飞行中的骆驼”（The Flying Camel），由阿里耶·埃尔-哈纳尼（Arieh El-Hanani）为1932年的黎凡特（Levant）展会（彩图64）而设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-flyingcamellogo-232:
+    claim: 该标志的含义是传统的沙漠文明翅膀飞向未来，着重强调这种精神动力
+    outcome: supported
+    reason: 原文逐字支持
+  claim-flyingcamellogo-233:
+    claim: “飞行中的骆驼”在1936年的黎凡特（Levant）展会上再次被使用
+    outcome: supported
+    reason: 原文逐字支持
+units/works/new-york-worlds-fair-palestine-pavilion:
+  claim-newyorkworldsfairpalestinepavilion-234:
+    claim: 还积极参与了1939年在纽约举办的世界博览会巴勒斯坦展馆的设计工作
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-newyorkworldsfairpalestinepavilion-235:
+    claim: 纽约展览会的主要设计者是李·西门森（Lee Simonson），一位美国著名的舞台设计师
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-newyorkworldsfairpalestinepavilion-236:
+    claim: 三座巨型铜制压花浮雕雕像装饰在展馆入口，分别代表学者、劳动者和耕作者（图32.25）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-newyorkworldsfairpalestinepavilion-237:
+    claim: 该展馆集中描述了犹太人的事迹，将阿拉伯人排除在外
+    outcome: supported
+    reason: 原文逐字支持
+units/events/palestine-war-supplies-production:
+  claim-palestinewarsuppliesproduction-238:
+    claim: 英国政府成立了战时供应董事会（War Supplies Board, 1941）和战时生产指挥部（Directorate of War Production,
+      1942）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palestinewarsuppliesproduction-239:
+    claim: 在1942年至1944年间，指挥部监管的工厂生产了超过360万个反坦克地雷、800万个钢制集装箱和一系列军用物资
+    outcome: supported
+    reason: 原文逐字支持
+  claim-palestinewarsuppliesproduction-240:
+    claim: 希伯来大学与生产部门在第二次世界大战期间建立了紧密联系，营造了研究与发展的文化
+    outcome: supported
+    reason: 原文逐字支持
+units/events/tel-aviv-commercial-art-boom:
+  claim-telavivcommercialartboom-241:
+    claim: 20 世纪 30 年代，特拉维夫市的商业在迅速膨胀。从服装、水泥到烟草和食品等工业生产的不断繁荣，促进了广告文化的发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-telavivcommercialartboom-242:
+    claim: 特拉维夫市的街道生活比较活跃，海报是广告宣传的流行媒介，报纸和杂志也常常刊登广告
+    outcome: supported
+    reason: 原文逐字支持
+  claim-telavivcommercialartboom-243:
+    claim: 广告和图形设计的重大发展发生在1932年至1939年间，此时由于纳粹主义的升级，第五次犹太人移民潮从欧洲来到巴勒斯坦
+    outcome: supported
+    reason: 原文逐字支持
+  claim-telavivcommercialartboom-244:
+    claim: 这一时期到达巴勒斯坦的图形设计师和印刷工人已经具有丰富的经验，有些在欧洲拥有较高的声誉
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/pesach-irshay:
+  claim-pesachirshay-245:
+    claim: 潘沙耶·埃沙（Irshay）是最早到达这里的，1925年抵达特拉维夫市
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-pesachirshay-246:
+    claim: 潘沙耶·埃沙是巴勒斯坦的第一位图形设计师，他的设计根植于欧洲的现代主义
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-pesachirshay-247:
+    claim: 潘沙耶·埃沙（Irshay）在巴勒斯坦期间因标志、杂志报头、书籍封面、海报和宣传册等各种广告资料的设计而知名
+    outcome: supported
+    reason: 原文逐字支持
+units/works/pachter-hoffmann-logo:
+  claim-pachterhoffmannlogo-248:
+    claim: 为帕切特和霍夫曼·艾恩工作室（Pachter and Hoffmann Iron Works）设计的标记就是这种图像与字母相结合的实例
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/franz-krausz:
+  claim-franzkrausz-249:
+    claim: 克劳兹是奥地利人，曾在柏林工作，为弗雷德里希·艾恩斯特·许布施出版社（Friedrich Ernst Hübsch Verlag）设计书籍
+    outcome: supported
+    reason: 原文逐字支持
+  claim-franzkrausz-250:
+    claim: 20世纪20年代期间他设计的一部分宣传册和目录深受俄国构成主义图形和德国新印刷格式的影响
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-franzkrausz-251:
+    claim: 他逐渐专注于海报设计，也会进行其他类型的设计
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/krausz-poster-style:
+  claim-krauszposterstyle-252:
+    claim: 克劳兹吸收了德国海报风格或商业海报风格的设计理念，这种理念是由吕西安·伯恩哈德（Lucien Bernhard）、路德维希·豪威尔（Ludwig
+      Hohlwein）等人引进的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-krauszposterstyle-253:
+    claim: 通常，他的妻子先对他进行创作的对象拍照，他根据这些照片进行创作
+    outcome: supported
+    reason: 原文逐字支持
+  claim-krauszposterstyle-254:
+    claim: 克劳兹的客户分布在各行各业，有烟草制造商、食品制造商和啤酒制造商，以及旅游业开发 协会
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/rudy-deutsch:
+  claim-rudydeutsch-255:
+    claim: 鲁迪·多伊奇（Rudy Deutsch，别名 Rudy Dayan）曾在慕尼黑艺术学院学习雕刻
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rudydeutsch-256:
+    claim: 多伊奇的设计作品涵盖了标志、海报、包装、小册子、杂志封面以及为商业客户，甚至为犹太人组织进行排版设计
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rudydeutsch-257:
+    claim: 他设计的标志通常把希伯来文字用到图像中，这一点与哈丹恩克（O. H. W. Hadank）这样的德国设计师风格非常类似
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/eli-yahu-koren-hebrew-bible:
+  claim-eliyahukorenhebrewbible-258:
+    claim: 鲁迪·多伊奇（Rudy Deutsch）到达特拉维夫市不久，雇佣埃利亚胡·科恩（Eliyahu Koren, 1907—2001）为助手
+    outcome: supported
+    reason: 原文逐字支持
+  claim-eliyahukorenhebrewbible-259:
+    claim: 接着，埃利亚胡·科恩成立了自己的出版公司，出版了新版本的希伯来圣经，他还为这本圣经设计了特殊的字型
+    outcome: supported
+    reason: 原文逐字支持
+  claim-eliyahukorenhebrewbible-260:
+    claim: 在犹太国家基金会（the Jewish National Fund）的图像部门担任主管
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/shamir-brothers-studio:
+  claim-shamirbrothersstudio-261:
+    claim: 加布里埃尔（Gabriel）和马克西姆·沙美尔（Maxim Shamir）在到达巴勒斯坦以前，都在柏林的应用艺术学校（Kunstgewerbeschule）学习
+    outcome: supported
+    reason: 原文逐字支持
+  claim-shamirbrothersstudio-262:
+    claim: 随后他和马克西姆于1934年在里加（Riga）开办了一家图形设计工作室，短暂的经营后他们便移民到了巴勒斯坦
+    outcome: supported
+    reason: 原文逐字支持
+  claim-shamirbrothersstudio-263:
+    claim: 他们为达弗纳（Dafna）香烟和卡塔夫（Katav）钢笔等犹太人的产品设计各种报纸广告，为雪佛兰（Chevrolet）设计广告
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/otte-wallish:
+  claim-ottewallish-264:
+    claim: 奥特·万里斯（Otte Wallish）在1934年从德国的苏台德地区（Sudetenland）移民到了巴勒斯坦，并于1936年在特拉维夫市创办了设计工作室
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ottewallish-265:
+    claim: 海报和广告，用夸张的手法描绘了犹太移民的“新人类”（new men）形象——强壮的农业工作者
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/association-jewish-commercial-artists:
+  claim-associationjewishcommercialartists-266:
+    claim: 1935年，一群图形设计师在弗朗茨（Franz Krausz）、鲁迪（Rudy Deutsch）等人的带领下，在巴勒斯坦创立了犹太人商业艺术家联盟
+    outcome: supported
+    reason: 原文逐字支持
+  claim-associationjewishcommercialartists-267:
+    claim: 在 1936 年的黎凡特（Levant）展会上举办了他们的第一次展览
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-associationjewishcommercialartists-268:
+    claim: 并于两年后发行了一本小册子《巴勒斯坦商业艺术》
+    outcome: supported
+    reason: 原文逐字支持
+units/works/tel-aviv-film-posters:
+  claim-telavivfilmposters-269:
+    claim: 电影院依靠海报来宣传每周的影讯。起初，这些海报采用传统的希伯来文字印刷
+    outcome: supported
+    reason: 原文逐字支持
+  claim-telavivfilmposters-270:
+    claim: 20世纪20年代末，电影院使用彩色的图像和海报
+    outcome: supported
+    reason: 原文逐字支持
+  claim-telavivfilmposters-271:
+    claim: 特拉维夫海报中的形象可以分为以下几种：煽情的场景、男女主角的单个或多个画像或爱的场景
+    outcome: supported
+    reason: 原文逐字支持
+  claim-telavivfilmposters-272:
+    claim: 特拉维夫市的电影海报与开罗的海报并没有相互影响
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/hebrew-typography-modernization:
+  claim-hebrewtypographymodernization-273:
+    claim: 几个世纪以来，希伯来语一直被用于宗教典籍的书写和礼拜仪式上的吟唱
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hebrewtypographymodernization-274:
+    claim: 同时也必须设计出世俗的希伯来语的现代书写字体和印刷字体
+    outcome: supported
+    reason: 原文逐字支持
+  claim-hebrewtypographymodernization-275:
+    claim: 希伯来语渐渐成为移民者的“官方”语 言，街头标语和广告等大众传媒都在使用，特拉维夫市尤其如此
+    outcome: supported
+    reason: 原文逐字支持
+units/works/frank-ruhl-typeface:
+  claim-frankruhltypeface-276:
+    claim: Frank-Rühl 是早期对印刷字体进行的改革，这是 1908 年由拉斐尔·弗兰克（Raphael Frank，生卒不详）为莱比锡城的 Rühl
+      Schriftgiesserei 设计的字体
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frankruhltypeface-277:
+    claim: 1918 年被贝特霍尔铸造厂（Berthold Foundry）收购（图 32.39）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-frankruhltypeface-278:
+    claim: Frank-Rühl 字体改正了 19 世纪希伯来字体横竖笔画的极大反差，创造出了带有圆形衬线的更加流畅的字体
+    outcome: supported
+    reason: 原文逐字支持
+units/works/haim-typeface:
+  claim-haimtypeface-279:
+    claim: 1929年，波兰图形艺术家扬·勒维特（Jan LeWitt, 1907—1991）设计了一种与无衬线字体（san serif）相仿的字体，并同样命名为哈伊姆
+    outcome: supported
+    reason: 原文逐字支持
+  claim-haimtypeface-280:
+    claim: 勒维特设计的字体由横线和竖线的笔画结合一定的角度构成所有
+    outcome: supported
+    reason: 原文逐字支持
+  claim-haimtypeface-281:
+    claim: 的字母（图32.40），因此与使用相对更加规整的直线构成的荷兰风格派（De Stijl）字母表有所不同
+    outcome: supported
+    reason: 原文逐字支持
+  claim-haimtypeface-282:
+    claim: 它定义了现代希伯来印刷术的新方向，在它的带领下，托管时期和以色列建国后相继出现了多种无衬线（san serif）字体
+    outcome: supported
+    reason: 原文逐字支持
+units/works/aharoni-typeface:
+  claim-aharonitypeface-283:
+    claim: 另一种较为流行的无衬线字体是 Aharoni，它是由波兰艺术家图维亚·阿哈若尼（Tuvia Aharoni，生卒不详）在 1932 年创作完成的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-aharonitypeface-284:
+    claim: Aharoni 保留了哈伊姆的横竖线均匀度，用柔和的曲线代替了哈伊姆的锋利角度
+    outcome: supported
+    reason: 原文逐字支持
+  claim-aharonitypeface-285:
+    claim: 比较著名的是弗朗茨·克劳兹（Franz Krausz）在 1938 年的小册子《巴勒斯坦商业艺术》封面上使用了该字体
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/ben-avi-latin-hebrew-proposal:
+  claim-benavilatinhebrewproposal-286:
+    claim: 希伯来口语的支持者艾利泽·本-耶胡达（Eliezer Ben-Yehuda）的儿子耶塔马·本-艾维（Ittamar Ben-Avi, 1882—1943）是这一提议的强烈拥护者
+    outcome: supported
+    reason: 原文逐字支持
+  claim-benavilatinhebrewproposal-287:
+    claim: 1927年，本-艾维发行了一本用拉丁语写的希伯来语书籍《我的父亲》（Avi）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-benavilatinhebrewproposal-288:
+    claim: 宗教艺术界对于本-艾维用拉丁文字改写希伯来语的做法非常抵制
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/schonfield-new-hebrew-typography:
+  claim-schonfieldnewhebrewtypography-289:
+    claim: 1932年，休·科恩菲尔德（J. Hugh J. Schonfield）在伦敦出版的《新的希伯来印刷》（The New Hebrew Typography）一书中还提出了另一个关键的提议
+    outcome: supported
+    reason: 原文逐字支持
+  claim-schonfieldnewhebrewtypography-290:
+    claim: 科恩菲尔德声称传统的希伯来语无法纳入拉丁字母中的特有的大小写字母、斜体字和其他变形
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-schonfieldnewhebrewtypography-291:
+    claim: 因此他重新设计了希伯来字母，设计了一些新的字母图形来代替之前的字母
+    outcome: supported
+    reason: 原文逐字支持
+units/events/san-remo-conference-mandate:
+  claim-sanremoconferencemandate-292:
+    claim: 圣雷莫会议（The San Remo conference）于1920年召开，与会国为第一次世界大战中四个同盟国的主要成员——英国、法国、意大利和日本
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sanremoconferencemandate-293:
+    claim: 它们共同瓜分了奥斯曼帝国，使以前的包含在帝国领土里的叙利亚和黎巴嫩分别变成英国和法国的被托管国
+    outcome: supported
+    reason: 原文逐字支持
+  claim-sanremoconferencemandate-294:
+    claim: 英国获得托管权的时候，该地区被划分为巴勒斯坦、伊拉克和约旦
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-sanremoconferencemandate-295:
+    claim: 法国则获得了重新建立的叙利亚和黎巴嫩
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/syria-lebanon-mandate-industry:
+  claim-syrialebanonmandateindustry-296:
+    claim: 在法国统治下的一段时间，当土耳其、埃及和伊朗在各自强大的君主的领导下不断加强各自的工业发展时，法国却阻挠叙利亚与黎巴嫩的工业化发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-syrialebanonmandateindustry-297:
+    claim: 截至1939年，汽车、卡车、公共汽车和摩托车的数量增加至超过11000辆
+    outcome: supported
+    reason: 原文逐字支持
+  claim-syrialebanonmandateindustry-298:
+    claim: 但是这些机动车全部来自国外进口
+    outcome: supported
+    reason: 原文逐字支持
+  claim-syrialebanonmandateindustry-299:
+    claim: 但是，法国大型垄断企业控制着这里的铁路、城市电车轨道、油气和电力以及大型银行
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/lebanon-art-trade-school:
+  claim-lebanonarttradeschool-300:
+    claim: 1925年在贝鲁特成立了黎巴嫩艺术贸易学校（École Libanaise des Arts et Métiers），在大马士革成立了商贸学校（École
+      des Métiers）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lebanonarttradeschool-301:
+    claim: 这些培训主要针对工厂的员工而非传统的手工艺人
+    outcome: supported
+    reason: 原文逐字支持
+  claim-lebanonarttradeschool-302:
+    claim: 在贝鲁特开设的课程包括电机械学、铸造工作、机器配件和纺织品生产
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/american-mission-press:
+  claim-americanmissionpress-303:
+    claim: 19世纪中期，两个重要的宗教出版社在贝鲁特成立：美国出版社（the American Mission Press of the Presbyterian
+      Board of Foreign Missions）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-americanmissionpress-304:
+    claim: 美国出版社于1836年成立了第一家黎巴嫩铸字工厂
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-americanmissionpress-305:
+    claim: 它的阿拉伯字体模型是基于奥斯曼著名书法家的图形作品，在莱比锡进行雕刻的
+    outcome: supported
+    reason: 原文逐字支持
+  claim-americanmissionpress-306:
+    claim: 这些字体还被出口到叙利亚、巴勒斯坦、伊拉克、波斯和非洲北部的马格里布
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/catholic-press-jesuits:
+  claim-catholicpressjesuits-307:
+    claim: 天主教出版社（L'Imprimerie Catholique des Pères Jésuites, The Catholic Press of
+      the Jesuit Fathers）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-catholicpressjesuits-308:
+    claim: 天主教出版社（L'Imprimerie Catholique）在1874年成立了自己的铸字厂，创造了一套排版字母表，被人们称为stambouli
+    outcome: supported
+    reason: 原文逐字支持
+  claim-catholicpressjesuits-309:
+    claim: 1902年，铸字厂铸造了亚美尼亚语、叙利亚语和古埃及语等字体
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/butrus-al-bustani:
+  claim-butrusalbustani-310:
+    claim: 布斯塔尼（Butrus al-Bustani，马龙派基督徒）等人帮助创建了现代新闻业的阿拉伯散文
+    outcome: supported
+    reason: 原文逐字支持
+  claim-butrusalbustani-311:
+    claim: 1880年至1908年，黎巴嫩出版商出版了297份报纸，虽然只有68份保持在黎巴嫩发行
+    outcome: supported
+    reason: 原文逐字支持
+  claim-butrusalbustani-312:
+    claim: 黎巴嫩也是19世纪末重要的阿拉伯新闻业中心之一
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/publications/al-dabbur-magazine:
+  claim-aldabburmagazine-313:
+    claim: 包括《黄蜂》（al-Dabbur，诗人Yusuf Mukarzal创建于1923年）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-aldabburmagazine-314:
+    claim: 《黄蜂》（al-Dabbur）雇佣了自由艺术家绘制封面，制作漫画
+    outcome: supported
+    reason: 原文逐字支持
+  claim-aldabburmagazine-315:
+    claim: 主要是针对男性读者，有时候会开一些损害女性利益的玩笑，大体上维持着一种重男轻女的态度
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/new-woman-magazine:
+  claim-newwomanmagazine-316:
+    claim: 第一个创办的该类杂志是《新女性》（Julia Dimashqiya's al-Mar'a al'jadida，创办于1921年）
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-newwomanmagazine-317:
+    claim: 之后依次创办了《黎明》（Najla Abu al-Lam's al-Fajr）、《大马士革之光》（Nazik 'Abid's Nur al-Fayha'）
+    outcome: supported
+    reason: 原文逐字支持
+units/works/plm-tourism-posters:
+  claim-plmtourismposters-318:
+    claim: 1920年至1930年间，法国铁路、航空公司和旅行公司推动叙利亚和黎巴嫩成为主要的旅游目的地
+    outcome: supported
+    reason: 原文逐字支持
+  claim-plmtourismposters-319:
+    claim: 在两次世界大战期间，PLM（法国铁路——巴黎到里昂和地中海）委任法国的画家和商业艺术家设计了一组平板海报
+    outcome: supported
+    reason: 原文逐字支持
+  claim-plmtourismposters-320:
+    claim: PLM海报在法国设计和印制，然后装船运往黎巴嫩和叙利亚发行
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/dabo-poster-designer:
+  claim-daboposterdesigner-321:
+    claim: 海报设计师达沃(Dabo, Geoffroy d'Aboville, 生卒不详)描绘了一系列风景画，设计师用自己丰富的调色板加深了风景画的色调
+    outcome: supported
+    reason: 原文逐字支持
+  claim-daboposterdesigner-322:
+    claim: 在对叙利亚的帕尔米拉进行描绘时，他通过描绘戏剧性的橘色天空背景下的巴尔夏明神庙（Ba'alsamin），突出考古的地点
+    outcome: supported
+    reason: 原文逐字支持
+units/places/arabian-peninsula-desert-tribes:
+  claim-arabianpeninsuladeserttribes-323:
+    claim: 阿拉伯半岛由超过100万平方公里的陆地组成，大部分是沙漠地区。那里人烟稀少，在世纪之交，阿拉伯半岛主要包含一些部落区域
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-arabianpeninsuladeserttribes-324:
+    claim: 沙特阿拉伯王国将一些分散的部落聚在一起，于1932年成立了王国
+    outcome: supported
+    reason: 原文逐字支持
+  claim-arabianpeninsuladeserttribes-325:
+    claim: 也门在1918年以前处在奥斯曼帝国的统治下，1918年奥斯曼帝国瓦解后，伊玛目·叶哈雅·穆罕穆德（Imam Yahya Muhammad）自己成立了也门王国
+    outcome: supported
+    reason: 原文逐字支持
+units/procedures/yemen-dhow-shipbuilding:
+  claim-yemendhowshipbuilding-326:
+    claim: 也门主要以工业为主，但是它有着悠久的造船历史
+    outcome: supported
+    reason: 原文逐字支持
+  claim-yemendhowshipbuilding-327:
+    claim: 不同的单桅三角帆船因船体构造的不同分为很多种类
+    outcome: supported
+    reason: 原文逐字支持
+  claim-yemendhowshipbuilding-328:
+    claim: 对船的命名——如繁荣（boum）、百合（sanbuq）、扎鲁克（zaruq）、战舰（baghlah）等
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/yemen-jewish-craftsmen:
+  claim-yemenjewishcraftsmen-329:
+    claim: 也门的工匠主要是犹太人，他们将自己的手工艺一代代往下传
+    outcome: supported
+    reason: 原文逐字支持
+  claim-yemenjewishcraftsmen-330:
+    claim: 在该区域，铁匠这个职位最受人尊敬，也门的银器匠和金器匠因为能够制造复杂的首饰和其他手工艺品而被人熟知
+    outcome: supported
+    reason: 原文逐字支持
+  claim-yemenjewishcraftsmen-331:
+    claim: 在耶路撒冷贝扎雷工艺美术学校工作的金银器匠中，大部分人实际上是来自也门的犹太人
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/qajar-dynasty-modernization:
+  claim-qajardynastymodernization-332:
+    claim: 波斯的现代化开始于19世纪中期，当时波斯处于卡扎尔王朝（Qajar）统治者纳赛尔·阿丁·沙哈（Nasser al-Din Shah）的统治之下
+    outcome: supported
+    reason: 原文逐字支持
+  claim-qajardynastymodernization-333:
+    claim: 卡扎尔王朝自1794年至1924年对波斯进行统治
+    outcome: supported
+    reason: 原文逐字支持
+  claim-qajardynastymodernization-334:
+    claim: 沙哈（Nasser al-Din Shah）支持西方自然科学和教育方式，其首相埃米尔·卡比尔（Amir Kabir）建立了波斯第一所现代化大学——Dar-al
+      Fonoun
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-qajardynastymodernization-335:
+    claim: 卡比尔（Kabir）还开办了第二所学校手工艺品工艺美术学校（Majma'-e Dar-al-Sanayeh）
+    outcome: supported
+    reason: 原文逐字支持
+units/events/persian-constitutional-revolution:
+  claim-persianconstitutionalrevolution-336:
+    claim: 为了应对公众的不满和抗议，他在1906年同意立宪并成立议会（Majles）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-persianconstitutionalrevolution-337:
+    claim: 1905年至1906年间的宪政革命唤醒了期刊类新闻的扩大发行，同时培养出《依斯拉法号角》（Sur-e Esrafil）和《新伊朗》（Iran-e
+      Now）等左翼思想类报纸
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/persia-handicraft-production:
+  claim-persiahandicraftproduction-338:
+    claim: 1890 年，路德·科荣（Lord Curzon，不久成为印度总督）参观了波斯，他描述道，那里没有一般意义上的工厂，也没有蒸汽动力，甚至连水力也没有
+    outcome: supported
+    reason: 原文逐字支持
+  claim-persiahandicraftproduction-339:
+    claim: 他所看到的大部分城镇只有小型家庭手工业，专门生产地毯、陶器或便宜的瓷砖等一些特定的产品
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-persiahandicraftproduction-340:
+    claim: 这些家庭作坊只是为了满足国 内的消费需求，不过也有一些产品主要被英国或俄国商人出口国外
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/persian-crafts-skills:
+  claim-persiancraftsskills-341:
+    claim: 铜器及黄铜艺人可以制造锅和水壶、玻璃水瓶、盘子、茶壶、咖啡壶和烹饪用的小盆
+    outcome: supported
+    reason: 原文逐字支持
+  claim-persiancraftsskills-342:
+    claim: 木匠们为家庭制造家具——床、普通桌子、椅子、床头柜以及女性放嫁妆的大箱子
+    outcome: supported
+    reason: 原文逐字支持
+  claim-persiancraftsskills-343:
+    claim: 工匠们使用雕刻、压花等技术在一些物体上创作装饰物
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/kamal-al-molk-school:
+  claim-kamalalmolkschool-344:
+    claim: 1905年至1906年的宪法改革之后的一段时间里，画家穆罕默德·哈法瑞（Mohammad Ghaffari, 1848—1940，也被人称为Kamal-al-Molk）成立了Kamal-al-Molk艺
+      术学校
+    outcome: supported
+    reason: 原文逐字支持
+  claim-kamalalmolkschool-345:
+    claim: 并在那里招收学生学习传统手工艺，如地毯编织、镶嵌设计和木工活，同时也教授绘画和雕刻
+    outcome: supported
+    reason: 原文逐字支持
+units/events/iran-oil-concession:
+  claim-iranoilconcession-346:
+    claim: 1908年和1913年，人们在这里发现了石油，随着石油公司的成立，波斯成为该地区第一个商业化产油国家
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-iranoilconcession-347:
+    claim: 该公司建成了世界上最大的炼油基地，在这个小型贸易和农业经济占主导地位的国家，这是唯一拥有的先进的工业发展
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/events/iran-1921-coup-industrial-policy:
+  claim-iran1921coupindustrialpolicy-348:
+    claim: 1921年的国家政变极大地改变了政府对于工业化的态度
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iran1921coupindustrialpolicy-349:
+    claim: 为了鼓励本国纺织业生产，同廉价的进口商品竞争，要求政府员工和军人必须购买当地生产的服装
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-iran1921coupindustrialpolicy-350:
+    claim: 1921年，在政府赞助下，德黑兰举办了波斯手工艺品和工业展览，旨在扩大出口、提高生产能力
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iran1921coupindustrialpolicy-351:
+    claim: 政府在1924年成立了一家技术学院，聘请外国专家对一批波斯的精英学生进行培训
+    outcome: supported
+    reason: 原文逐字支持
+units/persons/reza-shah-pahlavi:
+  claim-rezashahpahlavi-352:
+    claim: 1921年，波斯的一个军队将领Reza Khan发起了国家政变，于1925年代替艾哈迈德（Ahmad Shah）成为波斯国王
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rezashahpahlavi-353:
+    claim: 1941年，他被英国军队流放，他的儿子Mohammad Reza Pahlavi取代了他的位置
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rezashahpahlavi-354:
+    claim: 巴列维国王（Reza Shah Pahlavi）为波斯的现代化设计了雄心勃勃的计划。他创建了一个世俗的社会，缩小穆斯林的影响
+    outcome: supported
+    reason: 原文逐字支持
+  claim-rezashahpahlavi-355:
+    claim: 和凯末尔·阿塔图尔克（Kemal Ataturk）一样，他不鼓励人们穿传统服饰，1936年，他颁布了一道国家法令，取消了妇女的面纱
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/bank-melli-iran:
+  claim-bankmelliiran-356:
+    claim: 1927年，他在德黑兰成立了伊朗国家银行（the Bank Melli, National Bank），目的是推动工业的发展
+    outcome: supported
+    reason: 原文逐字支持
+  claim-bankmelliiran-357:
+    claim: 德国的一位建筑师按照强大的阿契美尼德王朝（Achaemenid Empire, 550—330 bce）的风格建造了这一纪念碑式建筑
+    outcome: supported
+    reason: 原文逐字支持
+units/works/trans-iranian-railway:
+  claim-transiranianrailway-358:
+    claim: 礼萨国王（Reza Shah）于1927年启动了连接英国与波斯的铁路建设
+    outcome: supported
+    reason: 原文逐字支持
+  claim-transiranianrailway-359:
+    claim: 尽管这条铁路完全是由外国专家建设的，它的资金主要来自对进口茶叶及糖收取的关税
+    outcome: supported
+    reason: 原文逐字支持
+  claim-transiranianrailway-360:
+    claim: 该铁路的建设任务分别给予了不同国家的相关专家，以减少对某一家的过分依赖
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/iran-junkers-airline:
+  claim-iranjunkersairline-361:
+    claim: 1927年，伊朗政府还同德国航空公司容克斯（Junkers）一起成立了一家商业航空公司，即伊朗容克斯航空公司
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iranjunkersairline-362:
+    claim: 由于未知因素，容克斯与伊朗政府在1932年结束合作关系
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iranjunkersairline-363:
+    claim: 当时，邮政和电话部门购买了几架英国飞机，并培训飞行员，同时创办了伊朗国家航空公司
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/iran-military-factories:
+  claim-iranmilitaryfactories-364:
+    claim: 他把三分之一的预算投入到军队的设备、制服和交通运输上
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iranmilitaryfactories-365:
+    claim: 他在德黑兰建立了一家机关枪工厂，在沙赫巴兹建立了一家飞机工厂
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iranmilitaryfactories-366:
+    claim: 瑞典工程师拉尔森（N. H. Larsson，生卒不详）在1933年受雇对该工厂实施规划和组织，1936年实施完毕
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/iran-industrial-limits:
+  claim-iranindustriallimits-367:
+    claim: 这些工厂大部分为国家所有，它们生产各种产品，如加工食物、香皂、香烟、雪茄盒和烟斗丝、砖块、水泥以及各种钢铁产品
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-iranindustriallimits-368:
+    claim: 国家运输系统仍然不足以将货物和物资轻松地运送到别的国家；银行系统需要更进一步的发展；国家缺少经过培训的经理、工程师、经济学家和不同层次的技术人员
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iranindustriallimits-369:
+    claim: 在礼萨国王并未实现进口代替品的生产，新工厂们设法满足当地大部分的消费需求
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/works/persian-banknotes:
+  claim-persianbanknotes-370:
+    claim: 1888年后，第一版波斯纸币在波斯出版发行
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-persianbanknotes-371:
+    claim: 一年后，纳赛尔·阿-丁（Naser al-Din）授予波斯帝国银行发行纸币（eskenas）的特权
+    outcome: supported
+    reason: 原文逐字支持
+  claim-persianbanknotes-372:
+    claim: 纸币是由英国工厂印刷的，票据经过精雕细琢，配有丰富的装饰物以及纳赛尔·阿-丁（Naser al-Din）、狮子和宝剑（波斯帝国的象征）的轮廓画
+    outcome: supported
+    reason: 原文逐字支持
+units/institutions/qajar-government-press:
+  claim-qajargovernmentpress-373:
+    claim: 他还成立了政府印刷部门，印刷了大量书籍，涉及了军队指南、穆斯林领袖列传、欧洲文学作品的翻译和他自己的欧洲游记
+    outcome: supported
+    reason: 原文逐字支持
+  claim-qajargovernmentpress-374:
+    claim: 另外，政府还生产大量的传单、书信和官方告示
+    outcome: supported
+    reason: 原文逐字支持
+  claim-qajargovernmentpress-375:
+    claim: 卡加王朝（Qajar）君主体制的官方公报是《大事年表》（Vaqaye
+    outcome: supported
+    reason: 原文逐字支持
+units/terms/iran-womens-press:
+  claim-iranwomenspress-376:
+    claim: 第一本妇女杂志也出现在这期间
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-iranwomenspress-377:
+    claim: 《女性世界》（Alam-e Nesvan）在1913年发行第一期
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-iranwomenspress-378:
+    claim: 国家政变前的这段短暂的时期出现了百家争鸣的局面
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/ettelaat-newspaper:
+  claim-ettelaatnewspaper-379:
+    claim: 领先的日报是《信息》（Ettela'at），该报纸创刊于1926年
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ettelaatnewspaper-380:
+    claim: 一开始《信息》（Ettela'at）是4页的报纸，发行量很少；到了 第二次世界大战结束，它在尺寸上扩大了一倍，赢得了6万名读者
+    outcome: supported
+    reason: 原文逐字支持
+  claim-ettelaatnewspaper-381:
+    claim: 设法与Reza国王政权保持良好的关系
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/mehregan-magazine:
+  claim-mehreganmagazine-382:
+    claim: 《迈赫尔甘》的目标读者是十几岁的青少年读者
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mehreganmagazine-383:
+    claim: 《迈赫尔甘》发表了有关电影明星、美容业和当时的时尚趋势的文章
+    outcome: supported
+    reason: 原文逐字支持
+  claim-mehreganmagazine-384:
+    claim: 封面通常配有好莱坞明星或欧洲美女的图片
+    outcome: supported
+    reason: 原文逐字支持
+units/publications/iran-e-bastan-magazine:
+  claim-iranebastanmagazine-385:
+    claim: 如纳粹支持者萨义夫·阿扎德（Sayf Azad）编辑的《古代伊朗》（Iran-e Bastan, Ancient Iran）。该杂志创办于1933年
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iranebastanmagazine-386:
+    claim: 该杂志封面的报头包括了表现主义的nastaliq字体和表达伊朗古代辉煌的绘画
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iranebastanmagazine-387:
+    claim: 杂志声称要向外国人介绍伊朗，但是，它更多描 绘的却是第三帝国生活的照片描述
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+units/publications/iran-e-emruz-magazine:
+  claim-iraneemruzmagazine-388:
+    claim: 后者在1939年开始发行，编辑是小说家穆罕默德·合扎依（Muhammad Hejazi）
+    outcome: supported
+    reason: 原文逐字支持
+  claim-iraneemruzmagazine-389:
+    claim: 《古代伊朗》(Iran-e Bastan)也许一度成为了Reza国王自己创办的杂志《今日伊朗》(Iran-e Emruz, Today's Iran)的模板
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录
+  claim-iraneemruzmagazine-390:
+    claim: 《今日伊朗》和《土耳其基马尔主义》（la Turquie Kamaliste）一样，希望表现伊朗现代化的强大形象
+    outcome: partial
+    reason: 原文含不确定或评价表述，按来源照录

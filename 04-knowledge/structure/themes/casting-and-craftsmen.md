@@ -6,6 +6,14 @@ code: T4
 dimension: materials-craft-manufacture
 status: proposed
 topics:
+  - ../topics/arabia-yemen-shipbuilding-crafts.md
+  - ../topics/palestine-arab-craftsmen-badran.md
+  - ../topics/ashbee-arab-crafts-jerusalem.md
+  - ../topics/bezalel-jewish-style-crafts.md
+  - ../topics/transjordan-crafts-school.md
+  - ../topics/iraq-crafts-shipbuilding-oil.md
+  - ../topics/turkey-modern-furniture-kitchen.md
+  - ../topics/ottoman-carpet-export-industry.md
   - ../topics/new-zealand-arts-crafts-primary-industry.md
   - ../topics/australia-arts-crafts-textiles.md
   - ../topics/australia-home-design-womens-work.md
@@ -126,3 +134,5 @@ topics:
 **第 30 章增补**：接入 [chile-applied-arts-native-identity](../topics/chile-applied-arts-native-identity.md)、[colombia-panama-hat-craft](../topics/colombia-panama-hat-craft.md)、[uruguay-regionalism-figari](../topics/uruguay-regionalism-figari.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 31 章增补**：接入 [quebec-craft-revival-small-production](../topics/quebec-craft-revival-small-production.md)、[ecole-du-meuble-curriculum-quebec](../topics/ecole-du-meuble-curriculum-quebec.md)、[quebec-crafts-revival-school](../topics/quebec-crafts-revival-school.md)、[australia-home-design-womens-work](../topics/australia-home-design-womens-work.md)、[australia-arts-crafts-textiles](../topics/australia-arts-crafts-textiles.md)、[new-zealand-arts-crafts-primary-industry](../topics/new-zealand-arts-crafts-primary-industry.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 32 章增补**：接入 [ottoman-carpet-export-industry](../topics/ottoman-carpet-export-industry.md)、[turkey-modern-furniture-kitchen](../topics/turkey-modern-furniture-kitchen.md)、[iraq-crafts-shipbuilding-oil](../topics/iraq-crafts-shipbuilding-oil.md)、[transjordan-crafts-school](../topics/transjordan-crafts-school.md)、[bezalel-jewish-style-crafts](../topics/bezalel-jewish-style-crafts.md)、[ashbee-arab-crafts-jerusalem](../topics/ashbee-arab-crafts-jerusalem.md)、[palestine-arab-craftsmen-badran](../topics/palestine-arab-craftsmen-badran.md)、[arabia-yemen-shipbuilding-crafts](../topics/arabia-yemen-shipbuilding-crafts.md)；新话题按来源分卡，不合并既有章节内容。

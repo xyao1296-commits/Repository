@@ -6,6 +6,25 @@ code: T1
 dimension: visual-information-symbols
 status: proposed
 topics:
+  - ../topics/iran-printing-publishing.md
+  - ../topics/syria-lebanon-tourism-posters.md
+  - ../topics/syria-lebanon-magazines-advertising.md
+  - ../topics/lebanon-printing-publishing.md
+  - ../topics/hebrew-typography-modernization.md
+  - ../topics/tel-aviv-film-posters.md
+  - ../topics/tel-aviv-commercial-graphic-design.md
+  - ../topics/palestine-zionist-graphic-biblical-style.md
+  - ../topics/palestine-arabic-printing-culture.md
+  - ../topics/egypt-tourism-posters.md
+  - ../topics/egypt-film-posters.md
+  - ../topics/egypt-advertising-agencies.md
+  - ../topics/egypt-press-magazines-books.md
+  - ../topics/egypt-arabic-printing-calligraphy.md
+  - ../topics/egypt-department-stores-consumer-culture.md
+  - ../topics/turkey-magazines-publishing.md
+  - ../topics/ihap-hulusi-gorey-commercial-art.md
+  - ../topics/turkey-graphic-design-national-image.md
+  - ../topics/turkish-language-latin-alphabet.md
   - ../topics/new-zealand-posters-advertising.md
   - ../topics/new-zealand-graphic-design-magazines.md
   - ../topics/australia-emergence-graphic-design.md
@@ -286,3 +305,5 @@ topics:
 **第 30 章增补**：接入 [chile-printing-typography-labor-unions](../topics/chile-printing-typography-labor-unions.md)、[chile-illustrated-press-magazines](../topics/chile-illustrated-press-magazines.md)、[chile-zigzag-publishing-empire](../topics/chile-zigzag-publishing-empire.md)、[chile-advertising-trademarks](../topics/chile-advertising-trademarks.md)、[chile-poster-golden-age](../topics/chile-poster-golden-age.md)、[chile-leftist-graphics](../topics/chile-leftist-graphics.md)、[argentina-illustrated-press-caras-y-caretas](../topics/argentina-illustrated-press-caras-y-caretas.md)、[argentina-sirio-commercial-art](../topics/argentina-sirio-commercial-art.md)、[argentina-advertising-mauzan](../topics/argentina-advertising-mauzan.md)、[argentina-book-design-immigrant-designers](../topics/argentina-book-design-immigrant-designers.md)、[colombia-graphic-design-advertising](../topics/colombia-graphic-design-advertising.md)、[colombia-posters-trujillo-magnenat](../topics/colombia-posters-trujillo-magnenat.md)、[venezuela-illustrated-press-magazines](../topics/venezuela-illustrated-press-magazines.md)、[venezuela-rivero-oramas-graphic-design](../topics/venezuela-rivero-oramas-graphic-design.md)、[venezuela-advertising-agencies](../topics/venezuela-advertising-agencies.md)、[uruguay-graphic-design-magazines](../topics/uruguay-graphic-design-magazines.md)、[uruguay-torres-garcia-constructivism](../topics/uruguay-torres-garcia-constructivism.md)；新话题按来源分卡，不合并既有章节内容。
 
 **第 31 章增补**：接入 [canada-department-stores-art-moderne](../topics/canada-department-stores-art-moderne.md)、[quebec-handicraft-paysana-tremblay](../topics/quebec-handicraft-paysana-tremblay.md)、[canada-display-design-exhibitions](../topics/canada-display-design-exhibitions.md)、[canada-graphic-design-poster](../topics/canada-graphic-design-poster.md)、[canada-commercial-art-book-design](../topics/canada-commercial-art-book-design.md)、[canada-quebec-poster-cartier](../topics/canada-quebec-poster-cartier.md)、[australia-graphic-design-commercial-art](../topics/australia-graphic-design-commercial-art.md)、[australia-trademarks-packaging](../topics/australia-trademarks-packaging.md)、[australia-tourism-imagery-walkabout](../topics/australia-tourism-imagery-walkabout.md)、[australia-magazines-books](../topics/australia-magazines-books.md)、[australia-emergence-graphic-design](../topics/australia-emergence-graphic-design.md)、[new-zealand-graphic-design-magazines](../topics/new-zealand-graphic-design-magazines.md)、[new-zealand-posters-advertising](../topics/new-zealand-posters-advertising.md)；新话题按来源分卡，不合并既有章节内容。
+
+**第 32 章增补**：接入 [turkish-language-latin-alphabet](../topics/turkish-language-latin-alphabet.md)、[turkey-graphic-design-national-image](../topics/turkey-graphic-design-national-image.md)、[ihap-hulusi-gorey-commercial-art](../topics/ihap-hulusi-gorey-commercial-art.md)、[turkey-magazines-publishing](../topics/turkey-magazines-publishing.md)、[egypt-department-stores-consumer-culture](../topics/egypt-department-stores-consumer-culture.md)、[egypt-arabic-printing-calligraphy](../topics/egypt-arabic-printing-calligraphy.md)、[egypt-press-magazines-books](../topics/egypt-press-magazines-books.md)、[egypt-advertising-agencies](../topics/egypt-advertising-agencies.md)、[egypt-film-posters](../topics/egypt-film-posters.md)、[egypt-tourism-posters](../topics/egypt-tourism-posters.md)、[palestine-arabic-printing-culture](../topics/palestine-arabic-printing-culture.md)、[palestine-zionist-graphic-biblical-style](../topics/palestine-zionist-graphic-biblical-style.md)、[tel-aviv-commercial-graphic-design](../topics/tel-aviv-commercial-graphic-design.md)、[tel-aviv-film-posters](../topics/tel-aviv-film-posters.md)、[hebrew-typography-modernization](../topics/hebrew-typography-modernization.md)、[lebanon-printing-publishing](../topics/lebanon-printing-publishing.md)、[syria-lebanon-magazines-advertising](../topics/syria-lebanon-magazines-advertising.md)、[syria-lebanon-tourism-posters](../topics/syria-lebanon-tourism-posters.md)、[iran-printing-publishing](../topics/iran-printing-publishing.md)；新话题按来源分卡，不合并既有章节内容。
